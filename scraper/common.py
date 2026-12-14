@@ -457,6 +457,14 @@ def _un_deadline(s: str) -> str:
     return local_date(instant(s), "America/New_York") or iso_date(s or "")
 
 
+def un_describe(job: dict) -> str:
+    """Full job opening text; the list API truncates jobDescription at ~6,000 characters."""
+    jid = job["id"].split(":")[-1]
+    r = get(f"https://careers.un.org/api/public/opening/joV2/{jid}/en")
+    d = r.json()
+    return (d.get("data", d) or {}).get("jobDescription") or ""
+
+
 def un_careers_jobs(org: str, want) -> list:
     """Jobs from careers.un.org whose department maps to `org` (want(dept_org) -> bool)."""
     out = []
@@ -473,6 +481,5 @@ def un_careers_jobs(org: str, want) -> list:
                        unit=dept,
                        posted=iso_date(j.get("startDate") or ""),
                        deadline=_un_deadline(j.get("endDate") or ""),
-                       deadline_at=instant(j.get("endDate") or ""),
-                       description=j.get("jobDescription") or ""))
+                       deadline_at=instant(j.get("endDate") or "")))
     return out

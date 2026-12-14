@@ -30,7 +30,7 @@ WORK = Path(__file__).resolve().parent.parent / ".cache" / "pending"
 YEARS = re.compile(r"\b(years?|ans?|années|años)\b", re.I)
 
 
-def key_text(text: str, head: int = 4000, extra: int = 2000) -> str:
+def key_text(text: str, head: int = 9000, extra: int = 2000) -> str:
     """The start of the description (role and duties) plus every line that mentions years."""
     if len(text) <= head + extra:
         return text
@@ -83,6 +83,7 @@ def export(size: int = 60):
     items = [{"id": j["id"], "org": j["org"], "title": j["title"], "text": t}
              for j, t in zip(todo, texts) if len(t) >= 300]
     missing = sorted({j["org"] for j, t in zip(todo, texts) if len(t) < 300})
+    unavailable = [j["id"] for j, t in zip(todo, texts) if len(t) < 300]
 
     WORK.mkdir(parents=True, exist_ok=True)
     for old in WORK.glob("*.json"):
@@ -91,6 +92,7 @@ def export(size: int = 60):
         (WORK / f"jobs_{n // size:02d}.json").write_text(
             json.dumps(items[n:n + size], ensure_ascii=False, indent=1))
     (WORK / "titles.json").write_text(json.dumps(titles, ensure_ascii=False, indent=0))
+    (WORK / "unavailable.json").write_text(json.dumps(unavailable))
     print(f"wrote {len(items)} postings in {-(-len(items) // size)} files to {WORK}")
     if missing:
         print(f"no description available for some postings of: {', '.join(missing)}")
@@ -103,6 +105,9 @@ def apply():
         for jid, d in json.loads(f.read_text()).items():
             cache[jid] = {"yoe": (d.get("yoe") or "").strip(), "summary": d["summary"].strip()}
             n_d += 1
+    na = WORK / "unavailable.json"
+    for jid in (json.loads(na.read_text()) if na.exists() else []):
+        cache.setdefault(jid, {"yoe": "", "summary": "", "na": True})  # no description to read
     for f in sorted(WORK.glob("zh_*.json")):
         for title, t in json.loads(f.read_text()).items():
             if t.strip():
@@ -113,11 +118,14 @@ def apply():
         j["title_zh"] = zh.get(j["title"], j.get("title_zh", ""))
         j["yoe"] = cache.get(j["id"], {}).get("yoe", "")
         j["summary"] = cache.get(j["id"], {}).get("summary", "")
+        j["no_jd"] = bool(cache.get(j["id"], {}).get("na"))
     details.CACHE.write_text(json.dumps(dict(sorted(cache.items())), ensure_ascii=False, indent=0))
     translate.CACHE.write_text(json.dumps(dict(sorted(zh.items())), ensure_ascii=False, indent=0))
     DATA.write_text(json.dumps(data, ensure_ascii=False, indent=1))
-    left = sum(1 for j in data["jobs"] if not j["summary"])
-    print(f"applied {n_d} summaries and {n_z} translations; {left} postings still without summary")
+    left = sum(1 for j in data["jobs"] if not j["summary"] and not j["no_jd"])
+    na_n = sum(1 for j in data["jobs"] if j["no_jd"])
+    print(f"applied {n_d} summaries and {n_z} translations; {left} postings still without summary, "
+          f"{na_n} without an available description")
 
 
 if __name__ == "__main__":

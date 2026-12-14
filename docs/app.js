@@ -403,7 +403,7 @@ function setupRefresh() {
 // postings that still need a summary: reminder + the phrase to type in Claude Code
 function showTodo() {
   if (!$("todo")) return;
-  const n = state.jobs.filter(j => !j.summary).length;
+  const n = state.jobs.filter(j => !j.summary && !j.no_jd).length;
   $("todo").hidden = !n;
   $("todo-n").textContent = n;
   $("todo-cmd").onclick = async () => {
