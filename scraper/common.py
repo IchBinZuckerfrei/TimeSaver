@@ -12,6 +12,7 @@ import threading
 import time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 
 import requests
 from bs4 import BeautifulSoup
@@ -35,8 +36,10 @@ session.mount("http://", adapter)
 
 def job(org: str, id: str, title: str, url: str,
         location: str = "", grade: str = "", posted: str = "",
-        deadline: str = "", unit: str = "") -> dict:
-    """posted / deadline: ISO date 'YYYY-MM-DD' when known, else ''."""
+        deadline: str = "", unit: str = "", deadline_at: str = "") -> dict:
+    """posted / deadline: ISO date 'YYYY-MM-DD' when known, else ''.
+    deadline_at: exact closing instant as ISO 8601 with offset (see instant() / local_instant()),
+    only when the source states a time (or a fixed documented time); deadline is then its local date."""
     return {
         "id": f"{org}:{id}",
         "org": org,
@@ -47,7 +50,52 @@ def job(org: str, id: str, title: str, url: str,
         "unit": " ".join((unit or "").split()),
         "posted": posted,
         "deadline": deadline,
+        "deadline_at": deadline_at,
     }
+
+
+def instant(text: str) -> str:
+    """ISO timestamp with Z/offset (e.g. '2027-01-10T04:59:59.000Z') -> normalized
+    'YYYY-MM-DDTHH:MM:SS+00:00'; '' if it has no time or offset."""
+    if not text:
+        return ""
+    t = str(text).strip().replace("Z", "+00:00")
+    t = re.sub(r"\.\d+(?=[+-]\d{2}:?\d{2}$)", "", t)
+    try:
+        dt = datetime.fromisoformat(t)
+    except ValueError:
+        return ""
+    return dt.isoformat(timespec="seconds") if dt.tzinfo else ""
+
+
+def local_instant(date: str, hhmm: str, tz: str) -> str:
+    """'2026-12-25', '23:59', 'Europe/Geneva' -> '2026-12-25T23:59:00+01:00'."""
+    if not date:
+        return ""
+    try:
+        dt = datetime.strptime(f"{date} {hhmm}", "%Y-%m-%d %H:%M").replace(tzinfo=ZoneInfo(tz))
+    except (ValueError, KeyError):
+        return ""
+    return dt.isoformat(timespec="seconds")
+
+
+def local_date(at: str, tz: str) -> str:
+    """Instant -> calendar date in the organization's time zone."""
+    try:
+        return datetime.fromisoformat(at).astimezone(ZoneInfo(tz)).strftime("%Y-%m-%d")
+    except (ValueError, TypeError):
+        return ""
+
+
+def _hhmm(text: str) -> str:
+    """'11:59 p.m.' / '23:59' / '11:59PM' -> '23:59'; '' if no time."""
+    m = re.search(r"(\d{1,2}):(\d{2})\s*([ap])?\.?\s*m?\.?", text or "", re.I)
+    if not m:
+        return ""
+    h = int(m.group(1)) % 12 if m.group(3) else int(m.group(1))
+    if (m.group(3) or "").lower() == "p":
+        h += 12
+    return f"{h:02d}:{m.group(2)}"
 
 
 MDY = ("%m/%d/%Y", "%d/%m/%Y")
@@ -107,6 +155,10 @@ def _posted_ago(s: str) -> str:
     return ""
 
 
+# "Closing based on :<location>( Time zone )" -> IANA zone
+WORKDAY_TZ = {"Washington DC": "America/New_York", "New York": "America/New_York",
+              "Geneva": "Europe/Geneva", "Ghana": "Africa/Accra", "Tokyo": "Asia/Tokyo",
+              "Brussels": "Europe/Brussels", "Paris": "Europe/Paris"}
 WORKDAY_LOCK = threading.Lock()  # shared by every Workday source
 
 
@@ -137,15 +189,20 @@ def _workday(org, host, tenant, site, page_size, max_jobs, delay):
         for p in postings:
             path = p.get("externalPath", "")
             bullets = p.get("bulletFields") or []
-            deadline = ""
+            deadline = deadline_at = ""
             for b in bullets:
                 m = re.search(r"(\d{1,2}/\d{1,2}/\d{4}|\d{4}-\d{2}-\d{2})", b)
                 if m and ("apply" in b.lower() or "deadline" in b.lower() or "clos" in b.lower()):
                     deadline = iso_date(m.group(1))
+                    tz = next((z for k, z in WORKDAY_TZ.items() if k in b), "")
+                    hhmm = _hhmm(b[m.end():])
+                    if tz and hhmm:
+                        deadline_at = local_instant(deadline, hhmm, tz)
             out.append(job(org, bullets[0] if bullets else path, p.get("title", ""),
                            f"https://{host}/en-US/{site}{path}",
                            location=p.get("locationsText", ""),
-                           posted=_posted_ago(p.get("postedOn", "")), deadline=deadline))
+                           posted=_posted_ago(p.get("postedOn", "")), deadline=deadline,
+                           deadline_at=deadline_at))
         offset += len(postings)
     return out
 
@@ -192,7 +249,8 @@ def oracle(org: str, host: str, site: str, job_url: str = "", details: bool = Tr
                        grade=grade, unit=det.get("Department") or det.get("Organization") or "",
                        posted=iso_date(q.get("PostedDate") or ""),
                        deadline=iso_date(det.get("ExternalPostedEndDate") or "")
-                       or iso_date(q.get("PostingEndDate") or "")))
+                       or iso_date(q.get("PostingEndDate") or ""),
+                       deadline_at=instant(det.get("ExternalPostedEndDate") or "")))
     return out
 
 
@@ -360,11 +418,7 @@ def un_careers_all() -> list:
 
 def _un_deadline(s: str) -> str:
     # endDate is end-of-day New York time expressed in UTC (e.g. ...T04:59:59Z)
-    try:
-        dt = datetime.strptime(s[:19], "%Y-%m-%dT%H:%M:%S") - timedelta(hours=6)
-        return dt.strftime("%Y-%m-%d")
-    except (ValueError, TypeError):
-        return iso_date(s or "")
+    return local_date(instant(s), "America/New_York") or iso_date(s or "")
 
 
 def un_careers_jobs(org: str, want) -> list:
@@ -382,5 +436,6 @@ def un_careers_jobs(org: str, want) -> list:
                                                                         j.get("jobLevel") or ""),
                        unit=dept,
                        posted=iso_date(j.get("startDate") or ""),
-                       deadline=_un_deadline(j.get("endDate") or "")))
+                       deadline=_un_deadline(j.get("endDate") or ""),
+                       deadline_at=instant(j.get("endDate") or "")))
     return out
