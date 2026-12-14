@@ -39,7 +39,7 @@ h1 { font-size: 24px; margin: 0 0 4px; letter-spacing: .5px; }
 .chip[aria-pressed=true] { background: var(--accent); border-color: var(--accent); color: #fff; }
 .chip .n { color: var(--muted); margin-left: 4px; font-size: 12px; }
 .chip[aria-pressed=true] .n { color: #ffffffd0; }
-.chip.bad { border-color: #f0c48f; background: var(--warn-bg); }
+.chip.bad:not([aria-pressed=true]) { border-color: #f0c48f; background: var(--warn-bg); }
 .chk { display: flex; align-items: center; gap: 5px; font-size: 13px; color: var(--muted); }
 .chk input { accent-color: var(--accent); }
 .chip.clear { color: var(--accent); }
