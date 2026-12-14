@@ -1,0 +1,71 @@
+"""Run every source, merge into docs/data/jobs.json.
+
+    python -m scraper.run               # all sources
+    python -m scraper.run imf undp      # only these modules (for testing; prints, doesn't save)
+"""
+import importlib
+import json
+import pkgutil
+import sys
+import traceback
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timezone
+from pathlib import Path
+
+from scraper import sources
+
+DATA = Path(__file__).resolve().parent.parent / "docs" / "data" / "jobs.json"
+
+
+def run_source(name):
+    mod = importlib.import_module(f"scraper.sources.{name}")
+    try:
+        jobs = mod.fetch()
+        return name, mod.ORG, jobs, None
+    except Exception as e:  # one broken site must not break the rest
+        traceback.print_exc()
+        return name, mod.ORG, [], f"{type(e).__name__}: {e}"[:300]
+
+
+def main(argv):
+    names = argv or sorted(m.name for m in pkgutil.iter_modules(sources.__path__))
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        results = list(pool.map(run_source, names))
+
+    if argv:  # test mode
+        for name, org, jobs, err in results:
+            print(f"== {org} ({name}): {len(jobs)} jobs, error={err}")
+            for j in jobs[:5]:
+                print("  ", json.dumps(j, ensure_ascii=False))
+        return
+
+    now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    old = json.loads(DATA.read_text()) if DATA.exists() else {"jobs": [], "sources": {}}
+    prev = {j["id"]: j for j in old["jobs"]}
+
+    jobs, status = [], {}
+    for name, org, fetched, err in results:
+        status[org] = {"ok": err is None, "error": err, "count": len(fetched),
+                       "checked": now,
+                       "last_ok": now if err is None else old["sources"].get(org, {}).get("last_ok")}
+        if err is not None:
+            # keep last known postings for a failing source instead of dropping them
+            jobs += [j for j in old["jobs"] if j["org"] == org]
+            continue
+        seen = set()
+        for j in fetched:
+            if j["id"] in seen:
+                continue
+            seen.add(j["id"])
+            j["first_seen"] = prev.get(j["id"], {}).get("first_seen", now)
+            jobs.append(j)
+
+    jobs.sort(key=lambda j: j["first_seen"], reverse=True)
+    DATA.parent.mkdir(parents=True, exist_ok=True)
+    DATA.write_text(json.dumps({"updated": now, "sources": status, "jobs": jobs},
+                               ensure_ascii=False, indent=1))
+    print(f"{len(jobs)} jobs; failing: {[o for o, s in status.items() if not s['ok']]}")
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])
