@@ -8,7 +8,7 @@ Closing dates are only on the individual posting pages, so deadline is blank.
 import re
 from datetime import datetime, timedelta, timezone
 
-from scraper.common import TIMEOUT, job, session
+from scraper.common import TIMEOUT, WORKDAY_LOCK, job, session
 
 ORG = "UNHCR"
 HOST = "unhcr.wd3.myworkdayjobs.com"
@@ -101,4 +101,5 @@ def workday_full(org, host, tenant, site, public, grade_facet, unit_facet, type_
 
 
 def fetch():
-    return workday_full(ORG, HOST, TENANT, SITE, PUBLIC, GRADE_FACET, UNIT_FACET, TYPE_FACET)
+    with WORKDAY_LOCK:
+        return workday_full(ORG, HOST, TENANT, SITE, PUBLIC, GRADE_FACET, UNIT_FACET, TYPE_FACET)
