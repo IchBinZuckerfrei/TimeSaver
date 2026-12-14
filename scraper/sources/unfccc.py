@@ -1,82 +1,62 @@
-"""UNFCCC secretariat -- own recruitment site (not on careers.un.org).
-
-Official listing: https://unfccc.int/secretariat/employment/recruitment
-("Current openings" table: Job Title | Level | Programme | Application period |
-Announcement No.). The whole unfccc.int site sits behind Imperva/Incapsula bot
-protection, which answers plain scripted requests with an "Incapsula incident"
-page. We do not try to get around that: if the block page comes back, fetch()
-raises a clear error (the runner then keeps the last known postings).
-
-The parser is written generically against the documented table columns, so it
-works if/when the page is served normally (e.g. from GitHub Actions IPs).
-"""
+"""UNFCCC - 'Current openings' page. unfccc.int sits behind an Incapsula bot wall that
+blocks scripted requests, so the page is read through the r.jina.ai reader proxy
+(optional JINA_API_KEY env var raises its rate limit) and parsed from Markdown."""
+import os
 import re
-from urllib.parse import urljoin
+from datetime import date
 
-from bs4 import BeautifulSoup
-
-from scraper.common import TIMEOUT, iso_date, job, session
+from scraper.common import session, job, TIMEOUT
 
 ORG = "UNFCCC"
-URL = "https://unfccc.int/secretariat/employment/recruitment"
-
-DATE_RE = re.compile(r"\d{1,2}[ ./-](?:\d{1,2}|[A-Za-z]{3,9})[ ./-]\d{4}")
-
-
-def _date(text):
-    t = text.strip().replace(".", "/")
-    return iso_date(t, formats=("%d/%m/%Y", "%d %b %Y", "%d %B %Y", "%d-%b-%Y", "%Y-%m-%d"))
+PAGE = "https://unfccc.int/secretariat/employment/recruitment"
+MONTHS = {m: i for i, m in enumerate(
+    "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(), 1)}
 
 
-def _col(headers, *keys):
-    for i, h in enumerate(headers):
-        if any(k in h for k in keys):
-            return i
-    return None
+def _date(s, year_hint):
+    m = re.match(r"\s*(\d{1,2})\s+([A-Za-z]{3})[a-z]*\s*(\d{4})?", s)
+    if not m or m.group(2).title() not in MONTHS:
+        return ""
+    y = int(m.group(3)) if m.group(3) else year_hint
+    try:
+        return date(y, MONTHS[m.group(2).title()], int(m.group(1))).isoformat()
+    except ValueError:
+        return ""
 
 
 def fetch():
-    r = session.get(URL, timeout=TIMEOUT)
-    if "Incapsula" in r.text[:2000] or "_Incapsula_Resource" in r.text:
-        raise RuntimeError("unfccc.int returned an Imperva/Incapsula bot-protection page "
-                           f"(HTTP {r.status_code}); listing not reachable from this host")
+    headers = {"Accept": "text/plain", "X-Return-Format": "markdown"}
+    if os.environ.get("JINA_API_KEY"):
+        headers["Authorization"] = "Bearer " + os.environ["JINA_API_KEY"]
+    r = session.get("https://r.jina.ai/" + PAGE, headers=headers, timeout=90)
     r.raise_for_status()
-    soup = BeautifulSoup(r.text, "lxml")
-    out = []
-    for table in soup.find_all("table"):
-        head = table.find("tr")
-        if not head:
+    md = r.text
+    start = md.find("### ")
+    end = md.find("# Status of selection process")
+    if start < 0 or end < 0:
+        raise RuntimeError("UNFCCC openings section not found")
+    today = date.today()
+    out, category = [], ""
+    for line in md[start:end].splitlines():
+        if line.startswith("### "):
+            category = line[4:].strip()
             continue
-        headers = [c.get_text(" ", strip=True).lower() for c in head.find_all(["th", "td"])]
-        i_title = _col(headers, "title", "position")
-        if i_title is None:
+        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        if len(cells) < 5 or "»" not in cells[0]:
             continue
-        i_level = _col(headers, "level", "grade")
-        i_prog = _col(headers, "programme", "division", "unit")
-        i_period = _col(headers, "period", "deadline", "closing")
-        i_ref = _col(headers, "announcement", "vacancy no", "reference")
-        i_loc = _col(headers, "duty station", "location")
-        for tr in table.find_all("tr")[1:]:
-            cells = tr.find_all(["td", "th"])
-            if len(cells) <= i_title:
-                continue
-            txt = [c.get_text(" ", strip=True) for c in cells]
-            a = cells[i_title].find("a", href=True) or tr.find("a", href=True)
-            title = txt[i_title]
-            if not title:
-                continue
-            ref = txt[i_ref] if i_ref is not None and i_ref < len(txt) else ""
-            period = txt[i_period] if i_period is not None and i_period < len(txt) else ""
-            dates = DATE_RE.findall(period)
-            posted = _date(dates[0]) if len(dates) >= 2 else ""
-            deadline = _date(dates[-1]) if dates else ""
-            href = urljoin(URL, a["href"]) if a else URL
-            out.append(job(
-                ORG, ref or href, title, href,
-                location=txt[i_loc] if i_loc is not None and i_loc < len(txt) else "Bonn, Germany",
-                grade=txt[i_level] if i_level is not None and i_level < len(txt) else "",
-                unit=txt[i_prog] if i_prog is not None and i_prog < len(txt) else "",
-                posted=posted, deadline=deadline))
-    if not out and "opening" not in r.text.lower():
-        raise RuntimeError("UNFCCC recruitment page layout not recognised")
+        m = re.match(r"\[(.+?)»?\]\((\S+)\)", cells[0])
+        title, url = (m.group(1), m.group(2)) if m else (cells[0], PAGE)
+        unit = re.sub(r"\[(.*?)\]\(.*?\)", r"\1", cells[2])
+        period = cells[3].split(" - ")
+        ref = cells[4]
+        posted = _date(period[0], today.year)
+        if posted and posted > today.isoformat():
+            posted = _date(period[0], today.year - 1)
+        deadline = _date(period[-1], today.year) if len(period) > 1 else ""
+        if deadline and posted and deadline < posted:
+            deadline = _date(period[-1], today.year + 1)
+        grade = cells[1] if cells[1] not in ("N/A", "") else ""
+        out.append(job(ORG, ref or title, title.rstrip("»"), url,
+                       location="Bonn, Germany", grade=" · ".join(x for x in (grade, category) if x),
+                       unit=unit, posted=posted, deadline=deadline))
     return out

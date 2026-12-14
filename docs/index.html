@@ -34,6 +34,8 @@ h1 { font-size: 22px; margin: 0 0 4px; }
 .chip .n { color: var(--muted); margin-left: 4px; }
 .chip[aria-pressed=true] .n { color: #ffffffcc; }
 .chip.bad { border-color: var(--warn); }
+.chk { display: flex; align-items: center; gap: 4px; font-size: 13px; color: var(--muted); }
+.chip.clear { color: var(--muted); }
 .alert { background: var(--warn-bg); color: var(--warn); border-radius: 8px; padding: 8px 12px;
   font-size: 13px; margin-bottom: 12px; }
 .count { color: var(--muted); font-size: 13px; margin-bottom: 8px; }
@@ -75,6 +77,13 @@ h1 { font-size: 22px; margin: 0 0 4px; }
       <option value="deadline">截止日期最近</option>
       <option value="org">按机构</option>
     </select>
+    <select id="kind">
+      <option value="all">全部类型</option>
+      <option value="staff">正式岗位（不含实习/咨询）</option>
+      <option value="consult">咨询 / 顾问</option>
+      <option value="intern">实习</option>
+    </select>
+    <label class="chk"><input type="checkbox" id="open" checked> 隐藏已截止</label>
   </div>
   <div id="alert"></div>
   <div class="chips" id="chips"></div>
@@ -84,6 +93,25 @@ h1 { font-size: 22px; margin: 0 0 4px; }
 
 <script>
 const $ = id => document.getElementById(id);
+const ORG_ZH = {
+  "UN Careers": "联合国秘书处", "UNDP": "联合国开发计划署", "UNESCO": "联合国教科文组织",
+  "UNFPA": "联合国人口基金", "ILO": "国际劳工组织", "UNIDO": "联合国工业发展组织",
+  "IAEA": "国际原子能机构", "IOM": "国际移民组织", "WHO": "世界卫生组织", "WFP": "世界粮食计划署",
+  "ITU": "国际电信联盟", "UNFCCC": "联合国气候变化框架公约秘书处", "UNEP": "联合国环境规划署",
+  "UN-Habitat": "联合国人居署", "UNITAR": "联合国训练研究所", "IMO": "国际海事组织",
+  "UNHCR": "联合国难民署", "UNICEF": "联合国儿童基金会", "WTO": "世界贸易组织",
+  "FAO": "联合国粮食及农业组织", "UNOPS": "联合国项目事务署", "IFAD": "国际农业发展基金",
+  "WIPO": "世界知识产权组织", "WMO": "世界气象组织", "UN Women": "联合国妇女署", "UNU": "联合国大学",
+  "GGGI": "全球绿色增长研究所", "GCF": "绿色气候基金", "WEF": "世界经济论坛",
+  "IMF": "国际货币基金组织", "OECD": "经济合作与发展组织", "ADB": "亚洲开发银行",
+};
+const RE_INTERN = /\bintern(ship)?s?\b|实习|stagiaire|pasant/i;
+const RE_CONSULT = /consult|\bIC\/SSA\b|\bSSA\b|\bCON\b|individual contractor|\bPSA\b|顾问/i;
+function kindOf(j) {
+  const t = j.title + " " + j.grade;
+  return RE_INTERN.test(t) ? "intern" : RE_CONSULT.test(t) ? "consult" : "staff";
+}
+const today = new Date().toISOString().slice(0, 10);
 const state = { jobs: [], orgs: new Set(), lastVisit: null };
 
 const store = {
@@ -108,10 +136,13 @@ function render() {
   if (when === "visit") cutoff = state.lastVisit;
   else if (when !== "all") cutoff = new Date(now - Number(when) * 864e5).toISOString();
 
+  const kind = $("kind").value, openOnly = $("open").checked;
   let rows = state.jobs.filter(j =>
+    (!openOnly || !j.deadline || j.deadline >= today) &&
+    (kind === "all" || kindOf(j) === kind) &&
     (state.orgs.size === 0 || state.orgs.has(j.org)) &&
     (!cutoff || j.first_seen > cutoff) &&
-    (!q || [j.title, j.location, j.grade, j.unit, j.org].join(" ").toLowerCase().includes(q)));
+    (!q || [j.title, j.location, j.grade, j.unit, j.org, ORG_ZH[j.org]].join(" ").toLowerCase().includes(q)));
 
   const sort = $("sort").value;
   if (sort === "deadline") rows.sort((a, b) => (a.deadline || "9999").localeCompare(b.deadline || "9999"));
@@ -126,13 +157,14 @@ function render() {
     const d = daysUntil(j.deadline);
     const meta = [j.grade, j.location, j.unit].filter(Boolean).map(esc).join(" · ");
     return `<div class="job${isNew ? " is-new" : ""}">
-      <div class="org">${esc(j.org)}</div>
+      <div class="org" title="${esc(ORG_ZH[j.org] || "")}">${esc(j.org)}</div>
       <div>
         <div class="title">${isNew ? '<span class="badge">NEW</span>' : ""}<a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a></div>
         <div class="meta">${meta}</div>
       </div>
       <div class="dates">
         ${j.deadline ? `<div class="${d !== null && d <= 7 ? "soon" : ""}">截止 ${esc(j.deadline)}</div>` : ""}
+        ${j.posted ? `<div>发布 ${esc(j.posted)}</div>` : ""}
         <div>发现 ${esc(j.first_seen.slice(0, 10))}</div>
       </div>
     </div>`;
@@ -143,13 +175,18 @@ function renderChips(sources) {
   const counts = {};
   state.jobs.forEach(j => counts[j.org] = (counts[j.org] || 0) + 1);
   const orgs = Object.keys(sources).sort();
-  $("chips").innerHTML = orgs.map(o => {
+  $("chips").innerHTML = '<button class="chip clear" data-clear="1">全部机构</button>' + orgs.map(o => {
     const bad = !sources[o].ok;
     return `<button class="chip${bad ? " bad" : ""}" data-org="${esc(o)}" aria-pressed="false"
-      title="${bad ? esc("抓取失败：" + sources[o].error) : ""}">${esc(o)}<span class="n">${counts[o] || 0}</span></button>`;
+      title="${esc((ORG_ZH[o] || o) + (bad ? " · 抓取失败：" + sources[o].error : ""))}">${esc(o)}<span class="n">${counts[o] || 0}</span></button>`;
   }).join("");
   $("chips").onclick = e => {
     const b = e.target.closest(".chip"); if (!b) return;
+    if (b.dataset.clear) {
+      state.orgs.clear();
+      $("chips").querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", "false"));
+      return render();
+    }
     const o = b.dataset.org;
     state.orgs.has(o) ? state.orgs.delete(o) : state.orgs.add(o);
     b.setAttribute("aria-pressed", state.orgs.has(o));
@@ -172,7 +209,7 @@ async function init() {
   } catch (e) {
     $("updated").textContent = "还没有数据，请先运行一次抓取。";
   }
-  ["q", "when", "sort"].forEach(id => $(id).addEventListener("input", render));
+  ["q", "when", "sort", "kind", "open"].forEach(id => $(id).addEventListener("input", render));
   render();
   store.set("lastVisit", new Date().toISOString());
 }

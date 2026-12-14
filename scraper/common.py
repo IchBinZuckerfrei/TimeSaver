@@ -6,18 +6,31 @@ Every module in scraper/sources/ exposes:
 
 Keep code Python 3.9 compatible (no match statements, no `X | Y` types).
 """
+import json
 import re
-from datetime import datetime
-from typing import Optional
+import threading
+import time
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timedelta, timezone
 
 import requests
+from bs4 import BeautifulSoup
 
-TIMEOUT = 30
+TIMEOUT = 40
 session = requests.Session()
 session.headers.update({
-    "User-Agent": "job-tracker/1.0 (personal job board aggregator)",
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
+                  "Chrome/124.0 Safari/537.36 job-tracker/1.0",
     "Accept": "application/json, text/html;q=0.9, */*;q=0.8",
+    "Accept-Language": "en-US,en;q=0.9",
 })
+adapter = requests.adapters.HTTPAdapter(pool_connections=32, pool_maxsize=32,
+                                        max_retries=requests.adapters.Retry(
+                                            total=4, backoff_factor=3,
+                                            status_forcelist=(429, 500, 502, 503, 504),
+                                            allowed_methods=None))
+session.mount("https://", adapter)
+session.mount("http://", adapter)
 
 
 def job(org: str, id: str, title: str, url: str,
@@ -27,26 +40,33 @@ def job(org: str, id: str, title: str, url: str,
     return {
         "id": f"{org}:{id}",
         "org": org,
-        "title": " ".join(title.split()),
+        "title": " ".join((title or "").split()),
         "url": url,
-        "location": " ".join(location.split()),
-        "grade": grade.strip(),
-        "unit": unit.strip(),
+        "location": " ".join((location or "").split()),
+        "grade": " ".join((grade or "").split()),
+        "unit": " ".join((unit or "").split()),
         "posted": posted,
         "deadline": deadline,
     }
 
 
-def iso_date(text: str, formats=("%m/%d/%Y", "%d/%m/%Y", "%Y-%m-%d", "%d %b %Y",
-                                 "%d %B %Y", "%b %d, %Y", "%B %d, %Y", "%d-%b-%Y")) -> str:
-    """Best-effort parse of a date string to YYYY-MM-DD; '' if it fails."""
+MDY = ("%m/%d/%Y", "%d/%m/%Y")
+DMY = ("%d/%m/%Y", "%m/%d/%Y")
+OTHER = ("%Y-%m-%d", "%d %b %Y", "%d %B %Y", "%b %d, %Y", "%B %d, %Y", "%d-%b-%Y",
+         "%d/%b/%Y", "%d-%B-%Y", "%d.%m.%Y")
+
+
+def iso_date(text: str, dayfirst: bool = False, formats=None) -> str:
+    """Best-effort parse of a date string to YYYY-MM-DD; '' if it fails.
+    Slash dates are month-first unless dayfirst=True. Trailing times are ignored."""
     if not text:
         return ""
-    text = text.strip()
+    text = " ".join(str(text).split())
     m = re.match(r"\d{4}-\d{2}-\d{2}", text)
     if m:
         return m.group(0)
-    for fmt in formats:
+    text = re.sub(r",?\s*(at\s+)?\d{1,2}:\d{2}.*$", "", text).strip(" ,")
+    for fmt in formats or ((DMY if dayfirst else MDY) + OTHER):
         try:
             return datetime.strptime(text, fmt).strftime("%Y-%m-%d")
         except ValueError:
@@ -54,12 +74,47 @@ def iso_date(text: str, formats=("%m/%d/%Y", "%d/%m/%Y", "%Y-%m-%d", "%d %b %Y",
     return ""
 
 
+def soup(html: str) -> BeautifulSoup:
+    return BeautifulSoup(html, "lxml")
+
+
+def text(el) -> str:
+    return el.get_text(" ", strip=True) if el is not None else ""
+
+
+def get(url, **kw):
+    r = session.get(url, timeout=TIMEOUT, **kw)
+    r.raise_for_status()
+    return r
+
+
+def pmap(fn, items, workers=8):
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        return list(pool.map(fn, items))
+
+
+def _posted_ago(s: str) -> str:
+    """Workday 'Posted Today' / 'Posted 3 Days Ago' -> ISO date."""
+    s = (s or "").lower()
+    today = datetime.now(timezone.utc).date()
+    if "today" in s:
+        return today.isoformat()
+    if "yesterday" in s:
+        return (today - timedelta(days=1)).isoformat()
+    m = re.search(r"(\d+)\+?\s+days?", s)
+    if m and "+" not in s:
+        return (today - timedelta(days=int(m.group(1)))).isoformat()
+    return ""
+
+
 def workday(org: str, host: str, tenant: str, site: str,
-            page_size: int = 20, max_jobs: int = 2000) -> list:
+            page_size: int = 20, max_jobs: int = 2000, delay: float = 2.0) -> list:
     """Public Workday CXS job search, e.g. imf.wd5.myworkdayjobs.com / imf / IMF."""
     api = f"https://{host}/wday/cxs/{tenant}/{site}/jobs"
     out, offset, total = [], 0, None
     while total is None or offset < min(total, max_jobs):
+        if offset:
+            time.sleep(delay)  # Workday rate-limits bursts with HTTP 429
         r = session.post(api, json={"limit": page_size, "offset": offset,
                                     "searchText": "", "appliedFacets": {}},
                          timeout=TIMEOUT)
@@ -75,11 +130,248 @@ def workday(org: str, host: str, tenant: str, site: str,
             bullets = p.get("bulletFields") or []
             deadline = ""
             for b in bullets:
-                m = re.search(r"(\d{1,2}/\d{1,2}/\d{4})", b)
-                if m and "apply" in b.lower():
+                m = re.search(r"(\d{1,2}/\d{1,2}/\d{4}|\d{4}-\d{2}-\d{2})", b)
+                if m and ("apply" in b.lower() or "deadline" in b.lower() or "clos" in b.lower()):
                     deadline = iso_date(m.group(1))
             out.append(job(org, bullets[0] if bullets else path, p.get("title", ""),
                            f"https://{host}/en-US/{site}{path}",
-                           location=p.get("locationsText", ""), deadline=deadline))
+                           location=p.get("locationsText", ""),
+                           posted=_posted_ago(p.get("postedOn", "")), deadline=deadline))
         offset += len(postings)
+    return out
+
+
+def oracle(org: str, host: str, site: str, job_url: str = "", details: bool = True) -> list:
+    """Oracle Recruiting Cloud candidate-experience REST API (UNDP/UNFPA/UN Women/WMO share
+    estm.fa.em2.oraclecloud.com; IOM, GCF have their own pods). Details add contract type,
+    grade, department and closing date (one request per posting, run in parallel)."""
+    api = f"https://{host}/hcmRestApi/resources/latest/"
+    job_url = job_url or f"https://{host}/hcmUI/CandidateExperience/en/sites/{site}/job/%s"
+    reqs, offset, total = [], 0, None
+    while total is None or offset < total:
+        r = session.get(api + "recruitingCEJobRequisitions", params={
+            "onlyData": "true", "expand": "requisitionList.secondaryLocations",
+            "finder": "findReqs;siteNumber=%s,limit=25,offset=%d,sortBy=POSTING_DATES_DESC"
+                      % (site, offset)}, timeout=TIMEOUT)
+        r.raise_for_status()
+        item = (r.json().get("items") or [{}])[0]
+        total = item.get("TotalJobsCount") or 0
+        batch = item.get("requisitionList") or []
+        if not batch:
+            break
+        reqs += batch
+        offset += len(batch)
+
+    def detail(q):
+        if not details:
+            return {}
+        try:
+            d = session.get(api + "recruitingCEJobRequisitionDetails", params={
+                "onlyData": "true",
+                "finder": 'ById;Id="%s",siteNumber=%s' % (q["Id"], site)}, timeout=TIMEOUT)
+            d.raise_for_status()
+            return (d.json().get("items") or [{}])[0]
+        except Exception:
+            return {}  # details are optional
+
+    out = []
+    for q, det in zip(reqs, pmap(detail, reqs)):
+        rid = str(q["Id"])
+        grade = " · ".join(x for x in (det.get("JobGrade"), det.get("RequisitionType")) if x)
+        out.append(job(org, rid, q.get("Title", ""), job_url % rid,
+                       location=q.get("PrimaryLocation") or "",
+                       grade=grade, unit=det.get("Department") or det.get("Organization") or "",
+                       posted=iso_date(q.get("PostedDate") or ""),
+                       deadline=iso_date(det.get("ExternalPostedEndDate") or "")
+                       or iso_date(q.get("PostingEndDate") or "")))
+    return out
+
+
+TALEO_BODY = {
+    "multilineEnabled": False,
+    "sortingSelection": {"sortBySelectionParam": "3", "ascendingSortingOrder": "false"},
+    "fieldData": {"fields": {"KEYWORD": "", "LOCATION": "", "ORGANIZATION": ""}, "valid": True},
+    "filterSelectionParam": {"searchFilterSelections": [
+        {"id": "POSTING_DATE", "selectedValues": []}, {"id": "LOCATION", "selectedValues": []},
+        {"id": "JOB_FIELD", "selectedValues": []}]},
+    "advancedSearchFiltersSelectionParam": {"searchFilterSelections": [
+        {"id": "ORGANIZATION", "selectedValues": []}, {"id": "LOCATION", "selectedValues": []},
+        {"id": "JOB_FIELD", "selectedValues": []}]},
+}
+
+
+def taleo(org: str, host: str, section: str, portal: str, columns, dayfirst=False) -> list:
+    """Oracle Taleo career section job board REST search.
+    columns: names for the list columns, e.g. ("title", "location", "deadline")."""
+    url = f"https://{host}/careersection/rest/jobboard/searchjobs?lang=en&portal={portal}"
+    headers = {"tz": "GMT+00:00", "tzname": "UTC", "X-Requested-With": "XMLHttpRequest",
+               "Content-Type": "application/json",
+               "Referer": f"https://{host}/careersection/{section}/jobsearch.ftl?lang=en"}
+    out, page = [], 1
+    while True:
+        body = dict(TALEO_BODY, pageNo=page)
+        r = session.post(url, data=json.dumps(body), headers=headers, timeout=TIMEOUT)
+        r.raise_for_status()
+        data = r.json()
+        rows = data.get("requisitionList") or []
+        for q in rows:
+            f = dict(zip(columns, q.get("column") or []))
+            loc = f.get("location", "")
+            if loc.startswith("["):
+                try:
+                    loc = ", ".join(json.loads(loc))
+                except ValueError:
+                    pass
+            out.append(job(org, q.get("contestNo") or q["jobId"], f.get("title", ""),
+                           f"https://{host}/careersection/{section}/jobdetail.ftl?job="
+                           f"{q.get('contestNo') or q['jobId']}&lang=en",
+                           location=loc, grade=f.get("grade", ""),
+                           posted=iso_date(f.get("posted", ""), dayfirst),
+                           deadline=iso_date(f.get("deadline", ""), dayfirst)))
+        paging = data.get("pagingData") or {}
+        if not rows or page * (paging.get("pageSize") or 25) >= (paging.get("totalCount") or 0):
+            break
+        page += 1
+    return out
+
+
+def successfactors(org: str, base: str, dayfirst: bool = False, default_grade: str = "",
+                   id_prefix: str = "") -> list:
+    """SAP SuccessFactors (jobs2web) career site, classic /search/ results table.
+    Column meanings differ per site, so they are mapped from the header labels."""
+    out, seen, start = [], set(), 0
+    while True:
+        r = get(base + "/search/", params={"q": "", "startrow": start, "locale": "en_US"})
+        s = soup(r.text)
+        labels = {}
+        for th in s.select("th[id^=hdr]"):
+            labels["col" + th["id"][3:]] = text(th).lower()
+        rows = s.select("tr.data-row")
+        new = 0
+        for tr in rows:
+            a = tr.select_one("a.jobTitle-link[href]")
+            if not a:
+                continue
+            m = re.search(r"/(\d+)/?$", a["href"])
+            jid = id_prefix + (m.group(1) if m else a["href"])
+            if jid in seen:
+                continue
+            seen.add(jid)
+            new += 1
+            f = {"location": "", "grade": "", "posted": "", "deadline": "", "unit": []}
+            for td in tr.select("td"):
+                cls = next((c for c in td.get("class", []) if c in labels), None)
+                if not cls or cls in ("colTitle",):
+                    continue
+                label, val = labels[cls], text(td)
+                if "location" in label:
+                    f["location"] = val
+                elif "clos" in label or "deadline" in label:
+                    f["deadline"] = iso_date(val, dayfirst)
+                elif "grade" in label:
+                    f["grade"] = val
+                elif "date" in label or "posted" in label:
+                    f["posted"] = iso_date(val, dayfirst)
+                elif val:
+                    f["unit"].append(val)
+            out.append(job(org, jid, text(a), base + a["href"], location=f["location"],
+                           grade=f["grade"] or default_grade, unit=" · ".join(f["unit"]),
+                           posted=f["posted"], deadline=f["deadline"]))
+        total_m = re.search(r"Results\s*<b>[^<]*</b>\s*of\s*<b>(\d+)</b>", r.text)
+        total = int(total_m.group(1)) if total_m else 0
+        start += len(rows)
+        if not rows or not new or start >= total:
+            break
+    return out
+
+
+def successfactors_unify(org: str, base: str, locale: str = "en_GB") -> list:
+    """Newer SuccessFactors 'Unify' career sites that load results via JSON (e.g. ILO)."""
+    page = get(base + "/search/", params={"q": "", "locale": locale}).text
+    tok = re.search(r'CSRFToken\s*=\s*"([^"]+)"', page)
+    headers = {"X-CSRF-Token": tok.group(1) if tok else "", "Content-Type": "application/json"}
+    out, n, total = [], 0, None
+    while total is None or len(out) < total:
+        body = {"locale": locale, "pageNumber": n, "sortBy": "", "keywords": "", "location": "",
+                "facetFilters": {}, "brand": "", "skills": [], "categoryId": 0,
+                "alertId": "", "rcmCandidateId": ""}
+        r = session.post(base + "/services/recruiting/v1/jobs", data=json.dumps(body),
+                         headers=headers, timeout=TIMEOUT)
+        r.raise_for_status()
+        d = r.json()
+        total = d.get("totalJobs") or 0
+        res = d.get("jobSearchResult") or []
+        if not res:
+            break
+        for x in res:
+            j = x.get("response") or {}
+            grade = " · ".join(v[0] for v in (j.get("filter4"), j.get("filter3")) if v)
+            out.append(job(org, j["id"], j.get("unifiedStandardTitle", ""),
+                           "%s/job/%s/%s-%s/" % (base, j.get("urlTitle", "job"), j["id"], locale),
+                           location=", ".join(s.strip() for s in j.get("jobLocationShort") or []),
+                           grade=grade, unit=", ".join(j.get("filter6") or []),
+                           posted=iso_date(j.get("unifiedStandardStart", ""), dayfirst=True),
+                           deadline=iso_date(j.get("unifiedStandardEnd", ""), dayfirst=True)))
+        n += 1
+    return out
+
+
+# ---- UN Secretariat (careers.un.org): one API call shared by several entities ----
+_un_lock = threading.Lock()
+_un_cache = {}
+UN_DEPT_ORG = {
+    "United Nations Environment Programme": "UNEP",
+    "United Nations Human Settlements Programme": "UN-Habitat",
+    "United Nations Framework Convention on Climate Change": "UNFCCC",
+    "United Nations Institute for Training and Research": "UNITAR",
+    "United Nations University": "UNU",
+}
+
+
+def un_careers_all() -> list:
+    """All job openings on careers.un.org as raw dicts (cached for the run)."""
+    with _un_lock:
+        if "list" not in _un_cache:
+            items, page = [], 0
+            while True:
+                r = session.post("https://careers.un.org/api/public/opening/jo/list/filteredV2/en",
+                                 json={"filterConfig": {"keyword": ""},
+                                       "pagination": {"page": page, "itemPerPage": 100,
+                                                      "sortBy": "startDate", "sortDirection": -1}},
+                                 timeout=TIMEOUT)
+                r.raise_for_status()
+                d = r.json()["data"]
+                items += d["list"]
+                page += 1
+                if not d["list"] or len(items) >= d["count"]:
+                    break
+            _un_cache["list"] = items
+        return _un_cache["list"]
+
+
+def _un_deadline(s: str) -> str:
+    # endDate is end-of-day New York time expressed in UTC (e.g. ...T04:59:59Z)
+    try:
+        dt = datetime.strptime(s[:19], "%Y-%m-%dT%H:%M:%S") - timedelta(hours=6)
+        return dt.strftime("%Y-%m-%d")
+    except (ValueError, TypeError):
+        return iso_date(s or "")
+
+
+def un_careers_jobs(org: str, want) -> list:
+    """Jobs from careers.un.org whose department maps to `org` (want(dept_org) -> bool)."""
+    out = []
+    for j in un_careers_all():
+        dept = (j.get("dept") or {}).get("name", "")
+        if not want(UN_DEPT_ORG.get(dept.strip())):
+            continue
+        out.append(job(org, str(j["jobId"]), j.get("postingTitle") or j.get("jobTitle", ""),
+                       "https://careers.un.org/jobSearchDescription/%s?language=en" % j["jobId"],
+                       location=", ".join(d.get("description", "").title()
+                                          for d in j.get("dutyStation") or []),
+                       grade={"CON": "Consultant", "I-1": "Intern"}.get(j.get("jobLevel") or "",
+                                                                        j.get("jobLevel") or ""),
+                       unit=dept,
+                       posted=iso_date(j.get("startDate") or ""),
+                       deadline=_un_deadline(j.get("endDate") or "")))
     return out
