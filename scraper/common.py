@@ -107,9 +107,18 @@ def _posted_ago(s: str) -> str:
     return ""
 
 
+_workday_lock = threading.Lock()
+
+
 def workday(org: str, host: str, tenant: str, site: str,
             page_size: int = 20, max_jobs: int = 2000, delay: float = 2.0) -> list:
-    """Public Workday CXS job search, e.g. imf.wd5.myworkdayjobs.com / imf / IMF."""
+    """Public Workday CXS job search, e.g. imf.wd5.myworkdayjobs.com / imf / IMF.
+    Workday tenants share rate limits, so crawl one tenant at a time."""
+    with _workday_lock:
+        return _workday(org, host, tenant, site, page_size, max_jobs, delay)
+
+
+def _workday(org, host, tenant, site, page_size, max_jobs, delay):
     api = f"https://{host}/wday/cxs/{tenant}/{site}/jobs"
     out, offset, total = [], 0, None
     while total is None or offset < min(total, max_jobs):

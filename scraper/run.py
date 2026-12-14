@@ -7,6 +7,7 @@ import importlib
 import json
 import pkgutil
 import sys
+import time
 import traceback
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
@@ -14,6 +15,7 @@ from pathlib import Path
 
 from scraper import sources
 
+RETRY_PAUSE = 90  # seconds
 DATA = Path(__file__).resolve().parent.parent / "docs" / "data" / "jobs.json"
 
 
@@ -31,6 +33,14 @@ def main(argv):
     names = argv or sorted(m.name for m in pkgutil.iter_modules(sources.__path__))
     with ThreadPoolExecutor(max_workers=8) as pool:
         results = list(pool.map(run_source, names))
+
+    # rate limits (HTTP 429) and flaky WAFs often clear after a short pause
+    failed = [i for i, r in enumerate(results) if r[3] is not None]
+    if failed and not argv:
+        time.sleep(RETRY_PAUSE)
+        for i in failed:
+            print(f"retrying {results[i][0]}")
+            results[i] = run_source(results[i][0])
 
     if argv:  # test mode
         for name, org, jobs, err in results:
