@@ -8,10 +8,11 @@ detail call adds grade, bureau and closing date (flexfields).
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta
 
-from scraper.common import TIMEOUT, job, session
+from scraper.common import TIMEOUT, instant, job, local_date, session
 
 ORG = "UNDP"
 HOST = "https://estm.fa.em2.oraclecloud.com"
+TZ = "America/New_York"  # HQ; deadline = calendar date of the closing instant there
 SITE = "CX_1"
 
 
@@ -74,12 +75,18 @@ def oracle_ce(org, host, site, unit_prompts=("Bureau", "Department"), page=25):
                 unit = flex[p]
                 break
         unit = unit or d.get("Department") or ""
+        # ExternalPostedEndDate is the exact closing instant (e.g. 2026-12-18T04:59:00+00:00)
+        at = instant(d.get("ExternalPostedEndDate") or "")
         out.append(job(org, q["Id"], q.get("Title", ""),
                        "%s/hcmUI/CandidateExperience/en/sites/%s/job/%s" % (host, site, q["Id"]),
                        location=q.get("PrimaryLocation") or "",
                        grade=grade, unit=unit,
                        posted=(q.get("PostedDate") or "")[:10],
-                       deadline=_end_date(d.get("ExternalPostedEndDate"))))
+                       deadline=local_date(at, TZ) or _end_date(d.get("ExternalPostedEndDate")),
+                       deadline_at=at,
+                       description="\n".join(d.get(k) or "" for k in (
+                           "ExternalDescriptionStr", "ExternalResponsibilitiesStr",
+                           "ExternalQualificationsStr")).strip()))
     return out
 
 

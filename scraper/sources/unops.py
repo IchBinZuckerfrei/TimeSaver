@@ -4,13 +4,16 @@ https://careers.unops.org/careersmarketplace/SearchJobs is server-rendered HTML
 (fixed 6 results per page, paged with ?jobOffset=N). Each card gives title, link,
 duty station, seniority level and the posting end date. The portal's RSS feed
 (/SearchJobs/feed/, newest 20 only) supplies posting dates where available.
+Every posting page states "Applications to vacancies must be received before midnight
+Copenhagen time (CET) on the closing date of the announcement", so deadline_at is 23:59
+Copenhagen time on the Posting End Date.
 """
 import re
 from email.utils import parsedate_to_datetime
 
 from bs4 import BeautifulSoup
 
-from scraper.common import TIMEOUT, iso_date, job, session
+from scraper.common import TIMEOUT, iso_date, job, local_instant, session
 
 ORG = "UNOPS"
 BASE = "https://careers.unops.org/careersmarketplace"
@@ -72,11 +75,13 @@ def fetch():
                     title = m.group(1)
                     break
 
+            deadline = iso_date(field("posted"))
             out.append(job(ORG, jid, title, url,
                            location=field("Duty Station"),
                            grade=field("Seniority Level"),
                            posted=posted.get(jid, ""),
                            # the card's date (class "list-item-posted") is the Posting End Date
-                           deadline=iso_date(field("posted"))))
+                           deadline=deadline,
+                           deadline_at=local_instant(deadline, "23:59", "Europe/Copenhagen")))
         offset += len(cards)
     return out

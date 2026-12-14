@@ -8,14 +8,17 @@ Grade, unit and posting date are only on the job detail page, read from its
 import json
 import re
 import unicodedata
+from datetime import datetime
 from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import unquote
+from zoneinfo import ZoneInfo
 
-from scraper.common import TIMEOUT, job, session
+from scraper.common import TIMEOUT, _hhmm, job, local_date, local_instant, session
 
 ORG = "FAO"
 HOST = "jobs.fao.org"
 SECTION = "fao_external"
+TZ = "Europe/Rome"
 PORTAL = "8105120163"
 
 
@@ -45,6 +48,18 @@ def taleo_date(text):
     if m and _month(m.group(1)):
         return "%s-%02d-%02d" % (m.group(3), _month(m.group(1)), int(m.group(2)))
     return ""
+
+
+def taleo_instant(text):
+    """Closing date+time from the job board list (requested in UTC via the tz header),
+    e.g. '30/Dec/2026, 10:59:00 PM' -> '2026-12-30T23:59:00+01:00' (expressed in HQ time)."""
+    d = taleo_date(text)
+    clock = text.split(",", 1)[1] if d and "," in (text or "") else ""
+    hhmm = _hhmm(re.sub(r"(\d:\d{2}):\d{2}", r"\1", clock))  # drop seconds before AM/PM
+    if not (d and hhmm):
+        return ""
+    at = datetime.fromisoformat(local_instant(d, hhmm, "UTC"))
+    return at.astimezone(ZoneInfo(TZ)).isoformat(timespec="seconds")  # shown in HQ time
 
 
 def _search(base, portal, lang, page):
@@ -134,6 +149,12 @@ def _short_category(cat):
     return cat
 
 
+def taleo_description(toks):
+    """The detail page's rich-text blocks (description, requirements, ...) as one HTML string;
+    in initialHistory they are the values prefixed with '!*!'."""
+    return "\n".join(x[3:] for x in toks if x.startswith("!*!"))
+
+
 def _details(args):
     lang, no = args
     try:
@@ -141,14 +162,15 @@ def _details(args):
     except Exception:
         return {}
     if i < 0 or len(t) < i + 15:
-        return {}
+        return {"description": taleo_description(t)}
     # after the job number: title, posted x2, deadline x2, org unit x2, job type x2,
     # category x2 (e.g. 'Professional Project', 'Consultant'), grade x2, location x2
     grade, category = t[i + 12], t[i + 10]
     if not grade or grade.upper() == "N/A":
         grade = _short_category(category)
     return {"posted": taleo_date(t[i + 2]), "deadline": taleo_date(t[i + 4]),
-            "unit": t[i + 6], "grade": grade}
+            "unit": t[i + 6], "grade": grade,
+            "description": taleo_description(t)}
 
 
 def fetch():
@@ -159,11 +181,15 @@ def fetch():
     for (lang, q), d in zip(reqs, details):
         col = q.get("column") or []
         no = q["contestNo"]
+        at = taleo_instant(col[2] if len(col) > 2 else "")
         out.append(job(ORG, no, col[0] if col else "",
                        f"https://{HOST}/careersection/{SECTION}/jobdetail.ftl?job={no}&lang={lang}",
                        location=taleo_location(col[1] if len(col) > 1 else ""),
                        grade=d.get("grade", ""), unit=d.get("unit", ""),
                        posted=d.get("posted", ""),
-                       # list column 3 is the closing date (rendered in UTC)
-                       deadline=taleo_date(col[2] if len(col) > 2 else "") or d.get("deadline", "")))
+                       # list column 3 is the closing date+time, rendered in UTC; the
+                       # deadline is that instant's calendar day in Rome (HQ)
+                       deadline=(local_date(at, TZ) if at else taleo_date(col[2] if len(col) > 2 else ""))
+                       or d.get("deadline", ""),
+                       deadline_at=at, description=d.get("description", "")))
     return out

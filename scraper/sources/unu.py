@@ -1,6 +1,10 @@
-"""United Nations University -- careers.unu.edu (Recruitee ATS, public offers API)."""
+"""United Nations University -- careers.unu.edu (Recruitee ATS, public offers API).
+
+close_at is the exact closing instant in UTC ('2027-01-10 18:59:59 UTC'); postings say
+"Submissions must be received by 23:59 [duty-station time] on the deadline", so the
+local calendar date is the one on which close_at falls at 23:59:59 local time."""
 import re
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 
 from scraper.common import TIMEOUT, job, session
 
@@ -23,6 +27,24 @@ def _date(ts, shift_hours=0):
     return (dt - timedelta(hours=shift_hours)).strftime("%Y-%m-%d")
 
 
+def _closing(ts):
+    """'2027-01-10 18:59:59 UTC' -> (ISO instant with offset, local deadline date)."""
+    try:
+        dt = datetime.strptime((ts or "")[:19], "%Y-%m-%d %H:%M:%S").replace(tzinfo=timezone.utc)
+    except ValueError:
+        return "", _date(ts, shift_hours=6)
+    at = dt.isoformat(timespec="seconds")
+    # the UTC offset (-12h..+14h, quarter hours) at which close_at reads 23:59:59 locally
+    to_end = (timedelta(hours=23, minutes=59, seconds=59)
+              - timedelta(hours=dt.hour, minutes=dt.minute, seconds=dt.second))
+    offs = [to_end + timedelta(days=d) for d in (-1, 0, 1)]
+    offs = [o for o in offs if timedelta(hours=-12) <= o <= timedelta(hours=14)
+            and o % timedelta(minutes=15) == timedelta(0)]
+    if len(offs) == 1:  # unambiguous (UTC close times around 10:00 could be +/-12h)
+        return at, (dt + offs[0]).strftime("%Y-%m-%d")
+    return at, _date(ts, shift_hours=6)
+
+
 def _grade(title, tags):
     m = GRADE_RE.search(title)
     if m:
@@ -43,6 +65,7 @@ def fetch():
     for o in r.json().get("offers", []):
         if o.get("status", "published") != "published":
             continue
+        deadline_at, deadline = _closing(o.get("close_at"))
         locs = [l.get("name") or l.get("city") or "" for l in (o.get("locations") or [])]
         location = o.get("location") or ", ".join(x for x in locs if x)
         if o.get("remote") and "remote" not in location.lower():
@@ -53,5 +76,5 @@ def fetch():
             location=location, grade=_grade(o.get("title", ""), o.get("tags")),
             unit=o.get("department") or "",
             posted=_date(o.get("published_at")),
-            deadline=_date(o.get("close_at"), shift_hours=6)))
+            deadline=deadline, deadline_at=deadline_at))
     return out

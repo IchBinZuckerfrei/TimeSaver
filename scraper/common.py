@@ -36,11 +36,13 @@ session.mount("http://", adapter)
 
 def job(org: str, id: str, title: str, url: str,
         location: str = "", grade: str = "", posted: str = "",
-        deadline: str = "", unit: str = "", deadline_at: str = "") -> dict:
+        deadline: str = "", unit: str = "", deadline_at: str = "", description: str = "") -> dict:
     """posted / deadline: ISO date 'YYYY-MM-DD' when known, else ''.
     deadline_at: exact closing instant as ISO 8601 with offset (see instant() / local_instant()),
-    only when the source states a time (or a fixed documented time); deadline is then its local date."""
-    return {
+    only when the source states a time (or a fixed documented time); deadline is then its local date.
+    description: full job description (text or HTML) when the source returns it anyway; it feeds
+    scraper/details.py and is not written to jobs.json. Otherwise a module may define describe(job)."""
+    d = {
         "id": f"{org}:{id}",
         "org": org,
         "title": " ".join((title or "").split()),
@@ -52,6 +54,37 @@ def job(org: str, id: str, title: str, url: str,
         "deadline": deadline,
         "deadline_at": deadline_at,
     }
+    if description:
+        d["description"] = description
+    return d
+
+
+def html_text(html: str) -> str:
+    """Job description HTML -> plain text with line breaks."""
+    s = soup(html or "")
+    for t in s(["script", "style", "noscript", "nav", "header", "footer", "form"]):
+        t.decompose()
+    lines = (" ".join(x.split()) for x in s.get_text("\n").splitlines())
+    return "\n".join(x for x in lines if x)
+
+
+def page_describe(job: dict) -> str:
+    """Default describe(): the posting page's visible text (fine for server-rendered pages)."""
+    return html_text(get(job["url"]).text)
+
+
+def workday_describe(job: dict) -> str:
+    """Workday posting JSON for a URL like https://<host>/en-US/<site>/job/... ."""
+    m = re.match(r"https://([^/]+)/(?:[a-z]{2}-[A-Z]{2}/)?([^/]+)(/job/.+)", job["url"])
+    if not m:
+        return ""
+    host, site, path = m.groups()
+    tenant = host.split(".")[0]
+    with WORKDAY_LOCK:
+        time.sleep(1)  # same rate limits as the list crawl
+        r = session.get(f"https://{host}/wday/cxs/{tenant}/{site}{path}", timeout=TIMEOUT)
+    r.raise_for_status()
+    return html_text((r.json().get("jobPostingInfo") or {}).get("jobDescription", ""))
 
 
 def instant(text: str) -> str:
@@ -69,7 +102,7 @@ def instant(text: str) -> str:
 
 
 def local_instant(date: str, hhmm: str, tz: str) -> str:
-    """'2026-12-25', '23:59', 'Europe/Geneva' -> '2026-12-25T23:59:00+01:00'."""
+    """'2026-12-25', '23:59', 'Europe/Zurich' -> '2026-12-25T23:59:00+01:00'."""
     if not date:
         return ""
     try:
@@ -83,13 +116,13 @@ def local_date(at: str, tz: str) -> str:
     """Instant -> calendar date in the organization's time zone."""
     try:
         return datetime.fromisoformat(at).astimezone(ZoneInfo(tz)).strftime("%Y-%m-%d")
-    except (ValueError, TypeError):
+    except (ValueError, TypeError, KeyError):
         return ""
 
 
 def _hhmm(text: str) -> str:
     """'11:59 p.m.' / '23:59' / '11:59PM' -> '23:59'; '' if no time."""
-    m = re.search(r"(\d{1,2}):(\d{2})\s*([ap])?\.?\s*m?\.?", text or "", re.I)
+    m = re.search(r"(\d{1,2}):(\d{2})(?::\d{2})?\s*([ap])?\.?\s*m?\.?", text or "", re.I)
     if not m:
         return ""
     h = int(m.group(1)) % 12 if m.group(3) else int(m.group(1))
@@ -157,7 +190,7 @@ def _posted_ago(s: str) -> str:
 
 # "Closing based on :<location>( Time zone )" -> IANA zone
 WORKDAY_TZ = {"Washington DC": "America/New_York", "New York": "America/New_York",
-              "Geneva": "Europe/Geneva", "Ghana": "Africa/Accra", "Tokyo": "Asia/Tokyo",
+              "Geneva": "Europe/Zurich", "Ghana": "Africa/Accra", "Tokyo": "Asia/Tokyo",
               "Brussels": "Europe/Brussels", "Paris": "Europe/Paris"}
 WORKDAY_LOCK = threading.Lock()  # shared by every Workday source
 
@@ -250,7 +283,10 @@ def oracle(org: str, host: str, site: str, job_url: str = "", details: bool = Tr
                        posted=iso_date(q.get("PostedDate") or ""),
                        deadline=iso_date(det.get("ExternalPostedEndDate") or "")
                        or iso_date(q.get("PostingEndDate") or ""),
-                       deadline_at=instant(det.get("ExternalPostedEndDate") or "")))
+                       deadline_at=instant(det.get("ExternalPostedEndDate") or ""),
+                       description="\n".join(det.get(k) or "" for k in (
+                           "ExternalDescriptionStr", "ExternalResponsibilitiesStr",
+                           "ExternalQualificationsStr"))))
     return out
 
 
@@ -437,5 +473,6 @@ def un_careers_jobs(org: str, want) -> list:
                        unit=dept,
                        posted=iso_date(j.get("startDate") or ""),
                        deadline=_un_deadline(j.get("endDate") or ""),
-                       deadline_at=instant(j.get("endDate") or "")))
+                       deadline_at=instant(j.get("endDate") or ""),
+                       description=j.get("jobDescription") or ""))
     return out

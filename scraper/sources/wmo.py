@@ -8,12 +8,13 @@ is fetched as well.
 import re
 from datetime import datetime, timedelta
 
-from scraper.common import TIMEOUT, job, session
+from scraper.common import TIMEOUT, instant, job, local_date, session
 
 ORG = "WMO"
 HOST = "https://estm.fa.em2.oraclecloud.com"
 SITE = "CX_5001"
 PAGE = 25
+TZ = "Europe/Zurich"  # Geneva HQ (tzdb has no "Europe/Geneva"; Zurich is its zone)
 
 
 def _oracle_list(host, site):
@@ -84,6 +85,8 @@ def fetch():
         title = req.get("Title") or d.get("Title") or ""
         locs = [req.get("PrimaryLocation") or ""] + [
             s.get("Name", "") for s in req.get("secondaryLocations") or []]
+        end = d.get("ExternalPostedEndDate") or req.get("PostingEndDate") or ""
+        at = instant(end)  # exact closing instant, e.g. 2027-01-06T22:59:00+00:00
         out.append(job(
             ORG, rid, title,
             f"{HOST}/hcmUI/CandidateExperience/en/sites/{SITE}/job/{rid}",
@@ -91,5 +94,8 @@ def fetch():
             grade=_grade(title, flex, d.get("RequisitionType")),
             unit=d.get("Department") or req.get("Department") or "",
             posted=req.get("PostedDate") or (d.get("ExternalPostedStartDate") or "")[:10],
-            deadline=_geneva_date(d.get("ExternalPostedEndDate") or req.get("PostingEndDate") or "")))
+            deadline=local_date(at, TZ) or _geneva_date(end), deadline_at=at,
+            description="\n".join(d.get(k) or "" for k in (
+                "ExternalDescriptionStr", "ExternalResponsibilitiesStr",
+                "ExternalQualificationsStr")).strip()))
     return out

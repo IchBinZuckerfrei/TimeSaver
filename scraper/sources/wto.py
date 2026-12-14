@@ -7,13 +7,16 @@ posting date and the WTO grade ("Grade 7" etc.).
 """
 import re
 
-from scraper.common import TIMEOUT, WORKDAY_LOCK, iso_date, job, session
+from scraper.common import TIMEOUT, WORKDAY_LOCK, _hhmm, iso_date, job, local_instant, session
+from scraper.common import workday_describe as describe  # noqa: F401 (used by details.py)
 
 ORG = "WTO"
 HOST = "wto.wd103.myworkdayjobs.com"
 TENANT, SITE = "wto", "External"
 API = f"https://{HOST}/wday/cxs/{TENANT}/{SITE}"
 LOCATIONS = {"CWR": "Geneva, Switzerland"}  # Centre William Rappard (HQ)
+# "Closing based on Geneva, Switzerland (Time Zone)"; tzdb has no "Europe/Geneva"
+CLOSING_TZ = {"Geneva": "Europe/Zurich"}
 
 
 def _text(html):
@@ -58,11 +61,17 @@ def _fetch():
         path = p.get("externalPath", "")
         bullets = p.get("bulletFields") or []
         req_id = bullets[0] if bullets else path.rsplit("_", 1)[-1]
-        deadline = ""
+        deadline = deadline_at = ""
         for b in bullets:
+            # 'The last day to apply to this job is 31-12-2026-11:59 p.m.- Closing based on
+            #  Geneva, Switzerland (Time Zone)'
             m = re.search(r"(\d{1,2})-(\d{1,2})-(\d{4})", b)
             if m and "apply" in b.lower():
                 deadline = f"{m.group(3)}-{int(m.group(2)):02d}-{int(m.group(1)):02d}"
+                tz = next((z for k, z in CLOSING_TZ.items() if k in b), "")
+                hhmm = _hhmm(b[m.end():])
+                if tz and hhmm:
+                    deadline_at = local_instant(deadline, hhmm, tz)
         info = {}
         try:
             d = session.get(API + path, timeout=TIMEOUT)
@@ -83,5 +92,6 @@ def _fetch():
             ORG, req_id, title, f"https://{HOST}/en-US/{SITE}{path}",
             location=LOCATIONS.get(loc, loc), grade=_grade(title, desc),
             unit=div.group(1) if div else "",
-            posted=iso_date(info.get("startDate", "")), deadline=deadline))
+            posted=iso_date(info.get("startDate", "")), deadline=deadline,
+            deadline_at=deadline_at))
     return out

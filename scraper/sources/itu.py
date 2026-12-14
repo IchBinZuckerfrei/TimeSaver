@@ -5,6 +5,11 @@ English and in French) but carries no deadline or grade, so each posting's
 detail page is fetched once to read vacancy notice no., grade, sector,
 duty station and deadline. English versions are kept; French-only notices are
 kept as-is.
+
+Closing time: the deadline field is labelled "Application deadline (Midnight Geneva
+Time)" / "(Minuit heure de Genève)", so when it comes from that field deadline_at is
+23:59 Geneva time on that date (schema.org validThrough is the same moment, 00:00 of
+the next day).
 """
 import re
 import time
@@ -12,11 +17,12 @@ from urllib.parse import urljoin
 
 from bs4 import BeautifulSoup
 
-from scraper.common import TIMEOUT, iso_date, job, session
+from scraper.common import TIMEOUT, iso_date, job, local_instant, session
 
 ORG = "ITU"
 BASE = "https://jobs.itu.int"
 SEARCH = BASE + "/search/?q=&locale=en_US&startrow={}"
+TZ = "Europe/Zurich"  # Geneva time (IANA has no Europe/Geneva zone)
 
 FR_MONTHS = {"janvier": "January", "février": "February", "fevrier": "February",
              "mars": "March", "avril": "April", "mai": "May", "juin": "June",
@@ -128,9 +134,12 @@ def fetch():
         station = info.get("station")
         country = info.get("country")
         location = row["location"] or ", ".join(x for x in (station, country) if x)
-        deadline = _deadline(info.get("deadline", "")) or iso_date(info.get("valid_through", "")[:10])
+        deadline = _deadline(info.get("deadline", ""))
+        # the field's label states the rule: midnight (end of day) Geneva time
+        deadline_at = local_instant(deadline, "23:59", TZ) if deadline else ""
+        deadline = deadline or iso_date(info.get("valid_through", "")[:10])
         by_notice[key] = job(
             ORG, key, row["title"], row["href"], location=location,
             grade=_grade(info, row), unit=unit, posted=row["posted"],
-            deadline=deadline)
+            deadline=deadline, deadline_at=deadline_at)
     return [by_notice[k] for k in order]

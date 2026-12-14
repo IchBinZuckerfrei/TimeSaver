@@ -4,20 +4,23 @@
 list it links to is the public Taleo career section, which is not.)
 List: Taleo's JSON job board endpoint (POST /careersection/rest/jobboard/searchjobs),
 giving title, location and closing date. Organizational unit, posting date and contract
-type come from the job detail page's "initialHistory" field; the grade is in the title,
+type (and the full job description) come from the job detail page's "initialHistory" field; the grade is in the title,
 e.g. 'Business Analyst (SG)(P3)'.
 """
 import json
 import re
 import unicodedata
+from datetime import datetime
 from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import unquote
+from zoneinfo import ZoneInfo
 
-from scraper.common import TIMEOUT, job, session
+from scraper.common import TIMEOUT, _hhmm, job, local_date, local_instant, session
 
 ORG = "IAEA"
 HOST = "iaea.taleo.net"
 SECTION = "ex"
+TZ = "Europe/Vienna"
 PORTAL = "8105100373"
 
 
@@ -47,6 +50,18 @@ def taleo_date(text):
     if m and _month(m.group(1)):
         return "%s-%02d-%02d" % (m.group(3), _month(m.group(1)), int(m.group(2)))
     return ""
+
+
+def taleo_instant(text):
+    """Closing date+time from the job board list (requested in UTC via the tz header),
+    e.g. '30/Dec/2026, 10:59:00 PM' -> '2026-12-30T23:59:00+01:00' (expressed in HQ time)."""
+    d = taleo_date(text)
+    clock = text.split(",", 1)[1] if d and "," in (text or "") else ""
+    hhmm = _hhmm(re.sub(r"(\d:\d{2}):\d{2}", r"\1", clock))  # drop seconds before AM/PM
+    if not (d and hhmm):
+        return ""
+    at = datetime.fromisoformat(local_instant(d, hhmm, "UTC"))
+    return at.astimezone(ZoneInfo(TZ)).isoformat(timespec="seconds")  # shown in HQ time
 
 
 def _search(base, portal, lang, page):
@@ -129,6 +144,12 @@ def taleo_location(raw):
 _GRADE = re.compile(r"\((P-?\d|D-?\d|G-?\d|NO-?[A-D]|DDG|ADG|SG)\)\s*$", re.I)
 
 
+def taleo_description(toks):
+    """The detail page's rich-text blocks (description, requirements, ...) as one HTML string;
+    in initialHistory they are the values prefixed with '!*!'."""
+    return "\n".join(x[3:] for x in toks if x.startswith("!*!"))
+
+
 def _details(args):
     lang, no = args
     try:
@@ -136,11 +157,12 @@ def _details(args):
     except Exception:
         return {}
     if i < 0 or len(t) < i + 15:
-        return {}
+        return {"description": taleo_description(t)}
     # after the job number: org unit x2, location x2, (blank) x2, posted x2,
     # deadline x2, duration x2, contract type x2, ...
     return {"unit": t[i + 1], "posted": taleo_date(t[i + 7]),
-            "deadline": taleo_date(t[i + 9]), "contract": t[i + 13]}
+            "deadline": taleo_date(t[i + 9]), "contract": t[i + 13],
+            "description": taleo_description(t)}
 
 
 def _grade(title, contract):
@@ -163,12 +185,16 @@ def fetch():
     for (lang, q), d in zip(reqs, details):
         col = q.get("column") or []
         no = q["contestNo"]
+        at = taleo_instant(col[2] if len(col) > 2 else "")
         title = col[0] if col else ""
         out.append(job(ORG, no, title,
                        f"https://{HOST}/careersection/{SECTION}/jobdetail.ftl?job={no}&lang={lang}",
                        location=taleo_location(col[1] if len(col) > 1 else ""),
                        grade=_grade(title, d.get("contract", "")), unit=d.get("unit", ""),
                        posted=d.get("posted", ""),
-                       # list column 3 is the closing date (rendered in UTC)
-                       deadline=taleo_date(col[2] if len(col) > 2 else "") or d.get("deadline", "")))
+                       # list column 3 is the closing date+time, rendered in UTC; the
+                       # deadline is that instant's calendar day in Vienna (HQ)
+                       deadline=(local_date(at, TZ) if at else taleo_date(col[2] if len(col) > 2 else ""))
+                       or d.get("deadline", ""),
+                       deadline_at=at, description=d.get("description", "")))
     return out

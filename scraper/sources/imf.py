@@ -1,4 +1,4 @@
-from scraper.common import workday
+from scraper.common import workday, workday_describe as describe  # noqa: F401 (used by details.py)
 
 ORG = "IMF"
 

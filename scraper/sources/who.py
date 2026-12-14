@@ -4,14 +4,23 @@ List: Taleo's JSON job board endpoint (POST /careersection/rest/jobboard/searchj
 which gives title, location and posting date. Grade, deadline and organizational unit
 are only on the job detail page, read from its "initialHistory" field (a '!|!'-separated
 list of the page's field values, in a fixed order for this career section).
+
+Closing time: the detail page's date-times are rendered in a zone that varies between
+requests (its hidden "tz" input always says "CET"). The posting time appears both on
+the detail page and in the list, which is requested in UTC (header tz=GMT+00:00); their
+difference gives the page's real offset, so the closing date-time becomes an exact
+instant (deadline_at, shown in Geneva time = tz "Europe/Zurich"; deadline = its
+Geneva calendar date).
 """
 import json
 import re
 import unicodedata
 from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timedelta, timezone
 from urllib.parse import unquote
+from zoneinfo import ZoneInfo
 
-from scraper.common import TIMEOUT, job, session
+from scraper.common import TIMEOUT, job, local_date, session
 
 ORG = "WHO"
 HOST = "careers.who.int"
@@ -113,6 +122,35 @@ def taleo_detail(host, section, contest_no, lang):
     return toks, (toks.index(contest_no) if contest_no in toks else -1)
 
 
+def taleo_datetime(text):
+    """'Jan 5, 2027, 11:59:00 PM' -> naive datetime (None if there is no time)."""
+    day = taleo_date(text)
+    m = re.search(r"(\d{1,2}):(\d{2})(?::(\d{2}))?\s*([AaPp])\.?\s*[Mm]", text or "")
+    if not day or not m:
+        return None
+    h = int(m.group(1)) % 12 + (12 if m.group(4).lower() == "p" else 0)
+    return datetime.strptime(day, "%Y-%m-%d").replace(hour=h, minute=int(m.group(2)),
+                                                      second=int(m.group(3) or 0))
+
+
+def taleo_instant(text, posted_utc, posted_local, tz="Europe/Zurich"):
+    """Exact closing instant (ISO, expressed in `tz`) from a detail-page date-time.
+
+    The detail page claims one zone (hidden input tz="CET") but the server actually renders
+    in a zone that varies from request to request (seen: UTC+1, +2, +3). The page's own
+    posting time (posted_local) is shown in that same zone, and the list returns it in UTC
+    (posted_utc), so their difference is the rendering offset of this page."""
+    dt, pu, pl = taleo_datetime(text), taleo_datetime(posted_utc), taleo_datetime(posted_local)
+    if dt is None or pu is None or pl is None:
+        return ""
+    quarter = 15 * 60
+    off = round((pl - pu).total_seconds() / quarter) * quarter
+    if abs((pl - pu).total_seconds() - off) > 90 or abs(off) > 14 * 3600:
+        return ""
+    utc = (dt - timedelta(seconds=off)).replace(tzinfo=timezone.utc)
+    return utc.astimezone(ZoneInfo(tz)).isoformat(timespec="seconds")
+
+
 def taleo_location(raw):
     try:
         vals = json.loads(raw or "")
@@ -126,7 +164,7 @@ def taleo_location(raw):
 # ---- WHO specifics ----
 
 def _details(args):
-    lang, no = args
+    lang, no, posted_utc = args
     try:
         t, i = taleo_detail(HOST, SECTION, no, lang)
     except Exception:
@@ -141,14 +179,21 @@ def _details(args):
         grade = ("Consultant" if "consult" in low else "Intern" if "intern" in low
                  else contract)
     unit = re.sub(r"^[A-Z]{2}_[A-Z0-9]+\s+", "", t[i + 15])  # 'AF_UGA Uganda' -> 'Uganda'
-    return {"grade": grade, "deadline": taleo_date(t[i + 9]), "unit": unit}
+    at = taleo_instant(t[i + 9], posted_utc, t[i + 7])
+    # without a verified instant the rendered date may be off by a day near midnight
+    # the description sections are the tokens marked '!*!' (HTML)
+    desc = "\n".join(x[3:] for x in t[i:] if x.startswith("!*!"))
+    return {"grade": grade, "deadline": local_date(at, "Europe/Zurich") or taleo_date(t[i + 9]),
+            "unit": unit, "deadline_at": at, "description": desc}
 
 
 def fetch():
     reqs = [(lang, q) for lang, q in taleo_list(HOST, SECTION, PORTAL)
             if q["contestNo"] not in SKIP]
     with ThreadPoolExecutor(max_workers=4) as pool:
-        details = list(pool.map(_details, [(lang, q["contestNo"]) for lang, q in reqs]))
+        details = list(pool.map(_details, [
+            (lang, q["contestNo"], ((q.get("column") or []) + ["", "", ""])[2])
+            for lang, q in reqs]))
     out = []
     for (lang, q), d in zip(reqs, details):
         col = q.get("column") or []
@@ -159,5 +204,6 @@ def fetch():
                        # list column 3 is the posting date (rendered in UTC)
                        posted=taleo_date(col[2] if len(col) > 2 else ""),
                        grade=d.get("grade", ""), unit=d.get("unit", ""),
-                       deadline=d.get("deadline", "")))
+                       deadline=d.get("deadline", ""), deadline_at=d.get("deadline_at", ""),
+                       description=d.get("description", "")))
     return out

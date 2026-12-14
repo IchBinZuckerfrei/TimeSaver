@@ -1,9 +1,12 @@
 name: Scrape jobs
 
 on:
+  # Daily at midnight New York time. Cron is UTC-only, so both candidates are scheduled and the
+  # "Check time zone" step keeps the one matching the current offset (EDT -04:00 / EST -05:00).
   schedule:
-    - cron: "17 * * * *"     # every hour
-  workflow_dispatch:          # "Run workflow" button for manual refresh
+    - cron: "0 4 * * *"
+    - cron: "0 5 * * *"
+  workflow_dispatch:          # manual refresh: the site's refresh button or Actions -> Run workflow
 
 permissions:
   contents: write
@@ -15,22 +18,39 @@ concurrency:
 jobs:
   scrape:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 90
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - name: Check time zone
+        id: tz
+        run: |
+          off=$(TZ=America/New_York date +%z)
+          if [ "${{ github.event_name }}" != schedule ] \
+             || { [ "${{ github.event.schedule }}" = "0 4 * * *" ] && [ "$off" = -0400 ]; } \
+             || { [ "${{ github.event.schedule }}" = "0 5 * * *" ] && [ "$off" = -0500 ]; }; then
+            echo "go=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "Not midnight in New York for this trigger (offset $off), skipping."
+          fi
+      - if: steps.tz.outputs.go == 'true'
+        uses: actions/checkout@v4
+      - if: steps.tz.outputs.go == 'true'
+        uses: actions/setup-python@v5
         with:
           python-version: "3.12"
           cache: pip
-      - run: pip install -r requirements.txt
-      - run: python -m scraper.run
+      - if: steps.tz.outputs.go == 'true'
+        run: pip install -r requirements.txt
+      - if: steps.tz.outputs.go == 'true'
+        run: python -m scraper.run
         env:
           JINA_API_KEY: ${{ secrets.JINA_API_KEY }}   # optional, see README
-      - name: Commit updated data
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}   # optional: translations, experience, summaries
+      - if: steps.tz.outputs.go == 'true'
+        name: Commit updated data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/data/jobs.json
+          git add docs/data/jobs.json docs/data/zh.json docs/data/details.json
           git diff --cached --quiet || git commit -m "Update jobs $(date -u +%Y-%m-%dT%H:%MZ)"
           git pull --rebase --autostash
           git push

@@ -6,13 +6,23 @@ The list rows carry no grade, so grades come from the site's flexfield facets: o
 extra filtered query per grade / staff-category value maps requisition ids to values.
   AttributeChar6 = grade (G-5, NO-A, P-3, 'UG' = ungraded)
   AttributeChar5 = category (General Service, Consultant, Intern, Professional, ...)
+Exact closing instants come from the per-posting details resource
+(recruitingCEJobRequisitionDetails.ExternalPostedEndDate, an ISO timestamp with offset,
+e.g. '2026-12-28T21:55:00+00:00' = 23:55 Cairo time); one request per posting,
+which also returns the full description (External{Description,Responsibilities,Qualifications}Str).
+The list's PostingEndDate is just the UTC date of that instant, so `deadline` is the
+instant's date in the duty-station country's zone when the country has a single zone.
 """
-from scraper.common import TIMEOUT, job, session
+import os
+import zoneinfo
+
+from scraper.common import TIMEOUT, instant, job, local_date, pmap, session
 
 ORG = "IOM"
 HOST = "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com"
 SITE = "CX_1001"
 API = HOST + "/hcmRestApi/resources/latest/recruitingCEJobRequisitions"
+DETAILS = HOST + "/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails"
 GRADE_ATTR, CATEGORY_ATTR = "AttributeChar6", "AttributeChar5"
 
 
@@ -62,18 +72,57 @@ def _ids_by_facet(facets, attr):
     return out
 
 
+def _country_zones():
+    """{ISO country code: IANA zone} for countries with exactly one zone (zone.tab)."""
+    zones = {}
+    for d in zoneinfo.TZPATH:
+        try:
+            with open(os.path.join(d, "zone.tab"), encoding="utf-8") as f:
+                for line in f:
+                    if line.strip() and not line.startswith("#"):
+                        cols = line.split("\t")
+                        zones.setdefault(cols[0], []).append(cols[2].strip())
+            break
+        except OSError:
+            continue
+    return {cc: z[0] for cc, z in zones.items() if len(z) == 1}
+
+
+def _closing(rid):
+    """(exact closing instant, country code, description HTML) of one requisition;
+    '' parts on failure."""
+    try:
+        r = session.get(DETAILS, params={"onlyData": "true",
+                                         "finder": f'ById;Id="{rid}",siteNumber={SITE}'},
+                        timeout=TIMEOUT)
+        r.raise_for_status()
+        d = (r.json().get("items") or [{}])[0]
+        desc = "\n".join(d.get(k) or "" for k in (
+            "ExternalDescriptionStr", "ExternalResponsibilitiesStr", "ExternalQualificationsStr"))
+        return (instant(d.get("ExternalPostedEndDate") or ""), d.get("PrimaryLocationCountry") or "",
+                desc.strip())
+    except Exception:
+        return "", "", ""  # details are optional
+
+
 def fetch():
     reqs, first = _all(facets=True)
     facets = first.get("flexFieldsFacet") or []
     grades = _ids_by_facet(facets, GRADE_ATTR)
     cats = _ids_by_facet(facets, CATEGORY_ATTR)
 
-    out, seen = [], set()
+    uniq, seen = [], set()
     for r in reqs:
         rid = str(r.get("Id", ""))
-        if not rid or rid in seen:
-            continue
-        seen.add(rid)
+        if rid and rid not in seen:
+            seen.add(rid)
+            uniq.append(r)
+    closing = pmap(_closing, [str(r["Id"]) for r in uniq], workers=6)
+
+    tz_of = _country_zones()
+    out = []
+    for r, (at, cc, desc) in zip(uniq, closing):
+        rid = str(r["Id"])
         grade = grades.get(rid, "")
         if not grade or grade.upper() == "UG":  # ungraded -> show the category instead
             grade = cats.get(rid, grade)
@@ -85,5 +134,7 @@ def fetch():
                        grade=grade,
                        unit=r.get("Organization") or r.get("Department") or "",
                        posted=(r.get("PostedDate") or "")[:10],
-                       deadline=(r.get("PostingEndDate") or "")[:10]))
+                       deadline=(local_date(at, tz_of[cc]) if at and cc in tz_of else "")
+                       or (r.get("PostingEndDate") or "")[:10],
+                       deadline_at=at, description=desc))
     return out

@@ -1,6 +1,8 @@
 """UNFCCC - 'Current openings' page. unfccc.int sits behind an Incapsula bot wall that
 blocks scripted requests, so the page is read through the r.jina.ai reader proxy
-(optional JINA_API_KEY env var raises its rate limit) and parsed from Markdown."""
+(optional JINA_API_KEY env var raises its rate limit) and parsed from Markdown.
+The 'Application period' column has dates only and the page states no closing time,
+so deadline_at is left blank."""
 import os
 import re
 from datetime import date

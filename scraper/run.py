@@ -13,14 +13,18 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from pathlib import Path
 
-from scraper import sources
+from scraper import details, sources, translate
 
 RETRY_PAUSE = 90  # seconds
 DATA = Path(__file__).resolve().parent.parent / "docs" / "data" / "jobs.json"
 
 
+DESCRIBERS = {}  # org -> the source module's describe(job), if it has one
+
+
 def run_source(name):
     mod = importlib.import_module(f"scraper.sources.{name}")
+    DESCRIBERS[mod.ORG] = getattr(mod, "describe", None)
     try:
         jobs = mod.fetch()
         return name, mod.ORG, jobs, None
@@ -46,6 +50,7 @@ def main(argv):
         for name, org, jobs, err in results:
             print(f"== {org} ({name}): {len(jobs)} jobs, error={err}")
             for j in jobs[:5]:
+                j = dict(j, description=(j.get("description") or "")[:80])
                 print("  ", json.dumps(j, ensure_ascii=False))
         return
 
@@ -72,6 +77,12 @@ def main(argv):
 
     jobs.sort(key=lambda j: j["first_seen"], reverse=True)
     DATA.parent.mkdir(parents=True, exist_ok=True)
+    zh = translate.update(j["title"] for j in jobs)
+    extra = details.update(jobs, DESCRIBERS)
+    for j in jobs:
+        j["title_zh"] = zh.get(j["title"], "")
+        j["yoe"] = extra.get(j["id"], {}).get("yoe", "")
+        j["summary"] = extra.get(j["id"], {}).get("summary", "")
     DATA.write_text(json.dumps({"updated": now, "sources": status, "jobs": jobs},
                                ensure_ascii=False, indent=1))
     print(f"{len(jobs)} jobs; failing: {[o for o, s in status.items() if not s['ok']]}")

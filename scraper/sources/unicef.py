@@ -2,9 +2,17 @@
 closing date, but CloudFront WAF starts answering 202 challenges after a burst of
 requests. The sitemap lists every open posting, so anything the search pages could
 not deliver is still added (title and grade derived from the URL slug; the slug keeps
-the duty station, so it stays searchable)."""
+the duty station, so it stays searchable).
+
+Cards show the closing time with its zone, e.g. "Closing at: 19 Dec 2026 - 23:55 +12",
+"21 Dec 2026 - 23:55 CET" or "... -05"; numeric offsets are used as-is, abbreviations
+are resolved through the tz database (only when they denote a single UTC offset on
+that date, so ambiguous ones like CST/IST get no deadline_at)."""
 import re
 import time
+import zoneinfo
+from datetime import datetime, timedelta, timezone
+from functools import lru_cache
 
 from scraper.common import session, job, iso_date, soup, text, TIMEOUT
 
@@ -42,6 +50,43 @@ def _title(slug):
     return text[:1].upper() + text[1:]
 
 
+@lru_cache(maxsize=None)
+def _abbr_offsets(date):
+    """{'CET': {+1h}, 'EAT': {+3h}, ...}: tz abbreviations in use at noon UTC on `date`."""
+    noon = datetime.strptime(date, "%Y-%m-%d").replace(hour=12, tzinfo=timezone.utc)
+    out = {}
+    for name in zoneinfo.available_timezones():
+        try:
+            local = noon.astimezone(zoneinfo.ZoneInfo(name))
+        except Exception:
+            continue
+        abbr = local.tzname() or ""
+        if abbr.isalpha():
+            out.setdefault(abbr.upper(), set()).add(local.utcoffset())
+    out.setdefault("UTC", {timedelta(0)})
+    return out
+
+
+def _closing_at(closing):
+    """'19 Dec 2026 - 23:55 +12' -> ('2026-12-19', '2026-12-19T23:55:00+12:00')."""
+    date = iso_date(closing.split(" - ")[0])
+    m = re.search(r"-\s*(\d{1,2}):(\d{2})\s+([+-]\d{2}(?::?\d{2})?|[A-Za-z]{2,5})\s*$", closing)
+    if not date or not m:
+        return date, ""
+    zone = m.group(3)
+    if zone[0] in "+-":
+        digits = zone[1:].replace(":", "")
+        off = timedelta(hours=int(digits[:2]), minutes=int(digits[2:] or 0))
+        off = -off if zone[0] == "-" else off
+    else:
+        offs = _abbr_offsets(date).get(zone.upper(), set())
+        if len(offs) != 1:
+            return date, ""
+        off = next(iter(offs))
+    dt = datetime.strptime("%s %s:%s" % (date, m.group(1), m.group(2)), "%Y-%m-%d %H:%M")
+    return date, dt.replace(tzinfo=timezone(off)).isoformat(timespec="seconds")
+
+
 def _page(n):
     for wait in (0, 8, 20):
         time.sleep(wait or 1.0)
@@ -73,10 +118,11 @@ def fetch():
             new += 1
             cats = [text(x) for x in c.select(".job-component-category span")]
             closing = text(c.select_one(".job-component-closing-at span"))
-            closing = re.sub(r"^Closing at:\s*", "", closing).split(" - ")[0]
+            deadline, deadline_at = _closing_at(re.sub(r"^Closing at:\s*", "", closing))
             out.append(job(ORG, _slug(a["href"]), re.sub(r",?\s*#\s*\d+\s*$", "", text(a)),
                            a["href"], location=text(c.select_one(".job-component-location span")),
-                           unit=", ".join(cats[:3]), deadline=iso_date(closing)))
+                           unit=", ".join(cats[:3]), deadline=deadline,
+                           deadline_at=deadline_at))
         if not cards or not new:
             break
 

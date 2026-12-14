@@ -3,12 +3,15 @@
 https://unhcr.wd3.myworkdayjobs.com/en-US/External (tenant "unhcr", site "External";
 the www.unhcr.org careers pages are behind a Cloudflare challenge, Workday is not). The CXS search API gives title/location/req id/"Posted N Days
 Ago"; grade comes from re-querying each value of the site's Grade facet.
-Closing dates are only on the individual posting pages, so deadline is blank.
+Closing dates are only in the posting details (/wday/cxs/unhcr/External/job/...), whose
+description has a "Deadline for Applications  December 23, 2026" row (the posting's
+endDate is the day after). No closing time or zone is stated, so deadline_at stays blank.
 """
 import re
 from datetime import datetime, timedelta, timezone
 
-from scraper.common import TIMEOUT, WORKDAY_LOCK, job, session
+from scraper.common import TIMEOUT, WORKDAY_LOCK, iso_date, job, pmap, session
+from scraper.common import workday_describe as describe  # noqa: F401 (used by details.py)
 
 ORG = "UNHCR"
 HOST = "unhcr.wd3.myworkdayjobs.com"
@@ -81,14 +84,28 @@ def _label(data, param, api):
     return labels
 
 
+def _deadline(api, path):
+    """'Deadline for Applications' date from one posting's detail JSON ('' on failure)."""
+    try:
+        r = session.get(api.rsplit("/", 1)[0] + path, timeout=TIMEOUT)
+        r.raise_for_status()
+        desc = (r.json().get("jobPostingInfo") or {}).get("jobDescription") or ""
+    except Exception:
+        return ""
+    t = " ".join(re.sub(r"<[^>]+>", " ", desc).replace("&nbsp;", " ").split())
+    m = re.search(r"Deadline for Applications?\s*:?\s*([A-Z][a-z]+ \d{1,2}, \d{4})", t)
+    return iso_date(m.group(1)) if m else ""
+
+
 def workday_full(org, host, tenant, site, public, grade_facet, unit_facet, type_facet=None):
     api = "https://%s/wday/cxs/%s/%s/jobs" % (host, tenant, site)
     postings, data = _search(api)
     grades = _label(data, grade_facet, api) if grade_facet else {}
     units = _label(data, unit_facet, api) if unit_facet else {}
     types = _label(data, type_facet, api) if type_facet else {}
+    deadlines = pmap(lambda p: _deadline(api, p.get("externalPath", "")), postings, workers=3)
     out = []
-    for p in postings:
+    for p, deadline in zip(postings, deadlines):
         path = p.get("externalPath", "")
         # path ends in "_JR129049-2": requisition + posting suffix (one requisition
         # can be posted several times, e.g. per duty station)
@@ -96,7 +113,7 @@ def workday_full(org, host, tenant, site, public, grade_facet, unit_facet, type_
         out.append(job(org, req, p.get("title", ""), public + path,
                        location=p.get("locationsText", ""),
                        grade=grades.get(path) or types.get(path, ""), unit=units.get(path, ""),
-                       posted=_posted(p.get("postedOn"))))
+                       posted=_posted(p.get("postedOn")), deadline=deadline))
     return out
 
 

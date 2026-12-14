@@ -4,12 +4,16 @@ https://www.wfp.org/careers/job-openings redirects to
 https://wd3.myworkdaysite.com/recruiting/wfp/job_openings (tenant "wfp", site
 "job_openings"). The CXS search API gives title/location/req id/"Posted N Days
 Ago"; grade comes from re-querying each value of the site's Grade facet.
-Closing dates are only on the individual posting pages, so deadline is blank.
+The list has no closing date, so each posting's public detail JSON
+(/wday/cxs/wfp/job_openings/job/...) is read once; its description ends with a
+generated line such as "DEADLINE FOR APPLICATIONS 27 December 2026-23:59-GMT+01:00
+West Africa Standard Time (Lagos)", which gives the exact closing instant.
 """
 import re
+import time
 from datetime import datetime, timedelta, timezone
 
-from scraper.common import TIMEOUT, WORKDAY_LOCK, job, session
+from scraper.common import TIMEOUT, WORKDAY_LOCK, instant, job, session
 
 ORG = "WFP"
 HOST = "wd3.myworkdaysite.com"
@@ -82,6 +86,34 @@ def _label(data, param, api):
     return labels
 
 
+_DEADLINE_RE = re.compile(r"DEADLINE FOR APPLICATIONS\s*(\d{1,2}\s+[A-Za-z]+\s+\d{4})\s*-\s*"
+                          r"(\d{1,2}:\d{2})\s*-\s*GMT\s*([+-]\d{1,2}:\d{2})?")
+
+
+def _deadline(api, path, delay=0.3):
+    """(local date, closing instant, description HTML) from the posting's detail JSON;
+    empty strings where absent."""
+    time.sleep(delay)  # stay well under Workday's burst limit
+    try:
+        r = session.get(api.rsplit("/", 1)[0] + path, timeout=TIMEOUT)
+        r.raise_for_status()
+        desc = (r.json().get("jobPostingInfo") or {}).get("jobDescription") or ""
+    except Exception:
+        return "", "", ""
+    m = _DEADLINE_RE.search(" ".join(re.sub(r"<[^>]+>", " ", desc).split()))
+    if not m:
+        return "", "", desc
+    try:
+        day = datetime.strptime(m.group(1), "%d %B %Y").strftime("%Y-%m-%d")
+    except ValueError:
+        return "", "", desc
+    hh, mm = m.group(2).split(":")
+    off = m.group(3) or "+00:00"  # bare 'GMT' = UTC (e.g. Abidjan, Dakar)
+    sign, oh, om = off[0], off[1:].split(":")[0], off.split(":")[1]
+    at = instant("%sT%02d:%s:00%s%02d:%s" % (day, int(hh), mm, sign, int(oh), om))
+    return day, at, desc
+
+
 def workday_full(org, host, tenant, site, public, grade_facet, unit_facet, type_facet=None):
     api = "https://%s/wday/cxs/%s/%s/jobs" % (host, tenant, site)
     postings, data = _search(api)
@@ -94,10 +126,12 @@ def workday_full(org, host, tenant, site, public, grade_facet, unit_facet, type_
         # path ends in "_JR129049-2": requisition + posting suffix (one requisition
         # can be posted several times, e.g. per duty station)
         req = path.rsplit("_", 1)[-1] if "_" in path else ((p.get("bulletFields") or [path])[0])
+        deadline, deadline_at, desc = _deadline(api, path)
         out.append(job(org, req, p.get("title", ""), public + path,
                        location=p.get("locationsText", ""),
                        grade=grades.get(path) or types.get(path, ""), unit=units.get(path, ""),
-                       posted=_posted(p.get("postedOn"))))
+                       posted=_posted(p.get("postedOn")), deadline=deadline,
+                       deadline_at=deadline_at, description=desc))
     return out
 
 

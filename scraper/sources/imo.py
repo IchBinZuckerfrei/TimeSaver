@@ -1,6 +1,7 @@
 """IMO vacancy portal (recruit.imo.org, Angular SPA backed by a public JSON API).
 
 IMO's careers pages state consultancies are also advertised on this portal.
+The list response already carries the full vacancy text, one HTML field per section.
 """
 import re
 
@@ -30,6 +31,25 @@ def _date(v, key, fallback_key):
     return d
 
 
+_SECTIONS = (("purposeforthepost", "Purpose of the post"),
+             ("maindutiesandresponsibilities", "Main duties and responsibilities"),
+             ("requiredcompetencies", "Required competencies"),
+             ("professionalexperience", "Professional experience"),
+             ("education", "Education"),
+             ("languageskills", "Language skills"),
+             ("otherskills", "Other skills"),
+             ("contractInformation", "Contract information"))
+
+
+def _description(v):
+    parts = [f"<h3>{head}</h3>{v[key]}" for key, head in _SECTIONS
+             if isinstance(v.get(key), str) and v[key].strip()]
+    if not any(k == "maindutiesandresponsibilities" and v.get(k) for k, _ in _SECTIONS) \
+            and v.get("jobDescription"):
+        parts.insert(0, v["jobDescription"])
+    return "\n".join(parts)
+
+
 def fetch():
     r = session.get(API, timeout=TIMEOUT)
     r.raise_for_status()
@@ -44,5 +64,6 @@ def fetch():
             grade=_grade(v),
             unit=(v.get("location") or "").title(),  # 'location' holds the division
             posted=_date(v, "dateofissue", ""),
-            deadline=_date(v, "deadlineforapplications", "jobCloseDateExternal")))
+            deadline=_date(v, "deadlineforapplications", "jobCloseDateExternal"),
+            description=_description(v)))
     return out

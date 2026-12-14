@@ -2,6 +2,8 @@
 
 The page lists open vacancies grouped by category (fixed-term staff, consultant,
 trainee, ...) plus a block of standing rosters.
+Deadlines are dates only (no closing time or zone on the list or posting pages; the
+e-recruitment site needs a login), so deadline_at is left blank.
 """
 import re
 from urllib.parse import urljoin
