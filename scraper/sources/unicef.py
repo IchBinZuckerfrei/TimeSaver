@@ -1,7 +1,8 @@
 """UNICEF - jobs.unicef.org. Search pages (5 cards each) carry location / category /
 closing date, but CloudFront WAF starts answering 202 challenges after a burst of
 requests. The sitemap lists every open posting, so anything the search pages could
-not deliver is still added (title derived from the URL slug)."""
+not deliver is still added (title and grade derived from the URL slug; the slug keeps
+the duty station, so it stays searchable)."""
 import re
 import time
 
@@ -9,6 +10,36 @@ from scraper.common import session, job, iso_date, soup, text, TIMEOUT
 
 ORG = "UNICEF"
 SITE = "https://jobs.unicef.org"
+
+_GRADE_PATTERNS = [
+    (r"\b(p|d)[ -]?([1-7])\b", lambda m: "%s-%s" % (m.group(1).upper(), m.group(2))),
+    (r"\bno[ -]?([1-4abcd])\b", lambda m: "NO-%s" % m.group(1).upper()),
+    (r"\bg[ -]?([1-7])\b", lambda m: "G-%s" % m.group(1)),
+    (r"\bgs[ -]?([1-7])\b", lambda m: "G-%s" % m.group(1)),
+    (r"\b(consultant|consultancy|consultoria|consultor|consultance)\b", lambda m: "Consultant"),
+    (r"\b(intern|internship|stage|pasantia)\b", lambda m: "Intern"),
+]
+
+_UPPER = {"wash", "unicef", "ft", "ta", "hiv", "aids", "gbv", "sbc", "ict", "hr",
+          "esar", "wcar", "lacr", "mena", "eapr", "rosa", "ecaro", "apr", "o/p", "op",
+          "un", "ngo", "pseah", "ecd", "rmi", "sop", "dpc", "gpd", "f2f", "aap"}
+
+
+def _grade(words):
+    text = " ".join(words)
+    for pat, fmt in _GRADE_PATTERNS:
+        m = re.search(pat, text)
+        if m:
+            return fmt(m)
+    return ""
+
+
+def _title(slug):
+    words = slug.split("-")
+    # re-join grade tokens split by slugging: "p 3" -> "P-3", "no 2" -> "NO-2"
+    text = " ".join(w.upper() if w in _UPPER else w for w in words)
+    text = re.sub(r"\b(p|d|g|no) ([1-7abcd])\b", lambda m: "%s-%s" % (m.group(1).upper(), m.group(2).upper()), text)
+    return text[:1].upper() + text[1:]
 
 
 def _page(n):
@@ -51,14 +82,12 @@ def fetch():
 
     r = session.get(SITE + "/sitemap.xml", timeout=TIMEOUT)
     r.raise_for_status()
-    for loc, lastmod in re.findall(r"<loc>(%s/jobs/[^<]+)</loc>\s*(?:<lastmod>([^<]*)</lastmod>)?"
-                                   % re.escape(SITE), r.text):
+    for loc in re.findall(r"<loc>(%s/jobs/[^<]+)</loc>" % re.escape(SITE), r.text):
         slug = _slug(loc)
         if slug in seen or slug == "search":
             continue
         seen.add(slug)
-        title = re.sub(r"-\d{5,}-.*$", "", slug).replace("-", " ").strip().capitalize()
-        out.append(job(ORG, slug, title, loc, posted=iso_date(lastmod or "")))
+        out.append(job(ORG, slug, _title(slug), loc, grade=_grade(slug.split("-"))))
     if not out:
         raise RuntimeError("no UNICEF jobs found")
     return out
