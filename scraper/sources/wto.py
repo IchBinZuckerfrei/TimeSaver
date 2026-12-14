@@ -7,7 +7,7 @@ posting date and the WTO grade ("Grade 7" etc.).
 """
 import re
 
-from scraper.common import TIMEOUT, iso_date, job, session
+from scraper.common import TIMEOUT, WORKDAY_LOCK, iso_date, job, session
 
 ORG = "WTO"
 HOST = "wto.wd103.myworkdayjobs.com"
@@ -33,6 +33,11 @@ def _grade(title, desc):
 
 
 def fetch():
+    with WORKDAY_LOCK:
+        return _fetch()
+
+
+def _fetch():
     postings, offset, total = [], 0, None
     while total is None or offset < total:
         r = session.post(API + "/jobs", json={"limit": 20, "offset": offset,

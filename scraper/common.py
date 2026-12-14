@@ -107,14 +107,14 @@ def _posted_ago(s: str) -> str:
     return ""
 
 
-_workday_lock = threading.Lock()
+WORKDAY_LOCK = threading.Lock()  # shared by every Workday source
 
 
 def workday(org: str, host: str, tenant: str, site: str,
             page_size: int = 20, max_jobs: int = 2000, delay: float = 2.0) -> list:
     """Public Workday CXS job search, e.g. imf.wd5.myworkdayjobs.com / imf / IMF.
     Workday tenants share rate limits, so crawl one tenant at a time."""
-    with _workday_lock:
+    with WORKDAY_LOCK:
         return _workday(org, host, tenant, site, page_size, max_jobs, delay)
 
 
