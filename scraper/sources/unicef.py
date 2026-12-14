@@ -1,21 +1,15 @@
-"""UNICEF vacancies from the sitemap of its careers site.
-
-jobs.unicef.org (search pages, job pages, RSS) answers plain requests with an
-AWS WAF JavaScript challenge (HTTP 202, empty body), which we do not try to get
-around. robots.txt points crawlers to https://jobs.unicef.org/sitemap.xml, which
-is served normally and lists one URL per open posting:
-    https://jobs.unicef.org/jobs/wash-specialist-p-3-ft-00072962-lilongwe-malawi-esar-malawi
-Title and grade are therefore reconstructed from the URL slug (lower-case, no
-punctuation); location, unit and dates are not available from this channel.
-"""
+"""UNICEF - jobs.unicef.org. Search pages (5 cards each) carry location / category /
+closing date, but CloudFront WAF starts answering 202 challenges after a burst of
+requests. The sitemap lists every open posting, so anything the search pages could
+not deliver is still added (title and grade derived from the URL slug; the slug keeps
+the duty station, so it stays searchable)."""
 import re
+import time
 
-from bs4 import BeautifulSoup
-
-from scraper.common import TIMEOUT, job, session
+from scraper.common import session, job, iso_date, soup, text, TIMEOUT
 
 ORG = "UNICEF"
-SITEMAP = "https://jobs.unicef.org/sitemap.xml"
+SITE = "https://jobs.unicef.org"
 
 _GRADE_PATTERNS = [
     (r"\b(p|d)[ -]?([1-7])\b", lambda m: "%s-%s" % (m.group(1).upper(), m.group(2))),
@@ -48,25 +42,52 @@ def _title(slug):
     return text[:1].upper() + text[1:]
 
 
+def _page(n):
+    for wait in (0, 8, 20):
+        time.sleep(wait or 1.0)
+        r = session.get(SITE + "/jobs/search", params={"page": n}, timeout=TIMEOUT)
+        if r.status_code == 200:
+            return r.text
+        if r.status_code != 202:  # 202 = WAF challenge
+            r.raise_for_status()
+    return None
+
+
+def _slug(url):
+    return url.rstrip("/").rsplit("/", 1)[-1]
+
+
 def fetch():
-    r = session.get(SITEMAP, timeout=TIMEOUT)
-    r.raise_for_status()
-    if not r.content.strip():
-        raise RuntimeError("empty sitemap (HTTP %s, WAF action %s)"
-                           % (r.status_code, r.headers.get("x-amzn-waf-action")))
-    soup = BeautifulSoup(r.content, "xml")
     out, seen = [], set()
-    for loc in soup.find_all("loc"):
-        url = loc.get_text(strip=True)
-        m = re.search(r"/jobs/([^/?#]+)/?$", url)
-        if not m:
-            continue
-        slug = m.group(1)
-        if slug in seen:
+    for n in range(1, 120):
+        html = _page(n)
+        if html is None:
+            break
+        cards = soup(html).select("article.job-search-results-card-col")
+        new = 0
+        for c in cards:
+            a = c.select_one(".job-search-results-card-title a[href]")
+            if not a or _slug(a["href"]) in seen:
+                continue
+            seen.add(_slug(a["href"]))
+            new += 1
+            cats = [text(x) for x in c.select(".job-component-category span")]
+            closing = text(c.select_one(".job-component-closing-at span"))
+            closing = re.sub(r"^Closing at:\s*", "", closing).split(" - ")[0]
+            out.append(job(ORG, _slug(a["href"]), re.sub(r",?\s*#\s*\d+\s*$", "", text(a)),
+                           a["href"], location=text(c.select_one(".job-component-location span")),
+                           unit=", ".join(cats[:3]), deadline=iso_date(closing)))
+        if not cards or not new:
+            break
+
+    r = session.get(SITE + "/sitemap.xml", timeout=TIMEOUT)
+    r.raise_for_status()
+    for loc in re.findall(r"<loc>(%s/jobs/[^<]+)</loc>" % re.escape(SITE), r.text):
+        slug = _slug(loc)
+        if slug in seen or slug == "search":
             continue
         seen.add(slug)
-        words = slug.split("-")
-        out.append(job(ORG, slug, _title(slug), url, grade=_grade(words)))
+        out.append(job(ORG, slug, _title(slug), loc, grade=_grade(slug.split("-"))))
     if not out:
-        raise RuntimeError("sitemap had no /jobs/ URLs")
+        raise RuntimeError("no UNICEF jobs found")
     return out

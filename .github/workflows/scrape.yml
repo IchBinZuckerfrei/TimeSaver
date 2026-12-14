@@ -2,7 +2,7 @@ name: Scrape jobs
 
 on:
   schedule:
-    - cron: "17 */3 * * *"   # every 3 hours
+    - cron: "17 * * * *"     # every hour
   workflow_dispatch:          # "Run workflow" button for manual refresh
 
 permissions:
@@ -15,7 +15,7 @@ concurrency:
 jobs:
   scrape:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -24,10 +24,13 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - run: python -m scraper.run
+        env:
+          JINA_API_KEY: ${{ secrets.JINA_API_KEY }}   # optional, see README
       - name: Commit updated data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs/data/jobs.json
           git diff --cached --quiet || git commit -m "Update jobs $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase --autostash
           git push
