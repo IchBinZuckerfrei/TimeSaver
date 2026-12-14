@@ -105,13 +105,14 @@ const ORG_ZH = {
   "GGGI": "全球绿色增长研究所", "GCF": "绿色气候基金", "WEF": "世界经济论坛",
   "IMF": "国际货币基金组织", "OECD": "经济合作与发展组织", "ADB": "亚洲开发银行",
 };
-const RE_INTERN = /\bintern(ship)?s?\b|实习|stagiaire|pasant/i;
-const RE_CONSULT = /consult|\bIC\/SSA\b|\bSSA\b|\bCON\b|individual contractor|\bPSA\b|顾问/i;
+const RE_INTERN = /\bintern(ship)?s?\b|\bINT\b|\bstage\b|实习|stagiaire|pasant/i;
+const RE_CONSULT = /consult|\bIC\/SSA\b|\bSSA\b|\bCON\b|\bCST\b|individual contractor|\bPSA\b|顾问/i;
 function kindOf(j) {
   const t = j.title + " " + j.grade;
   return RE_INTERN.test(t) ? "intern" : RE_CONSULT.test(t) ? "consult" : "staff";
 }
-const today = new Date().toISOString().slice(0, 10);
+// a deadline date has passed only once that day is over everywhere (UTC-12)
+const today = new Date(Date.now() - 12 * 3600e3).toISOString().slice(0, 10);
 const state = { jobs: [], orgs: new Set(), lastVisit: null };
 
 const store = {
