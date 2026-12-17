@@ -119,10 +119,6 @@
 "yoe": "至少 1 年",
 "summary": "在粮农组织投资中心开展农业和农村领域的分析研究，并参与农业项目的规划、设计和监督。为投资与融资解决方案提供支持。"
 },
-"FAO:2600759": {
-"yoe": "A 类 10 年、B 类 5 年、C 类 1 年（学士需多 2 年）",
-"summary": "为项目团队及国家和区域办公室提供地理信息系统与遥感方面的技术协助。工作涉及空间数据处理、卫星数据管理与分析。"
-},
 "FAO:2601193": {
 "yoe": "至少 5 年",
 "summary": "负责伊拉克循环水养殖系统示范点的设计、实施和项目协调。为可持续水产养殖提供技术支持。"
@@ -314,42 +310,6 @@
 "FAO:2602443": {
 "yoe": "硕士 3 年；学士 5 年并具备专业资质",
 "summary": "负责总账、捐助方报告、司库和银行等会计与报告工作。收集并分析财务信息，支持各类财务服务。"
-},
-"FAO:2602444": {
-"yoe": "至少 3 年",
-"summary": "负责所罗门群岛和瓦努阿图小规模渔业项目的实施与协调。工作涉及渔业、沿海资源管理和社区发展。"
-},
-"FAO:2602445": {
-"yoe": "至少 3 年",
-"summary": "作为尼日利亚社区反馈和投诉的第一联络点，负责接听并处理来电。同时准确录入数据并管理个案，支持问责受影响人群框架。"
-},
-"FAO:2602446": {
-"yoe": "至少 3 年（高级学位；学士需多 2 年）",
-"summary": "评估和测量科学、技术与创新活动及其产出和影响，运用基于变革理论的框架。为粮农组织首席科学家办公室提供评估分析。"
-},
-"FAO:2602447": {
-"yoe": "",
-"summary": "为智利 +Bosques 项目提供行政和后勤支持，包括报价、采购、付款和出差准备。同时协助维护保障措施信息系统（SIS）。"
-},
-"FAO:2602448": {
-"yoe": "3 年",
-"summary": "为加蓬的机构协调提供支持，改进气候融资相关各方之间的协调。服务于加蓬获取绿色气候基金融资的能力建设。"
-},
-"FAO:2602450": {
-"yoe": "至少 5 年",
-"summary": "在危地马拉 RELIVE 项目中担任运营协调员，统筹项目日常运营和实施。涉及环境与社会管理项目及自然资源可持续利用。"
-},
-"FAO:2602451": {
-"yoe": "至少 3 年（高级学位；学士需多 2 年）",
-"summary": "开展并牵头系统综述、范围综述和快速证据评估等高质量证据综合工作。涵盖粮食、农业、营养和气候等领域。"
-},
-"FAO:2602452": {
-"yoe": "5 年（毕业后）",
-"summary": "在哥伦比亚项目中负责农村基础设施的技术工作，涉及土木工程的制定、实施和监督。同时与社区、地方政府和项目各组成部分团队协调。"
-},
-"FAO:2602453": {
-"yoe": "至少 5 年",
-"summary": "负责巴西朗多尼亚州面向女性创业者和家庭农户的生物经济项目中粮农组织部分的实施。同时监督工作计划和预算的执行，聚焦可可价值链。"
 },
 "FAO:2602454": {
 "yoe": "5 年",
@@ -803,14 +763,6 @@
 "yoe": "至少 7 年",
 "summary": "担任核工程师，负责动力堆信息系统相关工作。聚焦核电厂运行与寿期管理。"
 },
-"IAEA:2026/0425 (249113)": {
-"yoe": "至少 2 年",
-"summary": "在技术合作部门协助处理赠款和采购事务。负责商业采购、财务管理和报告相关工作。"
-},
-"IAEA:2026/0426 (011688)": {
-"yoe": "至少 6 年",
-"summary": "在技术合作部门提供财务运营支持。负责准备和核对统计与财务报告，并协调数据更正。"
-},
 "IAEA:2026/0453 (010322)": {
 "yoe": "至少 5 年",
 "summary": "担任保障监督部门的业务分析师，梳理并确定信息系统的软硬件需求。同时与成员国支持计划合作推进系统实施。"
@@ -818,10 +770,6 @@
 "IAEA:2026/0491 (007461)": {
 "yoe": "至少 7 年",
 "summary": "担任保障监督部门的仪器专家，负责无损检测、成像和封隔等技术方案。为核保障与核安保提供技术支持。"
-},
-"IAEA:2026/0509 (016252)": {
-"yoe": "至少 5 年",
-"summary": "为多语种产出提供英文生产支持。负责文件的编辑、格式和流程协助。"
 },
 "IAEA:2026/0518 (015161)": {
 "yoe": "至少 5 年（其中 3 年分析化学或相关实验室经验）",
@@ -874,17 +822,7 @@
 "summary": "",
 "na": true
 },
-"IFAD:38201": {
-"yoe": "",
-"summary": "",
-"na": true
-},
 "IFAD:39364": {
-"yoe": "",
-"summary": "",
-"na": true
-},
-"IFAD:39368": {
 "yoe": "",
 "summary": "",
 "na": true
@@ -938,10 +876,6 @@
 "ILO:13978": {
 "yoe": "至少 6 年",
 "summary": "担任萨摩亚公正转型项目的高级项目助理，提供综合行政与办公室支持。协助项目日常运作。"
-},
-"ILO:13979": {
-"yoe": "",
-"summary": "在移民工人重返社会项目的移民团队实习。协助研究、项目支持与资料整理。"
 },
 "ILO:13980": {
 "yoe": "至少 6 年",
@@ -1123,10 +1057,6 @@
 "yoe": "至少 3 年",
 "summary": "作为阿尔巴尼亚侨民专家为入欧进程提供专业支持。同时帮助机构能力建设并转移知识。"
 },
-"IOM:23278": {
-"yoe": "9 年（学士）",
-"summary": "领导项目开发支持组，设计新的项目和方案。负责与捐助方、政府对口单位和合作伙伴协调。"
-},
 "IOM:23486": {
 "yoe": "相关工作经验少于 2 年",
 "summary": "作为实习生协助移民与边境治理项目的评估和培训工作。同时起草会议纪要和报告并协调行政事务。"
@@ -1211,10 +1141,6 @@
 "yoe": "至少 15 年",
 "summary": "担任国际顾问，为叙利亚人道主义边境管理开展人权尽职调查风险评估。重点评估人权、保护和安全治理风险。"
 },
-"IOM:23994": {
-"yoe": "相关工作经验少于 2 年",
-"summary": "作为实习生协助项目与政策支持团队，准备简报、资料和背景研究。同时维护数据库并协助会议和会议纪要。"
-},
 "IOM:24038": {
 "yoe": "",
 "summary": "担任气候融资与投资规划顾问，提供气候融资方面的支持。涉及投资规划和气候基金相关工作。"
@@ -1230,10 +1156,6 @@
 "IOM:24067": {
 "yoe": "2 年（学士）",
 "summary": "担任重返社会官员，负责移民重返社会项目。同时涉及欧盟资助项目的财务合规。"
-},
-"IOM:24108": {
-"yoe": "2 年（学士）；高中需 4 年",
-"summary": "担任人力资源助理，支持阿富汗办公室的人事工作。协助招聘及第三方合同工的招募。"
 },
 "IOM:24149": {
 "yoe": "至少 2 年（硕士）；学士需 4 年",
@@ -1251,21 +1173,9 @@
 "yoe": "至少 7 年（学士需 9 年）",
 "summary": "担任顾问，开发双边劳务移民协议工具包。依据劳务移民治理经验提供协议起草和谈判方面的指导。"
 },
-"IOM:24181": {
-"yoe": "至少 2 年（硕士）；学士需 4 年；另有 5 年（硕士）/7 年（学士）及 7 年（硕士）/9 年（学士）的高级别档",
-"summary": "作为咨询名册成员，对违反 IOM 规定的指控进行初步评估和行政调查。包括访谈取证、整理证据并撰写调查报告。"
-},
-"IOM:24214": {
-"yoe": "2 年（学士）；高中需 4 年",
-"summary": "担任财务助理，为阿富汗的项目提供财务支持。负责录入数据、核对付款和协助工资准备。"
-},
 "IOM:24267": {
 "yoe": "至少 1 年",
 "summary": "在内部监督办公室实习，协助法务、调查或财务相关工作。通过实际工作积累经验。"
-},
-"IOM:24273": {
-"yoe": "至少 5 年（硕士）；学士需 7 年",
-"summary": "负责苏丹办事处人道响应、恢复与长期解决方案项目中的保护工作，提供技术管理与建议。同时推动各类项目纳入保护主流化并与保护集群协调。"
 },
 "IOM:24312": {
 "yoe": "相关工作经验少于 2 年",
@@ -1307,17 +1217,9 @@
 "yoe": "4 年（学士）；高中需 6 年；另需至少 1 年项目支持经验",
 "summary": "担任高级项目助理，负责应急准备与响应项目的外勤监测和报告。就减灾和应急提供实务支持。"
 },
-"IOM:24364": {
-"yoe": "至少 2 年（学士）；硕士未写明年限",
-"summary": "负责 IOM Oracle HCM 人力资源系统的功能支持与数据分析。评估新功能适用性、验证数据质量并提出系统改进建议。"
-},
 "IOM:24371": {
 "yoe": "",
 "summary": "作为顾问支持全球移民契约的落实，并制定兼顾性别视角的国家实施与监测计划。工作涉及咨询、起草和协调。"
-},
-"IOM:24382": {
-"yoe": "至少 2 年",
-"summary": "在约旦安曼为访谈和会议提供逐字口译与翻译。需如实传达内容并保证沟通准确保密。"
 },
 "IOM:24383": {
 "yoe": "3 年（学士）；高中需 5 年",
@@ -1330,10 +1232,6 @@
 "IOM:24386": {
 "yoe": "至少 1 年",
 "summary": "担任社区监测顾问，负责社区层面的疫情监测。在现场上报可疑病例情况。"
-},
-"IOM:24387": {
-"yoe": "4 年（法学学士）；6 年（高中）",
-"summary": "为移民提供法律咨询服务，并协助处理案件与法律文件。同时支持项目团队管理个案和报告。"
 },
 "IOM:24389": {
 "yoe": "至少 5 年",
@@ -1354,10 +1252,6 @@
 "IOM:24394": {
 "yoe": "4 年（高中）；学士需 2 年",
 "summary": "担任重返社会助理，开展实地走访并协助移民重返社会。负责记录个案并提供行政支持。"
-},
-"IOM:24396": {
-"yoe": "3 年（学士）；5 年（高中）",
-"summary": "协助人力资源团队开展招聘全流程，包括发布职位、筛选简历和安排面试。同时办理入职手续及相关人事行政事务。"
 },
 "IOM:24399": {
 "yoe": "至少 5 年",
@@ -1511,10 +1405,6 @@
 "yoe": "高中需 3 年；大学学习需 1 年；另需 2 年直接援助返回移民经验",
 "summary": "担任社区动员员，向返回移民宣传保护与重返社会选项。负责数据收集和对弱势返回者的直接协助。"
 },
-"IOM:24503": {
-"yoe": "",
-"summary": "担任心理健康与社会心理支持临床专家顾问，协助制定相关活动工作计划。负责活动的实施跟进和临床层面支持。"
-},
 "IOM:24505": {
 "yoe": "",
 "summary": "作为实习生在人力资源团队提供行政和运营支持。在监督下按既定流程协助职位分类和组织设计相关事务。"
@@ -1526,10 +1416,6 @@
 "IOM:24508": {
 "yoe": "5 年（学士）；高中需 7 年",
 "summary": "担任黎巴嫩办事处的高级媒体与传播助理，负责对外媒体联络和叙事传播。协助制定传播策略、模板和工作流程。"
-},
-"IOM:24509": {
-"yoe": "至少 2 年（高中）",
-"summary": "担任保安顾问，负责场所的安保与值守。"
 },
 "IOM:24513": {
 "yoe": "",
@@ -1835,10 +1721,6 @@
 "yoe": "至少 5 年",
 "summary": "开展数字政策的比较分析和定量研究，聚焦连接性和基础设施。同时形成政策建议并撰写报告。"
 },
-"OECD:REF3528H": {
-"yoe": "4–6 年",
-"summary": "负责为各部门的货物和服务采购提供支持与建议，处理采购、寻源和合同管理。同时推动采购流程和报告的改进。"
-},
 "OECD:REF3561U": {
 "yoe": "至少 2 年",
 "summary": "为员工协会成员提供法律咨询，开展法律研究与分析。同时支持协会处理个别员工的诉求。"
@@ -1866,10 +1748,6 @@
 "Rystad Energy:4EFB2E64E7": {
 "yoe": "",
 "summary": "作为毕业生分析师在雅加达办公室收集、分析并呈现能源行业数据。主要负责维护数据库和撰写客户使用的报告。"
-},
-"Rystad Energy:652F964E18": {
-"yoe": "3–5 年",
-"summary": "负责可再生能源与电力市场的研究分析，维护数据库和产品。同时用 Python 和 SQL 抓取电力数据并构建长期电价预测模型。"
 },
 "Rystad Energy:C2537C10CA": {
 "yoe": "应届生或至多 3 年（相关经验）",
@@ -2191,21 +2069,9 @@
 "yoe": "至少 7 年（投资管理机构）；另需 7 年衍生品直接经验",
 "summary": "管理衍生品风险并设定头寸限额，分析抵押品要求。使用压力测试模型监测每日头寸，审核互换、回购、期货等衍生品风险。"
 },
-"UN Careers:288191": {
-"yoe": "至少 5 年（高级学位），其中至少 2 年为电子取证经验；第一级学位需另加 2 年",
-"summary": "协助调查团队审查分析信息和证据，将调查目标转化为技术操作。整理证据选择系统，分析所收集数据的结构和用途。"
-},
-"UN Careers:288196": {
-"yoe": "至少 5 年（高级学位）；第一级学位需另加 2 年",
-"summary": "对涉嫌侵犯国际人权法、人道法或刑法的指控开展数字调查，收集分析电子和数字证据。核实开源数字内容并评估其可信度和可靠性。"
-},
 "UN Careers:288308": {
 "yoe": "至少 7 年；有学位者减 2 年",
 "summary": "协助法律官员处理内罗毕登记处的案件，进行法律研究和文件处理。同时支持联合国争议法庭的程序性事务。"
-},
-"UN Careers:288407": {
-"yoe": "至少 2 年（高级学位）；学士另加 2 年；另需 2 年使用 Umoja 分析工具",
-"summary": "协助编制两年期方案预算和执行报告。同时审核分析资源数据并使用财务系统生成报告。"
 },
 "UN Careers:288416": {
 "yoe": "至少 7 年；另需 2 年反恐背景下无人系统相关经验",
@@ -2238,10 +2104,6 @@
 "UN Careers:288585": {
 "yoe": "至少 5 年（高级学位）；学士另加 2 年",
 "summary": "为内陆运输委员会运输统计工作组提供秘书处服务。同时开展运输经济和统计方法方面的研究分析。"
-},
-"UN Careers:288590": {
-"yoe": "",
-"summary": "协助联合国维也纳新闻处撰写新闻和社交媒体内容，面向四个客户国开展宣传。同时协助媒体联络和日常传播工作。"
 },
 "UN Careers:288596": {
 "yoe": "至少 7 年（高级学位）；第一级学位需另加 2 年",
@@ -2415,10 +2277,6 @@
 "yoe": "至少 3 年（第一级学位）；至少 8 年（高中后职业教育）",
 "summary": "在万国邮政联盟云平台上运维国际邮政系统和海关申报系统等业务应用。提供二线技术支持，实施变更部署并监控服务性能。"
 },
-"UN Careers:289237": {
-"yoe": "至少 2 年",
-"summary": "为联合国海地综合办事处的裁军复员和惩教部门提供法律支持，处理国际法、公法和行政法事务。协助解释法律文书并起草法律文件。"
-},
 "UN Careers:289239": {
 "yoe": "至少 5 年（硕士；学士需另加 2 年）",
 "summary": "为联合国贸发会议和直布罗陀海关支持海关数字化项目，参与开发、实施与评估相关系统。同时监测项目进展、分析问题并提出建议。"
@@ -2487,10 +2345,6 @@
 "yoe": "至少 7 年；有学士学位可减 2 年",
 "summary": "负责部门的信息技术日常运行，管理服务台团队并监测响应和解决时间指标。同时研究评估软硬件和通信产品。"
 },
-"UN Careers:289476": {
-"yoe": "至少 10 年",
-"summary": "为黎巴嫩青年公务员设计并举办关于公共服务价值观和实务技能的三天培训工作坊。负责课程设计、授课和成果总结。"
-},
 "UN Careers:289478": {
 "yoe": "",
 "summary": "协助联合国减灾署阿拉伯国家区域办公室协调 2027 年区域减灾平台工作。参与会议筹备和各方沟通协调。"
@@ -2502,10 +2356,6 @@
 "UN Careers:289481": {
 "yoe": "",
 "summary": "协助联合国减灾署阿拉伯国家区域办公室开展伙伴关系工作。参与伙伴联络、材料准备和合作活动支持。"
-},
-"UN Careers:289487": {
-"yoe": "至少 10 年",
-"summary": "为摩洛哥公共行政部门设计并开展人工智能应用与治理培训工作坊。负责课程设计、授课并提出能力建设建议。"
 },
 "UN Careers:289491": {
 "yoe": "至少 5 年",
@@ -2535,17 +2385,9 @@
 "yoe": "至少 5 年",
 "summary": "负责驾驶车辆运送联合国高级官员及人员，并运送货物和邮件。同时保持安全驾驶记录。"
 },
-"UN Careers:289592": {
-"yoe": "至少 3 年",
-"summary": "参与区域工作人员及其他人员的招聘，协助面试小组并维护日结工名册。筛选申请、起草和审核职位公告，确保符合岗位说明。"
-},
 "UN Careers:289600": {
 "yoe": "",
 "summary": "负责识别、评估和管理近东救济工程处约旦河西岸项目的环境与社会风险。与工程师、地方当局和承包商密切合作，监督相关流程落实。"
-},
-"UN Careers:289607": {
-"yoe": "至少 5 年",
-"summary": "协助就联合国财产（含不动产）的管理政策和程序向各单位提供建议。确保特派团财产管理的控制与报告符合规定。"
 },
 "UN Careers:289619": {
 "yoe": "至少 2 年",
@@ -2567,10 +2409,6 @@
 "yoe": "",
 "summary": "在驻华协调员办公室协助行政事务，为联合国驻华国家工作队的日常运作提供支持。实习由具备在读资格的学生完成。"
 },
-"UN Careers:289703": {
-"yoe": "至少 2 年",
-"summary": "协助水公约的实施，开展跨界水合作方面的研究和分析。同时参与政策制定并支持相关会议和活动。"
-},
 "UN Careers:289715": {
 "yoe": "",
 "summary": "在联合国人权高专办日内瓦的妇女人权与性别科实习，协助研究和日常工作。需为研究生或本科最后一年学生。"
@@ -2578,10 +2416,6 @@
 "UN Careers:289731": {
 "yoe": "至少 5 年",
 "summary": "维护 Umoja 等人力资源系统中的组织架构和人员配置数据，核对岗位与人员信息。同时处理招聘等人事事务，确保数据准确一致。"
-},
-"UN Careers:289733": {
-"yoe": "",
-"summary": "作为实习生在非洲经委会协助网络维护和升级工作。同时提供基础的技术支持。"
 },
 "UN Careers:289734": {
 "yoe": "至少 7 年；有学士学位可减 2 年",
@@ -2623,10 +2457,6 @@
 "yoe": "至少 3 年",
 "summary": "承担办公室支持和行政事务，如安排面试、建立文件夹和协调新员工入职。同时起草例行函件，整理资料用于报告和研究。"
 },
-"UN Careers:289796": {
-"yoe": "至少 4 年（有记录的教学经验）",
-"summary": "在联合国内罗毕办事处为工作人员教授所负责的语言课程，覆盖各级别水平。同时编制教材和考试并评估学员进度。"
-},
 "UN Careers:289821": {
 "yoe": "至少 5 年；持第一级大学学位或以上者为 3 年",
 "summary": "审核采购货物和服务的付款申请，核对数据并在 Umoja 系统中处理。负责薪酬、差旅报销付款，编制记账凭证和对账。"
@@ -2663,10 +2493,6 @@
 "yoe": "至少 7 年（硕士）；学士需 9 年",
 "summary": "领导工程部门并为工程支助制定指导和程序。同时统筹特派团的工程项目和团队管理。"
 },
-"UN Careers:289915": {
-"yoe": "至少 1 年",
-"summary": "协助分析各国政治资金的法律和监管框架，起草国家层面的摘要并整理披露与监督数据。同时协助设计评估各国落实情况的调查问卷。"
-},
 "UN Careers:289938": {
 "yoe": "至少 5 年",
 "summary": "为安哥拉编制 EIF 第三阶段国家方案文件提供技术支持，在贸易和投资领域与政府及各方对接。工作包括审阅政策文件、分析贸易数据并起草方案。"
@@ -2682,10 +2508,6 @@
 "UN Careers:289972": {
 "yoe": "",
 "summary": "作为政治事务实习生协助数据与设计方面的工作。同时参与资料整理和分析支持。"
-},
-"UN Careers:290000": {
-"yoe": "",
-"summary": "在联合国毒品和犯罪问题办公室的移民偷运研究项目中担任助理，协助资料收集和研究分析。支持相关数据整理与报告撰写。"
 },
 "UN Careers:290001": {
 "yoe": "",
@@ -2731,17 +2553,9 @@
 "yoe": "",
 "summary": "作为项目管理实习生协助筹备 2027 年欧洲与中亚减灾区域平台。同时参与会务协调和资料整理。"
 },
-"UN Careers:290100": {
-"yoe": "至少 5 年",
-"summary": "为联合国防治荒漠化公约的文件和出版物提供英文编辑服务，按联合国编辑规范按时完成。需具备国际层面写作、编辑或电子出版经验。"
-},
 "UN Careers:290103": {
 "yoe": "至少 2 年",
 "summary": "负责文件、信函、会议安排和邮件等行政事务。同时回复员工咨询并更新内部通讯名单。"
-},
-"UN Careers:290126": {
-"yoe": "至少 3 年",
-"summary": "作为顾问为沙特经济与规划部开发使用西亚经社会贸易模拟器的工具包。同时撰写使用指南并支持其团队。"
 },
 "UN Careers:290141": {
 "yoe": "至少 5 年（硕士；学士需另加 2 年）",
@@ -2759,10 +2573,6 @@
 "yoe": "至少 10 年（硕士）；学士需 12 年",
 "summary": "领导特派团在所辖地区的文职部门和政治事务工作。同时负责管理人员并向总部报告。"
 },
-"UN Careers:290180": {
-"yoe": "至少 10 年",
-"summary": "作为专家顾问设计机构合规衡量指标和评估工具并分析结果。同时支持西亚经社会的公共治理工作。"
-},
 "UN Careers:290186": {
 "yoe": "至少 5 年（高级学位）；学士另加 2 年",
 "summary": "规划并实施特派团的信息管理举措，涵盖文件、数据、网页内容和记录。同时为大量用户提供信息管理支持。"
@@ -2778,10 +2588,6 @@
 "UN Careers:290199": {
 "yoe": "至少 8 年",
 "summary": "负责协助协调特派团范围内的电信基础设施运行和维护。同时审核采购申请并监督电话计费等工作。"
-},
-"UN Careers:290207": {
-"yoe": "至少 3 年",
-"summary": "协助供水和污水处理系统的日常运行与维护。同时检查泵站和水处理设施并报告问题。"
 },
 "UN Careers:290208": {
 "yoe": "至少 5 年（硕士）；学士需 7 年",
@@ -2947,10 +2753,6 @@
 "yoe": "至少 7 年；学士学位需 4 年",
 "summary": "为亚美尼亚办公室执行财务服务和行政流程。同时负责付款、月末和年末结账等。"
 },
-"UN Women:38438": {
-"yoe": "至少 3 年（网站开发）",
-"summary": "为区域知识平台开发在线学习、测试和证书等网站功能。同时保证与现有网站风格和架构一致。"
-},
 "UN Women:38455": {
 "yoe": "至少 6 年",
 "summary": "为巴布亚新几内亚的国家代表提供行政和日程等高级助理支持。同时处理保密文件与办公室协调。"
@@ -3031,10 +2833,6 @@
 "yoe": "",
 "summary": "作为实习生，在传播与平面设计方向协助制作宣传材料。支持人居署的传播工作。"
 },
-"UN-Habitat:289920": {
-"yoe": "至少 2 年（气候融资、项目融资、项目准备或资源动员）；要求硕士学位，学士学位另加 2 年额外经验可替代",
-"summary": "担任气候融资与项目建议书开发顾问，支持城市气候适应项目的资金筹措。撰写项目建议书，开展项目准备和资源动员工作。"
-},
 "UN-Habitat:290003": {
 "yoe": "至少 4 年",
 "summary": "作为地理空间数据分析师在联合国人居署开展空间数据分析，为 5 个国家落实城市化程度分类提供技术支持和能力建设。同时用该方法测算可持续发展目标 11 和住房相关指标。"
@@ -3050,10 +2848,6 @@
 "UN-Habitat:290018": {
 "yoe": "至少 5 年（相关领域）；要求硕士学位，学士学位另加 2 年额外经验可替代",
 "summary": "担任城市与气候变化顾问，推进多层级行动与伙伴关系。制定国家自主贡献实施策略，并参与联合国气候变化大会相关进程。"
-},
-"UN-Habitat:290244": {
-"yoe": "至少 3 年（行政支持、招聘等；学士学位可由额外 3 年经验替代）",
-"summary": "担任里约办事处行政业务助理，处理行政与人事支持事务。协助招聘及日常行政运作。"
 },
 "UNDP:27843": {
 "yoe": "",
@@ -3111,10 +2905,6 @@
 "yoe": "至少 2 年（硕士）；学士需 4 年",
 "summary": "作为联合国志愿人员（UNV）驻国家协调员，推动志愿精神并动员联合国系统内的志愿者。同时在国家工作队中代表和定位 UNV，管理志愿者事务。"
 },
-"UNDP:38153": {
-"yoe": "至少 7 年（中学学历）；4 年（学士）",
-"summary": "承担人力资源管理工作，处理招聘和人事服务。同时确保流程符合开发署规则。"
-},
 "UNDP:38216": {
 "yoe": "7 年（中学学历）；4 年（学士）",
 "summary": "在联合国开发署金融绩效管理与报告团队监测财务报表和数据，分析环比同比变动。同时跟进数据错误并配合业务单位处理。"
@@ -3159,10 +2949,6 @@
 "yoe": "至少 2 年（学士）",
 "summary": "在巴新蓝色经济项目中动员沿海社区参与海洋区域治理与管理。同时协助开展监测评价和实地协调工作。"
 },
-"UNDP:38344": {
-"yoe": "至少 4 年（中学学历）；1 年（学士）",
-"summary": "在埃塞俄比亚投资准备项目中提供业务和方案支持，协助活动组织和后勤。同时配合技术援助项目的协调工作。"
-},
 "UNDP:38348": {
 "yoe": "至少 7 年（硕士）；9 年（学士）",
 "summary": "协调私营部门性别平等认证项目，推动企业落实性别平等。涉及包容性经济发展、可持续金融和环境社会治理框架。"
@@ -3186,14 +2972,6 @@
 "UNDP:38378": {
 "yoe": "至少 7 年（硕士）；9 年（学士）",
 "summary": "领导中西非区域的调查组，监督并开展针对涉嫌不当行为的调查。同时指导调查员并管理案件。"
-},
-"UNDP:38390": {
-"yoe": "至少 3 年（中学学历）；学士无需工作经验",
-"summary": "在菲律宾项目实地为原住民社区和基层组织提供文书和后勤支持。协助实地活动的记录和协调。"
-},
-"UNDP:38393": {
-"yoe": "至少 2 年（硕士）；4 年（学士）",
-"summary": "支持乌克兰太阳能项目的开发、设计和实施，并在施工阶段跟进工期和预算。同时提供项目管理方面的技术支持。"
 },
 "UNDP:38408": {
 "yoe": "至少 6 年（中学学历）；3 年（学士）；另要求至少 2 年与政府机构及多方伙伴合作的经验",
@@ -3259,10 +3037,6 @@
 "yoe": "至少 5 年（中学学历）；2 年（学士）",
 "summary": "负责项目的文件整理与报告撰写，并记录知识管理材料。同时组织项目委员会和技术委员会会议，安排议程、纪要并跟踪行动事项。"
 },
-"UNDP:38499": {
-"yoe": "至少 2 年（学士）",
-"summary": "协助信息管理股开展信息管理工作，包括数据管理、地理信息系统与制图、数据可视化。同时与人道主义筹资股配合提供信息支持。"
-},
 "UNDP:38504": {
 "yoe": "至少 2 年（学士）",
 "summary": "为城市融资框架提供技术支持，开展投资准备度评估并对市政投资项目排序。同时审查项目文件是否符合国家法规。"
@@ -3291,10 +3065,6 @@
 "yoe": "至少 7 年（中学学历）；4 年（学士）",
 "summary": "在黎巴嫩开发署绿色包容发展项目中负责传播工作，撰写和制作传播内容。同时支持媒体关系、知识管理和成果宣传。"
 },
-"UNDP:38517": {
-"yoe": "至少 2 年（硕士）；4 年（学士）",
-"summary": "就宏观经济、财政、公共财政和债务管理等提供分析，支持可持续发展融资工作。同时协助动员和统筹国际金融机构的融资。"
-},
 "UNDP:38518": {
 "yoe": "",
 "summary": "在法治促进项目中协助项目监测和知识管理。同时配合与机构伙伴的活动跟进。"
@@ -3306,10 +3076,6 @@
 "UNDP:38524": {
 "yoe": "至少 7 年（中学学历）；4 年（学士）",
 "summary": "在巴拿马化学品管理项目中承担技术与运营支持，配合卫生部环境卫生部门开展工作。负责化学品和持久性有机污染物、多氯联苯、汞等的运营和库存管理。"
-},
-"UNDP:38525": {
-"yoe": "至少 7 年（中学学历）；4 年（学士）",
-"summary": "在驻国家办事处协助制定并实施传播和机构定位战略。同时支持办事处在重要发展平台上的对外传播。"
 },
 "UNDP:38527": {
 "yoe": "至少 7 年（高中学历）；4 年（学士）；另要求至少 3 年同时管理大量招聘流程的经验",
@@ -3326,10 +3092,6 @@
 "UNDP:38538": {
 "yoe": "至少 2 年（硕士）；4 年（学士）",
 "summary": "负责土地服务数字化项目的整体管理与实施，对接特立尼达和多巴哥政府部门。同时管理信息通信技术项目并协调相关利益方。"
-},
-"UNDP:38539": {
-"yoe": "至少 6 年（中学学历）；3 年（学士）",
-"summary": "在墨西哥国际发展合作署与开发署合作项目中负责合同管理。具体涉及公共采购、采购流程和合同法律行政事务。"
 },
 "UNDP:38540": {
 "yoe": "至少 6 年（中学学历）；3 年（大学学位）",
@@ -3403,17 +3165,9 @@
 "yoe": "至少 5 年；持学士或以上学位者降为 3 年",
 "summary": "协助区域海洋处和东亚海协调组协调方案和项目的规划与准备。同时负责汇总信息、跟踪文件，并协调项目实施的行政事务。"
 },
-"UNEP:288854": {
-"yoe": "",
-"summary": "在联合国环境署布鲁塞尔办事处协助政策和伙伴关系建设，分析欧盟环境和气候政策与立法。同时跟踪欧盟机构动态并支持与欧盟委员会的对话筹备。"
-},
 "UNEP:288931": {
 "yoe": "至少 5 年（硕士）；学士需 7 年",
 "summary": "为濒危物种公约的 MIKE 方案和树种项目负责财务和预算管理。同时开展预算编制、财务监控和报告。"
-},
-"UNEP:288957": {
-"yoe": "",
-"summary": "在日内瓦的联合国环境署欧洲办事处协助政策研究与监测，研究各国发展合作政策和重点。同时为主任和副主任办公室提供支持。"
 },
 "UNEP:289052": {
 "yoe": "至少 4 年",
@@ -3426,10 +3180,6 @@
 "UNEP:289192": {
 "yoe": "至少 4 年（硕士）；学士需 6 年",
 "summary": "作为流域管理与知识开发顾问，参与编写全球工具包、政策简报及相关知识传播材料。主要总结巴西并借鉴印度经验，提炼可推广的做法。"
-},
-"UNEP:289194": {
-"yoe": "",
-"summary": "在联合国环境署金融倡议处协助数据和数字化相关工作。支持其与银行、保险公司和投资者的可持续金融项目。"
 },
 "UNEP:289216": {
 "yoe": "至少 5 年",
@@ -3663,14 +3413,6 @@
 "yoe": "至少 5 年（项目或方案实施、规划、监测、分析或报告）",
 "summary": "协助“无成本延期”期间的项目实施，将已批准活动转化为详细进度和资源计划。协调顾问与服务商，核查交付成果，并做好资源规划与合同行政。"
 },
-"UNESCO:1379452457": {
-"yoe": "至少 10 年（所在专业领域）；另需至少 2 年社会责任、非政府组织或联合国项目参与经验",
-"summary": "为教科文组织秘鲁办事处教育部门提供技术支持，协助教育项目的实施与跟进。配合团队完成文件、协调及技术性工作。"
-},
-"UNESCO:1379452757": {
-"yoe": "至少 8 年（传播、新闻、发展传播、机构传播等）；另需 5 年传播策略设计与实施经验、4 年传播内容制作经验",
-"summary": "负责莫克瓜地区教育项目的社区关系与传播工作，设计并实施传播策略。制作新闻稿、简报和数字内容，并与地方相关方保持联系。"
-},
 "UNESCO:1379475457": {
 "yoe": "至少 5 年（信息管理、数据分析、监测评估或统计）",
 "summary": "负责阿富汗教育部门的监测、证据生成和信息管理。开发监测工具，分析教育融资与数据，并维护 Power BI 教育仪表板。"
@@ -3824,10 +3566,6 @@
 "yoe": "至少 5 年；部分专业方向需 7 年以上",
 "summary": "西中非区域办事处的青年、和平与安全顾问名册，用于遴选专家以便快速调配。入选者按专业方向提供技术支持，如青年和平建设、韧性与预防准备、冲突敏感评估等。"
 },
-"UNFPA:35200": {
-"yoe": "至少 5 年（发展与人口领域，包括方案设计、评估与管理）",
-"summary": "担任巴西国家办事处助理代表，协助代表设计和管理国别方案。带领方案团队，推动资源动员并协调政府与其他机构的援助。"
-},
 "UNFPA:38155": {
 "yoe": "至少 7 年（人口与发展分析、研究和政策参与）",
 "summary": "担任人口红利方向的方案专家，提供人口动态和利用人口红利的技术与分析支持。重点服务处于人口转变早中期阶段的国家，并推动战略计划第四项成果。"
@@ -3895,10 +3633,6 @@
 "UNFPA:38498": {
 "yoe": "少于 5 年（国际发展领域的监测评估、研究或社会研究）",
 "summary": "担任青年与新兴评估员，参与国家方案评估的各个阶段。支持资料整理、数据收集与分析，并准备演示材料和协调会议。"
-},
-"UNFPA:38514": {
-"yoe": "至多 2 年（性别平等与青年赋权领域）",
-"summary": "担任国家个人顾问，支持性别平等与青年赋权项目。配合政府、民间组织和发展伙伴开展工作，并向性别暴力方向的方案分析员汇报。"
 },
 "UNFPA:38535": {
 "yoe": "至少 3 年（在国际组织、使馆或联合国系统担任司机）",
@@ -4298,11 +4032,6 @@
 "summary": "",
 "na": true
 },
-"UNICEF:advocacy-communication-and-partnerships-consultant-nationals-only-11-months-pemba-mozambique-office-based-travel-597464-mozambique": {
-"yoe": "",
-"summary": "",
-"na": true
-},
 "UNICEF:anti-fraud-consultant-implementation-of-unicef-s-policy-on-anti-fraud-and-corruption-div-of-finance-admin-mgmt-new-york-usa-remote-6-months-req-597477-united-states-new-york": {
 "yoe": "",
 "summary": "",
@@ -4433,11 +4162,6 @@
 "summary": "",
 "na": true
 },
-"UNICEF:communications-advocacy-consultant-emops-gccs-rome-italy-8-5-months-remote-with-travel-597422-italy": {
-"yoe": "",
-"summary": "",
-"na": true
-},
 "UNICEF:construction-engineer-no-2-ta-364-days-00139638-cox-s-bazaar-bangladesh-apr-bangladesh": {
 "yoe": "",
 "summary": "",
@@ -4453,17 +4177,7 @@
 "summary": "",
 "na": true
 },
-"UNICEF:consultant-e-national-e-realisation-de-trois-diagnostics-participatifs-locaux-de-l-inclusion-du-handicap-communes-de-bandiagara-koro-et-douentza-social-policy-mopti-mali-au-bureau-missions-59": {
-"yoe": "",
-"summary": "",
-"na": true
-},
 "UNICEF:consultant-e-national-international-senior-en-analyse-strategique-sante-suivi-evaluation-et-redaction-communication-advocacy-partnership-dakar-2-5-mois-tele-travail-597372-senegal-dakar": {
-"yoe": "",
-"summary": "",
-"na": true
-},
-"UNICEF:consultant-for-2027-africa-strategy-workplan-unicef-global-programme-division-gpd-economic-social-policy-addis-ababa-ethiopia-2-months-remote-597524-united-states-new-york": {
 "yoe": "",
 "summary": "",
 "na": true
@@ -4488,17 +4202,7 @@
 "summary": "",
 "na": true
 },
-"UNICEF:consultoria-consultor-a-nacional-especializado-a-en-salud-en-emergencias-para-el-aseguramiento-tecnico-de-brigadas-integrales-de-salud-guatemala-4-5-meses-presencial-con-viajes-guatemala": {
-"yoe": "",
-"summary": "",
-"na": true
-},
 "UNICEF:consultoria-individual-consultoria-para-encuestas-aap-a-poblacion-migrante-y-afectada-en-centros-de-detencion-y-comunidades-de-acogida-en-republica-dominicana-remoto-dominican-republic": {
-"yoe": "",
-"summary": "",
-"na": true
-},
-"UNICEF:consultoria-individual-en-monitoreo-de-la-respuesta-humanitaria-multisectorial-en-el-salvador-san-salvador-10-meses-presencial-el-salvador": {
 "yoe": "",
 "summary": "",
 "na": true
@@ -4513,17 +4217,7 @@
 "summary": "",
 "na": true
 },
-"UNICEF:data-analyst-consultant-protection-analysis-emops-gccs-child-protection-geneva-switzerland-8-5-months-remote-no-travel-597420-switzerland": {
-"yoe": "",
-"summary": "",
-"na": true
-},
 "UNICEF:deputy-representative-operations-p-4-fixed-term-1637-lusaka-zambia-esar-zambia": {
-"yoe": "",
-"summary": "",
-"na": true
-},
-"UNICEF:deputy-representative-programme-p-4-lusaka-zambia-fixed-term-1258-zambia": {
 "yoe": "",
 "summary": "",
 "na": true
@@ -4578,11 +4272,6 @@
 "summary": "",
 "na": true
 },
-"UNICEF:emergency-specialist-no-3-ft-00137769-east-jerusalem-state-of-palestine-mena-state-of-palestine-sop-palestine-state-of": {
-"yoe": "",
-"summary": "",
-"na": true
-},
 "UNICEF:emergency-specialist-p-3-fixed-term-00118604-panama-city-panama-lacro-panama-panama": {
 "yoe": "",
 "summary": "",
@@ -4599,16 +4288,6 @@
 "na": true
 },
 "UNICEF:finance-officer-no-2-fixed-term-position-ha-noi-viet-nam-00139448-for-vietnamese-nationals-viet-nam-vietnam": {
-"yoe": "",
-"summary": "",
-"na": true
-},
-"UNICEF:fund-raising-associate-g-6-temporary-appointment-6-months-manila-philippines-asia-and-pacific-region-apr-00139573-philippines": {
-"yoe": "",
-"summary": "",
-"na": true
-},
-"UNICEF:gender-programme-officer-no-2-ft-137766-east-jerusalem-palestine-mena-state-of-palestine-sop-palestine-state-of": {
 "yoe": "",
 "summary": "",
 "na": true
@@ -4633,11 +4312,6 @@
 "summary": "",
 "na": true
 },
-"UNICEF:health-innovation-consultant-health-initiatives-office-of-innovation-stockholm-sweden-remote-with-travel-8-months-international-sweden": {
-"yoe": "",
-"summary": "",
-"na": true
-},
 "UNICEF:health-manager-mnch-and-phc-p-4-ft-00090478-addis-ababa-ethiopia-ethiopia": {
 "yoe": "",
 "summary": "",
@@ -4657,17 +4331,7 @@
 "yoe": "至少 2 年（卫生、公共卫生、项目管理、监测评估等相关领域）",
 "summary": "担任加沙的卫生官员，支持儿童初级保健方向的方案制定与规划。负责方案管理、监测与成果交付，并提供技术与运营支持。"
 },
-"UNICEF:health-specialist-child-health-p-4-fixed-term-position-00133480-global-programme-division-health-mnah-nairobi-kenya-coe-kenya": {
-"yoe": "",
-"summary": "",
-"na": true
-},
 "UNICEF:health-specialist-emergency-no-3-ta-6-months-00139651-mogadishu-somalia-east-and-south-africa-region-esar-somalia": {
-"yoe": "",
-"summary": "",
-"na": true
-},
-"UNICEF:health-specialist-immunization-p-4-ta-364-days-00139604-global-programme-division-health-immunization-o-p-nairobi-kenya-kenya": {
 "yoe": "",
 "summary": "",
 "na": true
@@ -4696,16 +4360,6 @@
 "summary": "",
 "na": true
 },
-"UNICEF:information-data-management-and-coordination-consultant-ebola-and-public-health-emergencies-national-only-abuja-nigeria-office-based-11-months-597474-nigeria": {
-"yoe": "",
-"summary": "",
-"na": true
-},
-"UNICEF:information-management-consultant-child-protection-coordination-and-situation-emops-gccs-child-protection-geneva-switzerland-8-months-remote-with-travel-597425-switzerland": {
-"yoe": "",
-"summary": "",
-"na": true
-},
 "UNICEF:innovation-manager-equity-and-inclusion-p-4-ta-364-days-00139752-gpd-learning-innovation-hub-o-p-helsinki-fully-remote-finland": {
 "yoe": "",
 "summary": "",
@@ -4727,11 +4381,6 @@
 "na": true
 },
 "UNICEF:international-consultant-maternal-and-adolescent-nutrition-maputo-mozambique-office-based-travel-11-months-596624-readvertisement-mozambique": {
-"yoe": "",
-"summary": "",
-"na": true
-},
-"UNICEF:international-consultant-on-vaccine-warehouse-construction-management-health-and-nutrition-7-months-office-based-rep-of-kyrgyzstan-bishkek-kyrgyzstan": {
 "yoe": "",
 "summary": "",
 "na": true
@@ -4766,22 +4415,12 @@
 "summary": "",
 "na": true
 },
-"UNICEF:long-term-agreement-lta-pour-six-06-consultants-nationaux-specialistes-gestionnaires-de-vaccins-et-de-la-chaine-du-froid-au-benin-unicef-benin-benin": {
-"yoe": "",
-"summary": "",
-"na": true
-},
 "UNICEF:long-term-agreement-lta-pour-un-01-consultant-international-specialiste-en-sbc-en-appui-a-la-vaccination-unicef-benin-benin": {
 "yoe": "",
 "summary": "",
 "na": true
 },
 "UNICEF:long-term-agreement-lta-pour-un-01-consultant-international-specialiste-gestionnaire-de-vaccins-et-de-la-chaine-du-froid-au-benin-unicef-benin-benin": {
-"yoe": "",
-"summary": "",
-"na": true
-},
-"UNICEF:mapping-and-assessment-of-the-alternative-care-system-in-nepal-international-consultant-remote-with-possibility-of-travel-9-5-months-kathmandu-nepal-nepal": {
 "yoe": "",
 "summary": "",
 "na": true
@@ -4796,27 +4435,12 @@
 "summary": "",
 "na": true
 },
-"UNICEF:national-consultancy-on-financing-for-children-and-strategic-financing-opportunities-in-tajikistan-two-consultants-for-tajik-nationals-50-w-ds-deadline-extended-14-dec-2026-tajikistan": {
-"yoe": "",
-"summary": "",
-"na": true
-},
-"UNICEF:national-consultant-electronic-immunisation-registry-roadmap-coordination-and-support-luanda-angola-office-based-open-to-nationals-only-5-5-months-597419-readvertisement-angola-luanda": {
-"yoe": "",
-"summary": "",
-"na": true
-},
 "UNICEF:national-consultant-engineering-technical-assistance-quality-assurance-and-verification-of-health-facility-solar-electrification-hfse-learning-agenda-completion-and-verification-works-kampala": {
 "yoe": "",
 "summary": "",
 "na": true
 },
 "UNICEF:national-consultant-face-to-face-f2f-fundraiser-for-croatia-country-office-m-f-zagreb-croatia-for-croatian-nationals-only-croatia": {
-"yoe": "",
-"summary": "",
-"na": true
-},
-"UNICEF:national-consultant-for-standardization-of-specialized-services-for-children-victims-witnesses-remote-work-serbia": {
 "yoe": "",
 "summary": "",
 "na": true
@@ -4836,27 +4460,12 @@
 "summary": "",
 "na": true
 },
-"UNICEF:national-mnch-consultant-office-based-with-possibility-of-travel-for-12-months-bangladesh": {
-"yoe": "",
-"summary": "",
-"na": true
-},
-"UNICEF:nutrition-manager-p-4-ft-00127208-accra-ghana-wcar-ghana": {
-"yoe": "",
-"summary": "",
-"na": true
-},
 "UNICEF:nutrition-manager-p-4-ft-139193-n-djamena-chad-wcar-chad-lac": {
 "yoe": "",
 "summary": "",
 "na": true
 },
 "UNICEF:nutrition-officer-no-2-fixed-term-manila-philippines-asia-and-pacific-region-apr-00139341-philippines": {
-"yoe": "",
-"summary": "",
-"na": true
-},
-"UNICEF:nutrition-officer-no-2-ft-11548-ha-noi-viet-nam-apr-for-vietnamese-nationals-viet-nam-vietnam": {
 "yoe": "",
 "summary": "",
 "na": true
@@ -4871,22 +4480,12 @@
 "summary": "",
 "na": true
 },
-"UNICEF:operations-associate-g-6-ft-00139134-evaluation-office-rome-italy-open-to-eu-citizens-or-valid-italian-work-permit-holders-italy": {
-"yoe": "",
-"summary": "",
-"na": true
-},
 "UNICEF:operations-manager-p-3-fixed-term-00139396-tunis-tunisia-middle-east-north-africa-reg-menar-tunisia": {
 "yoe": "",
 "summary": "",
 "na": true
 },
 "UNICEF:partnership-advocacy-and-communication-specialist-p-3-ta-6-months-139876-dakar-senegal-wcar-senegal-dakar": {
-"yoe": "",
-"summary": "",
-"na": true
-},
-"UNICEF:partnerships-officer-no-1-fixed-term-position-ho-chi-minh-city-viet-nam-00139444-viet-nam-vietnam": {
 "yoe": "",
 "summary": "",
 "na": true
@@ -4911,27 +4510,7 @@
 "summary": "",
 "na": true
 },
-"UNICEF:people-and-culture-associate-g-6-ft-00137671-east-jerusalem-state-of-palestine-menar-state-of-palestine-sop-palestine-state-of": {
-"yoe": "",
-"summary": "",
-"na": true
-},
-"UNICEF:people-and-culture-associate-g-6-people-services-recruitment-administrative-services-ft-gssc-budapest-hungary-00135448-open-to-eu-citizens-valid-hungarian-work-permit-holders-hungary": {
-"yoe": "",
-"summary": "",
-"na": true
-},
 "UNICEF:people-and-culture-associate-g-6-ta-6-months-00139718-addis-ababa-ethiopia-esar-ethiopia": {
-"yoe": "",
-"summary": "",
-"na": true
-},
-"UNICEF:people-and-culture-manager-p-4-ft-139589-bunia-dr-of-the-congo-wcar-subject-to-classification-democratic-republic-of-congo-bas-congo-congo-the-democratic-republic-of-the": {
-"yoe": "",
-"summary": "",
-"na": true
-},
-"UNICEF:people-and-culture-officer-no-2-ft-payroll-offboarding-global-shared-services-centre-budapest-hungary-00108627-only-for-hungarian-nationals-hungary": {
 "yoe": "",
 "summary": "",
 "na": true
@@ -4961,22 +4540,12 @@
 "summary": "",
 "na": true
 },
-"UNICEF:planning-monitoring-officer-budget-planification-no-1-ta-364-days-00132135-algiers-algeria-mena-algeria-alger": {
-"yoe": "",
-"summary": "",
-"na": true
-},
 "UNICEF:policy-specialist-p-4-ta-364-days-00139875-reg-serv-prog-planning-sec-panama-city-panama-lacr-panama-panama": {
 "yoe": "",
 "summary": "",
 "na": true
 },
 "UNICEF:programme-assistant-g-4-ft-00133775-iquitos-peru-peru": {
-"yoe": "",
-"summary": "",
-"na": true
-},
-"UNICEF:programme-assistant-g-5-temporary-364-days-00139702-santo-domingo-dominican-republic-lacr-dominican-republic": {
 "yoe": "",
 "summary": "",
 "na": true
@@ -4996,11 +4565,6 @@
 "summary": "",
 "na": true
 },
-"UNICEF:programme-officer-no-2-ta-137100-364-days-gaza-palestine-mena-state-of-palestine-sop-palestine-state-of": {
-"yoe": "",
-"summary": "",
-"na": true
-},
 "UNICEF:programme-officer-no-2-ta-6-months-00139057-san-fernando-de-apure-venezuela-lacr-venezuela": {
 "yoe": "",
 "summary": "",
@@ -5016,27 +4580,12 @@
 "summary": "",
 "na": true
 },
-"UNICEF:programme-specialist-psea-and-safeguarding-no-3-ta-364-days-00139800-maputo-mozambique-mozambique": {
-"yoe": "",
-"summary": "",
-"na": true
-},
 "UNICEF:project-manager-disability-and-inclusion-p-4-ta-364-days-00139827-division-of-people-and-culture-istanbul-turkiye-or-remote-turkiye": {
 "yoe": "",
 "summary": "",
 "na": true
 },
-"UNICEF:public-finance-management-consultant-international-social-policy-juba-south-sudan-12-months-remote-travel-597359-south-sudan": {
-"yoe": "",
-"summary": "",
-"na": true
-},
 "UNICEF:re-advertisement-adolescent-development-officer-no-2-fixed-term-position-bangkok-thailand-00092273-open-for-thai-nationals-only-thailand": {
-"yoe": "",
-"summary": "",
-"na": true
-},
-"UNICEF:re-advertisement-child-protection-officer-no-1-ta-6-months-139136-yerevan-armenia-open-to-the-nationals-of-armenia-only-armenia": {
 "yoe": "",
 "summary": "",
 "na": true
@@ -5052,16 +4601,6 @@
 "na": true
 },
 "UNICEF:re-advertisement-procurement-assistant-g-5-fixed-term-position-copenhagen-child-survival-center-supply-division-copenhagen-21908-denmark": {
-"yoe": "",
-"summary": "",
-"na": true
-},
-"UNICEF:re-advertisement-social-policy-specialist-no-3-ft-131120-kinshasa-dem-rep-of-congo-wcar-democratic-republic-of-congo-bas-congo-congo-the-democratic-republic-of-the": {
-"yoe": "",
-"summary": "",
-"na": true
-},
-"UNICEF:readvertisement-international-health-consultant-remote-with-travel-for-3-5-months-timor-leste": {
 "yoe": "",
 "summary": "",
 "na": true
@@ -5086,22 +4625,7 @@
 "summary": "",
 "na": true
 },
-"UNICEF:routine-epi-and-campaign-online-microplan-reporting-consultant-national-health-dhaka-bangladesh-12-months-office-based-with-travel-nationals-only-597314-bangladesh": {
-"yoe": "",
-"summary": "",
-"na": true
-},
 "UNICEF:security-manager-p-4-ft-063635-abuja-nigeria-wcar-nigeria": {
-"yoe": "",
-"summary": "",
-"na": true
-},
-"UNICEF:senior-adviser-digital-service-delivery-reach-platform-p-5-ta-364-days-139148-gpd-psch-o-p-stockholm-sweden-fully-remote-sweden": {
-"yoe": "",
-"summary": "",
-"na": true
-},
-"UNICEF:senior-adviser-wash-humanitarian-and-resilience-p-5-ft-00133995-global-programme-division-water-sanitation-and-hygiene-coe-nairobi-kenya-kenya": {
 "yoe": "",
 "summary": "",
 "na": true
@@ -5112,11 +4636,6 @@
 "na": true
 },
 "UNICEF:senior-national-cold-chain-consultant-office-based-with-travel-within-bangladesh-field-visits-6-months-dhaka-bangladesh": {
-"yoe": "",
-"summary": "",
-"na": true
-},
-"UNICEF:senior-national-consultant-upstream-advocacy-gavi-transition-dpp-immunization-financing-nis-costing-vaccine-procurement-and-financing-sustainability-health-section-dhaka-bangladesh-12-months-": {
 "yoe": "",
 "summary": "",
 "na": true
@@ -5132,16 +4651,6 @@
 "na": true
 },
 "UNICEF:senior-project-manager-project-lead-p-5-ta-364-days-00139734-copenhagen-denmark-denmark": {
-"yoe": "",
-"summary": "",
-"na": true
-},
-"UNICEF:shock-responsive-social-protection-and-eucares-coordination-consultant-programme-section-bridgetown-barbados-remote-with-travel-7-5-months-req-597465-barbados": {
-"yoe": "",
-"summary": "",
-"na": true
-},
-"UNICEF:social-behavior-change-officer-no-1-ta-364-days-139657-nouakchott-mauritania-wcar-mauritania": {
 "yoe": "",
 "summary": "",
 "na": true
@@ -5162,16 +4671,6 @@
 "na": true
 },
 "UNICEF:social-policy-officer-no-1-ta-364-days-137040-east-jerusalem-palestine-mena-state-of-palestine-sop-palestine-state-of": {
-"yoe": "",
-"summary": "",
-"na": true
-},
-"UNICEF:ssrre-2027-2028-representative-d-2-new-delhi-india-india": {
-"yoe": "",
-"summary": "",
-"na": true
-},
-"UNICEF:stage-d-appui-a-l-analyse-de-donnees-a-la-cartographie-et-a-la-documentation-des-projets-d-education-3mois-lome-togo-en-presentiel-togo-west-and-central-africa-region": {
 "yoe": "",
 "summary": "",
 "na": true
@@ -5206,11 +4705,6 @@
 "summary": "",
 "na": true
 },
-"UNICEF:supply-logistics-manager-p-4-ft-12-months-139588-bunia-dr-of-the-congo-wcar-subject-to-classification-democratic-republic-of-congo-bas-congo-congo-the-democratic-republic-of-the": {
-"yoe": "",
-"summary": "",
-"na": true
-},
 "UNICEF:supply-manager-p-4-ft-72475-dakar-regional-office-senegal-wcaro-senegal-dakar": {
 "yoe": "",
 "summary": "",
@@ -5231,16 +4725,6 @@
 "summary": "",
 "na": true
 },
-"UNICEF:wash-specialist-p-3-ft-00072962-lilongwe-malawi-esar-malawi": {
-"yoe": "",
-"summary": "",
-"na": true
-},
-"UNICEF:wash-specialist-p-3-ft-62947-n-djamena-chad-wcar-chad-lac": {
-"yoe": "",
-"summary": "",
-"na": true
-},
 "UNICEF:wash-specialist-safe-and-sustainable-water-p-4-ft-00133998-global-programme-division-wash-nairobi-kenya-coe-kenya": {
 "yoe": "",
 "summary": "",
@@ -5250,15 +4734,6 @@
 "yoe": "",
 "summary": "",
 "na": true
-},
-"UNICEF:youth-participation-and-listening-consultant-unicef-global-programme-division-gpd-child-protection-coe-nairobi-kenya-12-months-remote-597497-kenya": {
-"yoe": "",
-"summary": "",
-"na": true
-},
-"UNIDO:1377521655": {
-"yoe": "至少 5 年（学士及以上需 3 年）",
-"summary": "负责公务出行与签证的安排和行政管理。同时协助员工办理机票、住宿和相关手续。"
 },
 "UNIDO:1378495655": {
 "yoe": "中学学历需 5 年；学士及以上需 3 年",
@@ -5372,10 +4847,6 @@
 "yoe": "中学学历需 6 年；学位可相应减少（相关基础设施经验 6 年）",
 "summary": "协助建设项目的施工管理与现场监督。同时跟进承包商进度与工程质量。"
 },
-"UNOPS:5216": {
-"yoe": "至少 5 年（学士需 7 年）",
-"summary": "负责数据分析、量化建模和多年期组合预测。同时分析企业报告为战略规划提供依据。"
-},
 "UNOPS:5238": {
 "yoe": "学士需 9 年；硕士需 7 年",
 "summary": "就伊斯兰教法（沙里亚）课程体系提供专业咨询并参与课程设计。同时支持相关司法与教育机构的能力建设。"
@@ -5391,10 +4862,6 @@
 "UNOPS:5274": {
 "yoe": "学士需 9 年；硕士需 7 年；另需至少 7 年（学士 9 年）企业数据治理等经验",
 "summary": "负责制定数据战略与数据共享机制，推动变革和沟通。同时促进跨部门的数据协作。"
-},
-"UNOPS:5286": {
-"yoe": "硕士需 2 年；学士需 4 年；专业证书需 3 年；另需软件开发至少 3 年",
-"summary": "设计、开发和维护企业级网页应用及开发工具。同时按既定架构参与全栈开发和团队协作。"
 },
 "UNOPS:5296": {
 "yoe": "硕士需 7 年；学士至少需 9 年",
@@ -5428,10 +4895,6 @@
 "yoe": "学士需 4 年；硕士需 2 年",
 "summary": "担任项目经理，负责项目的交付、预算和团队管理。同时与客户和合作方沟通。"
 },
-"UNOPS:5352": {
-"yoe": "学士需 4 年；硕士需 2 年",
-"summary": "担任项目经理，负责项目的交付、预算和团队管理。同时与客户和合作方沟通。"
-},
 "UNOPS:5353": {
 "yoe": "学士需 4 年；硕士需 2 年",
 "summary": "负责印度尼西亚能源转型项目的项目管理分析与协调。同时跟踪进度并编制报告。"
@@ -5456,10 +4919,6 @@
 "yoe": "",
 "summary": "负责 PROCARIBE+ 项目的战略传播，撰写有影响力的内容。同时维护与利益相关方的关系。"
 },
-"UNOPS:5381": {
-"yoe": "至少 5 年",
-"summary": "协助危地马拉的项目管理工作，包括跟踪与协调。同时处理项目文件与行政事项。"
-},
 "UNOPS:5395": {
 "yoe": "中学学历需 6 年；学士学位可减少所需年限",
 "summary": "为多国办事处主任提供行政支持，处理机密信息与日程。同时协调办公室与各方的沟通。"
@@ -5475,10 +4934,6 @@
 "UNOPS:5406": {
 "yoe": "中学学历 2 年；学士 0 年",
 "summary": "负责为授权人员安全可靠地驾驶车辆，并保养车辆。同时提供行政和设施方面的辅助工作。"
-},
-"UNOPS:5411": {
-"yoe": "中学学历需 6 年；学士需 2 年",
-"summary": "为主任提供行政与日程等事务支持，处理文件和会议安排。同时协助办公室日常运转。"
 },
 "UNOPS:5413": {
 "yoe": "至少 5 年（硕士）；学士需合计 7 年",
@@ -5508,10 +4963,6 @@
 "yoe": "学士需 7 年；硕士需 5 年",
 "summary": "负责发展和管理合作伙伴关系，对接政府与捐助方。同时支持项目资源动员和提案撰写。"
 },
-"UNOPS:5453": {
-"yoe": "学士需 9 年；硕士需 7 年（战略与管理岗位至少 7 年）",
-"summary": "负责中美洲办事处的项目群管理，领导团队并对接政府和合作方。同时把控项目交付与成果。"
-},
 "UNOPS:5454": {
 "yoe": "中学学历需 3 年；另有相关项目经验要求 3 年",
 "summary": "协助地方的项目管理与跟进，对接地区合作方。同时支持人权、儿童保护等项目的执行。"
@@ -5536,17 +4987,9 @@
 "yoe": "学士需 9 年；硕士需 7 年",
 "summary": "协助能源转型伙伴关系的管理，推进项目和合作方协调。同时参与战略规划与资源动员。"
 },
-"UNOPS:5462": {
-"yoe": "硕士需 10 年；学士需 12 年；项目管理至少 10 年（领导岗位 5 年）",
-"summary": "领导 LIFT 基金的整体运营和项目管理。同时负责战略、合作伙伴和资金监督。"
-},
 "UNOPS:5473": {
 "yoe": "学士需 2 年；硕士需 0 年",
 "summary": "负责信息与通信技术（ICT）支持，管理系统与用户服务。同时协助项目和系统的日常运维。"
-},
-"UNOPS:5474": {
-"yoe": "中学学历需 7 年；学士需 3 年",
-"summary": "负责中美洲办事处的传播工作，撰写和发布内容。同时协调与媒体及合作方的沟通。"
 },
 "UNOPS:5496": {
 "yoe": "5 年（硕士）；7 年（学士）；另需 5 年赠款或项目管理经验和 3 年卫生领域经验",
@@ -5559,34 +5002,6 @@
 "UNOPS:5501": {
 "yoe": "至少 5 年",
 "summary": "负责卫生与环卫基金下的催化融资工作，设计与推动融资工具。同时对接印度的合作伙伴与投资方。"
-},
-"UNOPS:5507": {
-"yoe": "学士需 7 年；硕士需 5 年",
-"summary": "担任副项目经理，协助项目的整体管理和团队协调。同时跟进进度、预算和报告。"
-},
-"UNOPS:5509": {
-"yoe": "学士需 7 年；硕士需 5 年",
-"summary": "负责开发伙伴关系和资源动员，对接捐助方与合作伙伴。同时撰写提案并维护合作关系。"
-},
-"UNOPS:5517": {
-"yoe": "中学学历需 7 年；学士需 3 年",
-"summary": "负责财务、核算、审计或采购类的行政支持工作。同时协助办公室日常运营与文件处理。"
-},
-"UNOPS:5521": {
-"yoe": "硕士需 5 年；学士需 7 年",
-"summary": "为纽约项目组合提供项目支持，包括协调、报告和流程。同时协助团队的项目管理工作。"
-},
-"UNOPS:5528": {
-"yoe": "中学学历需 5 年；学士需 1 年",
-"summary": "协助采购工作，处理采购申请、询价和订单跟进。同时维护采购档案。"
-},
-"UNOPS:5529": {
-"yoe": "中学学历需 6 年；学士需 2 年",
-"summary": "协助建设工程的施工管理，监督现场进度与质量。同时协助编制工程报告并协调承包商。"
-},
-"UNOPS:5530": {
-"yoe": "学士需 2 年；硕士需 0 年",
-"summary": "负责办公室的对内对外传播工作，撰写内容并维护媒体与社交平台。同时支持品牌宣传和活动。"
 },
 "UNOPS:5536": {
 "yoe": "5 年（硕士）；7 年（学士）",
@@ -5708,10 +5123,6 @@
 "yoe": "3 年以上",
 "summary": "负责人工智能创新项目的多工作流管理，跟踪进度和协调伙伴。同时支持社区与合作方互动。"
 },
-"WEF:R4428": {
-"yoe": "",
-"summary": "负责首席可持续发展官社区的会员互动，整理和编写洞察简报。同时协调社区活动和项目。"
-},
 "WEF:R4429": {
 "yoe": "至少 7–8 年",
 "summary": "负责日本地区的媒体策略与关系，维护与记者和编辑的联系。同时推动论坛议题在日本的传播。"
@@ -5780,41 +5191,9 @@
 "yoe": "3–5 年",
 "summary": "负责巴基斯坦供应链的规划与优化，运用运筹学和优化建模进行分析。为政府和人道主义机构提供技术支持并提升其能力。"
 },
-"WFP:JR128903": {
-"yoe": "至少 3 年",
-"summary": "在马尼拉为应急准备与响应团队提供行政和预算支持。协助各部门确保活动资源到位、按时实施并准确记录。"
-},
 "WFP:JR128904-2": {
 "yoe": "至少 6 年",
 "summary": "在加沙担任人力资源助理，处理人事行政、合同和员工福利事务。为员工与管理者提供人力资源服务支持。"
-},
-"WFP:JR128930": {
-"yoe": "至少 5 年",
-"summary": "在达喀尔区域办公室从事粮食安全与市场分析。支持大型调查、市场监测系统和分析报告工作。"
-},
-"WFP:JR128937": {
-"yoe": "至少 5 年",
-"summary": "负责监控并联系所有 UNHAS 飞机，及时通报遇险、安全和天气信息。维护每日航班计划并使用无线电和航班追踪系统。"
-},
-"WFP:JR128940": {
-"yoe": "至少 5 年",
-"summary": "在内罗毕机场协调 UNHAS 航班的起降与地面运行，并向各方发布到达和出发信息。与机场当局和地勤保持联络，保障航空服务安全高效。"
-},
-"WFP:JR128966": {
-"yoe": "3–5 年",
-"summary": "在坦桑尼亚协调预期行动和防灾备灾的技术项目。推进灾害风险降低和预警系统的实施。"
-},
-"WFP:JR128967-1": {
-"yoe": "至少 5 年",
-"summary": "作为外勤助理推进预期行动与防灾备灾项目，开展现场监测、记录和进度报告。协助项目与合作方的捐助方文件及宣传工作。"
-},
-"WFP:JR128979": {
-"yoe": "至少 6 年",
-"summary": "担任执行局数字治理服务的产品负责人，管理数字产品的需求与交付。开展业务分析，推动数字服务的开发与改进。"
-},
-"WFP:JR128981": {
-"yoe": "5 年",
-"summary": "在东耶路撒冷支持世界粮食计划署的供应链与物流运作。协助粮食和非粮食援助物资的持续、高效运送。"
 },
 "WFP:JR129021": {
 "yoe": "3 年（硕士）；5 年（学士）",
@@ -6064,10 +5443,6 @@
 "yoe": "至少 10 年",
 "summary": "担任顾问，对西太平洋区域规划预算绩效审查机制进行独立评估。分析这些机制的运作成效并提出改进建议。"
 },
-"WHO:2605343": {
-"yoe": "5–7 年",
-"summary": "担任卫生人力资源国家顾问，对国家卫生人力资源运作与推广计划进行成本测算。制定测算方法和多年期成本预测，并提交相关报告。"
-},
 "WHO:2605353": {
 "yoe": "至少 7 年",
 "summary": "领导信息管理团队，负责疫情应急响应数据的收集、分析和发布。编写情况报告、简报、快速需求评估和健康风险评估。"
@@ -6168,14 +5543,6 @@
 "yoe": "至少 7 年",
 "summary": "领导创新项目组合，快速原型验证并治理数字化创新方案。引导新兴技术项目从机会识别到规模化投产，并统筹范围、预算和风险。"
 },
-"WIPO:26335-FT_LT": {
-"yoe": "至少 6 年",
-"summary": "开发并落实创意经济数据模型，生产创意产业对 GDP 和就业贡献的统计与指标。运用数据和人工智能方法，与成员国和伙伴建立数据合作。"
-},
-"WIPO:26336-FT_LT": {
-"yoe": "至少 6 年",
-"summary": "作为人才业务伙伴，连接业务重点与人员决策，为所负责业务领域提供人力规划建议。统筹人才盘点、流动、继任和能力发展，提供人力资源咨询。"
-},
 "WIPO:26338-FT": {
 "yoe": "至少 10 年",
 "summary": "主导 WIPO 在创新、创意和无形资产测算方面的工作，牵头全球创新指数。推动方法创新和国际合作，并向成员国提供经济分析。"
@@ -6264,10 +5631,6 @@
 "yoe": "",
 "summary": "作为 WTO 秘书处的实习生，全职承担主管分配的工作任务。通过实习了解多边贸易体系，并在实际工作中积累经验。"
 },
-"WTO:JR104472": {
-"yoe": "",
-"summary": "在 WTO 采购科实习，协助更新采购框架和内网页面，参与日常采购运作。协助利用人工智能工具提高效率，并制作培训材料、整理电子档案。"
-},
 "WTO:JR104504": {
 "yoe": "至少 3 年（软件开发，含系统分析）；其中至少 2 年使用 Microsoft .Net 开发企业级软件",
 "summary": "参与设计和实现支持秘书处运作的软件系统，并与外部顾问合作。维护现有系统，收集各部门 IT 需求并协调相关方，协助管理预算。"
@@ -6275,10 +5638,6 @@
 "WTO:JR104523": {
 "yoe": "至少 3 年",
 "summary": "在渔业基金秘书处支持资助申请的设计、资格审查和技术评审，并向指导委员会提出评估建议。为成员提供申请流程的外联与指导，管理项目和资助。"
-},
-"WTO:JR104529": {
-"yoe": "至少 8 年",
-"summary": "担任顾问，协助 EIF 执行秘书处编制 2026 年年度报告。着重阐述 EIF 第三阶段的基础建设，并制作高质量、有战略性且美观的报告。"
 },
 "WTO:JR104540": {
 "yoe": "",
