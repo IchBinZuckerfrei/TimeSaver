@@ -44,7 +44,7 @@ jobs:
       - if: steps.tz.outputs.go == 'true'
         run: python -m scraper.run
         env:
-          JINA_API_KEY: ${{ secrets.JINA_API_KEY }}   # optional, see README
+          JINA_API_KEY: ${{ secrets.JINA_API_KEY }}   # optional: higher r.jina.ai limits for UNFCCC
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}   # optional: translations, experience, summaries
       - if: steps.tz.outputs.go == 'true'
         name: Commit updated data

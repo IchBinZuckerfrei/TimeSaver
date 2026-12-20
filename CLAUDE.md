@@ -2,7 +2,9 @@
 
 Scrapers for international-organization job boards → `docs/data/jobs.json` → GitHub Pages (`docs/`).
 GitHub Actions runs `python -m scraper.run` daily at 3 am New York time; the site's 「立即刷新」 button
-dispatches the same workflow. See README.md for sources.
+dispatches the same workflow. Sources: one module per organization in `scraper/sources/`
+(`ORG` + `fetch()`, shared adapters in `scraper/common.py`); `python -m scraper.run who unicef` tests
+a few modules without writing files.
 
 ## 「处理新岗位」 (the user types this)
 
