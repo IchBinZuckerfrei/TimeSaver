@@ -6,6 +6,7 @@
 import importlib
 import json
 import pkgutil
+import re
 import sys
 import time
 import traceback
@@ -20,10 +21,26 @@ DATA = Path(__file__).resolve().parent.parent / "docs" / "data" / "jobs.json"
 
 
 DESCRIBERS = {}  # org -> the source module's describe(job), if it has one
+MODS = {}       # module name -> module, or (ORG, error) when it does not import
+
+
+def load(names):
+    """Import every source module up front, so a run uses one snapshot of the code even if files
+    change meanwhile; a module that fails to import counts as a failing source."""
+    for name in names:
+        try:
+            MODS[name] = importlib.import_module(f"scraper.sources.{name}")
+        except Exception as e:
+            traceback.print_exc()
+            src = (Path(sources.__path__[0]) / f"{name}.py").read_text()
+            m = re.search(r'^ORG = "([^"]+)"', src, re.M)
+            MODS[name] = (m.group(1) if m else name, f"import failed: {type(e).__name__}: {e}"[:300])
 
 
 def run_source(name):
-    mod = importlib.import_module(f"scraper.sources.{name}")
+    mod = MODS[name]
+    if isinstance(mod, tuple):
+        return name, mod[0], [], mod[1]
     DESCRIBERS[mod.ORG] = getattr(mod, "describe", None)
     try:
         jobs = mod.fetch()
@@ -35,6 +52,7 @@ def run_source(name):
 
 def main(argv):
     names = argv or sorted(m.name for m in pkgutil.iter_modules(sources.__path__))
+    load(names)
     with ThreadPoolExecutor(max_workers=8) as pool:
         results = list(pool.map(run_source, names))
 
