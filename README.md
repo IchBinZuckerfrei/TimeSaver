@@ -2,7 +2,7 @@
 
 网站：https://ichbinzuckerfrei.github.io/TimeSaver/
 
-GitHub Actions 每天美东时间 0 点运行一次 `python -m scraper.run`，从各机构官方招聘系统抓取在招岗位，
+GitHub Actions 每天美东时间凌晨 3 点运行一次 `python -m scraper.run`，从各机构官方招聘系统抓取在招岗位，
 写入 `docs/data/jobs.json`，GitHub Pages 直接展示 `docs/`。
 在仓库 Actions → "Scrape jobs" → "Run workflow" 可以手动立即刷新。
 

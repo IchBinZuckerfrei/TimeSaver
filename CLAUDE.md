@@ -1,7 +1,7 @@
 # TimeSaver job tracker
 
 Scrapers for international-organization job boards → `docs/data/jobs.json` → GitHub Pages (`docs/`).
-GitHub Actions runs `python -m scraper.run` daily at midnight New York time; the site's 「立即刷新」 button
+GitHub Actions runs `python -m scraper.run` daily at 3 am New York time; the site's 「立即刷新」 button
 dispatches the same workflow. See README.md for sources.
 
 ## 「处理新岗位」 (the user types this)
