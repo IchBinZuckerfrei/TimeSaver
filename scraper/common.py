@@ -6,6 +6,7 @@ Every module in scraper/sources/ exposes:
 
 Keep code Python 3.9 compatible (no match statements, no `X | Y` types).
 """
+import io
 import json
 import re
 import threading
@@ -71,6 +72,20 @@ def html_text(html: str) -> str:
 def page_describe(job: dict) -> str:
     """Default describe(): the posting page's visible text (fine for server-rendered pages)."""
     return html_text(get(job["url"]).text)
+
+
+def pdf_text(url: str) -> str:
+    """Text of a PDF job description (some boards publish only that); '' if it isn't a readable PDF."""
+    try:
+        from pypdf import PdfReader
+    except ImportError:  # requirements.txt lists pypdf; without it PDF-only postings get no summary
+        return ""
+    import logging
+    logging.getLogger("pypdf").setLevel(logging.ERROR)  # malformed-but-readable PDFs warn a lot
+    data = get(url).content
+    if not data.startswith(b"%PDF"):
+        return ""
+    return "\n".join(p.extract_text() or "" for p in PdfReader(io.BytesIO(data)).pages)
 
 
 def workday_describe(job: dict) -> str:

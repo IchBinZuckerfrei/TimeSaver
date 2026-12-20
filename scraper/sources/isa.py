@@ -4,14 +4,15 @@ isa.int/career is an Angular app whose JS bundle reads https://isa.int/api/v1/ca
 (paged JSON: title, slug, department, employment type, experience level, countries/address,
 publishAt, expiresAt, status). Postings are shown at isa.int/career/<slug>. expiresAt is a
 date stored as midnight UTC, so only the date is used. The API has no description text: the
-job description is a PDF (jdPdf, served from doc.isa.int), so describe() returns nothing.
+job description is a PDF (jdPdf, served from doc.isa.int), which describe() reads.
 The experience level (experienceLevel: name, minYears) is deliberately not used: experience
 requirements must come from the posting text.
 """
-from scraper.common import TIMEOUT, iso_date, job, session
+from scraper.common import TIMEOUT, iso_date, job, pdf_text, session
 
 ORG = "ISA"
 API = "https://isa.int/api/v1/careers"
+_pdfs = {}  # posting url -> job description PDF, filled by fetch()
 
 
 def _name(d):
@@ -35,8 +36,10 @@ def fetch():
         loc = (c.get("address") or "").strip() or ", ".join(_name(x) for x in c.get("countries") or [])
         if c.get("isRemote"):
             loc = (loc + " (remote)").strip()
-        out.append(job(ORG, c["id"], c.get("title", ""),
-                       "https://isa.int/career/%s" % (c.get("slug") or c["id"]),
+        url = "https://isa.int/career/%s" % (c.get("slug") or c["id"])
+        if c.get("jdPdf"):
+            _pdfs[url] = "https://doc.isa.int/" + c["jdPdf"].lstrip("/")
+        out.append(job(ORG, c["id"], c.get("title", ""), url,
                        location=loc, grade=_name(c.get("employmentType")),
                        unit=_name(c.get("department")),
                        posted=iso_date(c.get("publishAt") or c.get("createdAt") or ""),
@@ -45,5 +48,6 @@ def fetch():
 
 
 def describe(job):
-    """The job description is only a PDF; don't scrape the app shell instead."""
-    return ""
+    """The job description PDF (the posting page is an app shell with no text)."""
+    pdf = _pdfs.get(job["url"])
+    return pdf_text(pdf) if pdf else ""

@@ -8,11 +8,10 @@ Drupal page (/node/<id>, the id from the "Apply" link), which links that PDF.
 describe() extracts the PDF's text when the optional pypdf package is installed, else
 returns "" (no description).
 """
-import io
 import re
 from urllib.parse import parse_qs, urljoin, urlparse
 
-from scraper.common import get, iso_date, job, soup, text
+from scraper.common import get, iso_date, job, pdf_text, soup, text
 
 ORG = "UNSSC"
 BASE = "https://www.unssc.org"
@@ -30,18 +29,13 @@ def _grade(title, code):
 
 
 def describe(job):
-    try:
-        from pypdf import PdfReader  # optional dependency
-    except ImportError:
-        return ""
     pdf = _pdfs.get(job["url"])
     if not pdf and "/node/" in job["url"]:
         a = soup(get(job["url"]).text).select_one('a[href$=".pdf"]')
         pdf = urljoin(BASE, a["href"]) if a else ""
     if not pdf:
         return ""
-    reader = PdfReader(io.BytesIO(get(pdf).content))
-    return "\n".join(p.extract_text() or "" for p in reader.pages)
+    return pdf_text(pdf)
 
 
 def _date(tr, cls):

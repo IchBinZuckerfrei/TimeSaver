@@ -10,7 +10,7 @@ Consultancies under "CONSULTANCIES" link only to a PDF terms of reference; they 
 that URL and no description."""
 import re
 
-from scraper.common import get, iso_date, job, page_describe, soup
+from scraper.common import get, iso_date, job, page_describe, pdf_text, soup
 
 ORG = "IUCN"
 BASE = "https://hrms.iucn.org"
@@ -60,7 +60,7 @@ def fetch():
 
 
 def describe(job):
-    """Posting page text; consultancy PDFs are not read."""
+    """Posting page text; a consultancy's link is its terms of reference (PDF)."""
     if "offline_vacancy_id=" in job["url"]:
-        return ""
+        return pdf_text(job["url"])
     return page_describe(job)

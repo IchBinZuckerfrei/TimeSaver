@@ -6,7 +6,7 @@ consultancies): Job Title (linked to a terms-of-reference PDF), Location, Closin
 which is not scraped. Descriptions are PDFs only, so describe() returns nothing."""
 import re
 
-from scraper.common import get, iso_date, job, soup, text
+from scraper.common import get, iso_date, job, pdf_text, soup, text
 
 ORG = "GEF"
 BASE = "https://www.thegef.org"
@@ -40,5 +40,5 @@ def fetch():
 
 
 def describe(job):
-    """Terms of reference are PDFs; nothing to read as text."""
-    return ""
+    """The link is the terms of reference, a PDF."""
+    return pdf_text(job["url"])

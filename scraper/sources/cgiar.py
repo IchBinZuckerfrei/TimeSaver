@@ -44,8 +44,8 @@ from datetime import datetime, timezone
 from urllib.parse import parse_qs, urljoin, urlparse
 from zoneinfo import ZoneInfo
 
-from scraper.common import (get, html_text, iso_date, job, page_describe, pmap, soup, text,
-                            workable)
+from scraper.common import (get, html_text, iso_date, job, page_describe, pdf_text, pmap, soup,
+                            text, workable)
 
 ORG = "CGIAR"
 
@@ -408,7 +408,7 @@ def describe(j):
     if board == "irri":
         return _irri_describe(j)
     if board == "africarice":
-        return ""  # the announcement is a PDF
+        return pdf_text(j["url"]) if j["url"] != AFRICARICE else ""  # the announcement PDF
     if board in ("cifor", "ifpri"):
         s = soup(get(j["url"]).text)
         return html_text(str(s.find("main") or s))
