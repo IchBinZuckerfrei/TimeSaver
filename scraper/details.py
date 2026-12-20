@@ -1,42 +1,62 @@
 """Per-job extras from the job description, cached in docs/data/details.json:
-    {job id: {"yoe": "工作经验要求 as stated in the JD, else ''", "summary": "两句话中文概述"}}
+    {job id: {"yoe": "工作经验要求 as stated in the JD, else ''", "summary": "两句话中文概述",
+              "grade": ..., "location": ..., "deadline": ...,   # as stated in the JD, else ''
+              "v": 2}}
 
-Each posting is processed once. The description comes from job["description"] when the source
-returned it with the list, else from the source module's describe(job), else the posting page.
-Needs ANTHROPIC_API_KEY; without it nothing new is added.
+grade / location / deadline only fill fields the scraper left empty (see merge()). Entries written
+before these fields existed have no "v"; a job that still lacks one of them is read once more.
+Postings whose description can't be fetched get {"na": True} after MAX_TRIES runs.
+
+The description comes from job["description"] when the source returned it with the list, else from
+the source module's describe(job), else the posting page. Claude is reached through the local
+`claude` CLI (scraper/llm.py); without it nothing new is added.
 """
 import json
-import os
+import re
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
+from scraper import llm
 from scraper.common import html_text, page_describe
 
 CACHE = Path(__file__).resolve().parent.parent / "docs" / "data" / "details.json"
-MODEL = os.environ.get("CLAUDE_MODEL", "claude-haiku-5-5")
-MAX_PER_RUN = 2000    # a large first backlog is spread over a few daily runs
-MAX_CHARS = 15000     # long JDs: the requirements are usually within the first pages
-MAX_TRIES = 3         # postings whose description can't be fetched are retried on later runs
+VERSION = 2
+FILL = ("grade", "location", "deadline")
+MAX_PER_RUN = 2000    # postings per run; the rest waits for the next run
+MAX_TRIES = 3         # runs that may fail on a posting before it is given up
+BATCH = 10            # postings per Claude call
+WORKERS = 4           # Claude calls at a time
+YEARS = re.compile(r"\b(years?|ans?|années|años)\b", re.I)
+DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
-PROMPT = """Below is a job posting. Extract two things, in Simplified Chinese:
+PROMPT = """Below are job postings from international organizations, each in a <posting id="..."> \
+block. Return one entry per posting, with the same id:
 
-1. yoe: the work-experience requirement exactly as the posting states it (number of years, and the \
-degree it is tied to if the posting ties it to one), e.g. "至少 7 年（硕士）；学士学位需 9 年". \
-Use ONLY what this text says. If it does not state a number of years of experience, return "" — \
-do not infer it from the grade/level, the title, or general knowledge.
-2. summary: exactly two short sentences on what the person in this role mainly does \
-(core responsibilities and focus), not the organization's background or application process.
+- yoe: the work-experience requirement in Simplified Chinese, exactly as the posting states it \
+(number of years, and the degree it is tied to if the posting ties it to one), e.g. \
+"至少 7 年（硕士）；学士学位需 9 年". Use ONLY what that posting says. If it does not state a number \
+of years of experience, return "" — do not infer it from the grade/level, the title, or general \
+knowledge.
+- summary: exactly two short sentences in Simplified Chinese on what the person in this role \
+mainly does (core responsibilities and focus), not the organization's background or the \
+application process.
+- grade: the grade or level as the posting states it (e.g. "P-3", "NO-B", "G-5", "IICA-2", \
+"Consultant"), else "".
+- location: the duty station as the posting states it (city and country, or "Home-based"), else "".
+- deadline: the application deadline the posting states, as YYYY-MM-DD, else "".
 
-<posting>
-Title: {title}
-Organization: {org}
-{text}
-</posting>"""
+Every field must come only from that posting's own text.
+
+{postings}"""
 
 SCHEMA = {
     "type": "object",
-    "properties": {"yoe": {"type": "string"}, "summary": {"type": "string"}},
-    "required": ["yoe", "summary"],
+    "properties": {"postings": {"type": "array", "items": {
+        "type": "object",
+        "properties": {k: {"type": "string"} for k in ("id", "yoe", "summary") + FILL},
+        "required": ["id", "yoe", "summary", *FILL],
+        "additionalProperties": False}}},
+    "required": ["postings"],
     "additionalProperties": False,
 }
 
@@ -45,58 +65,125 @@ def load() -> dict:
     return json.loads(CACHE.read_text()) if CACHE.exists() else {}
 
 
+def key_text(text: str, head: int = 9000, extra: int = 2000) -> str:
+    """The start of the description (role and duties) plus every later line that mentions years."""
+    if len(text) <= head + extra:
+        return text
+    start = text[:head]
+    years = [ln for ln in text[head:].splitlines() if YEARS.search(ln)]
+    return start + "\n[…]\n" + "\n".join(years)[:extra]
+
+
+def needs(job: dict, entry: dict) -> str:
+    """'full' = no summary yet, 'fill' = has one but may supply missing fields, '' = done."""
+    if entry.get("tries", 0) >= MAX_TRIES:
+        return ""
+    if "summary" not in entry:
+        return "full"
+    if entry.get("v", 1) < VERSION and not entry.get("na") and any(not job.get(k) for k in FILL):
+        return "fill"
+    return ""
+
+
+def clean(d: dict) -> dict:
+    """A model or hand-written entry -> the cached form."""
+    out = {"yoe": (d.get("yoe") or "").strip(), "summary": (d.get("summary") or "").strip()}
+    for k in FILL:
+        v = (d.get(k) or "").strip()
+        if k == "deadline" and not DATE.match(v):
+            v = ""
+        out[k] = v
+    out["v"] = VERSION
+    return out
+
+
+def merge(job: dict, entry: dict) -> None:
+    """Copy a cache entry onto a job; scraped grade/location/deadline win over the JD's."""
+    job["yoe"] = entry.get("yoe", "")
+    job["summary"] = entry.get("summary", "")
+    job["no_jd"] = bool(entry.get("na"))
+    for k in FILL:
+        if not job.get(k) and entry.get(k):
+            job[k] = entry[k]
+
+
 def _description(job, describe) -> str:
     raw = job.get("description") or (describe or page_describe)(job)
-    text = html_text(raw) if "<" in raw else raw
-    return text[:MAX_CHARS]
+    return key_text(html_text(raw) if "<" in raw else raw)
 
 
-def _extract(client, job, text) -> dict:
-    response = client.messages.create(
-        model=MODEL,
-        max_tokens=2000,
-        output_config={"effort": "low", "format": {"type": "json_schema", "schema": SCHEMA}},
-        messages=[{"role": "user", "content": PROMPT.format(
-            title=job["title"], org=job["org"], text=text)}],
-    )
-    if response.stop_reason in ("refusal", "max_tokens"):
-        raise ValueError(f"stopped: {response.stop_reason}")
-    d = json.loads(next(b.text for b in response.content if b.type == "text"))
-    return {"yoe": d["yoe"].strip(), "summary": d["summary"].strip()}
+def _ask(batch) -> dict:
+    """batch: [(job, text)] -> {id: entry}."""
+    blocks = "\n\n".join(f'<posting id="{j["id"]}">\nTitle: {j["title"]}\nOrganization: {j["org"]}\n'
+                         f"{t}\n</posting>" for j, t in batch)
+    reply = llm.ask_json(PROMPT.format(postings=blocks), SCHEMA)
+    wanted = {j["id"] for j, _ in batch}
+    return {d["id"]: clean(d) for d in reply["postings"] if d.get("id") in wanted}
 
 
 def update(jobs: list, describers: dict) -> dict:
     """describers: org -> describe(job) or None. Pops job["description"] from every job."""
     cache = load()
-    todo = [j for j in jobs if "summary" not in cache.get(j["id"], {})
-            and cache.get(j["id"], {}).get("tries", 0) < MAX_TRIES]
-    if todo and os.environ.get("ANTHROPIC_API_KEY"):
-        import anthropic
-
-        client = anthropic.Anthropic()
-
-        def work(j):
+    todo = [j for j in jobs if needs(j, cache.get(j["id"], {}))][:MAX_PER_RUN]
+    if todo and llm.available():
+        def fetch(j):
             try:
-                text = _description(j, describers.get(j["org"]))
-                if len(text) < 300:
-                    raise ValueError("description not available")
-                return j["id"], _extract(client, j, text), None
+                return j, _description(j, describers.get(j["org"])), None
             except Exception as e:  # one posting must not stop the rest
-                return j["id"], None, f"{type(e).__name__}: {e}"[:200]
+                return j, "", f"{type(e).__name__}: {e}"[:200]
 
-        with ThreadPoolExecutor(max_workers=6) as pool:
-            results = list(pool.map(work, todo[:MAX_PER_RUN]))
-        failed = 0
-        for jid, d, err in results:
-            if d:
-                cache[jid] = d
+        with ThreadPoolExecutor(max_workers=8) as pool:
+            fetched = list(pool.map(fetch, todo))
+
+        def failed(j, err, no_text):
+            old = cache.get(j["id"], {})
+            if "summary" in old:  # a 'fill' read: keep what we have, don't ask again
+                cache[j["id"]] = dict(old, v=VERSION)
+                return
+            tries = old.get("tries", 0) + 1
+            if tries >= MAX_TRIES and no_text:  # shown on the site as "no description"
+                cache[j["id"]] = {"yoe": "", "summary": "", "na": True}
             else:
-                failed += 1
-                cache[jid] = {"tries": cache.get(jid, {}).get("tries", 0) + 1, "error": err}
-        print(f"details: {len(results) - failed} new, {failed} failed, "
-              f"{max(0, len(todo) - MAX_PER_RUN)} left for later runs")
+                cache[j["id"]] = {"tries": tries, "error": err}
+
+        ready = []
+        for j, text, err in fetched:
+            if len(text) >= 300:
+                ready.append((j, text))
+            else:
+                failed(j, err or "description not available", True)
+        batches = [ready[i:i + BATCH] for i in range(0, len(ready), BATCH)]
+
+        def ask(batch):
+            try:
+                return batch, _ask(batch), None
+            except Exception as e:
+                return batch, {}, f"{type(e).__name__}: {e}"[:200]
+
+        n_new = n_fill = n_failed = 0
+        with ThreadPoolExecutor(max_workers=WORKERS) as pool:
+            for batch, got, err in pool.map(ask, batches):
+                if err:
+                    print(f"details: batch failed: {err}")
+                for j, _ in batch:
+                    d = got.get(j["id"])
+                    old = cache.get(j["id"], {})
+                    if not d:
+                        n_failed += 1
+                        if err and "summary" in old:
+                            continue  # Claude call failed on a 'fill' read: try again next run
+                        failed(j, err or "missing from reply", False)
+                    elif "summary" in old:  # 'fill': keep the summary already shown
+                        cache[j["id"]] = dict(d, yoe=old.get("yoe", ""), summary=old["summary"])
+                        n_fill += 1
+                    else:
+                        cache[j["id"]] = d
+                        n_new += 1
+        left = sum(1 for j in jobs if needs(j, cache.get(j["id"], {})))
+        print(f"details: {n_new} new, {n_fill} re-read for missing fields, {n_failed} failed, "
+              f"{len(todo) - len(ready)} without a description; {left} left for later runs")
     elif todo:
-        print(f"details: {len(todo)} postings without summary (ANTHROPIC_API_KEY not set)")
+        print(f"details: {len(todo)} postings to read (claude CLI not found)")
     for j in jobs:
         j.pop("description", None)
     live = {j["id"] for j in jobs}

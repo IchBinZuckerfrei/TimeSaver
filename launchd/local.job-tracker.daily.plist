@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<!-- Job tracker: scrape, Claude extras, commit and push, at 8:00 and 20:00 local time.
+     A run missed while the Mac sleeps starts on wake. The repo lives in ~/job-tracker, not on the
+     Desktop: macOS (TCC) blocks launchd jobs from reading ~/Desktop.
+     Install:  mkdir -p ~/Library/Logs/job-tracker
+               cp launchd/local.job-tracker.daily.plist ~/Library/LaunchAgents/
+               launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/local.job-tracker.daily.plist
+     Run now:  launchctl kickstart -k gui/$(id -u)/local.job-tracker.daily
+     Optional: add JINA_API_KEY (higher r.jina.ai limits for UNFCCC) to EnvironmentVariables in the
+     installed copy only; this template stays without keys. -->
+<dict>
+  <key>Label</key>
+  <string>local.job-tracker.daily</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/Users/fermi/miniforge3/bin/python3</string>
+    <string>-m</string>
+    <string>scraper.daily</string>
+  </array>
+  <key>WorkingDirectory</key>
+  <string>/Users/fermi/job-tracker</string>
+  <key>StartCalendarInterval</key>
+  <array>
+    <dict>
+      <key>Hour</key>
+      <integer>8</integer>
+      <key>Minute</key>
+      <integer>0</integer>
+    </dict>
+    <dict>
+      <key>Hour</key>
+      <integer>20</integer>
+      <key>Minute</key>
+      <integer>0</integer>
+    </dict>
+  </array>
+  <key>Nice</key>
+  <integer>10</integer>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <!-- miniforge python3 first; ~/.local/bin for the claude CLI -->
+    <key>PATH</key>
+    <string>/Users/fermi/miniforge3/bin:/Users/fermi/.local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+    <key>LANG</key>
+    <string>en_US.UTF-8</string>
+    <key>PYTHONUTF8</key>
+    <string>1</string>
+    <key>PYTHONUNBUFFERED</key>
+    <string>1</string>
+  </dict>
+  <key>StandardOutPath</key>
+  <string>/Users/fermi/Library/Logs/job-tracker/daily.log</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/fermi/Library/Logs/job-tracker/daily.log</string>
+</dict>
+</plist>

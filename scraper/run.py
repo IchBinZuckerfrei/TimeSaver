@@ -81,9 +81,7 @@ def main(argv):
     extra = details.update(jobs, DESCRIBERS)
     for j in jobs:
         j["title_zh"] = zh.get(j["title"], "")
-        j["yoe"] = extra.get(j["id"], {}).get("yoe", "")
-        j["summary"] = extra.get(j["id"], {}).get("summary", "")
-        j["no_jd"] = bool(extra.get(j["id"], {}).get("na"))
+        details.merge(j, extra.get(j["id"], {}))
     DATA.write_text(json.dumps({"updated": now, "sources": status, "jobs": jobs},
                                ensure_ascii=False, indent=1))
     print(f"{len(jobs)} jobs; failing: {[o for o, s in status.items() if not s['ok']]}")

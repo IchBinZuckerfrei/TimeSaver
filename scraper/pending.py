@@ -8,37 +8,27 @@ Claude Code (or a person) writes them, this module moves the data in and out.
           titles.json     ["untranslated title", ...]
     Write results next to them, then:
     python -m scraper.pending apply
-        Merges every out_*.json ({id: {"yoe": "...", "summary": "..."}}) and zh_*.json
-        ({title: "中文"}) into details.json / zh.json and updates jobs.json in place.
+        Merges every out_*.json ({id: {"yoe", "summary", "grade", "location", "deadline"}}) and
+        zh_*.json ({title: "中文"}) into details.json / zh.json and updates jobs.json in place.
 
-Rules for out_*.json (same as details.PROMPT): yoe only as stated in the text, else "";
-summary = two short Simplified Chinese sentences on what the role mainly does.
+The daily run (scraper.daily) does all of this through the local `claude` CLI; this module is the
+manual fallback. Rules for out_*.json are details.PROMPT's: yoe only as stated in the text, else "";
+summary = two short Simplified Chinese sentences on what the role mainly does; grade / location /
+deadline (YYYY-MM-DD) as the posting states them, else "".
 """
 import importlib
 import json
 import pkgutil
-import re
 import sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from scraper import details, sources, translate
 from scraper.common import html_text, page_describe
+from scraper.details import key_text
 from scraper.run import DATA
 
 WORK = Path(__file__).resolve().parent.parent / ".cache" / "pending"
-YEARS = re.compile(r"\b(years?|ans?|années|años)\b", re.I)
-
-
-def key_text(text: str, head: int = 9000, extra: int = 2000) -> str:
-    """The start of the description (role and duties) plus every line that mentions years."""
-    if len(text) <= head + extra:
-        return text
-    start = text[:head]
-    years = [ln for ln in text[head:].splitlines() if YEARS.search(ln)]
-    return start + "\n[…]\n" + "\n".join(years)[:extra]
-
-
 def _modules():
     out = {}
     for m in pkgutil.iter_modules(sources.__path__):
@@ -50,7 +40,7 @@ def _modules():
 def export(size: int = 60):
     jobs = json.loads(DATA.read_text())["jobs"]
     cache = details.load()
-    todo = [j for j in jobs if "summary" not in cache.get(j["id"], {})]
+    todo = [j for j in jobs if details.needs(j, cache.get(j["id"], {}))]
     titles = sorted({j["title"] for j in jobs} - set(translate.load()))
     print(f"{len(todo)} postings need a summary, {len(titles)} titles need a translation")
 
@@ -103,7 +93,7 @@ def apply():
     n_d = n_z = 0
     for f in sorted(WORK.glob("out_*.json")):
         for jid, d in json.loads(f.read_text()).items():
-            cache[jid] = {"yoe": (d.get("yoe") or "").strip(), "summary": d["summary"].strip()}
+            cache[jid] = details.clean(d)
             n_d += 1
     na = WORK / "unavailable.json"
     for jid in (json.loads(na.read_text()) if na.exists() else []):
@@ -116,9 +106,7 @@ def apply():
     data = json.loads(DATA.read_text())
     for j in data["jobs"]:
         j["title_zh"] = zh.get(j["title"], j.get("title_zh", ""))
-        j["yoe"] = cache.get(j["id"], {}).get("yoe", "")
-        j["summary"] = cache.get(j["id"], {}).get("summary", "")
-        j["no_jd"] = bool(cache.get(j["id"], {}).get("na"))
+        details.merge(j, cache.get(j["id"], {}))
     details.CACHE.write_text(json.dumps(dict(sorted(cache.items())), ensure_ascii=False, indent=0))
     translate.CACHE.write_text(json.dumps(dict(sorted(zh.items())), ensure_ascii=False, indent=0))
     DATA.write_text(json.dumps(data, ensure_ascii=False, indent=1))

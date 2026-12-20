@@ -1,28 +1,31 @@
 # TimeSaver job tracker
 
 Scrapers for international-organization job boards → `docs/data/jobs.json` → GitHub Pages (`docs/`).
-GitHub Actions runs `python -m scraper.run` daily at 3 am New York time; the site's 「立即刷新」 button
-dispatches the same workflow. Sources: one module per organization in `scraper/sources/`
-(`ORG` + `fetch()`, shared adapters in `scraper/common.py`); `python -m scraper.run who unicef` tests
-a few modules without writing files.
+Everything runs on the user's Mac; GitHub only hosts the results (no Actions workflow).
+Sources: one module per organization in `scraper/sources/` (`ORG` + `fetch()`, optional
+`describe(job)`; shared adapters in `scraper/common.py`); `python3 -m scraper.run who unicef` tests a
+few modules without writing files.
 
-## 「处理新岗位」 (the user types this)
+## Local scheduled run
 
-The user does not use a paid API key. Experience requirements, two-sentence Chinese summaries and
-Chinese title translations are written by Claude Code in a session, on request:
+- The repo lives in `~/job-tracker`; `~/Desktop/job-tracker` is only a symlink (macOS blocks launchd
+  jobs from reading ~/Desktop). Use the real path in launchd and scripts.
+- launchd job `local.job-tracker.daily` (template: `launchd/local.job-tracker.daily.plist`, installed
+  in `~/Library/LaunchAgents/`) runs `python3 -m scraper.daily` at 8:00 and 20:00 with miniforge
+  Python (`/Users/fermi/miniforge3/bin/python3`): pull → scrape → Claude extras → health check
+  (macOS notification) → commit `docs/data/{jobs,details,zh}.json` → push. Log:
+  `~/Library/Logs/job-tracker/daily.log`. `--no-push` for testing.
+- Claude is called through the local `claude` CLI (the user's Claude Code login; no API key), in
+  `scraper/llm.py`: `details.py` writes experience (`yoe`), two-sentence Chinese `summary`, and
+  `grade` / `location` / `deadline` from the JD (used only where the scraper left them empty);
+  `translate.py` writes Chinese titles. Rules: yoe **only as stated in the text**, never inferred
+  from grade, title or outside sources; "" when no number of years is stated.
 
-1. `git pull` (Actions commits new data daily).
-2. `python3 -m scraper.pending export` — writes `.cache/pending/jobs_NN.json`
-   (`[{id, org, title, text}]`) and `.cache/pending/titles.json`.
-3. For each `jobs_NN.json` write `.cache/pending/out_NN.json` = `{id: {"yoe": ..., "summary": ...}}`:
-   - `yoe`: the experience requirement in Chinese **only as stated in the text** (years + the degree
-     it is tied to, e.g. "至少 7 年（硕士）；学士需 9 年"); "" when the text states no number of years.
-     Never infer from grade, title or outside sources.
-   - `summary`: exactly two short Simplified Chinese sentences on what the role mainly does.
-   Translate `titles.json` into `.cache/pending/zh_00.json` = `{title: "中文"}` (keep grade codes
-   and acronyms such as P-3, UNDP as they are). Large backlogs: split across subagents.
-4. `python3 -m scraper.pending apply`, check the printed counts, commit
-   (`docs/data/jobs.json`, `details.json`, `zh.json`), and ask the user to push
-   (`git -C <repo> push`; their credentials, not ours).
+## 「处理新岗位」 (manual fallback)
 
-Python is 3.9 locally — keep code 3.9-compatible. Don't add bot-protection workarounds to scrapers.
+The scheduled run normally does this. If asked anyway: `python3 -m scraper.pending export` → write
+`.cache/pending/out_NN.json` (`{id: {yoe, summary, grade, location, deadline}}`, rules as in
+`details.PROMPT`) and `zh_00.json` (`{title: "中文"}`, keep grade codes and acronyms) → `python3 -m
+scraper.pending apply` → commit the three data files and ask the user to push.
+
+Keep code 3.9-compatible. Don't add bot-protection workarounds to scrapers.
