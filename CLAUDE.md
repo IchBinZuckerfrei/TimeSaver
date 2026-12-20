@@ -17,14 +17,17 @@ few modules without writing files.
   `~/Library/Logs/job-tracker/daily.log`. `--no-push` for testing.
 - Claude is called through the local `claude` CLI (the user's Claude Code login; no API key), in
   `scraper/llm.py`: `details.py` writes experience (`yoe`), two-sentence Chinese `summary`, and
-  `grade` / `location` / `deadline` from the JD (used only where the scraper left them empty);
-  `translate.py` writes Chinese titles. Rules: yoe **only as stated in the text**, never inferred
-  from grade, title or outside sources; "" when no number of years is stated.
+  `grade` / `location` / `deadline` from the JD (used only where the scraper left them empty), and
+  required `languages` (Chinese, required vs. desirable, e.g. "英语（必需）；法语（优先）");
+  `translate.py` writes Chinese titles for every listed posting. Rules: yoe and languages **only as
+  stated in the text**, never inferred from grade, title, duty station or outside sources; "" when
+  the text states no number of years / no language requirement. The site shows all of these on
+  each card, so every posting should have them.
 
 ## 「处理新岗位」 (manual fallback)
 
 The scheduled run normally does this. If asked anyway: `python3 -m scraper.pending export` → write
-`.cache/pending/out_NN.json` (`{id: {yoe, summary, grade, location, deadline}}`, rules as in
+`.cache/pending/out_NN.json` (`{id: {yoe, summary, grade, location, deadline, languages}}`, rules as in
 `details.PROMPT`) and `zh_00.json` (`{title: "中文"}`, keep grade codes and acronyms) → `python3 -m
 scraper.pending apply` → commit the three data files and ask the user to push.
 
