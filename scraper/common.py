@@ -446,12 +446,22 @@ def _workable_location(j):
 
 def workable(org: str, account: str) -> list:
     """Workable public widget API: every published job in one response, with the full
-    description HTML (details=true). Workable exposes no closing date."""
+    description HTML (details=true). A job with several locations comes once per location, so
+    rows are merged by shortcode. Workable exposes no closing date."""
     r = session.get("https://apply.workable.com/api/v1/widget/accounts/" + account,
                     params={"details": "true"}, timeout=TIMEOUT)
     r.raise_for_status()
-    out = []
+    rows = {}
     for j in r.json().get("jobs", []):
+        k = j["shortcode"]
+        if k in rows:
+            rows[k]["locations"] = (rows[k].get("locations") or [
+                {"city": rows[k].get("city"), "country": rows[k].get("country")}]) + (
+                j.get("locations") or [{"city": j.get("city"), "country": j.get("country")}])
+        else:
+            rows[k] = dict(j)
+    out = []
+    for j in rows.values():
         grade = " · ".join(x for x in (j.get("experience"), j.get("employment_type")) if x)
         out.append(job(org, j["shortcode"], j.get("title", ""),
                        j.get("url") or "https://apply.workable.com/%s/j/%s/" % (account, j["shortcode"]),
