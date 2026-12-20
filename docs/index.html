@@ -2,7 +2,8 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
 <title>国际组织岗位追踪</title>
 <link rel="stylesheet" href="style.css">
 </head>
@@ -10,41 +11,49 @@
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
   <symbol id="i-sort" viewBox="0 0 24 24"><path d="M7 4v16M3 16l4 4 4-4M17 20V4M13 8l4-4 4 4"/></symbol>
-  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
-  <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3.5 12.5V4.5a1 1 0 0 1 1-1h8l8 8-9 9z"/><circle cx="8" cy="8" r="1.4"/></symbol>
   <symbol id="i-building" viewBox="0 0 24 24"><path d="M4 21V5.5L12 3l8 2.5V21M4 21h16M9 21v-4h6v4M8 8.5h.01M12 8.5h.01M16 8.5h.01M8 12.5h.01M12 12.5h.01M16 12.5h.01"/></symbol>
   <symbol id="i-chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-top" viewBox="0 0 24 24"><path d="m6 15 6-6 6 6"/></symbol>
   <symbol id="i-warn" viewBox="0 0 24 24"><path d="M12 4 2.5 20h19z"/><path d="M12 10v4M12 17h.01"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
   <symbol id="i-archive" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="4.5" rx="1"/><path d="M5 8.5V19a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8.5M10 12.5h4"/></symbol>
   <symbol id="i-undo" viewBox="0 0 24 24"><path d="M9 7 4.5 11.5 9 16"/><path d="M4.5 11.5H15a4.5 4.5 0 0 1 0 9h-2"/></symbol>
-  <symbol id="i-out" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-8.5 8.5M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
-  <symbol id="i-back" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></symbol>
-  <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></symbol>
-  <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 15.5V4.5M7 9l5-5 5 5M5 20h14"/></symbol>
   <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 11.5A8 8 0 0 0 6.3 6.3L4 8.5M4 4v4.5h4.5M4 12.5a8 8 0 0 0 13.7 5.2l2.3-2.2M20 20v-4.5h-4.5"/></symbol>
   <symbol id="i-brief" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8.5 7V5.5a1.5 1.5 0 0 1 1.5-1.5h4a1.5 1.5 0 0 1 1.5 1.5V7M3 12.5h18"/></symbol>
 </svg>
-<div class="wrap">
-  <div class="head">
-    <div>
-      <h1>国际组织岗位追踪</h1>
-      <div class="sub" id="updated">加载中…</div>
-    </div>
-    <div class="head-side">
-      <a class="saved-link" id="saved-link" href="saved.html" title="查看已申请和已归档的岗位"></a>
-      <button class="refresh-btn" id="refresh-btn" title="立即重新抓取所有机构的岗位"><svg class="i"><use href="#i-refresh"/></svg><span>立即刷新</span></button>
-      <div class="refresh" id="refresh" hidden>
-        <span class="dot"></span>
-        <span>上次刷新：<b id="refreshed"></b> <span class="hint" id="ago"></span></span>
+
+<header class="band">
+  <svg class="globe" viewBox="0 0 200 200" aria-hidden="true">
+    <circle cx="100" cy="100" r="92"/><ellipse cx="100" cy="100" rx="34" ry="92"/><ellipse cx="100" cy="100" rx="66" ry="92"/>
+    <path d="M100 8v184M8 100h184M20 54h160M20 146h160M48 24h104M48 176h104"/>
+  </svg>
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <h1>国际组织岗位追踪</h1>
+        <div class="status" id="status">
+          <span class="dot"></span><span id="refreshed">加载中…</span><span id="ago"></span><span id="alert"></span>
+        </div>
+      </div>
+      <div class="head-actions">
+        <a class="hbtn" id="saved-link" href="saved.html" title="查看已申请和已归档的岗位"></a>
+        <button class="hbtn solid" id="refresh-btn" type="button" title="立即重新抓取所有机构的岗位"><svg class="i"><use href="#i-refresh"/></svg><span>立即刷新</span></button>
       </div>
     </div>
+    <div class="stats" id="stats">
+      <button class="stat" type="button" data-v="all" aria-pressed="true" title="显示全部在招岗位"><b>–</b><span>在招岗位</span></button>
+      <button class="stat" type="button" data-v="new" aria-pressed="false" title="只看上次访问之后新出现的岗位"><b>–</b><span>新增</span></button>
+      <button class="stat soon" type="button" data-v="soon" aria-pressed="false" title="只看 7 天内截止的岗位"><b>–</b><span>7 天内截止</span></button>
+      <div class="stat static"><b id="stat-orgs">–</b><span>个机构</span></div>
+    </div>
   </div>
+</header>
 
+<main class="wrap">
   <div class="panel">
     <div class="bar">
       <label class="search"><svg class="i"><use href="#i-search"/></svg>
-        <input type="search" id="q" placeholder="搜索职位（中英文均可）、地点、级别…"></label>
+        <input type="search" id="q" placeholder="搜索职位、地点、级别，中英文均可" autocomplete="off"></label>
       <label class="select" title="排序"><svg class="i"><use href="#i-sort"/></svg>
         <select id="sort">
           <option value="new">最新发现</option>
@@ -53,38 +62,35 @@
         </select></label>
       <label class="toggle"><input type="checkbox" id="open" checked><span class="sw"></span>隐藏已截止</label>
     </div>
-    <div class="seg-row">
-      <span class="seg-label"><svg class="i"><use href="#i-tag"/></svg>类型</span>
-      <div class="seg" id="kind">
-        <button data-v="all" aria-pressed="true">全部</button>
-        <button data-v="staff" aria-pressed="false">正式岗位</button>
-        <button data-v="consult" aria-pressed="false">咨询顾问</button>
-        <button data-v="intern" aria-pressed="false">实习</button>
+    <div class="bar2">
+      <div class="seg" id="kind" role="group" aria-label="岗位类型">
+        <button type="button" data-v="all" aria-pressed="true">全部</button>
+        <button type="button" data-v="staff" aria-pressed="false">正式岗位</button>
+        <button type="button" data-v="consult" aria-pressed="false">咨询顾问</button>
+        <button type="button" data-v="intern" aria-pressed="false">实习</button>
       </div>
-    </div>
-    <div class="orgs" id="orgs" data-open="false">
-      <button class="orgs-head" id="orgs-toggle" aria-expanded="false">
-        <svg class="i"><use href="#i-building"/></svg>
-        <span>机构</span><span class="sel" id="orgs-sel">全部</span><span class="grow"></span>
-        <svg class="i chev"><use href="#i-chev"/></svg>
+      <button class="orgs-btn" id="orgs-toggle" type="button" aria-expanded="false" aria-controls="orgs-body">
+        <svg class="i"><use href="#i-building"/></svg>机构<b id="orgs-sel">全部</b><svg class="i chev"><use href="#i-chev"/></svg>
       </button>
-      <div class="orgs-body">
-        <button class="link-btn" id="orgs-clear">清除选择（显示全部机构）</button>
-        <div id="groups"></div>
-      </div>
+    </div>
+    <div class="orgs-body" id="orgs-body" hidden>
+      <div class="orgs-top"><span>可多选；橙色圆点表示最近一次抓取失败</span>
+        <button class="link-btn" id="orgs-clear" type="button">清除选择</button></div>
+      <div id="groups"></div>
     </div>
   </div>
-  <div id="alert"></div>
-  <div class="todo" id="todo" hidden>
+
+  <div class="notice" id="todo" hidden>
     <svg class="i"><use href="#i-brief"/></svg>
     <span><b id="todo-n"></b> 个岗位还没有经验要求和中文概述。在 Claude Code 里打开 <code>job-tracker</code> 文件夹，输入</span>
-    <button class="cmd" id="todo-cmd" title="点击复制">处理新岗位</button>
+    <button class="cmd" id="todo-cmd" type="button" title="点击复制">处理新岗位</button>
   </div>
-  <div class="count"><span id="count"></span><span id="tzinfo"></span></div>
-  <div class="tip">点击岗位卡片可标记为「已申请」或「归档」，标记后的岗位会移到<a href="saved.html">已申请 / 已归档</a>页面。</div>
-  <div class="list" id="list"></div>
-  <button class="more" id="more" hidden>再显示</button>
-</div>
+  <div class="count"><span><span id="count"></span> <button class="link-btn" id="clear" type="button" hidden>清除筛选</button></span><span id="tzinfo"></span></div>
+  <div class="list" id="list"><div class="empty">正在加载岗位…</div></div>
+  <button class="more" id="more" type="button" hidden>再显示</button>
+</main>
+
+<button class="to-top" id="to-top" type="button" title="回到顶部" aria-label="回到顶部"><svg class="i"><use href="#i-top"/></svg></button>
 
 <dialog class="modal" id="token-dialog">
   <form method="dialog">
@@ -99,8 +105,8 @@
     <div class="modal-actions">
       <a class="link-btn" id="token-manual" target="_blank" rel="noopener">不设置，去 GitHub 页面手动运行</a>
       <span class="grow"></span>
-      <button value="cancel" class="act">取消</button>
-      <button value="save" class="act primary" id="token-save">保存并刷新</button>
+      <button value="cancel" class="mbtn">取消</button>
+      <button value="save" class="mbtn primary" id="token-save">保存并刷新</button>
     </div>
   </form>
 </dialog>
