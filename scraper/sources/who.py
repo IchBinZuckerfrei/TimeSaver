@@ -11,9 +11,13 @@ the detail page and in the list, which is requested in UTC (header tz=GMT+00:00)
 difference gives the page's real offset, so the closing date-time becomes an exact
 instant (deadline_at, shown in Geneva time = tz "Europe/Zurich"; deadline = its
 Geneva calendar date).
+
+IARC posts on this career section too; its postings are left out here and reported by
+iarc.py from the same (shared, once-per-run) crawl.
 """
 import json
 import re
+import threading
 import unicodedata
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
@@ -187,7 +191,7 @@ def _details(args):
             "unit": unit, "deadline_at": at, "description": desc}
 
 
-def fetch():
+def _crawl():
     reqs = [(lang, q) for lang, q in taleo_list(HOST, SECTION, PORTAL)
             if q["contestNo"] not in SKIP]
     with ThreadPoolExecutor(max_workers=4) as pool:
@@ -198,12 +202,44 @@ def fetch():
     for (lang, q), d in zip(reqs, details):
         col = q.get("column") or []
         no = q["contestNo"]
-        out.append(job(ORG, no, col[0] if col else "",
-                       f"https://{HOST}/careersection/{SECTION}/jobdetail.ftl?job={no}&lang={lang}",
-                       location=taleo_location(col[1] if len(col) > 1 else ""),
-                       # list column 3 is the posting date (rendered in UTC)
-                       posted=taleo_date(col[2] if len(col) > 2 else ""),
-                       grade=d.get("grade", ""), unit=d.get("unit", ""),
-                       deadline=d.get("deadline", ""), deadline_at=d.get("deadline_at", ""),
-                       description=d.get("description", "")))
+        url = f"https://{HOST}/careersection/{SECTION}/jobdetail.ftl?job={no}&lang={lang}"
+        out.append(dict(id=no, title=col[0] if col else "", url=url,
+                        location=taleo_location(col[1] if len(col) > 1 else ""),
+                        # list column 3 is the posting date (rendered in UTC)
+                        posted=taleo_date(col[2] if len(col) > 2 else ""),
+                        grade=d.get("grade", ""), unit=d.get("unit", ""),
+                        deadline=d.get("deadline", ""), deadline_at=d.get("deadline_at", ""),
+                        description=d.get("description", "")))
     return out
+
+
+_lock = threading.Lock()
+_cache = {}
+
+
+def postings():
+    """Every posting of the career section as job() keyword dicts. Crawled once per run and
+    shared with scraper/sources/iarc.py (a failed crawl is not cached, so a retry re-crawls)."""
+    with _lock:
+        if "list" not in _cache:
+            _cache["list"] = _crawl()
+        return _cache["list"]
+
+
+def is_iarc(p):
+    """IARC (Lyon) posts on this career section too. Its units carry no WHO office code
+    ("Evidence Synthesis and Classification"), while WHO's own Lyon posts are HQ units
+    ("HQ/HRT ...", "HQ/ACD WHO Academy ...")."""
+    if "lyon" not in p["location"].lower():
+        return False
+    if p["unit"]:
+        return not p["unit"].startswith("HQ/")
+    return "IARC" in p["description"]
+
+
+def jobs(org, iarc):
+    return [job(org, **p) for p in postings() if is_iarc(p) == iarc]
+
+
+def fetch():
+    return jobs(ORG, iarc=False)

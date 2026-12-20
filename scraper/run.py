@@ -57,6 +57,7 @@ def main(argv):
     now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     old = json.loads(DATA.read_text()) if DATA.exists() else {"jobs": [], "sources": {}}
     prev = {j["id"]: j for j in old["jobs"]}
+    prev_url = {j["url"]: j for j in old["jobs"]}  # a posting moved to another org keeps its URL
 
     jobs, status = [], {}
     for name, org, fetched, err in results:
@@ -72,7 +73,8 @@ def main(argv):
             if j["id"] in seen:
                 continue
             seen.add(j["id"])
-            j["first_seen"] = prev.get(j["id"], {}).get("first_seen", now)
+            seen_before = prev.get(j["id"]) or prev_url.get(j["url"]) or {}
+            j["first_seen"] = seen_before.get("first_seen", now)
             jobs.append(j)
 
     jobs.sort(key=lambda j: j["first_seen"], reverse=True)

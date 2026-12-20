@@ -480,6 +480,12 @@ UN_DEPT_ORG = {
     "United Nations Framework Convention on Climate Change": "UNFCCC",
     "United Nations Institute for Training and Research": "UNITAR",
     "United Nations University": "UNU",
+    "International Civil Aviation Organization": "ICAO",
+    "Universal Postal Union(UPU)": "UPU",
+    "UPU - Legal Affairs Directorate": "UPU",
+    "International Trade Centre": "ITC",
+    "United Nations Relief and Works Agency (UNRWA)": "UNRWA",
+    "United Nations Interregional Crime and Justice Research Institute": "UNICRI",
 }
 
 
