@@ -1,8 +1,13 @@
-"""The local scheduled run (launchd, 8:00 and 20:00): pull, scrape with Claude extras, check
-source health, commit the data and push it to GitHub (Pages serves docs/).
+"""The local scheduled run (launchd, 8:00 and 20:00): sync with GitHub, scrape with Claude extras,
+check source health, commit the data and push it (Pages serves docs/).
 
-    python -m scraper.daily             # what launchd runs
-    python -m scraper.daily --no-push   # everything except the push, for testing
+    python -m scraper.daily               # what launchd runs
+    python -m scraper.daily --no-push     # everything except the push, for testing
+    python -m scraper.daily --sync-only   # only fetch + merge origin/main (add --no-push to keep it local)
+
+Syncing merges origin/main instead of rebasing, so local commits are never rewritten and no one's
+uncommitted work is stashed. When both sides changed the data files, they are merged by content
+(see merge_data), not by lines. Conflicts in any other file stop the run with a notification.
 
 Claude is reached through the local `claude` CLI (scraper/llm.py). A macOS notification reports
 sources that have been failing for STALE_HOURS or whose count dropped by half, each once until
@@ -16,7 +21,7 @@ import traceback
 from datetime import datetime, timezone
 from pathlib import Path
 
-from scraper import run
+from scraper import details, run
 
 REPO = Path(__file__).resolve().parent.parent
 LOCK = REPO / ".cache" / "daily.lock"
@@ -35,6 +40,79 @@ def must(*args) -> str:
     if r.returncode:
         raise RuntimeError(f"git {' '.join(args)}: {(r.stderr or r.stdout).strip()[:300]}")
     return r.stdout.strip()
+
+
+def _version(spec: str) -> dict:
+    """A data file at a git revision or merge stage (':2:path' ours, ':3:path' theirs)."""
+    r = git("show", spec)
+    return json.loads(r.stdout) if r.returncode == 0 and r.stdout.strip() else {}
+
+
+def merge_data(mine: dict, theirs: dict) -> dict:
+    """Content merge of the three data files ({name: parsed JSON} per side).
+    jobs.json: the job list, `updated` and `sources` of the side scraped last (no union: postings
+    that closed since stay gone). details.json / zh.json: union; where both sides have an entry the
+    other side's wins (e.g. a 「处理新岗位」 pass), except that fields only a newer VERSION reads
+    (grade/location/deadline/languages) are kept. Both caches are then limited to live postings and titles,
+    and the jobs' Chinese fields are rebuilt from them."""
+    jm, jt = mine.get("jobs.json") or {}, theirs.get("jobs.json") or {}
+    jobs = jm if jm.get("updated", "") >= jt.get("updated", "") else jt
+
+    dm, dt = mine.get("details.json") or {}, theirs.get("details.json") or {}
+    det = dict(dm)
+    for k, t in dt.items():
+        m = dm.get(k)
+        if not m or "summary" not in m:
+            det[k] = t
+        elif "summary" in t:
+            e = dict(t)
+            if m.get("v", 1) > t.get("v", 1):
+                e.update({f: m.get(f, "") for f in details.READ}, v=m["v"])
+            det[k] = e
+    zh = dict(mine.get("zh.json") or {})
+    zh.update({k: v for k, v in (theirs.get("zh.json") or {}).items() if v})
+
+    live = {j["id"] for j in jobs.get("jobs", [])}
+    titles = {j["title"] for j in jobs.get("jobs", [])}
+    det = {k: v for k, v in sorted(det.items()) if k in live}
+    zh = {k: v for k, v in sorted(zh.items()) if k in titles}
+    for j in jobs.get("jobs", []):
+        j["title_zh"] = zh.get(j["title"], "")
+        details.merge(j, det.get(j["id"], {}))
+    return {"jobs.json": jobs, "details.json": det, "zh.json": zh}
+
+
+def write_data(data: dict) -> None:
+    run.DATA.write_text(json.dumps(data["jobs.json"], ensure_ascii=False, indent=1))
+    details.CACHE.write_text(json.dumps(data["details.json"], ensure_ascii=False, indent=0))
+    (run.DATA.parent / "zh.json").write_text(json.dumps(data["zh.json"], ensure_ascii=False, indent=0))
+
+
+def sync() -> int:
+    """Fetch and merge origin/main; returns how many upstream commits came in."""
+    must("fetch", "--quiet")
+    behind = int(must("rev-list", "--count", "HEAD..@{u}"))
+    if not behind:
+        return 0
+    r = git("merge", "--no-edit", "@{u}")
+    if r.returncode == 0:
+        return behind
+    conflicted = set(must("diff", "--name-only", "--diff-filter=U").split())
+    if not conflicted or not conflicted <= set(FILES):
+        git("merge", "--abort")
+        raise RuntimeError(f"merge with origin/main failed: {sorted(conflicted) or r.stderr.strip()[:200]}")
+    mine, theirs = {}, {}
+    for path in FILES:
+        name = Path(path).name
+        if path in conflicted:
+            mine[name], theirs[name] = _version(f":2:{path}"), _version(f":3:{path}")
+        else:
+            mine[name] = theirs[name] = json.loads((REPO / path).read_text())
+    write_data(merge_data(mine, theirs))
+    must("add", *FILES)
+    must("commit", "--no-edit")
+    print(f"merged {behind} upstream commit(s); data conflicts resolved by content")
+    return behind
 
 
 def notify(text: str) -> None:
@@ -82,7 +160,12 @@ def main(argv) -> None:
             print("another run is in progress; skipped")
             return
         print(f"== {datetime.now():%Y-%m-%d %H:%M} daily run")
-        must("pull", "--rebase", "--autostash")
+        sync()
+        if "--sync-only" in argv:
+            if push:
+                must("push")
+                print("pushed")
+            return
         old = json.loads(run.DATA.read_text()) if run.DATA.exists() else {}
         run.main([])
         new = json.loads(run.DATA.read_text())
@@ -96,8 +179,8 @@ def main(argv) -> None:
         if not push:
             print("committed; not pushed (--no-push)")
             return
-        if git("push").returncode:  # the remote moved on: rebase once and retry
-            must("pull", "--rebase", "--autostash")
+        if git("push").returncode:  # the remote moved on during the run: merge once and retry
+            sync()
             must("push")
         print("pushed")
 

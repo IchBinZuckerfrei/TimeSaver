@@ -1,10 +1,11 @@
 """Per-job extras from the job description, cached in docs/data/details.json:
     {job id: {"yoe": "工作经验要求 as stated in the JD, else ''", "summary": "两句话中文概述",
               "grade": ..., "location": ..., "deadline": ...,   # as stated in the JD, else ''
-              "v": 2}}
+              "languages": "英语（必需）；法语（优先）",          # as stated in the JD, else ''
+              "v": 3}}
 
-grade / location / deadline only fill fields the scraper left empty (see merge()). Entries written
-before these fields existed have no "v"; a job that still lacks one of them is read once more.
+grade / location / deadline only fill fields the scraper left empty (see merge()). Entries from an
+older VERSION (before these fields existed) are read once more; their yoe/summary are kept.
 Postings whose description can't be fetched get {"na": True} after MAX_TRIES runs.
 
 The description comes from job["description"] when the source returned it with the list, else from
@@ -20,8 +21,9 @@ from scraper import llm
 from scraper.common import html_text, page_describe
 
 CACHE = Path(__file__).resolve().parent.parent / "docs" / "data" / "details.json"
-VERSION = 2
-FILL = ("grade", "location", "deadline")
+VERSION = 3
+FILL = ("grade", "location", "deadline")  # used only where the scraper left the job's field empty
+READ = FILL + ("languages",)              # read from the JD besides yoe / summary
 MAX_PER_RUN = 2000    # postings per run; the rest waits for the next run
 MAX_TRIES = 3         # runs that may fail on a posting before it is given up
 BATCH = 10            # postings per Claude call
@@ -44,6 +46,11 @@ application process.
 "Consultant"), else "".
 - location: the duty station as the posting states it (city and country, or "Home-based"), else "".
 - deadline: the application deadline the posting states, as YYYY-MM-DD, else "".
+- languages: the language requirements in Simplified Chinese, exactly as the posting states them, \
+saying which languages are required and which are desirable or an asset, e.g. \
+"英语（必需）；法语（优先）", "英语和法语（必需）；其他联合国正式语言（加分）", "英语或法语（必需）". \
+If the posting states no language requirement, return "" — do not infer it from the duty station, \
+the organization or general knowledge.
 
 Every field must come only from that posting's own text.
 
@@ -53,8 +60,8 @@ SCHEMA = {
     "type": "object",
     "properties": {"postings": {"type": "array", "items": {
         "type": "object",
-        "properties": {k: {"type": "string"} for k in ("id", "yoe", "summary") + FILL},
-        "required": ["id", "yoe", "summary", *FILL],
+        "properties": {k: {"type": "string"} for k in ("id", "yoe", "summary") + READ},
+        "required": ["id", "yoe", "summary", *READ],
         "additionalProperties": False}}},
     "required": ["postings"],
     "additionalProperties": False,
@@ -75,12 +82,12 @@ def key_text(text: str, head: int = 9000, extra: int = 2000) -> str:
 
 
 def needs(job: dict, entry: dict) -> str:
-    """'full' = no summary yet, 'fill' = has one but may supply missing fields, '' = done."""
+    """'full' = no summary yet, 'fill' = read before VERSION added fields (keep its summary), '' = done."""
     if entry.get("tries", 0) >= MAX_TRIES:
         return ""
     if "summary" not in entry:
         return "full"
-    if entry.get("v", 1) < VERSION and not entry.get("na") and any(not job.get(k) for k in FILL):
+    if entry.get("v", 1) < VERSION and not entry.get("na"):
         return "fill"
     return ""
 
@@ -88,7 +95,7 @@ def needs(job: dict, entry: dict) -> str:
 def clean(d: dict) -> dict:
     """A model or hand-written entry -> the cached form."""
     out = {"yoe": (d.get("yoe") or "").strip(), "summary": (d.get("summary") or "").strip()}
-    for k in FILL:
+    for k in READ:
         v = (d.get(k) or "").strip()
         if k == "deadline" and not DATE.match(v):
             v = ""
@@ -102,6 +109,7 @@ def merge(job: dict, entry: dict) -> None:
     job["yoe"] = entry.get("yoe", "")
     job["summary"] = entry.get("summary", "")
     job["no_jd"] = bool(entry.get("na"))
+    job["languages"] = entry.get("languages", "")
     for k in FILL:
         if not job.get(k) and entry.get(k):
             job[k] = entry[k]
@@ -173,14 +181,14 @@ def update(jobs: list, describers: dict) -> dict:
                         if err and "summary" in old:
                             continue  # Claude call failed on a 'fill' read: try again next run
                         failed(j, err or "missing from reply", False)
-                    elif "summary" in old:  # 'fill': keep the summary already shown
+                    elif "summary" in old:  # 'fill': keep the yoe/summary already shown
                         cache[j["id"]] = dict(d, yoe=old.get("yoe", ""), summary=old["summary"])
                         n_fill += 1
                     else:
                         cache[j["id"]] = d
                         n_new += 1
         left = sum(1 for j in jobs if needs(j, cache.get(j["id"], {})))
-        print(f"details: {n_new} new, {n_fill} re-read for missing fields, {n_failed} failed, "
+        print(f"details: {n_new} new, {n_fill} re-read for newer fields, {n_failed} failed, "
               f"{len(todo) - len(ready)} without a description; {left} left for later runs")
     elif todo:
         print(f"details: {len(todo)} postings to read (claude CLI not found)")

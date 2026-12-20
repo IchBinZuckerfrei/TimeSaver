@@ -389,13 +389,20 @@ def successfactors(org: str, base: str, dayfirst: bool = False, default_grade: s
 
 
 def successfactors_unify(org: str, base: str, locale: str = "en_GB") -> list:
-    """Newer SuccessFactors 'Unify' career sites that load results via JSON (e.g. ILO)."""
+    """Newer SuccessFactors 'Unify' career sites that load results via JSON (e.g. IDB, AIIB).
+    Pages are only stable when sorted (sortBy "" overlaps and skips jobs), so sort by date and
+    dedupe. Dates follow the locale: en_US gives M/D/YY, en_GB D/M/YYYY."""
+    us = locale == "en_US"
+    fmts = ("%m/%d/%y", "%m/%d/%Y") if us else ("%d/%m/%Y", "%d/%m/%y")
+
+    def date(text):
+        return iso_date(text, formats=fmts) if text else ""
     page = get(base + "/search/", params={"q": "", "locale": locale}).text
     tok = re.search(r'CSRFToken\s*=\s*"([^"]+)"', page)
     headers = {"X-CSRF-Token": tok.group(1) if tok else "", "Content-Type": "application/json"}
-    out, n, total = [], 0, None
-    while total is None or len(out) < total:
-        body = {"locale": locale, "pageNumber": n, "sortBy": "", "keywords": "", "location": "",
+    out, seen, n, total = [], set(), 0, None
+    while total is None or len(seen) < total:
+        body = {"locale": locale, "pageNumber": n, "sortBy": "date", "keywords": "", "location": "",
                 "facetFilters": {}, "brand": "", "skills": [], "categoryId": 0,
                 "alertId": "", "rcmCandidateId": ""}
         r = session.post(base + "/services/recruiting/v1/jobs", data=json.dumps(body),
@@ -404,18 +411,53 @@ def successfactors_unify(org: str, base: str, locale: str = "en_GB") -> list:
         d = r.json()
         total = d.get("totalJobs") or 0
         res = d.get("jobSearchResult") or []
-        if not res:
+        if not res or all((x.get("response") or {}).get("id") in seen for x in res):
             break
         for x in res:
             j = x.get("response") or {}
+            if j.get("id") in seen:
+                continue
+            seen.add(j.get("id"))
             grade = " · ".join(v[0] for v in (j.get("filter4"), j.get("filter3")) if v)
             out.append(job(org, j["id"], j.get("unifiedStandardTitle", ""),
                            "%s/job/%s/%s-%s/" % (base, j.get("urlTitle", "job"), j["id"], locale),
                            location=", ".join(s.strip() for s in j.get("jobLocationShort") or []),
                            grade=grade, unit=", ".join(j.get("filter6") or []),
-                           posted=iso_date(j.get("unifiedStandardStart", ""), dayfirst=True),
-                           deadline=iso_date(j.get("unifiedStandardEnd", ""), dayfirst=True)))
+                           posted=date(j.get("unifiedStandardStart", "")),
+                           deadline=date(j.get("unifiedStandardEnd", ""))))
         n += 1
+    return out
+
+
+def _workable_location(j):
+    locs = [l for l in (j.get("locations") or []) if not l.get("hidden")]
+    if not locs:
+        locs = [{"city": j.get("city"), "country": j.get("country")}]
+    names = []
+    for l in locs:
+        name = ", ".join(x for x in (l.get("city"), l.get("country")) if x)
+        if name and name not in names:
+            names.append(name)
+    loc = "; ".join(names)
+    if j.get("telecommuting"):
+        loc = (loc + " (remote)").strip()
+    return loc
+
+
+def workable(org: str, account: str) -> list:
+    """Workable public widget API: every published job in one response, with the full
+    description HTML (details=true). Workable exposes no closing date."""
+    r = session.get("https://apply.workable.com/api/v1/widget/accounts/" + account,
+                    params={"details": "true"}, timeout=TIMEOUT)
+    r.raise_for_status()
+    out = []
+    for j in r.json().get("jobs", []):
+        grade = " · ".join(x for x in (j.get("experience"), j.get("employment_type")) if x)
+        out.append(job(org, j["shortcode"], j.get("title", ""),
+                       j.get("url") or "https://apply.workable.com/%s/j/%s/" % (account, j["shortcode"]),
+                       location=_workable_location(j), grade=grade, unit=j.get("department") or "",
+                       posted=iso_date(j.get("published_on") or j.get("created_at") or ""),
+                       description=j.get("description") or ""))
     return out
 
 
