@@ -1,11 +1,12 @@
 name: Scrape jobs
 
 on:
-  # Daily at midnight New York time. Cron is UTC-only, so both candidates are scheduled and the
+  # Daily just after midnight New York time (minute 23: GitHub delays top-of-hour schedules most).
+  # Cron is UTC-only, so both candidates are scheduled and the
   # "Check time zone" step keeps the one matching the current offset (EDT -04:00 / EST -05:00).
   schedule:
-    - cron: "0 4 * * *"
-    - cron: "0 5 * * *"
+    - cron: "23 4 * * *"
+    - cron: "23 5 * * *"
   workflow_dispatch:          # manual refresh: the site's refresh button or Actions -> Run workflow
 
 permissions:
@@ -25,8 +26,8 @@ jobs:
         run: |
           off=$(TZ=America/New_York date +%z)
           if [ "${{ github.event_name }}" != schedule ] \
-             || { [ "${{ github.event.schedule }}" = "0 4 * * *" ] && [ "$off" = -0400 ]; } \
-             || { [ "${{ github.event.schedule }}" = "0 5 * * *" ] && [ "$off" = -0500 ]; }; then
+             || { [ "${{ github.event.schedule }}" = "23 4 * * *" ] && [ "$off" = -0400 ]; } \
+             || { [ "${{ github.event.schedule }}" = "23 5 * * *" ] && [ "$off" = -0500 ]; }; then
             echo "go=true" >> "$GITHUB_OUTPUT"
           else
             echo "Not midnight in New York for this trigger (offset $off), skipping."
