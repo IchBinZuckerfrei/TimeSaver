@@ -144,7 +144,7 @@ function render(keep) {
     (state.quick !== "soon" || closesSoon(j, now)) &&
     (state.kind === "all" || kindOf(j) === state.kind) &&
     (state.orgs.size === 0 || state.orgs.has(j.org)) &&
-    (!q || [j.title, j.title_zh, j.location, j.grade, j.unit, j.org, ORG_ZH[j.org], j.summary].join(" ").toLowerCase().includes(q)));
+    (!q || [j.title, j.title_zh, j.location, j.grade, j.unit, j.org, ORG_ZH[j.org], j.summary, j.yoe, j.languages].join(" ").toLowerCase().includes(q)));
 
   const sort = $("sort")?.value || "marked";
   if (sort === "deadline") rows.sort((a, b) => (closesAt(a) ?? Infinity) - (closesAt(b) ?? Infinity));
@@ -194,6 +194,14 @@ function actionsHtml(j) {
     `${btn("restore", "undo", "移回主页", "取消标记，回到主页列表")}</div>`;
 }
 
+// experience and language requirements as stated in the job description (filled in by the daily run)
+function factsHtml(j) {
+  const chip = (cls, icon, label, text) =>
+    text ? `<span class="${cls}"><svg class="i"><use href="#i-${icon}"/></svg>${label}：${esc(text)}</span>` : "";
+  const html = chip("yoe", "brief", "经验要求", j.yoe) + chip("lang", "lang", "语言", j.languages);
+  return html ? `<div class="facts">${html}</div>` : "";
+}
+
 function cardHtml(j) {
   const fresh = VIEW === "main" && isNew(j);
   const metaParts = [j.grade, j.location, j.unit].filter(Boolean);
@@ -207,7 +215,7 @@ function cardHtml(j) {
         <div class="eyebrow"><span class="org" style="--h:${hue(j.org)}" title="${esc(ORG_ZH[j.org] || j.org)}">${esc(j.org)}</span>${fresh ? '<span class="new" title="上次访问之后新出现">新</span>' : ""}${marked}${gone}<span class="meta" title="${esc(metaParts.join(" · "))}">${meta}</span></div>
         <h3 class="title"><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a></h3>
         ${zh}
-        ${j.yoe ? `<div class="yoe"><svg class="i"><use href="#i-brief"/></svg>经验要求：${esc(j.yoe)}</div>` : ""}
+        ${factsHtml(j)}
         ${j.summary ? `<p class="summary">${esc(j.summary)}</p>` : ""}
       </div>
       <div class="side">
