@@ -179,9 +179,9 @@ function showRefresh(t) {
   const mins = Math.max(0, Math.round((Date.now() - t) / 6e4));
   const ago = mins < 1 ? "刚刚" : mins < 60 ? `${mins} 分钟前` : mins < 48 * 60 ? `${Math.floor(mins / 60)} 小时前` : `${Math.floor(mins / 1440)} 天前`;
   $("refreshed").textContent = t.toLocaleString("zh-CN", { month: "long", day: "numeric", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }) + " 更新";
-  $("ago").textContent = `${ago} · 每天美东凌晨 3 点自动刷新`;
-  $("status").classList.toggle("stale", mins > 26 * 60);
-  $("status").title = "时间按你电脑的时区显示；超过 26 小时未刷新时圆点变为橙色";
+  $("ago").textContent = `${ago} · 每天美东 8 点和 20 点自动刷新`;
+  $("status").classList.toggle("stale", mins > 14 * 60);
+  $("status").title = "时间按你电脑的时区显示；超过 14 小时未刷新时圆点变为橙色";
 }
 
 function actionsHtml(j) {
@@ -434,93 +434,6 @@ function setupScrolling() {
   top.addEventListener("click", () => scrollTo({ top: 0, behavior: reduceMotion() ? "auto" : "smooth" }));
 }
 
-// ---- manual refresh: dispatch the "Scrape jobs" workflow with the visitor's own token ----
-const REPO = location.hostname.endsWith(".github.io")
-  ? `${location.hostname.split(".")[0]}/${location.pathname.split("/")[1]}` : "IchBinZuckerfrei/TimeSaver";
-const WORKFLOW = `https://api.github.com/repos/${REPO}/actions/workflows/scrape.yml`;
-const ACTIONS_PAGE = `https://github.com/${REPO}/actions/workflows/scrape.yml`;
-
-function gh(path, opts = {}) {
-  return fetch(path, Object.assign({}, opts, { headers: {
-    Accept: "application/vnd.github+json",
-    Authorization: `Bearer ${store.get("ghToken")}`,
-  } }));
-}
-
-function setRefreshing(text) {
-  const b = $("refresh-btn");
-  b.disabled = !!text;
-  b.classList.toggle("busy", !!text);
-  b.querySelector("span").textContent = text || "立即刷新";
-}
-
-// Poll the newest run until it finishes, then wait for Pages to publish and reload.
-async function watchRun(since) {
-  setRefreshing("正在抓取…");
-  for (;;) {
-    await new Promise(r => setTimeout(r, 20e3));
-    try {
-      const r = await gh(`${WORKFLOW}/runs?per_page=1&event=workflow_dispatch`);
-      const run = (await r.json()).workflow_runs?.[0];
-      if (!run || run.created_at < since) continue;
-      if (run.status !== "completed") { setRefreshing("正在抓取…"); continue; }
-      if (run.conclusion !== "success") {
-        store.set("refreshSince", "");
-        setRefreshing(null);
-        toast("刷新失败，请到 GitHub Actions 查看");
-        return;
-      }
-      setRefreshing("正在发布…");
-      store.set("refreshSince", "");
-      await new Promise(r => setTimeout(r, 60e3));  // GitHub Pages redeploy
-      location.reload();
-      return;
-    } catch { /* network hiccup: keep polling */ }
-  }
-}
-
-async function dispatchRefresh() {
-  const since = new Date(Date.now() - 5e3).toISOString().slice(0, 19) + "Z";
-  setRefreshing("正在启动…");
-  try {
-    const r = await gh(`${WORKFLOW}/dispatches`, { method: "POST", body: JSON.stringify({ ref: "main" }) });
-    if (r.status === 401 || r.status === 403 || r.status === 404) {
-      store.set("ghToken", "");
-      setRefreshing(null);
-      toast("token 无效或没有 Actions 写权限，请重新设置");
-      return;
-    }
-    if (!r.ok) throw new Error(r.status);
-    store.set("refreshSince", since);
-    toast("已开始刷新，通常需要 10–20 分钟");
-    watchRun(since);
-  } catch {
-    setRefreshing(null);
-    toast("启动刷新失败，请稍后再试");
-  }
-}
-
-function setupRefresh() {
-  const btn = $("refresh-btn"), dlg = $("token-dialog");
-  if (!btn) return;
-  $("token-manual").href = ACTIONS_PAGE;
-  btn.addEventListener("click", () => {
-    if (store.get("ghToken")) return dispatchRefresh();
-    $("token-input").value = "";
-    dlg.showModal();
-  });
-  dlg.addEventListener("close", () => {
-    const t = $("token-input").value.trim();
-    if (dlg.returnValue === "save" && t) {
-      store.set("ghToken", t);
-      dispatchRefresh();
-    }
-  });
-  // a refresh started earlier (page reloaded or reopened) is still followed
-  const since = store.get("refreshSince");
-  if (since && store.get("ghToken") && Date.now() - Date.parse(since) < 60 * 6e4) watchRun(since);
-}
-
 // postings that still need a summary: reminder + the phrase to type in Claude Code
 function showTodo() {
   if (!$("todo")) return;
@@ -576,7 +489,6 @@ async function init() {
   $("more").addEventListener("click", () => showMore());
   setupStats();
   setupBackup();
-  setupRefresh();
   setupScrolling();
   if (VIEW === "saved" && location.hash === "#archived") {
     state.tab = "archived";

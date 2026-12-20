@@ -47,11 +47,6 @@ h1 { margin: 0; font-size: clamp(25px, 3.4vw, 34px); line-height: 1.12; font-wei
 .hbtn:hover { border-color: var(--accent); color: var(--accent-strong); }
 .hbtn b { font-weight: 700; color: var(--accent-strong); }
 .hbtn .sep { color: var(--faint); }
-.hbtn.solid { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
-.hbtn.solid:hover { background: var(--accent-strong); color: #fff; }
-.hbtn:disabled { background: var(--accent-soft); border-color: var(--accent-soft); color: var(--accent-strong); cursor: default; }
-.hbtn.busy svg { animation: spin 1.2s linear infinite; }
-@keyframes spin { to { transform: rotate(360deg); } }
 .back { display: inline-flex; align-items: center; gap: 4px; margin-bottom: 10px; color: var(--accent);
   font-size: 14px; text-decoration: none; }
 .back:hover { text-decoration: underline; }
@@ -227,25 +222,6 @@ h1 { margin: 0; font-size: clamp(25px, 3.4vw, 34px); line-height: 1.12; font-wei
 .toast.show { opacity: 1; pointer-events: auto; transform: translate(-50%, 0); }
 .toast button { margin-right: -8px; padding: 5px 12px; border: 0; border-radius: 8px; background: rgba(255, 255, 255, .14);
   color: #a9cdff; font-weight: 600; cursor: pointer; }
-
-/* ---- token dialog ---- */
-.modal { width: calc(100% - 32px); max-width: 460px; padding: 22px; border: 1px solid var(--line); border-radius: 16px;
-  background: var(--panel); color: var(--text); box-shadow: 0 12px 40px rgba(0, 0, 0, .25); }
-.modal::backdrop { background: rgba(10, 20, 35, .45); }
-.modal h2 { margin: 0 0 8px; font-size: 18px; }
-.modal p, .modal ol { margin: 0 0 10px; font-size: 14px; color: var(--muted); }
-.modal ol { padding-left: 20px; }
-.modal a { color: var(--accent); }
-.modal input { width: 100%; margin: 4px 0 14px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px;
-  background: var(--field); color: var(--text); font-size: 16px; outline: none; }
-.modal input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
-.modal-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
-.modal-actions .grow { flex: 1; }
-.mbtn { height: 38px; padding: 0 16px; border: 1px solid var(--line-2); border-radius: 9px; background: var(--panel);
-  color: var(--text); font-size: 14px; cursor: pointer; }
-.mbtn:hover { border-color: var(--accent); color: var(--accent-strong); }
-.mbtn.primary { background: var(--accent); border-color: var(--accent); color: var(--panel); font-weight: 600; }
-.mbtn.primary:hover { background: var(--accent-strong); color: var(--panel); }
 
 @media (max-width: 700px) {
   .wrap { padding: 0 16px; }

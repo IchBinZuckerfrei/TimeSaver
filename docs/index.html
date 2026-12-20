@@ -18,7 +18,6 @@
   <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
   <symbol id="i-archive" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="4.5" rx="1"/><path d="M5 8.5V19a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8.5M10 12.5h4"/></symbol>
   <symbol id="i-undo" viewBox="0 0 24 24"><path d="M9 7 4.5 11.5 9 16"/><path d="M4.5 11.5H15a4.5 4.5 0 0 1 0 9h-2"/></symbol>
-  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 11.5A8 8 0 0 0 6.3 6.3L4 8.5M4 4v4.5h4.5M4 12.5a8 8 0 0 0 13.7 5.2l2.3-2.2M20 20v-4.5h-4.5"/></symbol>
   <symbol id="i-brief" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8.5 7V5.5a1.5 1.5 0 0 1 1.5-1.5h4a1.5 1.5 0 0 1 1.5 1.5V7M3 12.5h18"/></symbol>
 </svg>
 
@@ -37,7 +36,6 @@
       </div>
       <div class="head-actions">
         <a class="hbtn" id="saved-link" href="saved.html" title="查看已申请和已归档的岗位"></a>
-        <button class="hbtn solid" id="refresh-btn" type="button" title="立即重新抓取所有机构的岗位"><svg class="i"><use href="#i-refresh"/></svg><span>立即刷新</span></button>
       </div>
     </div>
     <div class="stats" id="stats">
@@ -92,24 +90,6 @@
 
 <button class="to-top" id="to-top" type="button" title="回到顶部" aria-label="回到顶部"><svg class="i"><use href="#i-top"/></svg></button>
 
-<dialog class="modal" id="token-dialog">
-  <form method="dialog">
-    <h2>设置一键刷新</h2>
-    <p>网页本身不能直接启动 GitHub 的抓取任务，需要一个只对本仓库有效的 GitHub token。它只保存在这台设备的浏览器里，不会上传到网站。</p>
-    <ol>
-      <li>打开 <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub → 新建 fine-grained token</a></li>
-      <li>Repository access 选 <b>Only select repositories → TimeSaver</b></li>
-      <li>Permissions → Repository permissions → <b>Actions: Read and write</b>，生成后复制</li>
-    </ol>
-    <input type="password" id="token-input" placeholder="粘贴 token（github_pat_…）" autocomplete="off">
-    <div class="modal-actions">
-      <a class="link-btn" id="token-manual" target="_blank" rel="noopener">不设置，去 GitHub 页面手动运行</a>
-      <span class="grow"></span>
-      <button value="cancel" class="mbtn">取消</button>
-      <button value="save" class="mbtn primary" id="token-save">保存并刷新</button>
-    </div>
-  </form>
-</dialog>
 
 <script src="app.js"></script>
 </body>
