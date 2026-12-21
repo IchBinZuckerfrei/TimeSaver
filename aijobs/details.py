@@ -31,6 +31,8 @@ READ = FILL + ("degree",)                  # read from the JD besides yoe / summ
 MAX_PER_RUN = 400     # postings per run (keeps a run well under daily.TIME_LIMIT); the rest waits
 MAX_TRIES = 3         # runs that may fail on a posting before it is given up
 BATCH = 10            # postings per Claude call
+MIN_TEXT = 300        # characters of JD below which a page is taken as having none ...
+MIN_TEXT_ZH = 100     # ... Chinese JDs (ByteDance China, Tencent) say as much in far fewer
 WORKERS = 4           # Claude calls at a time
 YEARS = re.compile(r"\b(years?|yrs?)\b|\$|€|£|salary|pay range|compensation", re.I)
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
@@ -162,7 +164,7 @@ def update(jobs: list, describers: dict) -> dict:
 
         ready = []
         for j, text, err in fetched:
-            if len(text) >= 300:
+            if len(text) >= (MIN_TEXT_ZH if re.search(r"[\u4e00-\u9fff]{20}", text) else MIN_TEXT):
                 ready.append((j, text))
             else:
                 failed(j, err or "description not available", True)
