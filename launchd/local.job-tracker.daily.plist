@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
-<!-- Job tracker: scrape, Claude extras, commit and push, at 8:00 and 20:00 local time.
+<!-- Job tracker: scrape, Claude extras, commit and push, once a day at 4:00 local time.
      A run missed while the Mac sleeps starts on wake. The repo lives in ~/job-tracker, not on the
      Desktop: macOS (TCC) blocks launchd jobs from reading ~/Desktop.
      Install:  mkdir -p ~/Library/Logs/job-tracker
@@ -25,13 +25,7 @@
   <array>
     <dict>
       <key>Hour</key>
-      <integer>8</integer>
-      <key>Minute</key>
-      <integer>0</integer>
-    </dict>
-    <dict>
-      <key>Hour</key>
-      <integer>20</integer>
+      <integer>4</integer>
       <key>Minute</key>
       <integer>0</integer>
     </dict>

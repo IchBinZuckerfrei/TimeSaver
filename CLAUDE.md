@@ -15,7 +15,7 @@ The site's second tab, 「AI 岗位」 (big tech and AI labs, no software engine
 - The repo lives in `~/job-tracker`; `~/Desktop/job-tracker` is only a symlink (macOS blocks launchd
   jobs from reading ~/Desktop). Use the real path in launchd and scripts.
 - launchd job `local.job-tracker.daily` (template: `launchd/local.job-tracker.daily.plist`, installed
-  in `~/Library/LaunchAgents/`) runs `python3 -m scraper.daily` at 8:00 and 20:00 with miniforge
+  in `~/Library/LaunchAgents/`) runs `python3 -m scraper.daily` once a day at 4:00 with miniforge
   Python (`/Users/fermi/miniforge3/bin/python3`): pull → scrape → Claude extras → health check
   (macOS notification) → commit `docs/data/{jobs,details,zh}.json` → push. Log:
   `~/Library/Logs/job-tracker/daily.log`. `--no-push` for testing.
@@ -27,6 +27,11 @@ The site's second tab, 「AI 岗位」 (big tech and AI labs, no software engine
   stated in the text**, never inferred from grade, title, duty station or outside sources; "" when
   the text states no number of years / no language requirement. The site shows all of these on
   each card, so every posting should have them.
+- Claude usage is the user's own, so keep it small: Haiku by default (Sonnet only as fallback,
+  never Opus for bulk reads); each posting is read once (no re-reads to backfill a new field);
+  `CLAUDE_TOKEN_BUDGET` (default 500,000 per run, shared with the AI tab) caps a run, and once a
+  call shows Claude's usage limit, every later call raises `llm.Stopped` without starting the CLI.
+  Callers leave stopped postings for the next run without counting a try.
 
 ## 「处理新岗位」 (manual fallback)
 

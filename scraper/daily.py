@@ -1,4 +1,4 @@
-"""The local scheduled run (launchd, 8:00 and 20:00): sync with GitHub, scrape with Claude extras,
+"""The local scheduled run (launchd, daily at 4:00): sync with GitHub, scrape with Claude extras,
 check source health, commit the data and push it (Pages serves docs/).
 
     python -m scraper.daily               # what launchd runs
@@ -21,7 +21,7 @@ import traceback
 from datetime import datetime, timezone
 from pathlib import Path
 
-from scraper import details, run
+from scraper import details, llm, run
 
 REPO = Path(__file__).resolve().parent.parent
 LOCK = REPO / ".cache" / "daily.lock"
@@ -169,6 +169,8 @@ def main(argv) -> None:
         old = json.loads(run.DATA.read_text()) if run.DATA.exists() else {}
         run.main([])
         new = json.loads(run.DATA.read_text())
+        print(f"claude: {llm.spent():,} tokens this run (budget {llm.TOKEN_BUDGET:,})"
+              + (f"; stopped: {llm.stopped()}" if llm.stopped() else ""))
         alert(problems(old, new))
 
         must("add", *FILES)
