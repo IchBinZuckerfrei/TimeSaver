@@ -4,19 +4,26 @@ AI roles at big tech companies and AI labs, **without software engineering**, sh
 「AI 岗位」 tab of the site (`docs/ai/`, data in `docs/ai/data/`). Same pipeline as `scraper/`
 (international organizations): `aijobs/{run,details,translate,pending,daily}.py` are adapted copies;
 `scraper.common`, `scraper.boards` and `scraper.llm` are imported, not copied (`aijobs/boards.py`
-adds Ashby pay ranges, SmartRecruiters and ByteDance's hiring system).
+adds Ashby pay ranges, SmartRecruiters, Gem, Rippling's ATS and ByteDance's hiring system).
 
 Sources: one module per company in `aijobs/sources/`: OpenAI, Anthropic, Google DeepMind, Google,
 Microsoft, Amazon, Apple, ByteDance (global site plus the China experienced-hire site 社招; campus
 hiring 校招 is not read), TikTok (both over `aijobs.boards.bytedance_ats`), Tencent (腾讯, its
 careers JSON API), plus the user's watch list (about 100 AI labs, AI startups and tech
-companies, each a few lines over `aijobs.boards.ashby`, `scraper.boards.greenhouse` or
-`aijobs.boards.smartrecruiters`); `python3 -m aijobs.run openai apple` tests modules without
-writing files. Watch-list labs and AI-native companies are in `roles.AI_NATIVE` (all postings
-count as AI roles); the other watch-list companies only keep postings naming AI. New companies
-also go in `GROUPS` in `docs/ai/app.js`. Not found on a public board (stealth or own site):
-Mistral, SSI, Skild AI, Rippling, Deel, Superhuman, Decart, Modular, Sakana, AI21, Kyutai,
-EvolutionaryScale and others.
+companies, each a few lines over `aijobs.boards.ashby`, `scraper.boards.greenhouse`,
+`aijobs.boards.smartrecruiters`, `.gem` or `.rippling`); `python3 -m aijobs.run openai apple`
+tests modules without writing files. Watch-list labs and AI-native companies are in
+`roles.AI_NATIVE` (all postings count as AI roles); the other watch-list companies only keep
+postings naming AI. New companies also go in `GROUPS` in `docs/ai/app.js`. Not found on Ashby,
+Greenhouse, Lever (US and EU), Workable, Gem, Recruitee, Personio or Rippling (checked
+2026-12-21; stealth or own site): Mistral, SSI, Skild AI, Deel, Superhuman, Decart, Sakana, AI21,
+Kyutai, EvolutionaryScale, Tripo AI, Glov, Erebor, Gray Swan, Roze, Project Prometheus, General
+Intuition, Flapping Airplanes, Unconventional AI, Core Automation, Emulate, Applied Compute,
+Flourish, Magic, Arda, Fundamental Research Labs, Ndea, AAI, Essential AI, Merge Labs, Isara,
+Intelligent Machines, Dream Labs, Elorian, Standard Intelligence, EquiLibre, Subquadratic,
+Gradium, Corma, Revolution Labs, Sooth Labs, Edison Scientific. Same-name boards that belong to
+other companies: Ashby `magic` (Loyalist), `merge` (Merge API), `vastai` (Vast.ai, not Tripo's
+VAST), Greenhouse `flourish` (a fintech).
 Google and DeepMind share one read of Google Careers (`aijobs/google_careers.py`).
 Not covered: Meta (metacareers.com answers 400 to non-browser requests) and NVIDIA (Workday 429).
 No bot-protection workarounds.
@@ -25,7 +32,9 @@ No bot-protection workarounds.
 
 `roles.select()` keeps AI roles (every AI-lab posting; elsewhere AI named in the title or team),
 drops software engineering (titles saying Software / SDE / SWE / Developer, and other engineering
-except ML / research / applied-AI engineering and customer-facing solutions roles), corporate
+except ML / research / applied-AI engineering and customer-facing solutions roles; "Member of
+Technical Staff, Post-Training" is judged by its specialty like "Post-Training Engineer",
+`roles.as_engineer()`, and a bare "Member of Technical Staff" is engineering), corporate
 support functions and hardware. Chinese titles (ByteDance China, Tencent) have their own `ZH_*`
 patterns, applied to the role part of the title without the team names around it (`roles.role()`:
 "微信搜索-AI Infra 工程师-大模型推理方向" → "AI Infra 工程师"); ByteDance's own job categories

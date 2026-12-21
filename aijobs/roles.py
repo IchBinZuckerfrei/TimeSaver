@@ -19,20 +19,20 @@ AI_LABS = {"Anthropic", "OpenAI", "Google DeepMind"}
 # Other watch-list companies (fintech, general software, autonomy, GPU clouds, biotech) are
 # not listed, so only postings naming AI in the title or team are kept there.
 AI_NATIVE = {
-    "AGI Inc", "AMI Labs", "Aaru", "Adaption Labs", "Aire", "Axiom Math", "Basecamp Research",
-    "Baseten", "Bolt", "Cartesia", "Chai Discovery", "Cognition", "Cohere", "CuspAI",
-    "Eka Robotics", "ElevenLabs", "Embo", "Engram", "Fireworks AI", "Forus", "Fundamental",
-    "Generalist AI", "Genesis AI", "Goodfire", "H Company", "Hark", "Harmonic", "Harvey",
-    "Higgsfield", "Humans&", "Imbue", "Ineffable Intelligence", "Inflection AI", "Inherent",
-    "Isomorphic Labs", "Legora", "Lila Sciences", "Liquid AI", "Luma AI", "Mercor", "Midjourney",
-    "Mind Robotics", "Mirendil", "Modal", "Nous Research", "Odyssey", "OpenArt", "Outset",
-    "Peec AI", "Periodic Labs", "Perplexity", "Physical Intelligence",
-    "Physical Superintelligence", "Pika", "Poetiq", "Poolside", "Prime Intellect",
-    "Radical Numerics", "Recursive Superintelligence", "Reflection AI", "Reka", "Rhoda AI",
-    "River AI", "Rogo", "Runway", "Sarvam AI", "Scale AI", "Scaled Cognition", "Serval", "Sierra",
-    "Simile", "Stability AI", "Suno", "Surge AI", "Taste Labs", "Tessera Labs",
-    "Thinking Machines Lab", "Together AI", "Typesafe", "Veeda AI", "Warp Sciences", "Wispr Flow",
-    "World Labs", "Xaira Therapeutics", "Zyphra", "fal",
+    "AGI Inc", "AMI Labs", "Aaru", "Adaption Labs", "Aire", "Arcee AI", "Axiom Math",
+    "Basecamp Research", "Baseten", "Bolt", "Cartesia", "Chai Discovery", "Cognition", "Cohere",
+    "CuspAI", "DiscoveryLoop", "Eka Robotics", "ElevenLabs", "Embo", "Engram", "Fireworks AI",
+    "Forus", "Fundamental", "Generalist AI", "Genesis AI", "Goodfire", "H Company", "Hark",
+    "Harmonic", "Harvey", "Higgsfield", "Humans&", "Imbue", "Inception Labs",
+    "Ineffable Intelligence", "Inflection AI", "Inherent", "Isomorphic Labs", "Legora",
+    "Lila Sciences", "Liquid AI", "Luma AI", "Mercor", "Midjourney", "Mind Robotics", "Mirendil",
+    "Modal", "Modular", "Nous Research", "Odyssey", "OpenArt", "Outset", "Peec AI", "Periodic Labs",
+    "Perplexity", "Physical Intelligence", "Physical Superintelligence", "Pika", "Poetiq",
+    "Poolside", "Prime Intellect", "Radical Numerics", "Recursive Superintelligence",
+    "Reflection AI", "Reka", "Rhoda AI", "River AI", "Rogo", "Runway", "Sarvam AI", "Scale AI",
+    "Scaled Cognition", "Serval", "Sierra", "Simile", "Stability AI", "Suno", "Surge AI",
+    "Taste Labs", "Tessera Labs", "Thinking Machines Lab", "Together AI", "Typesafe", "Veeda AI",
+    "Warp Sciences", "Wispr Flow", "World Labs", "Xaira Therapeutics", "Zyphra", "fal",
 }
 
 AI = re.compile(
@@ -54,10 +54,12 @@ ENGINEER = re.compile(r"(?i)\b(engineers?|engineering|eng\b|" + DEV + r"|program
                       r"member of (the )?technical staff|architects?)\b")
 SOFTWARE = re.compile(r"(?i)\b(software|SDE\w*|SWE\w*|full[- ]?stack|front[- ]?end|back[- ]?end|"
                       r"programmers?|" + DEV + r")\b")
+MTS = re.compile(r"(?i)\bmember of (the )?technical staff\b[\s,:–|-]*")
 _ENG_END = r"[\w ,/&()+-]{0,30}\b(engineers?|engineering|architects?|architecture)\b"
 # engineering titles that stay, in their own tracks: ML / AI / research engineering ...
 ML_ENG = re.compile(r"(?i)\b(machine learning|ML|AI|research|applied AI|deep learning|LLMs?|NLP|"
-                    r"computer vision|prompt|model\w*|algorithm\w*|RE/RS)\b" + _ENG_END +
+                    r"computer vision|prompt|model\w*|algorithm\w*|RE/RS|reinforcement learning|RL|"
+                    r"(pre|post)[- ]?training|training)\b" + _ENG_END +
                     r"|\b(research|ML|AI) (engineering )?(manager|lead)\b")
 # ... and customer-facing technical roles (solutions architects, forward-deployed engineers)
 SOLUTIONS_ENG = re.compile(r"(?i)\b(solutions?|sales|forward[- ]deployed|customer|field|"
@@ -210,6 +212,16 @@ def is_ai(org: str, j: dict) -> bool:
     return bool(AI.search(text) or ZH_AI.search(text) or (org in ORG_AI and ORG_AI[org].search(text)))
 
 
+def as_engineer(title: str) -> str:
+    """"Member of Technical Staff, Training" -> "Training engineer": a technical-staff title is
+    judged by its specialty (is_swe, track). A bare one stays as it is (engineering); one naming
+    its own engineering role is judged by that ("MTS - Data Platform Engineer, Frontier AI")."""
+    rest = MTS.sub("", title, 1).strip(" ,-–:|()")
+    if not rest or rest == title.strip(" ,-–:|()"):
+        return title
+    return rest if ENGINEER.search(rest) else rest + " engineer"
+
+
 def is_swe(title: str, unit: str = "") -> bool:
     if is_zh(title):
         r = role(title)
@@ -217,6 +229,7 @@ def is_swe(title: str, unit: str = "") -> bool:
             return False  # "客户端产品经理", "AI应用交付架构师"
         return bool(ZH_SOFTWARE.search(r) or SWE_UNIT.search(unit)
                     or ZH_ENGINEER.search(r) and not ZH_ML.search(r))
+    title = as_engineer(title)
     if OTHER_ROLE.search(title) and not re.search(r"(?i)(engineering|software) manager", title):
         return False  # "Software Engineer (AI Solutions Product Manager)"
     if SOFTWARE.search(title) or SWE_UNIT.search(unit):
@@ -236,6 +249,7 @@ def is_support(j: dict) -> bool:
 
 def track(title: str) -> str:
     if not is_zh(title):
+        title = as_engineer(title)
         return next((name for name, en, _ in TRACKS if en.search(title)), "other")
     r = role(title)  # the role itself decides; "方向" in parentheses only if it names none
     for text in (bare(r), r):

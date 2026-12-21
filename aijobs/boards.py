@@ -1,7 +1,7 @@
 """Ashby with pay ranges. scraper/boards.ashby() doesn't request compensation and
 scraper.common.job() has no pay field, so OpenAI's board is read here; the rest of the posting
-is built the same way. Also SmartRecruiters and ByteDance's own hiring system (jobs.bytedance.com,
-lifeattiktok.com)."""
+is built the same way. Also SmartRecruiters, Gem, Rippling's ATS and ByteDance's own hiring system
+(jobs.bytedance.com, lifeattiktok.com)."""
 from datetime import datetime, timezone
 
 from scraper.boards import ASHBY_TYPES
@@ -38,6 +38,60 @@ def ashby(org: str, board: str) -> list:
                 description=j.get("descriptionHtml") or j.get("descriptionPlain") or "")
         d["salary"] = _pay(j.get("compensation") or {})
         out.append(d)
+    return out
+
+
+GEM_TYPES = {"full_time": "Full-time", "part_time": "Part-time", "intern": "Intern",
+             "internship": "Intern", "contract": "Contract", "temporary": "Temporary"}
+
+
+def gem(org: str, board: str) -> list:
+    """Gem public job board API (jobs.gem.com/<board>), with full descriptions."""
+    r = session.get("https://api.gem.com/job_board/v0/%s/job_posts/" % board, timeout=TIMEOUT)
+    r.raise_for_status()
+    out = []
+    for p in r.json():
+        locs = [(p.get("location") or {}).get("name") or ""] + [
+            ((o or {}).get("location") or {}).get("name") or "" for o in p.get("offices") or []]
+        loc = "; ".join(dict.fromkeys(x for x in locs if x))
+        if p.get("location_type") == "remote" and "remote" not in loc.lower():
+            loc = (loc + " (remote)").strip()
+        kind = p.get("employment_type") or ""
+        out.append(job(org, p["id"], (p.get("title") or "").strip(),
+                       p.get("absolute_url") or "https://jobs.gem.com/%s/%s" % (board, p["id"]),
+                       location=loc, grade=GEM_TYPES.get(kind, kind),
+                       unit=" · ".join(d["name"] for d in p.get("departments") or [] if d.get("name")),
+                       posted=iso_date(p.get("first_published_at") or ""),
+                       description=p.get("content") or p.get("content_plain") or ""))
+    return out
+
+
+def rippling(org: str, board: str) -> list:
+    """Rippling ATS public board API (ats.rippling.com/<board>/jobs), 100 a page. The list has no
+    description; the posting page is server-rendered, so the default page_describe() reads it."""
+    posts, page = {}, 0  # a posting is listed once per location
+    while True:
+        r = session.get("https://ats.rippling.com/api/v2/board/%s/jobs" % board,
+                        params={"page": page, "pageSize": 100}, timeout=TIMEOUT)
+        r.raise_for_status()
+        d = r.json()
+        for p in d.get("items") or []:
+            posts.setdefault(p["id"], [p, []])[1].extend(p.get("locations") or [])
+        page += 1
+        if page >= (d.get("totalPages") or 0):
+            break
+    out = []
+    for p, places in posts.values():
+        locs = []
+        for l in places:
+            name, country = l.get("name") or "", l.get("country") or ""
+            locs.append(name + (", " + country if country and country not in name else ""))
+        loc = "; ".join(dict.fromkeys(x for x in locs if x))
+        if any(l.get("workplaceType") == "REMOTE" for l in places) and "remote" not in loc.lower():
+            loc = (loc + " (remote)").strip()
+        out.append(job(org, p["id"], (p.get("name") or "").strip(),
+                       p.get("url") or "https://ats.rippling.com/%s/jobs/%s" % (board, p["id"]),
+                       location=loc, unit=(p.get("department") or {}).get("name") or ""))
     return out
 
 
