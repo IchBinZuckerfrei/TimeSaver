@@ -169,7 +169,7 @@ function showRefresh(t) {
   const mins = Math.max(0, Math.round((Date.now() - t) / 6e4));
   const ago = mins < 1 ? "刚刚" : mins < 60 ? `${mins} 分钟前` : mins < 48 * 60 ? `${Math.floor(mins / 60)} 小时前` : `${Math.floor(mins / 1440)} 天前`;
   $("refreshed").textContent = t.toLocaleString("zh-CN", { month: "long", day: "numeric", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }) + " 更新";
-  $("ago").textContent = `${ago} · 每天美东早上 8 点自动刷新`;
+  $("ago").textContent = `${ago} · 每天美东早上 4 点自动刷新`;
   $("status").classList.toggle("stale", mins > 26 * 60);
   $("status").title = "时间按你电脑的时区显示；超过 26 小时未刷新时圆点变为橙色";
 }

@@ -7,7 +7,8 @@ merges or pushes, and commits only FILES (`git commit -- <paths>`).
     python -m aijobs.daily     # by hand: same, under the same lock; commits, never pushes
 
 The scrape runs in a child process (python -m aijobs.run) that is killed after TIME_LIMIT, so the
-push of the main run never waits longer than that. A macOS notification reports AI sources that
+push of the main run never waits longer than that. The child gets what is left of this process's
+Claude token budget (scraper/llm.py), so the main run and the AI tab share one budget per day. A macOS notification reports AI sources that
 have been failing for STALE_HOURS or whose count dropped by half, each once until it recovers.
 """
 import fcntl
@@ -19,6 +20,7 @@ import sys
 from pathlib import Path
 
 from aijobs import run
+from scraper import llm
 from scraper.daily import LOCK, git, must, notify, problems
 
 REPO = Path(__file__).resolve().parent.parent
@@ -29,7 +31,10 @@ TIME_LIMIT = 45 * 60  # seconds
 
 def _scrape() -> None:
     """python -m aijobs.run in its own process group, killed with its claude calls at TIME_LIMIT."""
-    p = subprocess.Popen([sys.executable, "-m", "aijobs.run"], cwd=REPO, start_new_session=True)
+    left = 0 if llm.stopped() else max(0, llm.TOKEN_BUDGET - llm.spent())
+    env = dict(os.environ, CLAUDE_TOKEN_BUDGET=str(left))
+    print(f"AI: Claude token budget for this run {left:,}")
+    p = subprocess.Popen([sys.executable, "-m", "aijobs.run"], cwd=REPO, env=env, start_new_session=True)
     try:
         p.wait(timeout=TIME_LIMIT)
     except subprocess.TimeoutExpired:

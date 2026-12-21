@@ -56,8 +56,12 @@ def update(titles) -> dict:
     missing = sorted({t for t in titles if t and t not in cache})
     if missing and llm.available():
         def work(batch):
+            if llm.stopped():
+                return {}
             try:
                 return _translate_batch(batch)
+            except llm.Stopped:  # budget spent or Claude unavailable: the rest waits for the next run
+                return {}
             except Exception as e:  # the rest is retried next run
                 print(f"translate: batch failed: {type(e).__name__}: {e}"[:300])
                 return {}
@@ -66,7 +70,8 @@ def update(titles) -> dict:
         with ThreadPoolExecutor(max_workers=WORKERS) as pool:
             got = [d for part in pool.map(work, batches) for d in part.items()]
         cache.update(got)
-        print(f"translate: {len(got)} of {len(missing)} new titles translated")
+        print(f"translate: {len(got)} of {len(missing)} new titles translated"
+              + (f"; stopped: {llm.stopped()}" if llm.stopped() else ""))
     elif missing:
         print(f"translate: {len(missing)} titles untranslated (claude CLI not found)")
     live = set(titles)

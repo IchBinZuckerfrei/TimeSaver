@@ -8,7 +8,9 @@ location / deadline / salary only fill fields the scraper left empty (see merge(
 older VERSION (before newer fields existed) are read once more; their yoe/summary are kept.
 Same design as scraper/details.py (international organizations); the fields here suit
 technology-company postings. Claude is reached through scraper/llm.py.
-Postings whose description can't be fetched get {"na": True} after MAX_TRIES runs.
+Postings whose description can't be fetched get {"na": True} after MAX_TRIES runs. When the run's
+token budget is spent or Claude is unavailable (llm.Stopped), the rest waits for the next run
+without counting a try (as in scraper/details.py).
 
 The description comes from job["description"] when the source returned it with the list, else from
 the source module's describe(job), else the posting page. Claude is reached through the local
@@ -135,7 +137,7 @@ def update(jobs: list, describers: dict) -> dict:
     """describers: org -> describe(job) or None. Pops job["description"] from every job."""
     cache = load()
     todo = [j for j in jobs if needs(j, cache.get(j["id"], {}))][:MAX_PER_RUN]
-    if todo and llm.available():
+    if todo and llm.available() and not llm.stopped():
         def fetch(j):
             try:
                 return j, _description(j, describers.get(j["org"])), None
@@ -165,14 +167,21 @@ def update(jobs: list, describers: dict) -> dict:
         batches = [ready[i:i + BATCH] for i in range(0, len(ready), BATCH)]
 
         def ask(batch):
+            if llm.stopped():
+                return batch, None, None
             try:
                 return batch, _ask(batch), None
+            except llm.Stopped:
+                return batch, None, None
             except Exception as e:
                 return batch, {}, f"{type(e).__name__}: {e}"[:200]
 
-        n_new = n_fill = n_failed = 0
+        n_new = n_fill = n_failed = n_held = 0
         with ThreadPoolExecutor(max_workers=WORKERS) as pool:
             for batch, got, err in pool.map(ask, batches):
+                if got is None:  # not sent: budget spent or Claude unavailable; no try counted
+                    n_held += len(batch)
+                    continue
                 if err:
                     print(f"details: batch failed: {err}")
                 for j, _ in batch:
@@ -192,8 +201,10 @@ def update(jobs: list, describers: dict) -> dict:
         left = sum(1 for j in jobs if needs(j, cache.get(j["id"], {})))
         print(f"details: {n_new} new, {n_fill} re-read for newer fields, {n_failed} failed, "
               f"{len(todo) - len(ready)} without a description; {left} left for later runs")
+        if n_held:
+            print(f"details: {n_held} not sent: {llm.stopped()}")
     elif todo:
-        print(f"details: {len(todo)} postings to read (claude CLI not found)")
+        print(f"details: {len(todo)} postings to read ({llm.stopped() or 'claude CLI not found'})")
     for j in jobs:
         j.pop("description", None)
     live = {j["id"] for j in jobs}
