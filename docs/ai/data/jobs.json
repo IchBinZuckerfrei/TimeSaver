@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-21T03:25:51Z",
+ "updated": "2026-12-21T03:33:52Z",
  "sources": {
   "Aaru": {
    "ok": true,
    "error": null,
    "count": 26,
    "fetched": 38,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Adaption Labs": {
@@ -15,8 +15,8 @@
    "error": null,
    "count": 6,
    "fetched": 9,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "AGI Inc": {
@@ -24,8 +24,8 @@
    "error": null,
    "count": 3,
    "fetched": 5,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Aire": {
@@ -33,17 +33,17 @@
    "error": null,
    "count": 0,
    "fetched": 1,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Amazon": {
    "ok": true,
    "error": null,
    "count": 892,
-   "fetched": 6739,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "fetched": 6740,
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 59
   },
   "AMI Labs": {
@@ -51,8 +51,8 @@
    "error": null,
    "count": 5,
    "fetched": 9,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Anduril": {
@@ -60,8 +60,8 @@
    "error": null,
    "count": 35,
    "fetched": 2643,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 4
   },
   "Anthropic": {
@@ -69,8 +69,8 @@
    "error": null,
    "count": 444,
    "fetched": 722,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 11
   },
   "Apple": {
@@ -78,8 +78,8 @@
    "error": null,
    "count": 131,
    "fetched": 250,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 2
   },
   "Applied Intuition": {
@@ -87,8 +87,8 @@
    "error": null,
    "count": 20,
    "fetched": 243,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 1
   },
   "Axiom Math": {
@@ -96,8 +96,8 @@
    "error": null,
    "count": 1,
    "fetched": 3,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Baba": {
@@ -105,8 +105,8 @@
    "error": null,
    "count": 0,
    "fetched": 16,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Basecamp Research": {
@@ -114,8 +114,8 @@
    "error": null,
    "count": 6,
    "fetched": 10,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Baseten": {
@@ -123,8 +123,8 @@
    "error": null,
    "count": 62,
    "fetched": 111,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Bolt": {
@@ -132,17 +132,17 @@
    "error": null,
    "count": 2,
    "fetched": 2,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "ByteDance": {
    "ok": true,
    "error": null,
-   "count": 2389,
-   "fetched": 10693,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "count": 2387,
+   "fetched": 10691,
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 121
   },
   "Canva": {
@@ -150,8 +150,8 @@
    "error": null,
    "count": 0,
    "fetched": 39,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Cartesia": {
@@ -159,8 +159,8 @@
    "error": null,
    "count": 17,
    "fetched": 23,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 1
   },
   "Chai Discovery": {
@@ -168,8 +168,8 @@
    "error": null,
    "count": 18,
    "fetched": 24,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "ClickHouse": {
@@ -177,8 +177,8 @@
    "error": null,
    "count": 10,
    "fetched": 227,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Cognition": {
@@ -186,8 +186,8 @@
    "error": null,
    "count": 146,
    "fetched": 180,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Cohere": {
@@ -195,8 +195,8 @@
    "error": null,
    "count": 90,
    "fetched": 135,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Crusoe": {
@@ -204,8 +204,8 @@
    "error": null,
    "count": 9,
    "fetched": 245,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 1
   },
   "CuspAI": {
@@ -213,8 +213,8 @@
    "error": null,
    "count": 19,
    "fetched": 27,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 1
   },
   "Databricks": {
@@ -222,8 +222,8 @@
    "error": null,
    "count": 48,
    "fetched": 744,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 1
   },
   "Google DeepMind": {
@@ -231,8 +231,8 @@
    "error": null,
    "count": 108,
    "fetched": 135,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Discord": {
@@ -240,8 +240,8 @@
    "error": null,
    "count": 1,
    "fetched": 23,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Eka Robotics": {
@@ -249,8 +249,8 @@
    "error": null,
    "count": 6,
    "fetched": 14,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 1
   },
   "ElevenLabs": {
@@ -258,8 +258,8 @@
    "error": null,
    "count": 52,
    "fetched": 87,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Embo": {
@@ -267,8 +267,8 @@
    "error": null,
    "count": 4,
    "fetched": 8,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Engram": {
@@ -276,8 +276,8 @@
    "error": null,
    "count": 2,
    "fetched": 6,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "fal": {
@@ -285,8 +285,8 @@
    "error": null,
    "count": 39,
    "fetched": 56,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Fireworks AI": {
@@ -294,8 +294,8 @@
    "error": null,
    "count": 59,
    "fetched": 102,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 1
   },
   "Forus": {
@@ -303,8 +303,8 @@
    "error": null,
    "count": 35,
    "fetched": 53,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 1
   },
   "Fundamental": {
@@ -312,8 +312,8 @@
    "error": null,
    "count": 13,
    "fetched": 18,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Generalist AI": {
@@ -321,8 +321,8 @@
    "error": null,
    "count": 16,
    "fetched": 35,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 2
   },
   "Genesis AI": {
@@ -330,8 +330,8 @@
    "error": null,
    "count": 28,
    "fetched": 66,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Goodfire": {
@@ -339,8 +339,8 @@
    "error": null,
    "count": 10,
    "fetched": 16,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Google": {
@@ -348,8 +348,8 @@
    "error": null,
    "count": 300,
    "fetched": 2523,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 6
   },
   "H Company": {
@@ -357,8 +357,8 @@
    "error": null,
    "count": 21,
    "fetched": 26,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Hark": {
@@ -366,8 +366,8 @@
    "error": null,
    "count": 25,
    "fetched": 76,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Harmonic": {
@@ -375,8 +375,8 @@
    "error": null,
    "count": 5,
    "fetched": 13,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Harvey": {
@@ -384,8 +384,8 @@
    "error": null,
    "count": 156,
    "fetched": 317,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 1
   },
   "Higgsfield": {
@@ -393,8 +393,8 @@
    "error": null,
    "count": 71,
    "fetched": 103,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Humans&": {
@@ -402,8 +402,8 @@
    "error": null,
    "count": 0,
    "fetched": 2,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Imbue": {
@@ -411,8 +411,8 @@
    "error": null,
    "count": 2,
    "fetched": 3,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Ineffable Intelligence": {
@@ -420,8 +420,8 @@
    "error": null,
    "count": 0,
    "fetched": 4,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Inflection AI": {
@@ -429,8 +429,8 @@
    "error": null,
    "count": 2,
    "fetched": 4,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Inherent": {
@@ -438,8 +438,8 @@
    "error": null,
    "count": 0,
    "fetched": 0,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Isomorphic Labs": {
@@ -447,8 +447,8 @@
    "error": null,
    "count": 28,
    "fetched": 38,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "LatchBio": {
@@ -456,8 +456,8 @@
    "error": null,
    "count": 17,
    "fetched": 53,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Legora": {
@@ -465,8 +465,8 @@
    "error": null,
    "count": 178,
    "fetched": 319,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Lila Sciences": {
@@ -474,8 +474,8 @@
    "error": null,
    "count": 57,
    "fetched": 94,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Liquid AI": {
@@ -483,8 +483,8 @@
    "error": null,
    "count": 11,
    "fetched": 23,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Luma AI": {
@@ -492,8 +492,8 @@
    "error": null,
    "count": 8,
    "fetched": 10,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Mercor": {
@@ -501,8 +501,8 @@
    "error": null,
    "count": 48,
    "fetched": 95,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Microsoft": {
@@ -510,8 +510,8 @@
    "error": null,
    "count": 285,
    "fetched": 2022,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Midjourney": {
@@ -519,8 +519,8 @@
    "error": null,
    "count": 6,
    "fetched": 10,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Mind Robotics": {
@@ -528,8 +528,8 @@
    "error": null,
    "count": 12,
    "fetched": 34,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Mirendil": {
@@ -537,8 +537,8 @@
    "error": null,
    "count": 2,
    "fetched": 19,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Modal": {
@@ -546,8 +546,8 @@
    "error": null,
    "count": 37,
    "fetched": 70,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "NewLimit": {
@@ -555,8 +555,8 @@
    "error": null,
    "count": 0,
    "fetched": 14,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Notion": {
@@ -564,8 +564,8 @@
    "error": null,
    "count": 3,
    "fetched": 172,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Nous Research": {
@@ -573,8 +573,8 @@
    "error": null,
    "count": 6,
    "fetched": 12,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Odyssey": {
@@ -582,8 +582,8 @@
    "error": null,
    "count": 8,
    "fetched": 19,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "OpenAI": {
@@ -591,8 +591,8 @@
    "error": null,
    "count": 542,
    "fetched": 905,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "OpenArt": {
@@ -600,8 +600,8 @@
    "error": null,
    "count": 22,
    "fetched": 30,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Outset": {
@@ -609,8 +609,8 @@
    "error": null,
    "count": 26,
    "fetched": 32,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Panthalassa": {
@@ -618,8 +618,8 @@
    "error": null,
    "count": 0,
    "fetched": 56,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Peec AI": {
@@ -627,8 +627,8 @@
    "error": null,
    "count": 24,
    "fetched": 36,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Periodic Labs": {
@@ -636,8 +636,8 @@
    "error": null,
    "count": 13,
    "fetched": 27,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Perplexity": {
@@ -645,8 +645,8 @@
    "error": null,
    "count": 71,
    "fetched": 152,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Physical Intelligence": {
@@ -654,8 +654,8 @@
    "error": null,
    "count": 16,
    "fetched": 40,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Physical Superintelligence": {
@@ -663,8 +663,8 @@
    "error": null,
    "count": 1,
    "fetched": 7,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Pika": {
@@ -672,8 +672,8 @@
    "error": null,
    "count": 7,
    "fetched": 12,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Poetiq": {
@@ -681,8 +681,8 @@
    "error": null,
    "count": 1,
    "fetched": 2,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Poolside": {
@@ -690,8 +690,8 @@
    "error": null,
    "count": 1,
    "fetched": 4,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Prime Intellect": {
@@ -699,8 +699,8 @@
    "error": null,
    "count": 22,
    "fetched": 33,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Radical Numerics": {
@@ -708,8 +708,8 @@
    "error": null,
    "count": 7,
    "fetched": 18,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Ramp": {
@@ -717,8 +717,8 @@
    "error": null,
    "count": 5,
    "fetched": 183,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Recursive Superintelligence": {
@@ -726,8 +726,8 @@
    "error": null,
    "count": 3,
    "fetched": 7,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Reflection AI": {
@@ -735,8 +735,8 @@
    "error": null,
    "count": 17,
    "fetched": 40,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Reka": {
@@ -744,8 +744,8 @@
    "error": null,
    "count": 3,
    "fetched": 3,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Rhoda AI": {
@@ -753,8 +753,8 @@
    "error": null,
    "count": 16,
    "fetched": 45,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Ripple": {
@@ -762,8 +762,8 @@
    "error": null,
    "count": 0,
    "fetched": 99,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "River AI": {
@@ -771,8 +771,8 @@
    "error": null,
    "count": 9,
    "fetched": 22,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Rogo": {
@@ -780,8 +780,8 @@
    "error": null,
    "count": 75,
    "fetched": 99,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Runway": {
@@ -789,8 +789,8 @@
    "error": null,
    "count": 22,
    "fetched": 28,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Sarvam AI": {
@@ -798,8 +798,8 @@
    "error": null,
    "count": 26,
    "fetched": 45,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Scale AI": {
@@ -807,8 +807,8 @@
    "error": null,
    "count": 93,
    "fetched": 152,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Scaled Cognition": {
@@ -816,8 +816,8 @@
    "error": null,
    "count": 3,
    "fetched": 5,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Serval": {
@@ -825,8 +825,8 @@
    "error": null,
    "count": 47,
    "fetched": 73,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Sierra": {
@@ -834,8 +834,8 @@
    "error": null,
    "count": 121,
    "fetched": 192,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Simile": {
@@ -843,8 +843,8 @@
    "error": null,
    "count": 10,
    "fetched": 18,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Stability AI": {
@@ -852,17 +852,17 @@
    "error": null,
    "count": 1,
    "fetched": 5,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Stripe": {
    "ok": true,
    "error": null,
    "count": 30,
-   "fetched": 740,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "fetched": 739,
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Suno": {
@@ -870,8 +870,8 @@
    "error": null,
    "count": 20,
    "fetched": 44,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Surge AI": {
@@ -879,8 +879,8 @@
    "error": null,
    "count": 21,
    "fetched": 35,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Taste Labs": {
@@ -888,17 +888,17 @@
    "error": null,
    "count": 3,
    "fetched": 5,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Tencent": {
    "ok": true,
    "error": null,
-   "count": 410,
-   "fetched": 1905,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "count": 411,
+   "fetched": 1909,
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "TensorWave": {
@@ -906,8 +906,8 @@
    "error": null,
    "count": 3,
    "fetched": 48,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Tessera Labs": {
@@ -915,8 +915,8 @@
    "error": null,
    "count": 19,
    "fetched": 34,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Thinking Machines Lab": {
@@ -924,8 +924,8 @@
    "error": null,
    "count": 26,
    "fetched": 53,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "TikTok": {
@@ -933,8 +933,8 @@
    "error": null,
    "count": 643,
    "fetched": 3507,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Together AI": {
@@ -942,8 +942,8 @@
    "error": null,
    "count": 43,
    "fetched": 80,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Typesafe": {
@@ -951,8 +951,8 @@
    "error": null,
    "count": 13,
    "fetched": 19,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Veeda AI": {
@@ -960,8 +960,8 @@
    "error": null,
    "count": 5,
    "fetched": 14,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Verda": {
@@ -969,8 +969,8 @@
    "error": null,
    "count": 0,
    "fetched": 36,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Warp Sciences": {
@@ -978,8 +978,8 @@
    "error": null,
    "count": 5,
    "fetched": 14,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Waymo": {
@@ -987,8 +987,8 @@
    "error": null,
    "count": 63,
    "fetched": 312,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Wispr Flow": {
@@ -996,8 +996,8 @@
    "error": null,
    "count": 10,
    "fetched": 30,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "World Labs": {
@@ -1005,8 +1005,8 @@
    "error": null,
    "count": 5,
    "fetched": 8,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Xaira Therapeutics": {
@@ -1014,8 +1014,8 @@
    "error": null,
    "count": 7,
    "fetched": 7,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   },
   "Zyphra": {
@@ -1023,12 +1023,36 @@
    "error": null,
    "count": 10,
    "fetched": 16,
-   "checked": "2026-12-21T03:25:51Z",
-   "last_ok": "2026-12-21T03:25:51Z",
+   "checked": "2026-12-21T03:33:52Z",
+   "last_ok": "2026-12-21T03:33:52Z",
    "phd": 0
   }
  },
  "jobs": [
+  {
+   "id": "Tencent:2131387426915135488",
+   "org": "Tencent",
+   "title": "腾讯云-边缘AI推理高级产品架构师-出海方向",
+   "url": "https://careers.tencent.com/jobdesc.html?postId=2131387426915135488",
+   "location": "上海, 中国",
+   "grade": "",
+   "unit": "CSIG · 产品 · 音视频PaaS",
+   "posted": "2026-12-21",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "product",
+   "kind": "",
+   "regions": [
+    "china"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-21T03:33:52Z",
+   "title_zh": "",
+   "yoe": "8 年以上相关工作经验（本科及以上学历）；另在“工作经验”栏写明五年以上工作经验",
+   "summary": "负责边缘AI推理产品的售前架构，为出海等重点客户提供从资源选型、部署架构到全球接入的端到端推理方案。主导PoC与生产落地、性能压测与推理优化，并负责收入目标与本地销售通路建设。",
+   "no_jd": false,
+   "degree": "本科及以上学历，计算机/通信等相关专业（必需）"
+  },
   {
    "id": "Amazon:10619795",
    "org": "Amazon",
@@ -4918,30 +4942,6 @@
    "degree": "计算机或相关专业在读本科或硕士（必需）；有意实习结束后返校继续学业（优先）"
   },
   {
-   "id": "ByteDance:7633438259989907765",
-   "org": "ByteDance",
-   "title": "LLM Machine Learning Engineer, Vertical Search",
-   "url": "https://jobs.bytedance.com/en/position/7633438259989907765/detail",
-   "location": "Singapore",
-   "grade": "Regular",
-   "unit": "R&D · Machine learning",
-   "posted": "2026-04-27",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "eng",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-21T03:16:23Z",
-   "title_zh": "LLM机器学习工程师，垂直搜索",
-   "yoe": "",
-   "summary": "负责垂类搜索或短剧 App 搜索的相关性算法迭代优化，基于多模态技术理解图文或短剧内容，解决语义对齐和跨模态匹配等核心问题。 结合 LLM/VML 技术提升相关性与搜索质量，并负责算法模型的工程落地、训练推理部署优化及线上稳定性。",
-   "no_jd": false,
-   "degree": "计算机相关专业本科及以上（必需）"
-  },
-  {
    "id": "ByteDance:7672392998189959429",
    "org": "ByteDance",
    "title": "Visual Generation & Multimodal Evaluation Machine Learning Engineer Graduate (AML-Ark-US) - 2027 Start",
@@ -7170,7 +7170,7 @@
    "title_zh": "",
    "yoe": "",
    "summary": "",
-   "no_jd": false,
+   "no_jd": true,
    "degree": ""
   },
   {
@@ -9236,30 +9236,6 @@
    "summary": "负责抖音业务推荐算法的研发，运用深度学习、多任务学习等技术搭建推荐系统。与产品、运营团队紧密合作，制定算法策略以促进抖音生态的长期发展。",
    "no_jd": false,
    "degree": ""
-  },
-  {
-   "id": "ByteDance:7643812491278223669",
-   "org": "ByteDance",
-   "title": "Manager,Forward Deployed Engineering现场部署工程师负责人（AI产品方向）-火山引擎",
-   "url": "https://jobs.bytedance.com/experienced/position/7643812491278223669/detail",
-   "location": "北京",
-   "grade": "正式",
-   "unit": "研发",
-   "posted": "2026-05-25",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "eng",
-   "kind": "",
-   "regions": [
-    "china"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-21T03:16:23Z",
-   "title_zh": "",
-   "yoe": "5 年以上面向客户的技术架构和交付经验；2 年以上技术团队管理经验",
-   "summary": "带领现场部署工程师为客户快速开发AI应用原型，并推动其上线为生产级Agent系统。负责云上架构设计与客户环境集成，搭建评估与可观测性框架，并将可复用模式转化为产品需求。",
-   "no_jd": false,
-   "degree": "本科及以上学历，计算机、工程、数学等相关专业或同等实践经验"
   },
   {
    "id": "ByteDance:7618840454928402693",
@@ -17081,9 +17057,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "筛选适合平台用户的故事改编为AI短剧，完成IP选择与故事策划，并审核剧本质量。与制作组协作并结合大模型放大故事效果，保证项目上线质量。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，专业不限（必需）；有英语短剧剧本创作经验、爆款作品及责编经验者优先"
   },
   {
    "id": "ByteDance:7428080141189974298",
@@ -17105,7 +17081,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责国际化短视频核心推荐算法工作，将机器学习技术应用于混排、排序、召回、冷启动等场景以优化用户体验。与产品、运营团队协作制定算法策略，推动短视频生态长期发展。",
    "no_jd": false,
    "degree": ""
   },
@@ -17128,10 +17104,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年及以上AI产品相关工作经验（与“本科及以上学历”同条要求）",
+   "summary": "负责AI互动产物创作产品的规划与建设，打通需求表达、内容生成、预览编辑到发布的核心链路。推动Skill、Coding Agent等能力建设，并建立AI创作效果的评估与数据分析机制。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "ByteDance:7600048194904656133",
@@ -17153,9 +17129,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责TikTok国际化搜索评测体系设计，将业务目标抽象为可量化的评测任务与指标，并推动评测链路自动化与平台化。同时设计并落地大模型与Agent在意图理解、样本生成、结果判定等场景的应用。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）；计算机、人工智能、数据科学、统计学、数学或相关专业（优先）"
   },
   {
    "id": "ByteDance:7532047260961507592",
@@ -17177,7 +17153,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "研究推荐大模型的Scaling、LLM4Rec与生成式推荐方向，提升推荐模型的泛化、推理能力与算力利用率。探索各体裁的最佳Tokenize方案，推动生成式模型替换传统推荐模型落地。",
    "no_jd": false,
    "degree": ""
   },
@@ -17200,10 +17176,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上互联网产品经理经验（与“本科及以上学历”同条要求）",
+   "summary": "负责豆包爱学教师产品的规划、设计与迭代，深入教师真实工作场景以提升教学效率与体验。探索大模型在教师产品中的创新应用，协同算法与研发推进落地并建立效果评估机制。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "ByteDance:7369487256169793829",
@@ -17248,10 +17224,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上AI研发相关工作经验",
+   "summary": "深入理解客户业务场景，快速开发AI应用原型并推进至生产级Agent系统部署。对接客户应用API与数据系统，构建评估管道与可观测性框架，保障系统的准确性、安全性与稳定运行。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机、工程、数学等相关专业或同等实践经验（必需）"
   },
   {
    "id": "ByteDance:7698710238586128693",
@@ -17273,7 +17249,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "深入品牌商家与服务商的实际工作流程，识别高价值AI应用场景，并参与主Agent与数字专家的产品打磨。负责FDE客户共建、产品效果评估迭代以及产品GTM与客户持续经营。",
    "no_jd": false,
    "degree": ""
   },
@@ -17296,10 +17272,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "1 年及以上AI应用相关工作经验（与“本科及以上学历”同条要求）",
+   "summary": "面向服务体验与治理场景，运用大模型、Agent、Skills等能力设计并落地新的解决方案与工作流程。从具体场景切入推动方案验证与持续迭代，并联动跨团队推动项目落地。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "ByteDance:7605862255667005701",
@@ -17320,8 +17296,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5年以上互联网风控/治理策略相关经验",
+   "summary": "负责广告场景下具体业务线的风控治理策略全链路，包括风险识别、策略设计、落地推进和效果复盘，并应对素材变体、重叠帧/蒙层等新型对抗手段。推动机审策略、模型能力及AI Agent在审核风控流程中的落地，并对识别准确率、召回、申诉和成本等效果负责。",
    "no_jd": false,
    "degree": ""
   },
@@ -17344,10 +17320,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "1年及以上算法工程、模型部署或推理平台相关工作经验",
+   "summary": "负责国际支付场景专属统一模型推理平台的架构设计、核心模块开发与性能优化，支撑多框架模型的统一部署、调度与服务化。聚焦推理性能优化（量化、算子融合、显存优化等）并建设支付级模型服务标准体系，保障高可用、低延迟与合规。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机、软件工程、电子信息、自动化等相关专业（必需）"
   },
   {
    "id": "ByteDance:7706374860070897925",
@@ -17368,10 +17344,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "1-3年AI创新项目策划相关工作经验",
+   "summary": "负责面向大学生的AI创新项目策划，通过调研发现真实问题并设计项目主题、参与机制和成果目标。负责项目从策划到交付的全流程，协调高校、企业与学生等资源，并推动有潜力的作品开展用户体验验证。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "ByteDance:7682710675437160709",
@@ -17393,9 +17369,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责治理审核大模型知识库建设，将治理口径、证据要求和典型案例沉淀为人审与机审均可使用的规则，并保障两类规则口径一致。负责建设智能立规Agent，基于标注样本生成规则草案，并推动规则评测与接入审核流程。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历；数据、计算机、软件工程、人工智能等相关专业（优先）"
   },
   {
    "id": "ByteDance:7695767491572566277",
@@ -17417,9 +17393,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "深入AI项目，识别知识、内容和效果质量方面的关键问题，并建设内容体系、知识管理机制与评测标准。推动知识与评测能力产品化并复用到其他AI产品，建立从问题发现到结果验证的持续改进闭环与指标体系。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "ByteDance:7640010012058126597",
@@ -17440,10 +17416,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3年以上AI研发相关工作经验",
+   "summary": "深入理解客户业务场景，快速开发AI应用原型，并推进至生产级部署的Agent系统。在客户环境中设计并实现架构，连接客户的应用API与数据系统，并构建评估与可观测性框架以保障准确性、安全性和延迟要求。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机、工程、数学等相关专业或同等实践经验（必需）"
   },
   {
    "id": "ByteDance:7638474435041970437",
@@ -17465,9 +17441,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责番茄小说、畅听、今日头条等App的商业产品规划与推进，在提升用户体验的同时提升媒体收入。通过AI完成横向能力整合并分行业优化预算效率，建设基于AI的创新变现能力。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "ByteDance:7623370595116042549",
@@ -17488,10 +17464,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3年及以上产品经理工作经验",
+   "summary": "应用大模型技术提升国际化短视频App中Chatbot产品的用户体验，主导需求挖掘与方案设计。持续洞察用户需求、发现大模型产品落地场景并迭代优化，同时研究AIGC行业动态为产品发展提供战略指导。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）；计算机科学、人工智能或相关专业（优先）"
   },
   {
    "id": "ByteDance:7712425073902405941",
@@ -17537,9 +17513,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "挖掘模型短板并定义高价值数据，负责数据的采集、清洗、存储及管理，优化数据生产链路。设计数据生产策略与验收标准，运用数据挖掘与统计分析输出报告与可视化结果，为业务决策提供支持。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、统计学、数学、数据科学等相关专业，本科及以上学历（必需）"
   },
   {
    "id": "ByteDance:7424059856511060275",
@@ -17561,7 +17537,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "参与番茄系产品的推荐算法工作，在召回、排序、混排全链路中研究并应用深度学习、生成式推荐等技术以提升推荐效果。与产品、运营团队紧密合作，结合用户分析制定算法策略以优化产品体验。",
    "no_jd": false,
    "degree": ""
   },
@@ -17584,10 +17560,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年及以上互联网产品经验，至少 1 年 AI 产品经验",
+   "summary": "负责将大模型等AI能力落地到财经场景（如智能客服、AI助手、业务质检），独立完成需求分析、方案设计与模型评测。 通过用户洞察和数据分析持续打磨产品体验，并跟踪行业前沿技术为团队提供信息输入。",
    "no_jd": false,
-   "degree": ""
+   "degree": "大学本科及以上学历"
   },
   {
    "id": "ByteDance:7416311547859912998",
@@ -17633,9 +17609,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责国际电商商家端AI能力平台的产品运营，统一管理MCP、Skill、Knowledge三类供给，并对整体质量与生态健康度负责。 识别商家在入驻、发品、经营等场景中的问题，协同垂域团队建设供给，并基于核心指标与用户反馈持续优化平台。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，理工科背景优先"
   },
   {
    "id": "ByteDance:7665255532760041781",
@@ -17657,7 +17633,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责改进悟空浏览器的推荐系统，参与召回、排序、混排等通用推荐算法的创新与改进，优化数亿用户的阅读体验。 运用机器学习技术探索推荐与LLM结合的新边界，并将算法实践落地到实际业务中。",
    "no_jd": false,
    "degree": ""
   },
@@ -17681,7 +17657,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责Seedance、Seedream面向企业客户（To B）的评测体系整体设计，定义评测维度、指标、标准与流程。 深入理解客户与重点行业场景，将反馈转化为可执行的评测任务，并输出量化结论以支持模型能力优化。",
    "no_jd": false,
    "degree": ""
   },
@@ -17704,10 +17680,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "1 年以上大模型相关工作经验",
+   "summary": "深入探索LLM在编程、个人助理等场景中的应用，支持TRAE、扣子等业务的端到端Agent评测与调优。 负责制定评测标准、开发评测Agent与自动化评测基建，并构建高质量数据与Benchmark以度量Agent和模型能力。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机科学、人工智能、数学等相关专业"
   },
   {
    "id": "ByteDance:7393308002855422246",
@@ -17729,7 +17705,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "探索多模态理解、生成式AI与强化学习等前沿技术，聚焦文生图、生视频、生3D模型的SFT与RL技术突破。 通过高质量数据合成、偏好对齐、模型优化等手段提升创作垂类大模型能力，支撑公司核心业务落地。",
    "no_jd": false,
    "degree": ""
   },
@@ -17752,10 +17728,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上数据产品或业务线数据分析经验",
+   "summary": "负责抖音与直播业务的数据平台产品规划，探索自然语言对话式分析、智能归因等AI应用，降低业务用数门槛。 深耕多模态内容生态分析，设计数据模型与指标体系，并以数据驱动业务增长与商业决策。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "ByteDance:7673062398400219397",
@@ -17776,8 +17752,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上 To B 会销讲师、产品或销售培训经验",
+   "summary": "面向企业老板与高管，将To B AI产品能力转化为会销故事线与现场演示，负责主题演讲、产品演示和互动答疑。 同时沉淀标准课件、讲师手册与Demo脚本以培训伙伴讲师，并跟踪会销转化数据以优化内容。",
    "no_jd": false,
    "degree": ""
   },
@@ -17825,7 +17801,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责大规模预训练、持续学习与自主迭代，突破自然语料、多模态、上下文和记忆等方面的瓶颈。 研究大语言模型数据科学与Scaling机制，优化模型训练动态，提升训练与实验效率。",
    "no_jd": false,
    "degree": ""
   },
@@ -17849,9 +17825,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责计算机视觉算法研发，将前沿CV技术落地到抖音直播场景，提升直播内容表现与互动能力。 同时支持大模型训练与推理相关的视觉、多模态算法处理，保障大模型算法的落地效果。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机/数学相关专业"
   },
   {
    "id": "ByteDance:7366450100144523570",
@@ -17873,9 +17849,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责开发和优化字节跳动公司级大模型推理框架，通过GPU、CUDA性能优化打造业界领先的高性能LLM推理引擎。与算法部门联合优化算法与系统，并调研引入机器学习系统前瞻技术。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机/电子/自动化/软件等相关专业；有AI工程优化经验的优先"
   },
   {
    "id": "ByteDance:7715372452683991349",
@@ -17896,8 +17872,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "1–3年产品、技术支持、解决方案或相关领域工作经验",
+   "summary": "快速搭建可落地的轻量级解决方案，如数据处理脚本、自动化工作流或内部工具，并验证后推动产品化。深入业务流程识别效率瓶颈，独立完成从需求定义到工具交付的全流程，并通过数据监控持续优化数据生产流程。",
    "no_jd": false,
    "degree": ""
   },
@@ -17921,7 +17897,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责平台账号及API使用的风险治理，识别违规转售、关联账号套利及异常调用等行为，并持续优化处置策略。建立客户价值分层与风险分级体系，平衡客户体验、业务增长与平台收益保护。",
    "no_jd": false,
    "degree": ""
   },
@@ -17944,10 +17920,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "1-3年医疗AI或互联网医疗健康产品经理经验",
+   "summary": "负责医疗AI产品与线下医疗场景、健康数据融合的产品规划与设计，推动B端/G端产品从0到1搭建与持续迭代。协同外部合作方及研发、设计、运营团队推进项目落地，并跟踪服务覆盖率、用户留存等指标。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历；医学、药学、公共卫生等相关专业背景优先"
   },
   {
    "id": "ByteDance:7603268555690297653",
@@ -17969,9 +17945,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责国际化搜索热点发现、事件聚类、趋势判断等模型能力的需求抽象与方案设计，推动热点生产由人工驱动转向模型驱动。基于大模型与Agent工作流建设多语言热点识别链路，并建立评测体系持续迭代优化。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机、人工智能、数据科学、统计学、信息工程、数据新闻或相关专业优先"
   },
   {
    "id": "ByteDance:7517301847008200978",
@@ -17993,9 +17969,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责基于LLM的生成式推荐、超大规模推荐模型Scaling Up及多模态技术研究，覆盖广告推荐各产品矩阵。负责营销内容与推荐内容的混合排序，通过生成式、强化学习等方式提升全局业务价值。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、人工智能、统计学、电子信息等相关专业本科及以上学历"
   },
   {
    "id": "ByteDance:7485586879342446855",
@@ -18017,7 +17993,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "探索大模型的简单、普适优化方法，并推进数据建设、指令微调、偏好对齐等工作以提升模型质量。探索超大规模模型边界并进行系统优化，同时推动生成创作、逻辑推理、代码生成等应用落地。",
    "no_jd": false,
    "degree": ""
   },
@@ -18041,9 +18017,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责飞书产品数据分析，监控关键数据并深入分析，为产品与业务决策提供可靠的数据支持。设计数据增长模型，全面分析影响产品体验与用户增长的因素，并以量化指标指引优化方向。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，理工科相关专业优先"
   },
   {
    "id": "ByteDance:7644170585211767093",
@@ -18065,9 +18041,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "利用LLM及MLLM技术实现全球商品信息结构化与标准化，并优化商品Listing文案。研发基于Diffusion模型或多模态大模型的AIGC方案，支持商品图背景合成、AI模特生成和短视频自动化生产。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机或相关专业，本科及以上学历（硕士学位/博士学位优先）"
   },
   {
    "id": "ByteDance:7704988347848378677",
@@ -18088,10 +18064,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3年以上数据分析、数据科学或相关工作经验",
+   "summary": "负责AI产品数据分析，建立从用户行为、模型表现到业务结果的分析链路，并建设核心指标体系与监控机制。设计A/B实验评估功能与模型迭代效果，并探索AI-Native数据分析方式提升团队效率。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历；统计学、数学、数据科学、计算机等相关专业优先"
   },
   {
    "id": "ByteDance:7688664269642598709",
@@ -18113,9 +18089,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责东南亚电商商家侧与平台侧的增长算法，涵盖选品定价、动态佣金、千人千券个性化补贴和商城玩法等方向，通过因果推断、Uplift建模和约束优化完成从问题定义到收益归因的闭环。另外需沉淀可复用的算法框架，并快速复制到东南亚多个国家与品类，与产品、运营等团队协作落地。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）；计算机、统计、数学、运筹或数据挖掘等相关专业优先"
   },
   {
    "id": "ByteDance:7639991169157449989",
@@ -18136,10 +18112,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上研发工作经验",
+   "summary": "深入理解客户业务场景，快速开发AI应用原型并推进至生产级Agent系统部署，连接客户的应用API和数据系统。同时构建评估管道和可观测性框架，与客户工程团队协作保障系统长期稳定运行，并将可复用模式反馈为产品需求。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机、工程、数学等相关专业或同等实践经验"
   },
   {
    "id": "ByteDance:7704660430469564677",
@@ -18160,10 +18136,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上大模型、机器学习相关经验",
+   "summary": "负责基础设施与供应链场景的多源数据统一建模，推动大模型在计划、采购、交付、研发等环节的落地，使Agent能在长链路、多约束任务中完成拆解与工具调用。另需在强业务约束下保证准确性、可追踪与安全性，并沉淀可复用的Agent平台能力。",
    "no_jd": false,
-   "degree": ""
+   "degree": "硕士学位及以上（计算机相关专业优先）"
   },
   {
    "id": "ByteDance:7676008098977745157",
@@ -18185,9 +18161,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "面向TikTok Shop东南亚运营、商家服务等团队，深入理解业务流程，识别可规模化的AI应用机会，并负责从业务诊断、方案设计到上线的端到端交付。同时设计复杂Agent架构与Workflow，并将一次性解决方案沉淀为可复用的产品能力。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）；计算机、人工智能、软件工程、通信或相关专业优先"
   },
   {
    "id": "ByteDance:7662218387737512245",
@@ -18209,9 +18185,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责AR/VR/MR设备多传感器标定的技术方案设计与落地，并推动标定的平台化建设。同时构建面向AI和空间智能的Egocentric多模态数据体系，并跟进新器件与新方案的前沿进展。",
    "no_jd": false,
-   "degree": ""
+   "degree": "硕士学位及以上（计算机视觉、图像处理或机器视觉相关专业优先）"
   },
   {
    "id": "ByteDance:7628489224886716725",
@@ -18232,10 +18208,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上C端用户产品数据分析经验",
+   "summary": "参与抖音社交与创作方向的数据分析，搭建业务指标监控体系，及时洞察异动并解读归因。同时通过专题分析与AB实验支持需求迭代，提出改进建议并推动产品策略落地。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "ByteDance:7494203589285628168",
@@ -18256,10 +18232,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上云计算行业（尤其是IaaS领域）市场营销经验",
+   "summary": "负责技术驱动的品牌建设，设计技术白皮书、解决方案架构图和客户案例等内容营销，并策划技术活动以提升产品专业形象。同时针对企业级客户设计分层营销策略，联合生态伙伴推动线索获取与转化。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机科学、市场营销、信息技术等相关专业"
   },
   {
    "id": "ByteDance:7657115156241418501",
@@ -18281,7 +18257,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "分析员工行为、设备与资源访问数据，构建行为特征体系，并训练异常检测、序列预测等模型以优化误报与漏报。同时建设行为图谱与威胁图，应用大模型进行语义研判和告警降噪，并配合工程团队完成上线与监控。",
    "no_jd": false,
    "degree": ""
   },
@@ -18305,7 +18281,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责TikTok短视频推荐业务的算法工作，与产品、运营等团队共同制定长短期业务目标。同时研究多任务学习、图神经网络、LTR、多模态与冷启动等技术，结合业务问题推动方法论落地并组织跨部门项目。",
    "no_jd": false,
    "degree": ""
   },
@@ -18329,9 +18305,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "定义Agent角色的动态语言，设计动作、表情与状态转换规则，以及对话、卡片、转场等交互动效，帮助用户理解Agent的行为与任务进展。同时建设Agent动效设计系统，沉淀可复用的时长、曲线与资产库，并推动跨屏适配与实机验收。",
    "no_jd": false,
-   "degree": ""
+   "degree": "动画、数字媒体、动态视觉或其他设计相关专业背景"
   },
   {
    "id": "ByteDance:7325339383182215474",
@@ -18353,9 +18329,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责AI内容的分发策略产品工作，围绕内容供给与用户消费两端设计功能与推荐策略，提升分发效率与供给多样性。 结合短剧、短视频等体裁特点制定冷启动、兴趣分发等策略，并通过数据分析迭代优化内容生态与业务指标。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "ByteDance:7678244113297426741",
@@ -18377,7 +18353,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "参与今日头条推荐大模型的研发与演进，探索推荐场景下的Scaling Law与生成式推荐新范式。 将CPT、SFT、RL等方法应用于召回、排序、混排等推荐环节，并推动线上落地与体验优化。",
    "no_jd": false,
    "degree": ""
   },
@@ -18401,7 +18377,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责推荐领域意图理解智能体的建模与训练，以及推荐链路可编程控制能力（调参型控制、主动兴趣分发）的建设。 同时推进端到端生成式推荐（语义ID等）的前沿探索，并搭建评测体系与落地前沿成果。",
    "no_jd": false,
    "degree": ""
   },
@@ -18425,7 +18401,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "围绕电商、生活服务等真实交易场景，理解用户决策过程并定义AI时代的交易体验。 负责定义Agent机制与策略、推动工具使用能力建设，并通过评测与数据迭代提升线上效果。",
    "no_jd": false,
    "degree": ""
   },
@@ -18449,7 +18425,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "参与火山方舟Managed-Agent与自有Harness的技术架构选型、设计与优化，包括运行模式、工具、Context机制和多Agent协作。 同时构建面向Harness迭代的Agent端到端评测，并与模型团队协同实现模型与Harness的共同进化。",
    "no_jd": false,
    "degree": ""
   },
@@ -18472,10 +18448,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上（To B科技、云计算或AI行业市场、PMM、品牌传播或活动运营经验）；经验与岗位高度匹配者可适当放宽年限",
+   "summary": "负责AI应用与模型能力的市场推广规划、外宣内容策划（新闻稿、客户案例、白皮书等）及对外传播口径把控。 同时牵头大会分论坛、展区与线下客户活动的操盘，并通过数据看板衡量转化效果。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科学历及以上"
   },
   {
    "id": "ByteDance:7679282341054777605",
@@ -18496,8 +18472,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上AI研发工作经验；对FDE岗位有强烈热情和清晰认知者可适当放宽",
+   "summary": "深入客户现场定义业务痛点，基于企业智能体平台快速完成从原型验证到生产可用系统的从0到1交付。 跟踪上线后的业务效果并持续迭代，同时把项目经验沉淀为可复用的产品能力与最佳实践。",
    "no_jd": false,
    "degree": ""
   },
@@ -18520,10 +18496,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年及以上机器学习、应用AI或相关算法研发经验",
+   "summary": "研发商业化场景下的AI标注、内容理解、意图识别与质量评估等算法与系统，提升数据生产效率与质量。 应用LLM/MLLM与Agent、强化学习等技术处理多模态内容，并完成大规模系统的部署与优化。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、人工智能、数学、统计学或相关专业本科及以上学历；有AI标注、内容理解等相关经验者优先"
   },
   {
    "id": "ByteDance:7509538451646925063",
@@ -18545,7 +18521,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责今日头条系视频、图文、评论等多体裁内容的安全算法，优化多模态大模型的感知与推理能力。 同时研发大模型驱动的内容安全机审系统与风险感知应急系统，提升审核效率与处置能力。",
    "no_jd": false,
    "degree": ""
   },
@@ -18568,8 +18544,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 5 年以上复杂系统交互设计经验",
+   "summary": "主导AI驱动的跨设备交互架构与多模态交互框架设计，并制定跨设备设计语言与平台级交互规范。 探索AI原生交互范式并驱动复杂交互原型验证，协调技术团队实现工程化落地。",
    "no_jd": false,
    "degree": ""
   },
@@ -18593,9 +18569,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责统筹TikTok国际风控专家研判团队的整体规划，并搭建风控的风险判断、数据生产和AI评估三大核心能力。同时设计风控AI模型与Agent的全链路评估体系，并建设数据分析体系以衡量AI能力效果。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）；计算机/信息安全/统计学/数学及相关专业（优先）"
   },
   {
    "id": "ByteDance:7650068703044159797",
@@ -18616,10 +18592,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年及以上产品经理相关工作经验",
+   "summary": "负责抖音生活服务场景下AI产品从需求洞察、方案设计到上线复盘的完整闭环，推动产品从0到1并规模化复制。同时负责业务场景的Prompt撰写、测试调优及AI应用Workflow搭建，并协同各团队持续迭代产品。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "ByteDance:7501247274354247944",
@@ -18641,9 +18617,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责支撑高并发请求的高可用品牌竞价广告投放系统，并优化品牌竞价广告的出价与流量策略。同时利用深度学习、大语言模型和多模态模型优化广告召回、粗排和精排算法模型。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机或相关专业，本科及以上学历（必需）"
   },
   {
    "id": "ByteDance:7493497107988580615",
@@ -18664,10 +18640,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 年及以上业务分析及策略经验",
+   "summary": "建立经营分析指标体系与业务分析模型，敏捷洞察业务波动并拆解原因，同时挖掘业务痛点形成专项策略。并探索AI提效，搭建通用Skill和Agent，同时负责可视化数据产品的搭建。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）；统计、数学、经济学、管理学、计算机等专业（优先）"
   },
   {
    "id": "ByteDance:7622926597327407413",
@@ -18688,10 +18664,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "1 年以上增长/数据/平台产品经验",
+   "summary": "负责国际化达人全生命周期管理及达人广告增长机制，直接对达人规模和收入指标负责。同时负责面向达人的AI Agent产品建设（如AI脚本生成、创意辅助、智能撮合），提升从创作到变现的效率。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "ByteDance:7698314368146213173",
@@ -18712,8 +18688,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3-5 年以上B端或商业化产品工作经验",
+   "summary": "规划并建设巨量引擎渠道返点结算平台，涵盖返点核算、返点政策配置和数据分析，提升结算效率与准确性。同时将AI能力融入返点结算场景，应用于差异归因、政策复盘和数据问题排查等流程。",
    "no_jd": false,
    "degree": ""
   },
@@ -18736,10 +18712,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年及以上产品经理经验",
+   "summary": "为中小商家制定覆盖商品、内容、流量等场景的经营策略，并对策略有效性和采纳率负责。同时推动AI在策略生成、自动化诊断和个性化任务推荐中的落地，并联动各团队打通策略生成到反馈的闭环。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "ByteDance:7645248070441666821",
@@ -18760,10 +18736,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2-5 年战略分析工作经验",
+   "summary": "深入研究全球互联网产品和AI行业趋势，通过行业研究和战略判断为国际化产品提供决策支持。同时对业务关键问题开展专项分析，综合形成产品策略并协调跨团队项目落地。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "ByteDance:7677900921640208645",
@@ -18785,7 +18761,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责客服、营销Agent及语音Agent等方向的研发与应用，基于通用模型进行数据建设和模型优化以提升Agent竞争力。同时探索Agent Search、Coding、Tool Use、GUI等能力，推动新技术新产品落地。",
    "no_jd": false,
    "degree": ""
   },
@@ -18832,10 +18808,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 年以上复杂系统或平台产品设计经验",
+   "summary": "结合AI完成飞书商业化系统的产品设计与规划，围绕Leads to Cash链路沉淀易扩展的平台产品能力。同时协调研发、设计和测试资源落地方案，并为销售和市场团队提供系统培训与支持。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机或理工科背景（必需）"
   },
   {
    "id": "ByteDance:7581756590689978629",
@@ -18856,8 +18832,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3年以上内容安全、风控策略相关领域工作经验",
+   "summary": "负责AI娱乐产品图文、音视频等多模态内容的全链路安全策略体系建设，兼顾误伤与漏放问题。同时搭建策略规则工作流，协调CV、VLM、RAG等算法能力落地内容安全方案。",
    "no_jd": false,
    "degree": ""
   },
@@ -18881,9 +18857,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责抖音直播实时互动的多模态内容理解工作，基于CNN、VLM等技术推进模型训练、微调、评测与高效部署。同时推动模型在多模态对话、互动内容生成等下游业务中的应用，并优化海量多模态数据的处理与特征融合。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机相关专业"
   },
   {
    "id": "ByteDance:7695337302990522629",
@@ -18905,9 +18881,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责商家端AI产品规划，将大模型、智能推荐和预测能力转化为商品生成、经营建议、数据问答等易用工具。通过效果指标与商家反馈持续迭代，提升AI输出质量与商家经营效率。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，有产品经验"
   },
   {
    "id": "ByteDance:7665238635525065013",
@@ -18929,9 +18905,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "参与智能感知、多源信息融合、内容理解及智能交互等算法研发，推动新型AI技术在XR设备中的原型验证与落地。同时参与数据采集标注、指标设计与效果评测，支撑算法持续迭代。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机、人工智能、自动化、电子信息、软件工程等相关专业"
   },
   {
    "id": "ByteDance:7605531121644652805",
@@ -18952,10 +18928,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3年以上互联网产品工作经验",
+   "summary": "负责打造提升BD销售工作效率的AI智能体，覆盖客户开拓与维护、知识问答、业绩管理等场景。同时建设智能体所需工具与知识的生产机制，以及可信解决率等评测体系。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "ByteDance:7555053949808691463",
@@ -18976,10 +18952,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5年以上技术行业战略、开发、投资等相关经验",
+   "summary": "围绕TikTok基础设施需求，研究CPU、GPU、存储等资源架构趋势及AI Coding与半导体行业动态，输出战略判断。同时搭建指标体系、协调跨团队项目，支撑AI行业部署与数据中心策略设计。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "ByteDance:7709815840422103301",
@@ -19001,9 +18977,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "主导Personal Agent产品形态定义，系统评测模型、Harness与工具的协同效果并定位关键差距。同时搭建数据生产链路与评测标准，推动体验、评测、数据到模型迭代的闭环。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "ByteDance:7505990127921449224",
@@ -19025,9 +19001,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责豆包大模型及相关产品数据流的安全干预应急与专项巡检，准确识别风险并及时处置。同时提出产品优化建议，平衡内容安全与输出质量。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "ByteDance:7626969599911774469",
@@ -19072,10 +19048,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2年以上产品经理工作经验",
+   "summary": "负责短剧内容AI版权管控策略设计，构建反盗版、侵权识别与处置的全链路策略体系。同时主导低质内容治理闭环，设计内容风险感知策略以提前干预风险。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "ByteDance:7700857347537586437",
@@ -19096,8 +19072,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2年以上AI数据服务、数据资源开发、投资、供应商拓展或商务谈判相关经验",
+   "summary": "负责AI数据等供给资源的拓展与供应商分层管理，跟踪数据、模型与工具市场趋势。同时统筹供应商商务洽谈、合同合规及交付运营，保障合作落地与质量。",
    "no_jd": false,
    "degree": ""
   },
@@ -19120,10 +19096,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3年以上互联网策略运营工作经验，1年以上搜推/AI产品运营或策略运营经验",
+   "summary": "负责视觉搜索的需求理解与AI满足模块的策略效果，拆解用户意图并设计AI卡触发、内容生成等策略。结合大模型能力设计Prompt、Skill与工具调用链路，并搭建评估体系、通过AB实验推动策略迭代。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "ByteDance:7449313662403971336",
@@ -19145,9 +19121,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责家庭学习场景教育Agent产品的全生命周期管理，主导多模态讲题、学习内容生成等功能的设计与实现。同时调研用户需求、规划产品路线，并定义功能测评标准与指标。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，人工智能相关专业优先"
   },
   {
    "id": "ByteDance:7676458958143736069",
@@ -19169,7 +19145,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责手机OS与系统级AI助手的用户体验策略与设计，主导关键项目的体验定义与设计质量，并探索AI Assistant、Agent UX、生成式UI等新型交互。同时负责UX团队管理与体验质量评估机制建设。",
    "no_jd": false,
    "degree": ""
   },
@@ -19193,7 +19169,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责视频创作Agent的研发与应用，研究大模型对齐、Agentic RL等端到端训练方法，并设计RL奖励方案与评测方法。同时进行高质量数据挖掘与合成，跟踪LLM/Agent前沿进展并推动技术落地。",
    "no_jd": false,
    "degree": ""
   },
@@ -19216,8 +19192,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3年以上AI创作产品运营相关工作经验",
+   "summary": "负责To B业务AI创作方向的国际化产品运营规划与落地，制定行业场景规划、商业化策略与商务政策。同时跟进重点客户、树立行业标杆案例，支撑渠道合作与营收目标达成。",
    "no_jd": false,
    "degree": ""
   },
@@ -19241,9 +19217,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "参与设计内容安全方向的大模型AI应用架构，包括RAG、Agent、AI应用平台等系统建设。同时配合算法团队探索大模型在审核业务中的创新应用，并构建可复用的大模型工具。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机、软件工程、大数据技术、人工智能、智能科学与技术等专业；有大模型相关领域工程研发经验者优先"
   },
   {
    "id": "ByteDance:7682772763245660469",
@@ -19265,9 +19241,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "从事音乐音频理解与生成式AI的算法研发，包括音乐特征提取、曲风情绪识别、歌词对齐与结构分割等。同时参与音频表征与合成研究、音频大模型POC验证，并负责音频数据清洗与评价指标搭建。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、信号处理、声学、人工智能或数学相关专业（基本条件）"
   },
   {
    "id": "ByteDance:7636751351460186421",
@@ -19289,9 +19265,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责大模型安全方向的Prompt撰写与Agent搭建，持续测试并提升模型安全防护能力，探索Prompt攻击的新形式。同时负责大模型自动化评测的日常运营与线上安全巡检，输出评估分析报告。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，理工类或文理交叉学科背景"
   },
   {
    "id": "ByteDance:7695716749054839045",
@@ -19312,10 +19288,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "通常拥有5年以上数据科学家工作经历",
+   "summary": "主导AIGC安全治理指标体系建设，负责AIGC标签与Suspected AI相关策略的数据科学工作。同时参与大模型与业务策略的评估、归因与上线验证，并与多方团队协同推动重点项目落地。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，数学、统计学、计算机、数据科学等相关专业优先"
   },
   {
    "id": "ByteDance:7195082949565008183",
@@ -19337,7 +19313,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责豆包AI座舱Agent模型的后训练与效果迭代，包括SFT、强化学习和Agent轨迹数据构建。同时构建数据与评测闭环、优化拒识打断等交互策略，并负责端侧LLM/VLM的量化部署与推理加速。",
    "no_jd": false,
    "degree": ""
   },
@@ -19361,9 +19337,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责线索智能客服大模型算法体系建设，围绕私信咨询、意向采集、留资转化等环节，构建意图识别、多轮对话管理、话术生成等核心算法能力。同时负责智能客服Agent运行环境的架构设计，以及奖励模型（RM）与RLHF/DPO、GRPO等对齐强化学习方法的建设与迭代。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机、数学、统计学、人工智能或相关专业（必需）"
   },
   {
    "id": "ByteDance:7650097662650566917",
@@ -19384,10 +19360,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 年以上产品运营工作经验",
+   "summary": "深入分析内容安全与风险治理业务场景，结合大模型、机器审核、人工审核和策略规则，设计兼顾质量、效率与成本的内容治理AI解决方案。负责方案试点、推广与效果跟踪，监控准确率、召回率、误判率等指标，并协同产品、算法和技术团队推动迭代。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "ByteDance:7605553458133731637",
@@ -19409,9 +19385,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责商业化AIGC创意Agent的算法研发，基于LLM、MLLM和Agent技术构建用户意图理解、路径规划、创意自主生成与多轮交互等能力。同时探索Agent多模态大模型在商业化场景的应用，跟踪AIGC前沿技术并推动工程化落地。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、人工智能等相关专业本科及以上学历（必需）"
   },
   {
    "id": "ByteDance:7147945947150207262",
@@ -19433,9 +19409,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "探索大规模多模态理解与生成交织的基础模型，负责数据建设、指令微调、偏好对齐、模型优化及评测体系构建。同时研究多模态RAG、视觉CoT与Agent等能力，构建GUI、游戏等虚拟世界的通用多模态Agent。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机、电子、数学等相关专业（必需）"
   },
   {
    "id": "ByteDance:7675638477304072501",
@@ -19456,10 +19432,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年及以上 AI/教育/Web 产品相关经验",
+   "summary": "负责Gauth AI学习产品的规划与设计，围绕课程、问答、练习、复习等学习场景推动AI能力的产品化落地与体验迭代。以用户为中心洞察学生真实需求，打磨产品体验，并定义教育垂类的教学Agent。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "ByteDance:7125342911788681509",
@@ -19504,10 +19480,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上 AI To B 解决方案或项目管理工作经验",
+   "summary": "针对各领域、各场景制定火山方舟解决方案并推动商业化落地，对外与业务拓展部门共同推进方案交流、需求分析、合同签订与项目交付。对内协调产品与研发部门，推动解决方案落地及产品迭代。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）；计算机、通信、人工智能等相关专业优先"
   },
   {
    "id": "ByteDance:7701186123841702197",
@@ -19529,7 +19505,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "制定线下用户增长策略，拓展并管理多渠道合作方，建立标准化合作模式与可复制的执行SOP，对新增用户规模与获客效率负责。同时优化用户转化全链路以降低获客成本，搭建数据看板并输出复盘报告。",
    "no_jd": false,
    "degree": ""
   },
@@ -19552,10 +19528,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上项目管理工作经验",
+   "summary": "负责大模型相关产品软件交付项目的范围、进度、成本与交付质量，制定敏捷迭代计划并管理需求优先级与变更。同时协调跨团队资源、跟进风险与进度，并组织项目复盘以沉淀最佳实践。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机、电子、通信及相关专业（必需）"
   },
   {
    "id": "ByteDance:7680046309363108101",
@@ -19577,9 +19553,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责AIMV创作平台的产品运营，围绕创作者需求与AI能力推动产品迭代、用户增长与优质内容供给提升。同时制定运营策略、维护需求池并推动上线，负责创作者招募激活及新功能的推广宣传。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "ByteDance:7662384958159980805",
@@ -19600,8 +19576,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3–5 年 UX/交互/产品设计经验",
+   "summary": "负责AI工具类产品的体验设计与持续迭代，聚焦多状态、不确定反馈场景下的复杂交互与关键路径设计。同时打磨细节体验、提升体验与视觉质量，并与产品、算法、工程紧密协作落地。",
    "no_jd": false,
    "degree": ""
   },
@@ -19625,7 +19601,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责在各类APP推荐场景（如信息流、视频推荐）中，通过自研推荐系统为用户推荐今日头条、抖音、西瓜视频等内容。 针对用户与运营诉求设计推荐算法与策略优化方案，解决冷启动、画风优化、模型校准等问题，并推动产品平台化和自动化。",
    "no_jd": false,
    "degree": ""
   },
@@ -19649,7 +19625,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责抖音商城场景下AI Agent的设计与优化，建设具备规划、工具调用、长期记忆等能力的智能购物助手。 参与Harness设计、RAG、电商问答及AI搜Agent后训练等研发，并建设Agent所需的上下文、知识与工具能力。",
    "no_jd": false,
    "degree": ""
   },
@@ -19673,7 +19649,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "参与大模型Agent能力建设，包括规划与执行、工具调用、记忆及反思与自我修复，并建设面向Agent的评测体系。 深度参与RL训练工程链路设计，以及Coding Agent、GUI Agent等核心能力的实现与效果优化。",
    "no_jd": false,
    "degree": ""
   },
@@ -19697,7 +19673,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责音乐相关业务大语言模型的研发与应用，参与音乐预训练、音乐多模态模型等研发工作。 推动大模型技术在音乐搜推、音乐助手、视频配乐等场景落地，并开展音乐人工智能前沿研究。",
    "no_jd": false,
    "degree": ""
   },
@@ -19720,10 +19696,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上（金融、企业服务等相关行业运营工作经验）；人才可适当放宽经验要求",
+   "summary": "负责AI营销方案的制定与落地，拆解业务目标并推动策略规模化增长。 推动AI营销能力建设及AI与企业微信的协同，搭建数据监控分析体系，并对业务结果及ROI负责。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "ByteDance:7656869265861183749",
@@ -19745,9 +19721,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责多模态数据的获取与合成、高精度Reward Model及Verifier等奖励体系设计，支撑RLHF、RLVR训练链路。 同时负责真实用户反馈数据沉淀、多模态评测体系构建，以及图像理解、教育解题、多模态Agent等算法落地。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历；人工智能、计算机、自动化、数学等相关专业优先"
   },
   {
    "id": "ByteDance:7599865035999987973",
@@ -19768,8 +19744,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上运营经验",
+   "summary": "面向字节跳动司内抖音、电商、商业化、剪映等业务方，运营方舟大模型平台并解决其算力、模型测试上线及稳定性问题。 识别业务方关键需求并推动方舟产品研发落实，同时协助业务方完成预算、成本测算及账单答疑。",
    "no_jd": false,
    "degree": ""
   },
@@ -19792,10 +19768,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上（AI工程研发或模型评测相关经验）",
+   "summary": "负责豆包语音交互产品的评测体系建设，包括评测集构建、评测指标设计及自动化评测流程。 负责ASR、TTS、端到端语音等大模型的交付质量评估与验收标准制定，并对负面案例进行归因分析以推动问题闭环。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机科学、软件工程、人工智能、语音信号处理等相关专业，本科及以上学历"
   },
   {
    "id": "ByteDance:7683460518455920949",
@@ -19816,8 +19792,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上数据产品专家工作经验",
+   "summary": "负责具身智能数据与评测方向的产品规划与需求定义，包括场景体系、数据集体系及质量标准等产品对象的设计。 推动开环评测、回归任务、问题归因及指标看板等能力落地，并协同算法、平台等团队优化工作流。",
    "no_jd": false,
    "degree": ""
   },
@@ -19841,7 +19817,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责Agent的架构与模型优化，包括工具、上下文管理、编排及Agentic RL等Post-Training，产出效果领先的Agent。 探索Agent架构上限与自我进化（Self-Improving）系统，设计应用原型，并为智能客服场景提供Agent解决方案。",
    "no_jd": false,
    "degree": ""
   },
@@ -19865,9 +19841,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责探索多模态大模型、VLA等前沿技术在具身智能中的研究与应用。推动世界模型和强化学习在具身智能上的落地，参与研发下一代智能机器人。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、自动化、电子等相关专业"
   },
   {
    "id": "ByteDance:7491557157738760455",
@@ -19889,7 +19865,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责设计大模型评测标准与基准，探索预训练与后训练阶段的内在一致性，跨阶段预测模型性能上限。从可解释性与Red Teaming角度发现模型短板，并为Agent、DeepResearch等新应用构建评测基准。",
    "no_jd": false,
    "degree": ""
   },
@@ -19912,10 +19888,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年及以上（音频声音制作相关工作经验）",
+   "summary": "负责有声剧、影视、视频等内容的配音演出质量把控，保证声音表达与叙事、角色和情绪高度匹配。同时建立声音效果评估标准，沉淀制作规范，并培训指导外部导演和配音团队。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "ByteDance:7491661951915985170",
@@ -19937,7 +19913,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责国际化电商个性化推荐算法优化，包括电商短视频、图文推荐、冷启动和长期价值建模等。同时推进推荐全链路（召回、粗排、精排、重排）的模型迭代，并探索大模型与生成式推荐在电商场景的应用。",
    "no_jd": false,
    "degree": ""
   },
@@ -19960,10 +19936,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年及以上汽车行业产品经理相关工作经验",
+   "summary": "负责AI与大模型技术在汽车场景中的实际应用，定义座舱大模型产品功能并推动落地。与客户共创下一代产品，推动量产项目落地，并持续迭代产品体验。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "ByteDance:7342471357605333258",
@@ -19985,9 +19961,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责Seedream图像大模型的效果定义与评估，深度参与Post-train环节，建立系统化美学评价体系与量化方案。同时管理模型迭代所需的数据全流程，包括数据源扩充、标签体系和数据配比。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "ByteDance:7646744942373210373",
@@ -20008,10 +19984,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "1～3年以上商业产品经理工作经验",
+   "summary": "负责广告内容理解能力建设，包括商品理解、广告主创意意图和受众偏好理解。同时设计AIGC供给与策略方案，优化视频和图片生成的策略规划与投放效果。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "ByteDance:7678221706523117829",
@@ -20033,9 +20009,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责AI安全模型训练、评测与数据运营的方案设计，优化数据生产与评测策略。推动人机协同、自动化质检和AI Agent在运营场景中的应用，并搭建质量与效率指标体系。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "ByteDance:7707545701962991925",
@@ -20057,9 +20033,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责出行场景下Agent产品的交互与视觉设计，包括意图澄清、任务执行、状态反馈和多模态交互。同时抽象Agent通用能力，建设组件库、Design Token与体验评估标准。",
    "no_jd": false,
-   "degree": ""
+   "degree": "设计相关专业背景"
   },
   {
    "id": "ByteDance:7707531084879759621",
@@ -20081,7 +20057,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责TikTok LIVE直播的用户体验设计，涵盖直播基础框架、垂类内容和创作者工具。使用AI工具快速制作可交互原型，并与产品经理和工程师合作把设计落地。",
    "no_jd": false,
    "degree": ""
   },
@@ -20105,9 +20081,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责挖掘集团信息系统（财务、人力、采购、法务等）中的AI应用场景，规划Agent产品路线图并主导从0到1的设计与落地。同时协调算法、研发等跨团队推进项目，并搭建效果评估体系持续优化产品。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机科学、人工智能、信息管理、供应链管理或相关专业优先"
   },
   {
    "id": "ByteDance:7659766575940258053",
@@ -20129,7 +20105,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "基于VOC用户反馈挖掘抖音电商的高价值体验问题，并建设AI数据洞察与问数能力。设计复杂问题研判Agent的工作流、Skill/Prompt与工具调用，交付原型、评测集和上线标准并负责归因调优。",
    "no_jd": false,
    "degree": ""
   },
@@ -20152,10 +20128,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 年以上工作经验（与硕士及以上学历二选一）",
+   "summary": "研究数据挖掘与统计学习前沿技术，构建用户画像与用户属性。参与风控、精准营销、个性化定价等模型建设，并负责数据采集、清洗与流程自动化。",
    "no_jd": false,
-   "degree": ""
+   "degree": "机器学习、数据挖掘相关方向硕士及以上学历或 2 年以上工作经验"
   },
   {
    "id": "ByteDance:7530971578030737682",
@@ -20177,7 +20153,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "探索跨模态内容生成，实现小说、动漫、短剧等内容之间的转换与AI辅助创作。参与多模态内容理解以提取结构化信息，并挖掘番茄系IP在改编、剧本等方面的商业价值。",
    "no_jd": false,
    "degree": ""
   },
@@ -20200,10 +20176,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上高并发/分布式系统工程经验，其中至少 3 年聚焦于 ML/AI 基础设施领域",
+   "summary": "主导万卡级AI集群的端到端架构设计，协同计算、网络与存储系统支撑大模型训练与推理。设计分布式调度与资源管理系统，并进行全栈性能优化与瓶颈分析以提升集群算力利用率。",
    "no_jd": false,
-   "degree": ""
+   "degree": "硕士学位及以上，计算机科学、计算机工程、电子工程或相关专业"
   },
   {
    "id": "ByteDance:7678715341089950005",
@@ -20224,10 +20200,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年及以上战略咨询/商业分析/经营分析经验",
+   "summary": "作为AI商业分析成员，分析AI广告的商业表现，定位增长瓶颈并提供策略与决策建议。协同产品、运营与销售团队推进AI广告推广，收集业务需求并协调解决客户使用问题。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "ByteDance:7623757604086909237",
@@ -20248,10 +20224,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年及以上 IT 行业经验",
+   "summary": "负责中小客群业务拓展，打磨垂类行业解决方案并推动区域复用。赋能渠道伙伴的售前能力，参与关键客户拜访，并结合飞书AI能力匹配客户场景与解决方案。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "ByteDance:7633292057084496133",
@@ -20273,9 +20249,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "构建适应多语言与跨文化场景的大模型客服对话系统，确保翻译准确与响应得当。通过指令微调、强化学习等后训练技术，在少量标注数据下优化AI客服响应质量。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机科学或相关领域的本科及以上学历，硕士学位/博士学位优先"
   },
   {
    "id": "ByteDance:7698326489026660613",
@@ -20296,10 +20272,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "1 年以上技术项目管理工作经验",
+   "summary": "负责机器学习及GPU算力相关项目的全生命周期管理，跟踪进展、协调跨团队合作并保障里程碑交付。优化资源分配与组织流程，推动异构硬件NPI项目落地并沉淀项目管理方法论。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "ByteDance:7030613777209772325",
@@ -20320,10 +20296,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 年以上数据开发、数据仓库或相关工作经验",
+   "summary": "负责国际支付数据仓库建设、数据模型设计及离线/实时数据链路开发，并做好数据治理与指标体系建设。结合业务场景基于企业数据落地RAG、Agent等AI应用，建设面向AI的数据底座。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "ByteDance:7706110298545588485",
@@ -20345,9 +20321,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责飞书合规产品方案与架构的设计规划（如跨境合规、数据治理、隐私合规），以及飞书AI Agent安全治理能力（身份授权、工具调用、数据防泄漏、行为审计等）的规划设计。主导客户需求讨论，协调研发、设计、测试资源落地方案，并沉淀合规与Agent安全解决方案。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）；计算机相关专业或其他理工科专业（优先）"
   },
   {
    "id": "ByteDance:7704211348574603525",
@@ -20393,9 +20369,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "面向大模型训练与评估场景，参与制定并迭代数据质量标准与验收口径，依据标准核查数据产出并研判复杂边界案例。跟踪质量数据表现、定位根因并推动生产流程改进，协同多方打通“标准—生产—验收—反馈”链路。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）；法学、哲学、经济学、新闻学、语言、社科等相关专业（优先）"
   },
   {
    "id": "ByteDance:7450383620323674376",
@@ -20417,7 +20393,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责大模型推理场景下机器学习系统存储组件的设计开发，包括模型分发加载、KV Cache存储与优化、数据IO性能优化等。同时设计多层级存储系统实现近计算缓存与远端大容量存储一体化，并负责Kubernetes下的存储接入运维与多地域容灾。",
    "no_jd": false,
    "degree": ""
   },
@@ -20440,10 +20416,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年及以上（风险治理、内容安全、舆情运营等相关业务经验）",
+   "summary": "负责产品舆情风险业务运营，统筹舆情监测、研判、处置全流程，并对需求交付达成率和业务满意度负责。推动研判、定级、升级等关键环节标准化，追踪处置结果、挖掘传播趋势，并探索智能化工具在舆情运营中的应用。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "ByteDance:7712436452113729845",
@@ -20465,9 +20441,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "建设面向C端大模型产品的用户侧安全治理体系，制定分层识别、分级处置的安全策略。同时参与安全评测体系建设，通过SQL和数据分析定位线上风险薄弱环节，并跟踪策略上线效果、推动与多团队协作落地。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机、统计、数据科学、信息安全、法学、社会学、心理学或相关专业（必需）"
   },
   {
    "id": "ByteDance:7701184274851252533",
@@ -20489,7 +20465,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "制定线下用户增长策略并对新增用户规模与获客效率负责，拓展管理多渠道合作方并沉淀可复制的执行SOP。同时优化用户转化全链路、搭建数据看板并输出复盘报告，探索多元化新增长模式。",
    "no_jd": false,
    "degree": ""
   },
@@ -20513,7 +20489,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责TikTok内容生态相关的大模型算法研发，设计高性能大模型算法引擎，支撑多模态内容理解和Agent应用等场景。同时负责算法性能评估与技术规划，并参与Agentic AI Agent的设计研发与持续迭代。",
    "no_jd": false,
    "degree": ""
   },
@@ -20537,7 +20513,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "设计和建设面向数据分析、评测、模型训练的高效、稳定、安全的数据生成Workflow及数据加工框架，并保障系统稳定性与数据安全。同时建设数据管理平台，并探索Agent在数据生产平台中的应用。",
    "no_jd": false,
    "degree": ""
   },
@@ -20560,10 +20536,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上（模型运营相关工作经验）",
+   "summary": "负责LLM训练数据样本标注、模型迭代效果评估，以及全风险域Golden Set的定义与准入标准，将政策文档转化为可执行的标注SOP。同时建设内部案例裁决机制、设计LLM规则路由逻辑并对AI内容质量管理体系结果负责。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科以上学历（必需）"
   },
   {
    "id": "ByteDance:7514603036629993735",
@@ -20585,7 +20561,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责豆包语音MaaS平台的产品规划与建设，围绕TTS、声音复刻、ASR等能力构建开放平台并推动商业化闭环。同时推动语音Agent在内容创作、Voice Agent等场景落地，并与销售和交付团队协作完成客户方案交付。",
    "no_jd": false,
    "degree": ""
   },
@@ -20608,8 +20584,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3年以上产品运营工作经验",
+   "summary": "负责产品经营分析与市场客户洞察，建立经营指标体系，为产品定位、定价和销售打法提供依据。同时协同销售、交付及伙伴团队推进产品上市、培训赋能和营销策划，优化转化效率与投入产出。",
    "no_jd": false,
    "degree": ""
   },
@@ -20633,7 +20609,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责豆包办公与生产力方向的Agent技术研发，包括通用Agent架构、Office工具相关Agent方案，以及Multi-Agent框架、复杂上下文管理和长任务Harness构建。同时探索Agent新范式，并设计易用的Agent开发周边工具套件。",
    "no_jd": false,
    "degree": ""
   },
@@ -20657,7 +20633,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责多模态大模型与抖音业务结合的落地，包括内容理解、二次创作、创作者资产的分类打标、高光提取、智能剪辑及数字人视频生成。同时设计Agent规划能力编排视频脚本，并通过SFT、RL等后训练优化模型效果。",
    "no_jd": false,
    "degree": ""
   },
@@ -20681,7 +20657,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责AI提效与研发效能建设，推动AI Coding、代码评审、测试辅助等能力进入真实研发流程，并沉淀为团队方法论和工程标准。同时推进OpenClaw等Agent框架在办公、研发场景中的应用，推动数字员工方案稳定运行。",
    "no_jd": false,
    "degree": ""
   },
@@ -20704,10 +20680,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3-5年社区创作者运营/垂类运营/PGC运营经验",
+   "summary": "负责即梦（Dreamina）AIGC创作者的挖掘、引入与分层运营，覆盖创作者全生命周期成长并提升其经营意愿。同时整合圈层与跨行业资源，联动产品、市场团队落地重点项目。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "ByteDance:7696372278838118709",
@@ -20729,7 +20705,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责TikTok搜索相关的LLM算法研发，包括利用大模型理解用户复杂查询、支持多轮对话以及对查询和文档进行语义分析。同时建设AI搜索基础设施，优化RAG检索排序与答案生成，并降低模型成本和延迟。",
    "no_jd": false,
    "degree": ""
   },
@@ -20753,9 +20729,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责抖音主Feed推荐系统的Agent化算法研发，探索LLM/Agent与推荐系统结合的新范式。同时建设统一Agent中枢（用户理解、长短期Memory、任务规划等），推动LLM-based推荐在召回、排序、重排等链路中落地。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科学历及以上，计算机、人工智能、机器学习、数学、统计学、运筹优化等相关专业"
   },
   {
    "id": "ByteDance:7565825507625175301",
@@ -20777,7 +20753,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责People领域（招聘、人事、流程）AI Agent的搭建，包括AI面试、面试反作弊、AI找人选人和AI审批流等方向。同时优化Agent核心模型效果（SFT、RL），并构建领域高质量数据集与评测指标体系。",
    "no_jd": false,
    "degree": ""
   },
@@ -20801,7 +20777,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责Pangle细分行业广告算法优化，包括召回、粗排、精排和出价等环节的模型与策略改进，提升变现效率与广告ROI。同时负责大规模在线学习的深度模型效率与效果优化，并探索商业化变现技术与产品设计。",
    "no_jd": false,
    "degree": ""
   },
@@ -20825,9 +20801,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责AI医疗服务的商业化运营，围绕用户拉新、服务转化和留存复购制定策略，持续提升业务规模与线上运营ROI。同时负责运营团队搭建与管理，建立业务目标、数据分析与策略复盘机制。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "ByteDance:7582496141345835269",
@@ -20873,9 +20849,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责医疗大模型的端到端评测、效果分析与问题归因，制定医学事实性、诊疗合理性、安全风险等维度的评测标准并建设自动化评测基建。同时负责医学评测集、训练数据、知识库等数据的采集、清洗、质检与合成，并搭建医疗Benchmark。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机科学、人工智能、软件工程等相关专业"
   },
   {
    "id": "ByteDance:7652018320556689717",
@@ -20896,10 +20872,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "1 年以上后端研发工作经验（硕士及以上）",
+   "summary": "负责面向Auto Research场景的Agent Platform设计与开发，实现Agent Workflow、Agent Runtime和多Agent协作等能力。同时集成搜索、文献阅读、代码执行等工具，并参与Agent Memory、评测与可观测性模块建设。",
    "no_jd": false,
-   "degree": ""
+   "degree": "硕士学位及以上，计算机、软件工程、人工智能等相关专业"
   },
   {
    "id": "ByteDance:7625857499200768261",
@@ -20921,7 +20897,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责AI提效相关工作的设计、开发与落地，推动AI Coding、代码生成、代码评审等能力进入真实研发流程。同时推进AI Agent（如OpenClaw）在办公和研发场景的应用，并负责相关平台化与治理建设。",
    "no_jd": false,
    "degree": ""
   },
@@ -20944,10 +20920,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上产品经理工作经验",
+   "summary": "研究大语言模型在研发场景的应用，制定应用层的产品策略和规划。同时对接技术团队确保可行性，协调研发、设计、运营等部门推动产品上线并持续优化用户体验。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机科学、人工智能或相关专业"
   },
   {
    "id": "ByteDance:7654845775078115589",
@@ -20969,9 +20945,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责国际电商Seller AI首页和商家经营Agent产品的规划与设计，定义产品方向、功能边界和核心交互体验。同时将复杂经营问题拆解为可落地的智能经营工作流，并建立AI产品的效果评估体系。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机、软件工程、人工智能或相关专业（优先）"
   },
   {
    "id": "ByteDance:7439640272327592210",
@@ -20992,10 +20968,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "1 年以上算法研发工作经验（本科及以上）",
+   "summary": "探索并落地优化大模型的通用方法，推进数据建设、指令微调、偏好对齐、继续预训练等模型优化工作。同时推进复杂场景（多轮对话、开放领域）的效果评估与自动化评估能力建设。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机相关专业本科及以上学历"
   },
   {
    "id": "ByteDance:7660518974115793157",
@@ -21017,9 +20993,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "洞察企业用户真实需求，规划AI Agent评测产品的框架、流程与机制，沉淀可持续迭代的测评体系。同时推动评测工程化，与算法、工程、数据团队协作建设评测平台、自动化流水线和结果看板。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机科学、人工智能、信息管理、统计学等相关背景（优先）"
   },
   {
    "id": "ByteDance:7657463158034909493",
@@ -21040,10 +21016,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上素材策略运营工作经验（本科及以上学历）",
+   "summary": "负责特定国家/区域效果广告创意策略的制定与执行，支持投放增长目标达成。同时对接管理素材生产方、把控采购方案与交付质量，并监控分析素材效果数据持续优化创意策略。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "ByteDance:7532479525747558663",
@@ -21064,10 +21040,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上内容型/社区型平台运营经验（优先）",
+   "summary": "基于用户需求、大模型能力和交互玩法定义AI内容画像，并厘清内容增长优先级以提升AI内容数量与质量。同时负责AI创作者的拉新与促活，并推动内容破圈和泛化落地。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "ByteDance:7665277703839156533",
@@ -21088,10 +21064,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 年及以上供应商拓展、商务谈判相关工作经验",
+   "summary": "负责供应商引入与上马全流程，包括条款拟定、合同谈判、供应商筛选标准制定及规模生产前验证。同时负责供应商项目交付管理与绩效评估，推动数据按要求保质按时交付。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，有AI数据行业相关学习背景者优先"
   },
   {
    "id": "ByteDance:7643728059874478389",
@@ -21112,10 +21088,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3年左右产品经理工作经验",
+   "summary": "负责翻译、配音等语言相关功能的设计与策略优化，通过数据分析和用户研究定位跨语言交互痛点并制定解决方案。同时设计A/B测试验证效果，并协同全球算法、研发和设计团队保障需求按时交付。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "ByteDance:7640045679889729797",
@@ -21137,9 +21113,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "围绕TikTok Shop的AI导购场景，定义好结果的判断标准，建设并持续更新自动评测集，优化评测流程。通过体验与用户反馈发现AI导购问题，与产品、算法团队推动改进并验证效果。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科学历及以上；计算机、信息管理、统计学、电商相关专业优先"
   },
   {
    "id": "ByteDance:7615494860417927477",
@@ -21160,8 +21136,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3–5年互联网产品运营/技术产品相关经验",
+   "summary": "负责云基础与AI Agent类产品的运营策略制定与落地，针对企业客户、开发者和个人用户设计分层运营方案。搭建核心指标体系，输出数据洞察，并策划功能推广与用户教育活动，推动产品增长与生态建设。",
    "no_jd": false,
    "degree": ""
   },
@@ -21209,7 +21185,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责抖音电商搜索的增长策略规划，洞察交易场景下的搜索需求并迭代优化增长点位。与推荐算法团队共同制定指标体系，并探索大模型在导购和策略上的应用。",
    "no_jd": false,
    "degree": ""
   },
@@ -21233,7 +21209,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "探索并落地超大规模多模态大模型，在商业信任与安全业务场景中进行适配与优化，覆盖数据链路、指令微调、偏好对齐等全流程。将多模态模型应用于图像、视频和文本的内容理解、生成与推理。",
    "no_jd": false,
    "degree": ""
   },
@@ -21257,9 +21233,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "面向大模型训练与评估制定并迭代数据质量标准与验收口径，核查数据产出并闭环纠偏。深入研判复杂边界案例并沉淀判定规则，跟踪质量表现以推动生产流程改进。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历；法学、哲学、经济学、新闻学、语言、社科等相关专业优先"
   },
   {
    "id": "ByteDance:7650335527087409461",
@@ -21281,7 +21257,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责国际电商个性化推荐算法的优化，涵盖商品、直播和短视频推荐，运用表征学习、多任务学习等技术提升匹配效率。通过用户长短期兴趣建模与潜在兴趣预测提升推荐精准性，并挖掘优质商品与主播。",
    "no_jd": false,
    "degree": ""
   },
@@ -21304,10 +21280,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2年及以上内容/UGC工具的产品经验",
+   "summary": "参与猫箱APP从0到1的业务规划与项目推进，负责基于图片和视频AI模型能力的视觉化效果设计。主导与研发、模型和评测团队协同，完成需求分析、效果定义与评估。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "ByteDance:7022935571493439774",
@@ -21328,10 +21304,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "1年及以上的内容、商品治理、风控、反作弊等相关领域工作经验",
+   "summary": "负责生活服务B、C端风险感知策略建设，前置识别外溢风险与黑灰产变体，推动策略向模型辅助的持续迭代演进。推动大模型在风险召回、聚类、研判等场景落地，并建立风险水位监控与复发预警机制。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "ByteDance:7637456813097371957",
@@ -21352,10 +21328,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5年以上技术解决方案经验（架构设计、软件开发、SRE），或具备2年以上AI产品、算法工程或AI创业经验",
+   "summary": "深入研究不同行业AI发展方向，帮助软件企业设计并落地AI Agent端到端解决方案，覆盖模型选型、工程链路与效果评估。通过标杆案例与Demo进行售前支持，向客户高层展示火山引擎AI方案优势，并沉淀可复用知识资产。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历；计算机/泛计算机/AI相关专业优先"
   },
   {
    "id": "ByteDance:7634431915022944517",
@@ -21376,8 +21352,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5年以上增长策略、商业分析或增长运营相关经验",
+   "summary": "负责通过数据诊断与用户分层识别增长瓶颈，制定分阶段增长策略并协同业务推动落地，对核心增长指标负责。同时沉淀可复用的增长方法论、SOP与中台机制，并探索AI商业化的新增长路径。",
    "no_jd": false,
    "degree": ""
   },
@@ -21401,9 +21377,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责国际化电商搜索算法的创新与架构研发，将NLP、跨模态匹配、大规模机器学习等技术应用于搜索全链路。同时构建大规模高质量数据体系，训练优化AI搜索模型，推动大模型在搜索与电商场景的落地。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机、电子、数学等相关专业（必需）"
   },
   {
    "id": "ByteDance:7698301913745672501",
@@ -21425,9 +21401,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责地图场景下大模型产出结果的治理运营，识别错误类型并给出准确的治理结论，保障地图数据质量。同时建立质量运营闭环与治理标准、SOP，监控线上异常，持续提升大模型治理的准确率与覆盖率。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）；有地图/LBS、地图数据生产、数据治理、内容质量、AI运营或大模型运营工作经验者优先"
   },
   {
    "id": "ByteDance:7650137835215325493",
@@ -21448,8 +21424,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2年以上休闲/沙盒/派对类游戏的玩法策划经验",
+   "summary": "负责抖音造世界官方玩法的内容设计与生产，全链路完成世界框架搭建、功能设计、数值规划及上线迭代，并对日活、时长等核心数据负责。同时设计玩家成长路径与社交互动机制，并沉淀可复用的玩法模组与设计规范。",
    "no_jd": false,
    "degree": ""
   },
@@ -21473,9 +21449,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "参与三维重建相关3D/4D算法的研发，并推进其在MR应用场景中的落地。与PICO跨职能团队紧密协作，推动软硬件协同创新，同时跟踪3D视觉前沿并撰写论文或专利。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、数学、电子信息、通信工程或相关专业领域，硕士及以上学位（必需）"
   },
   {
    "id": "ByteDance:7441204745694464264",
@@ -21497,7 +21473,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责直播场景下LLM4Rec与Agentic Rec等大模型推荐技术的研发，推动其规模化落地，并打造支持推荐与治理的统一基座大模型。同时推进大模型在推荐与安全治理中的应用，探索后训练、强化学习与Agent系统等方案。",
    "no_jd": false,
    "degree": ""
   },
@@ -21520,8 +21496,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2年以上游戏开发经验（深度参与过至少一个真实游戏项目）；优秀候选人不受年限限制",
+   "summary": "定义Coding Agent评测场景并转化为可执行的评测题目，围绕Cocos、Unity、Unreal等游戏引擎设计题目标准、运行环境与评分标准。同时诊断模型生成的游戏代码与产物中的问题，并推动数据、环境与模型的改进与验证。",
    "no_jd": false,
    "degree": ""
   },
@@ -21545,7 +21521,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "利用大模型Agent、NLP、CV、图建模等技术还原互联网风险事件链路，挖掘风险行为模式并定位风险主体与作弊链路。同时以无监督方式发现新风险模式并预警，打造Agent工具集与Agentic RL技术以提升风控生产效率。",
    "no_jd": false,
    "degree": ""
   },
@@ -21568,8 +21544,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "1-5年计算机视觉/多模态方向研究或实践经验",
+   "summary": "负责基于DiT/Diffusion的视频生成模型研发与后训练优化，提升画质、运动、一致性与指令响应等效果。同时设计生成模型RL后训练框架及多模态Reward Model，推动RLHF、GRPO、DPO等方法在图像与视频生成中的应用。",
    "no_jd": false,
    "degree": ""
   },
@@ -21617,9 +21593,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责火山引擎官网及生态平台的产品运营，为平台指标以及AI工具生态的使用量和繁荣度负责。同时开展行业调研并整理推广客户，协同BD与产品推进商业化落地与商业模式优化。",
    "no_jd": false,
-   "degree": ""
+   "degree": "有计算机技术研发背景，或计算机相关专业本科学历及以上（必需）"
   },
   {
    "id": "ByteDance:7573529917870033157",
@@ -21640,10 +21616,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3年以上从事VUI语音相关体验设计工作经验",
+   "summary": "主要负责AI产品的语音交互设计，打造自然流畅的类人化对话体验。同时通过原型验证创新交互方案，跟进数据迭代功能并推动设计落地上线。",
    "no_jd": false,
-   "degree": ""
+   "degree": "设计、人机交互或计算机学科类专业，本科及以上学历"
   },
   {
    "id": "ByteDance:7512696167911852295",
@@ -21665,7 +21641,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "主要负责生活服务个性化营销与补贴策略的算法优化，包括增量价值建模、因果推断和深度学习等技术的应用。同时参与营销平台与策略引擎的研究迭代，打造业界领先的营销算法与补贴系统。",
    "no_jd": false,
    "degree": ""
   },
@@ -21688,10 +21664,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3–5年以上互联网产品经验",
+   "summary": "主要负责本地生活AI Agent的长期产品规划与迭代，打通从找店比价到订座交易的全链路。同时统筹Agent效果评估体系与跨部门协同，推动复杂任务的端到端完成率提升。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "ByteDance:7602483957792295221",
@@ -21713,7 +21689,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "主要负责AI互动娱乐产品的体验设计，与产品团队紧密合作输出高质量设计方案并把控落地质量。同时挖掘业务机会点，探索AI场景下的设计创新与体验优化。",
    "no_jd": false,
    "degree": ""
   },
@@ -21736,10 +21712,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2年以上C端产品经验",
+   "summary": "主要负责猫箱APP创新方向（如AI游戏、互动故事）的产品探索与验证，基于大模型能力设计产品假设与方案。同时主导用户与作者体验设计，搭建内容创作消费循环并通过实验验证效果。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "ByteDance:7548400701845211400",
@@ -21760,10 +21736,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5年以上产品工作经验",
+   "summary": "主要负责AI教育产品的用户端产品设计，深入挖掘用户需求痛点并优化体验与功能。同时建立跨部门合作关系，推动产品在字节跳动产品矩阵内的高效联动。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "ByteDance:7584712378743671093",
@@ -21785,7 +21761,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "主要负责抖音推荐页基础推荐算法的优化，探索大语言模型与召回、粗排、精排各环节的结合。研究方向包括Scaling Up、超长序列建模、多模态推荐和模型压缩加速等。",
    "no_jd": false,
    "degree": ""
   },
@@ -21809,7 +21785,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "主要负责剪映/CapCut/即梦相关AI效果模块的需求分析、效果规划与产品落地，包括Agent搭建、Skill制作和模型训练等。同时关注全球AI技术趋势，挖掘能力实验并推动其落地。",
    "no_jd": false,
    "degree": ""
   },
@@ -21833,9 +21809,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "主要负责复杂道路场景的视觉感知、多模态理解与变化检测算法研发，推动路网数据向自动化产线升级。同时研发BEV/3D道路要素建模与拓扑推理，并落地VLA、世界模型等前沿技术。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、人工智能、自动化、电子工程、机器人等相关专业，本科及以上学历"
   },
   {
    "id": "ByteDance:7579855457322764597",
@@ -21857,9 +21833,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "主要负责智能体平台大客户的需求挖掘与场景设计，产出最佳实践和行业模板并开展客户培训。同时跟进客户使用情况，协同研发团队将客户需求转化为产品迭代建议。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机科学、软件工程、人工智能等相关专业优先"
   },
   {
    "id": "ByteDance:7675965199096924421",
@@ -21880,8 +21856,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3～5年UX/交互/产品设计经验",
+   "summary": "负责AI工具类产品的体验设计与持续迭代，聚焦多状态、多结果、不确定反馈场景下的复杂交互与关键路径设计。在既有产品框架下打磨细节体验，并与产品、算法、工程紧密协作推动落地。",
    "no_jd": false,
    "degree": ""
   },
@@ -21904,10 +21880,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3年以上产品经理工作经验",
+   "summary": "负责字节云AI Coding产品的整体规划与设计，制定有前瞻性的产品路线图，并深入洞察开发者需求以定义提升开发效率的解决方案。同时跟踪AI编程领域的前沿趋势，协同研发、设计等团队确保产品目标达成。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机、人工智能等相关专业（必需）"
   },
   {
    "id": "ByteDance:7595467962968492341",
@@ -21929,9 +21905,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责飞书AI产品的设计工作，执行从设计探索到方案执行的全流程。与业务负责人、产品经理协作构思创意并评估需求，同时持续优化产品体验与视觉表现。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，设计类、计算机科学相关专业（必需）；设计经验、AI类软件工程项目经验优先"
   },
   {
    "id": "ByteDance:7634450977701366021",
@@ -21952,10 +21928,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2年以上产品经验",
+   "summary": "负责CapCut AIGC场景下的内容安全策略与产品设计，定义文本、图像、视频等多模态生成中高风险场景的识别标准与评测机制。同时构建标准化测试集与指标体系，推动安全策略落地并支持全球化上线。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "ByteDance:7580025470386456885",
@@ -21977,9 +21953,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责代码、文本、多模态数据合成技术的研究与开发，并研究实现高效的数据自动标注与数据质量评估、过滤算法。持续优化数据处理流程，确保输入大模型的数据真实、准确、合规，并与产品、工程团队协作落地。",
    "no_jd": false,
-   "degree": ""
+   "degree": "人工智能、计算机科学与技术、数学、数据科学等相关专业，硕士学位及以上（必需）；相关领域突出成果者优先"
   },
   {
    "id": "ByteDance:7467891719305677064",
@@ -22001,9 +21977,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责抖音电商履约规则体系建设，制定商家发货、服务商网点管控等规则，并通过数据分析识别履约风险与改善机会。同时推动大模型与AI Agent在风险识别、智能判责、投诉归因与申诉审核中的落地，并量化策略效果。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）；电商治理或风控领域策略经验优先"
   },
   {
    "id": "ByteDance:7555354393769691410",
@@ -22024,8 +22000,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3年及以上AI产品经验",
+   "summary": "制定包含合成数据在内的模型训练数据构建策略，并主导数据产线搭建、优先级判定与项目管理。同时建立数据质量验收标准，开展模型效果评估，并推动自动化数据生产系统建设以实现提效与规模化。",
    "no_jd": false,
    "degree": ""
   },
@@ -22049,9 +22025,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责飞书IM产品的规划与智能化设计，主导业务场景的AI改造，覆盖从场景洞察、需求分析到上线后效果追踪的完整生命周期。同时与研发、算法、设计、运营等团队协作，通过数据驱动持续优化AI产品效果。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）；商业化产品、IM、效率工具或平台型产品经验优先"
   },
   {
    "id": "ByteDance:7372477324837619995",
@@ -22073,7 +22049,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责抖音场景下创作者AI数字分身的建设，应用超拟人大模型还原创作者人设、语态与知识，并提供AI分身对话与场景分发能力。同时开展角色化大模型及基础LLM技术（如RAG、DPO、RM/RL）的研究与落地。",
    "no_jd": false,
    "degree": ""
   },
@@ -22096,8 +22072,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3年及以上商业化平台产品相关工作经验",
+   "summary": "负责AIGC广告创意平台的端到端商业化产品与方案设计，推动视频生成模型在广告素材生产与投放全流程中的落地。同时搭建全链路数据埋点与分析体系，对接广告主与业务方，优化客户体验与商业化指标。",
    "no_jd": false,
    "degree": ""
   },
@@ -22121,9 +22097,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "参与创作向电影叙事类视频的剪辑工作，负责实时生成视频的素材梳理、片段拼接与节奏调整，并与导演、算法团队协作确保节奏符合叙事逻辑。其后参与成片质量把控，沉淀剪辑方法论与最佳实践，提升团队创作效率与交付质量。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）；戏剧影视导演、影视技术、影视摄影与制作、数字媒体艺术相关专业（优先）"
   },
   {
    "id": "ByteDance:7700885641990670645",
@@ -22144,8 +22120,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 年以上 UGC/PUGC 内容产品经验",
+   "summary": "负责 AI 互动作品从创作到消费的用户链路，定义创作侧的易用引导、灵感激发、协作对话和发布等关键体验，并设计消费侧的内容分发与互动参与机制。通过用户研究、数据分析和 A/B 实验识别创作与消费漏斗的卡点并推动迭代，同时与算法、研发团队把AI能力转化为用户可用的功能。",
    "no_jd": false,
    "degree": ""
   },
@@ -22168,8 +22144,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "1-5 年（计算机视觉、机器学习算法方向的研究和实践经验）",
+   "summary": "负责互动影游相关AI算法的研发与落地，聚焦世界生成、剧情分支智能推进及用户与系统的互动行为实现。同时开展全模态大模型的Post-training算法研究，并结合LongCOT/RL等技术构建互动影游AI Agent的自主探索学习，将算法转化为线上产品功能。",
    "no_jd": false,
    "degree": ""
   },
@@ -22192,10 +22168,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 年及以上（策略产品/策略运营经验）",
+   "summary": "负责抖音评论场景及基于评论信号的分发策略，基于LLM提出解决方案，以提升用户体验和作者体验。同时基于LLM快速搭建策略Demo，完成分发策略设计、效果验证与迭代，并与模型、工程等团队协作推进上线。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）；计算机、信息技术、大模型、人工智能相关专业（优先）"
   },
   {
    "id": "ByteDance:7501617739342694663",
@@ -22216,8 +22192,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年及以上（推荐/搜索/广告/机器学习相关经验）",
+   "summary": "负责抖音业务推荐算法工作，与产品、运营团队紧密合作，共同制定长短期业务目标。研究方向包括深度学习、图神经网络、多任务学习、Learning to rank、模型压缩与多模态等，并组织推进组内及跨部门合作项目。",
    "no_jd": false,
    "degree": ""
   },
@@ -22241,7 +22217,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责开放平台的产品规划与落地，设计开放能力、接口规范、接入机制和生态规则。与算法、工程协同建设Agent工具调用链路与任务编排能力，并与算法团队共同定义Tool Schema、调用策略和评测指标。",
    "no_jd": false,
    "degree": ""
   },
@@ -22265,7 +22241,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责抖音对话机器人场景中NLP技术的研发与应用，建设通用NLP基础能力，包括数据建设、模型训练推理框架迭代及评估指标体系。同时支持LLM/MLLM新技术研究与落地（如指令微调、强化学习），并建设基于LLM/MLLM的新一代智能客服机器人。",
    "no_jd": false,
    "degree": ""
   },
@@ -22288,10 +22264,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上（互联网业务策略、战略分析、商业分析、运营策略或相关工作经验）",
+   "summary": "通过行业洞察、经营分析和策略设计，识别影响业务增长与运营效率的核心问题，并推动关键决策落地。同时搭建端到端的经营分析和策略管理机制，持续判断业务健康度，并与业务、产品、算法等团队协作推进重大问题解决。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "ByteDance:7587266712621320453",
@@ -22312,10 +22288,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上（互联网产品经验）",
+   "summary": "负责抖音私信、群聊场景的AI能力建设与落地，如上下文感知的智能回复、多模态情感化表达和消息智能摘要等。同时探索AI NPC、虚拟陪伴、群聊智能助理等新型社交形态，并建立AI产品的评估与反馈数据闭环。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "ByteDance:7516444917096319239",
@@ -22336,10 +22312,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3-5 年以上 AI 领域工作经验",
+   "summary": "为企业客户提供AI技术转型的顶层设计，包括技术选型、场景落地规划与ROI分析，并设计可落地的大模型与智能体解决方案。通过访谈和数据分析挖掘客户痛点，提供AI培训，并协调资源推动AI项目从规划到落地的全生命周期管理。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机科学、人工智能、数据科学、管理信息系统等相关专业（优先考虑）"
   },
   {
    "id": "ByteDance:7699037750419589381",
@@ -22361,9 +22337,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责抖音话题场景的供给与增长策略，搭建从话题发现到内容沉淀的策略体系，并对投稿规模和参与渗透率负责。推动大模型能力落地到话题推荐、选题挖掘与话题生成，并设计分发与激励策略，协同算法、产品、运营和研发推进实验上线。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历；统计、数学、大数据、计算机等相关专业优先"
   },
   {
    "id": "ByteDance:7657800968400488709",
@@ -22385,9 +22361,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责具身智能模型训练数据引擎的系统规划与产品设计，搭建从数据获取、处理、训练到评测的数据闭环。与模型、评测团队共同制定数据策略，推动数据平台工具建设，并协调多方资源落地复杂项目。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历；机器人/自动化/计算机/AI相关专业优先"
   },
   {
    "id": "ByteDance:7367586919717423397",
@@ -22409,9 +22385,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "参与研发多模态模型等下一代人工智能核心技术，并推动语言、音乐、语音、音频的生成与理解等技术在业务场景中的应用。深入调研音频、NLP和多模态方向的前沿技术。",
    "no_jd": false,
-   "degree": ""
+   "degree": "硕士研究生学历及以上，计算机科学/计算机工程/电子信息技术等相关专业"
   },
   {
    "id": "ByteDance:7641982741298809093",
@@ -22433,9 +22409,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "与销售团队配合，深入客户研发组织挖掘代码智能化场景，制定融合AI能力的项目型解决方案，并主导Demo、POC验证与客户落地。输出技术内容、组织线上线下技术分享并运营开发者社群，同时为重点客户提供一线陪跑支持。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历；计算机、软件工程、人工智能或相关理工科专业优先"
   },
   {
    "id": "ByteDance:7699732718445775109",
@@ -22457,9 +22433,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责国际化AI短剧剧本的创作与开发，研究热门题材与叙事套路，设计可稳定生产高质量剧本的Workflow与Prompt。与产品、研发协作完成剧本工具的开发、测试与上线。",
    "no_jd": false,
-   "degree": ""
+   "degree": "硕士研究生学历，戏剧影视文学、导演、电视、电影、影视策划相关专业本科学历，编剧技巧扎实"
   },
   {
    "id": "ByteDance:7670430731151198517",
@@ -22480,10 +22456,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上算法研发工作经验",
+   "summary": "深入理解客户业务场景，基于LLM快速构建模型应用原型并推动从Demo到生产的落地，负责模型选型、微调和推理优化。设计并实现Agent系统及RAG管道完成端到端集成，并与客户和内部研发团队协作保障应用稳定上线。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机、数学、统计等相关专业"
   },
   {
    "id": "ByteDance:7626224968504756485",
@@ -22504,10 +22480,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "1 年以上（算法策略产品经理或算法工程师经验）",
+   "summary": "负责研发基础设施平台的Agent产品评测，根据各垂域特点制定评测标准与评测集，并建设评测平台。开发数据采集与生产方法，利用LLM提升人工与合成数据的效率和质量，推动评测主导的效果迭代。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历；计算机科学、人工智能或相关专业优先"
   },
   {
    "id": "ByteDance:7542470587845216530",
@@ -22528,10 +22504,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上算法相关经验",
+   "summary": "负责3D数字人前沿技术的探索与研究，包括3D数字人资产构建与仿真、重建、生成和多模态驱动等。支持相关技术落地到PICO产品，并产出高质量论文和专利。",
    "no_jd": false,
-   "degree": ""
+   "degree": "硕士及以上学位；计算机视觉/图像处理/机器视觉相关专业优先"
   },
   {
    "id": "ByteDance:7683798917261281541",
@@ -22553,9 +22529,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "参与制定并迭代大模型训练与评估的数据质量标准、判定规则与验收口径，并依据标准核查数据产出、闭环纠偏。跟踪质量数据表现、定位根因并推动生产流程改进，协同多方打通标准到反馈的链路。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历；法学、哲学、经济学、新闻学、语言、社科等相关专业优先"
   },
   {
    "id": "ByteDance:7397408697074600230",
@@ -22577,7 +22553,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责面向飞书Base等业务的Agentic数据库产品设计与研发，包括查询优化器、分布式执行引擎和存储引擎等模块的架构与落地。负责多模态数据统一存储检索引擎、智能体记忆、上下文与运行时架构的研发，构建AI时代的数据基础设施。",
    "no_jd": false,
    "degree": ""
   },
@@ -22600,10 +22576,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2年以上AI工作经验",
+   "summary": "该岗位负责搭建面向商家的虚拟小二产品，规划其能力演进路径，以提升商家运营效率和业务增长。主要工作包括设计异常提醒、机会推荐、风险预警等主动经营能力，优化意图识别、多轮对话和转人工等被动应答体验，并建立效果评估与负面案例迭代机制。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "ByteDance:7626975687652100357",
@@ -22625,7 +22601,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "该岗位负责利用多模态大模型对图片和视频进行深度理解，实现相似款与搭配商品推荐，提升电商交易转化。同时探索多模态理解、强化学习、AIGC、多模态Agent等前沿技术在剪映等产品中的在线应用。",
    "no_jd": false,
    "degree": ""
   },
@@ -22648,10 +22624,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5年以上AI To B解决方案或项目管理工作经验",
+   "summary": "该岗位负责为火山引擎方舟制定各领域生成式AI解决方案并推动商业化落地，对外主导方案交流、需求分析、合同签订与项目交付。对内协调产品与研发团队，推动方案落地和产品迭代。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机、通信、人工智能等相关专业优先"
   },
   {
    "id": "ByteDance:7566920836234905909",
@@ -22673,7 +22649,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "该岗位负责评估适用于业务的异构计算芯片并建立评估体系，将其落地到推理与训练业务中以降低时延、提升吞吐。同时开发高性能算子，并通过编译技术实现芯片在不同业务场景中的高效落地。",
    "no_jd": false,
    "degree": ""
   },
@@ -22696,8 +22672,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5年以上抖音直播间运营经验",
+   "summary": "该岗位负责抖音电商的运营体系规划、营销策略制定与日常店铺运营，以完成销售目标。同时研究平台趋势与消费者数据，策划日常及大促活动，并协调团队管理直播流程。",
    "no_jd": false,
    "degree": ""
   },
@@ -22721,9 +22697,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "该岗位负责TikTok内容安全场景下模型的端到端评估体系建设，包括训练集、评估集与评测方法设计。同时制定模型上线标准并建设上线后的监控预警体系，持续推动模型效果提升。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，统计学、数据科学、计算机、人工智能、机器学习等相关专业优先"
   },
   {
    "id": "ByteDance:7650047186106779909",
@@ -22745,7 +22721,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "该岗位负责将多模态大模型与Agent技术应用于国际电商，包括商品同款识别、商品消重、比价定价等核心算法系统建设。同时探索生成式搜推、商家运营Agent等方向，参与从数据构建到线上迭代的全流程。",
    "no_jd": false,
    "degree": ""
   },
@@ -22769,9 +22745,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "该岗位负责建立视觉模型的科学评测体系，分析问题并明确模型迭代目标，与算法、数据、标注团队设计实验。同时进行行业监控与趋势分析，推动视觉生成产品的打造。",
    "no_jd": false,
-   "degree": ""
+   "degree": "统计学/数学/计算机/心理学等理工学科背景"
   },
   {
    "id": "ByteDance:7400314061738772745",
@@ -22793,7 +22769,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "该岗位负责金融领域大模型的训练与优化，通过持续预训练、SFT、偏好建模与强化学习解决领域知识注入、幻觉与指令遵循等问题。同时探索多Agent框架、实时语音对话与NL2SQL等金融数据智能应用。",
    "no_jd": false,
    "degree": ""
   },
@@ -22817,9 +22793,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "该岗位负责搜索与GenAI场景下的平台安全指标与评估体系建设，明确模型效果和业务上线标准。同时参与大模型评估、问题定位与成本分析，并通过数据分析和模型建设识别、预测风险。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，数学、统计学、计算机、数据科学等相关专业优先"
   },
   {
    "id": "ByteDance:7698296893395634485",
@@ -22841,7 +22817,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责豆包工作、飞书的市场合作拓展，对接创作者、内容平台、品牌、文化机构及行业组织，策划内容共创、营销IP及线上线下活动。同时协同产品、PR、商业化等团队推进合作方案制定、资源协调与项目复盘。",
    "no_jd": false,
    "degree": ""
   },
@@ -22865,7 +22841,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责TikTok创作方向（拍摄、相册、编辑、跟拍等）的产品设计，结合AI能力激发用户创作意图，并保障上线体验的细腻度与视觉美观。同时运用数据分析提出优化想法，借助AI工具快速制作可交互Demo以加速验证。",
    "no_jd": false,
    "degree": ""
   },
@@ -22889,7 +22865,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责抖音电商商家举报中心从0到1的产品规划与建设，结合大模型探索取代传统表单与固定流程的B端产品形态，推动差评、恶意退款、售后争议等问题从表达到解决的闭环。同时参与商家治理与平台策略制定，建立AI效果评测机制并联动算法、研发团队持续优化。",
    "no_jd": false,
    "degree": ""
   },
@@ -22912,10 +22888,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上（相关战略工作经验）",
+   "summary": "作为战略伙伴支持国际化商业化产品和研发团队，围绕AI×To B平台（商业化效率方向）开展行业研究、产品洞察和数据分析，产出策略建议。协助业务负责人推动AI相关产品方案进入业务决策，并协调资源推动落地。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "ByteDance:7672392496806906165",
@@ -22936,10 +22912,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上（UI/Visual Design 经验）",
+   "summary": "负责Design Lab/Ecosystem的视觉设计语言定义，主导Design System、Typography、Icon、Color等基础能力建设，并推动其在各产品线的使用与维护。同时参与AI、手机OS、跨设备产品的UI设计，把控从概念到上线的整体品质。",
    "no_jd": false,
-   "degree": ""
+   "degree": "设计相关专业本科及以上学历（必需）"
   },
   {
    "id": "ByteDance:7615828761373903109",
@@ -22960,10 +22936,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "1 年以上（LLM+网络安全研究工作经验，与博士学历二选一）",
+   "summary": "研究和构建基于LLM与强化学习的网络安全智能体，用于渗透测试和漏洞修复等场景。设计Agent系统与强化学习训练环境，并利用CTF题目、系统日志、漏洞和攻击行为数据构建机器学习模型进行训练与评估。",
    "no_jd": false,
-   "degree": ""
+   "degree": "机器学习/网络安全相关博士研究生学历，或1年以上LLM+网络安全研究工作经验（二选一，必需）"
   },
   {
    "id": "ByteDance:7506543216532769031",
@@ -22984,10 +22960,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上（大模型产品经理工作经验）",
+   "summary": "作为数字员工专家方向的产品经理，在数字员工派遣站平台上规划搭建数字员工专家，并推动其在企业客户中规模化落地。同时负责行业方案设计、重点客户项目上线交付与效果复盘，以解决率、转化率等业务指标衡量价值。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）；计算机、人工智能、数据科学、信息管理、商科或相关专业优先"
   },
   {
    "id": "ByteDance:7664809157200808197",
@@ -23008,10 +22984,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上（AI产品运营工作经验）",
+   "summary": "制定内容安全业务场景下AI产品的运营策略，驱动人审效率与准确率双提升，并与产品、研发、业务方协同推进分阶段运营与推广。同时负责用户反馈闭环管理、优化人机协作流程，并策划培训与知识库建设。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "ByteDance:7670142530399521029",
@@ -23032,10 +23008,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上（解决方案咨询工作经验）",
+   "summary": "深入客户业务场景，通过访谈与观察梳理真实问题，将模糊的业务反馈转化为清晰的问题定义、应用方向和产品机会。同时判断关键场景优先级、设计方案与落地路径，并将客户共性需求与使用障碍结构化反馈给产品与研发团队。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机、工程、数学等相关专业（必需），或具备同等实践经验"
   },
   {
    "id": "ByteDance:7642178305767000325",
@@ -23057,9 +23033,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "与销售团队和客户紧密沟通，挖掘复杂业务场景，制定融合AI能力的项目型解决方案，并完成产品配置、技术方案设计及Demo/POC验证。同时协助快速关单，明确项目范围与交付标准，并对内输出AI打单与技术对客赋能材料。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）；计算机、人工智能或相关理工科专业优先"
   },
   {
    "id": "ByteDance:7641809747815516421",
@@ -23081,9 +23057,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "聚焦大模型、行业定制化模型及AI应用的攻击面与风险面，开展前瞻性威胁研究与技术攻坚，以蓝军身份参与AI项目安全评估并识别关键风险。为内部团队提供AI安全技术指导与解决方案，并输出研究报告、技术白皮书与安全最佳实践。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机/信息安全/人工智能等相关专业（必需）"
   },
   {
    "id": "ByteDance:7641144391194921221",
@@ -23105,7 +23081,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "参与抖音直播等多端直播业务的推荐算法工作，优化召回、粗排、精排、混排等全链路推荐策略。与产品、运营团队合作，理解用户、主播与平台需求，制定算法策略促进直播生态长期发展。",
    "no_jd": false,
    "degree": ""
   },
@@ -23128,10 +23104,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年及以上产品经理经验",
+   "summary": "负责国际化短视频广告素材AI优化增强的平台产品规划与落地，对接广告主与业务方并完成设计需求对齐与方案验收。设计并持续优化自动化素材增强策略，搭建覆盖素材生成、投放、转化的全链路数据埋点与分析体系。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "ByteDance:7595809388053547317",
@@ -23153,7 +23129,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "处理复杂案例的客服侧问题，跟进产品功能迭代并输出功能手册与功能地图，支持一线培训。体验剪映系产品并沉淀使用技巧，结合用户反馈复现问题、提出流程与话术优化建议，并定位疑难工单根因。",
    "no_jd": false,
    "degree": ""
   },
@@ -23176,10 +23152,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上动效设计经验",
+   "summary": "参与AI创新业务的界面与动效设计定义，配合研发完成项目，并搭建系统动效规范与前瞻性方案探索。参与对外宣传视频与产品推广物料的视觉定义和设计，并总结设计项目推动方案持续优化。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科以上动画、艺术设计及相关专业（必需）"
   },
   {
    "id": "ByteDance:7473065083053754632",
@@ -23201,9 +23177,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "设计并实现基于LLM的搜索总结Agent，提升推理、长文本理解与跨文档信息融合能力。通过指令微调、RLHF/DPO等技术优化模型在搜索场景的适应性，并构建涵盖意图识别、检索、生成与偏好对齐的端到端系统。",
    "no_jd": false,
-   "degree": ""
+   "degree": "硕士学位及以上，计算机科学、人工智能、自然语言处理等相关领域（必需）"
   },
   {
    "id": "ByteDance:7469619396236331272",
@@ -23225,7 +23201,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责搭建招聘、人事、流程等领域的AI Agent，包括AI面试、面试反作弊、AI找人选人等方向。负责Agent核心算法模型优化（SFT、RL），并构建领域高质量数据集与指标评测体系。",
    "no_jd": false,
    "degree": ""
   },
@@ -23249,9 +23225,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "担任行业或区域业务专家，为客户诊断复杂业务并提供企业效能提升与AI相关咨询，确定解决方案。全流程推进飞书及豆包工作项目的上线、落地与复盘，并与客户高层建立长期稳定的合作关系。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "ByteDance:7577314465034946869",
@@ -23272,8 +23248,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年及以上AI领域产品营销/运营工作经验（或科技、广告行业相关岗位从业经历）",
+   "summary": "推进生成式AI产品及新功能的上市（GTM）方案落地，提升产品市场渗透率与使用规模。分析用户行为与市场信号提炼业务洞察，挖掘新产品方向，并协同跨部门团队推动功能商业化落地。",
    "no_jd": false,
    "degree": ""
   },
@@ -23296,8 +23272,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 年及以上互联网产品经验",
+   "summary": "负责飞鸽智能客服售后Agent的产品规划与落地，设计可规模化复用的AI客服产品能力。推动Skill编写、SFT数据清洗、强化学习标准与模型评测等AI能力在售后场景的应用，并定义人机边界、提升问题解决率。",
    "no_jd": false,
    "degree": ""
   },
@@ -23320,10 +23296,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 年以上产品工作经验",
+   "summary": "负责直播间礼物功能与送礼链路的产品设计，结合大模型、AIGC等AI能力打造创新礼物玩法，并为直播营收目标负责。同时通过意图识别与推荐算法实现礼物智能分发，搭建评估体系并用AB实验验证营收效果。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "ByteDance:7595795296757958917",
@@ -23345,9 +23321,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责大模型内容安全相关数据的质量指标体系、监控看板与告警规则的搭建和维护，推动质量问题从发现到复盘的闭环。通过实验设计、统计评估与多维归因分析支撑数据集全流程管理，并与算法、产品、标注等团队协作推进落地。",
    "no_jd": false,
-   "degree": ""
+   "degree": "硕士学位及以上，统计学、数学、计算机、数据科学等相关专业（必需）"
   },
   {
    "id": "ByteDance:7657410692634577205",
@@ -23369,7 +23345,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责飞书智能体平台的体验设计，定义企业级AI Agent的创建、配置、使用、协作与管理体验。同时从设计策略、交互框架到视觉交付全流程推进落地，并通过原型验证、用户研究和数据反馈持续优化易用性与用户信任。",
    "no_jd": false,
    "degree": ""
   },
@@ -23392,10 +23368,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年策略/数据分析产品经验/AI大模型经验（优先）",
+   "summary": "负责构建LLM在应用场景下的评测体系，包括评估方法论、标准、Benchmark和工具平台，并产出评估报告以驱动模型与产品优化。同时通过线上AB与用户数据分析发现问题与机会，并跨职能团队推动关键问题迭代。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "ByteDance:7600977479868516661",
@@ -23417,7 +23393,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责优化Seedream系列图像生成模型，提升图像理解、图像生成、图像编辑等通用能力。同时推动相关技术在内容创作、特效、素材生成和辅助设计等领域的应用，并参与技术规划。",
    "no_jd": false,
    "degree": ""
   },
@@ -23440,10 +23416,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年及以上互联网产品工作经验（必需）",
+   "summary": "负责抖音直播、视频等场景下基于AI的风险感知与治理策略产品设计与落地，包括风险识别模型、智能分析系统和企业级Agent应用。同时构建以RAG和知识库为核心的内容治理策略，探索Agent在社区治理与应急响应中的应用，并通过数据反馈持续迭代。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）；计算机、数学、统计学等理工科专业背景优先"
   },
   {
    "id": "ByteDance:7605553244862744837",
@@ -23465,9 +23441,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责商业化广告文案、图片、视频等创意内容的自动化生成研发，应用GPT、Diffusion等生成式模型提升创意制作与优化效率。同时跟进视觉生成与NLP前沿技术，设计创意算法方案并落地自动化创作能力。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）；计算机、软件工程等相关专业优先"
   },
   {
    "id": "ByteDance:7654867913085831477",
@@ -23489,9 +23465,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "定义机器人从用户指令到任务执行的完整链路，设计Agent调用交互、移动、操作等基础能力，并规划任务状态、失败恢复与用户确认机制。同时负责多用户、权限、隐私及APP/远程入口等软件体验，推动机器人形成完整的软件产品闭环。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）；机器人/自动化/计算机/AI相关专业优先"
   },
   {
    "id": "ByteDance:7594684664071129397",
@@ -23513,9 +23489,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责飞书多维表格AI功能的设计工作，覆盖从设计探索到方案执行的全流程，并与业务负责人、产品经理协作评估需求。同时持续优化产品体验，分析行业设计趋势与用户功能痛点、体验诉求。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）；设计类、计算机科学相关专业优先"
   },
   {
    "id": "ByteDance:7686822243590867253",
@@ -23536,8 +23512,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上产品经理工作经验",
+   "summary": "负责智能驾驶系统功能的产品规划与路线图定义，并主导需求分解、PRD、功能规范与验收标准的编制。同时定义系统性能指标与评测机制，负责版本规划、迭代管理以及基于路测数据和用户反馈的功能优化。",
    "no_jd": false,
    "degree": ""
   },
@@ -23561,7 +23537,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责抖音短视频、直播、评论等场景的内容品类与意图识别，以及内容信息总结和关键信息分析，建设行业领域知识。 同时基于CV、NLP、音频等技术构建基础内容特征体系，并推动多模态模型与LLM在业务中落地。",
    "no_jd": false,
    "degree": ""
   },
@@ -23585,9 +23561,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "构建深度学习与统计模型，为电商物流提供端到端预计到达时间（ETA）预测，并结合因果推断设计个性化时效表达与分单决策。 同时开展在线动态决策优化，以及包裹轨迹预测与异常检测，提升物流履约的稳定性。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，数学、统计学、计算机、供应链与物流等相关专业（必需）"
   },
   {
    "id": "ByteDance:7641906245198711045",
@@ -23609,7 +23585,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责Lemon8召回、粗排、精排、重排全链路推荐模型优化，以及内容冷启动、用户冷启动等业务机制的调优与建模。 同时结合产品与数据分析理解用户行为，并将前沿技术适配落地到Lemon8推荐场景。",
    "no_jd": false,
    "degree": ""
   },
@@ -23633,7 +23609,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责豆包创意Agent的技术研发，建设Multi-Agent框架与评测机制，并探索Agent新范式与评估体系。 同时设计并实现易用高效的Agent开发套件工具，降低Agent技术的使用门槛。",
    "no_jd": false,
    "degree": ""
   },
@@ -23656,10 +23632,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年及以上 IT 行业经验",
+   "summary": "与渠道商、集成商、ISV共创场景化AI解决方案，并沉淀可复制的行业范式。 同时支持销售与客户沟通，匹配数字化场景的解决方案，并赋能伙伴的售前方法论与实战能力。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机及相关专业（必需）"
   },
   {
    "id": "ByteDance:7498629706884663570",
@@ -23680,10 +23656,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "1-3 年（大模型相关领域研发经验）",
+   "summary": "负责商业化客服与销售Agent的算法研发，基于LLM和智能体构建意图理解、路径规划、工具调用与多轮交互能力。 同时探索知识问答、投放效果诊断、AI创编等广告投放协助能力，并跟踪Agent前沿技术落地。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、人工智能、数学等相关专业本科及以上学历（必需）"
   },
   {
    "id": "ByteDance:7478942447298578706",
@@ -23705,9 +23681,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "担任客户行业业务专家，诊断客户复杂业务并结合飞书和豆包工作打造行业实践与解决方案。 同时为客户提供业务效能提升及AI咨询服务，落地最佳实践，并与客户高层保持沟通与合作。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "ByteDance:7470365798445107474",
@@ -23729,9 +23705,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责抖音投稿工具、AI创作及AI独立端产品等基础功能设计，提出体验提升建议与落地可行的产品方案。 同时关注AI Agent、AIGC、图像与视频生成等方向，将模型能力转化为真实可用的产品体验。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需），设计类相关专业优先"
   },
   {
    "id": "ByteDance:7488986245642488071",
@@ -23752,10 +23728,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上（云计算行业数据运营或经营分析经验）",
+   "summary": "搭建云产品售卖分析模型，围绕客户生命周期制定增长策略，并优化定价与促销活动设计。 同时为高价值客户设计定制化方案、预警流失客户，并搭建数据看板支持跨部门决策。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机科学、信息技术、统计学或相关专业（必需）"
   },
   {
    "id": "ByteDance:7593296525797132597",
@@ -23777,9 +23753,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责即梦AI创作产品的规划与设计，深度参与文生图、文生视频、创作Agent等模块的体验迭代。 同时通过用户洞察和数据分析建立指标体系，并推动AIGC内容生态的安全与合规。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "ByteDance:7522315562493954311",
@@ -23801,9 +23777,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "结合大模型的用户与内容理解能力，洞察不同兴趣圈层用户的投稿动机，设计精细化策略运营方案以持续增长UGC投稿规模。负责定向人群投稿激励策略的设计与迭代，搭建UGC供给价值度量体系，并把AI能力沉淀为可复用的Skill/Agent资产。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，统计/数学/大数据/计算机等相关专业优先"
   },
   {
    "id": "ByteDance:7539939615210899720",
@@ -23825,7 +23801,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "研发角色化大模型对用户信号的建模与个性化回复方法，提升回复连贯性与个性化水平。在指令微调、偏好对齐、数据增强等方向优化模型效果，并支持豆包、猫箱等产品的角色生成需求。",
    "no_jd": false,
    "degree": ""
   },
@@ -23848,10 +23824,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上产品经理工作经验",
+   "summary": "推动大模型技术在TikTok搜索中的落地，打造智能直观的搜索体验。主导需求挖掘与方案设计以提升搜索相关性和用户满意度，并与研发、设计协作持续优化产品。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机科学、人工智能或相关专业优先"
   },
   {
    "id": "ByteDance:7626679284132956469",
@@ -23872,10 +23848,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3-5 年产品运营、生态或双边市场运营经验",
+   "summary": "负责中小企业客户产品团队内AI Skill Marketplace的整体运营与生态建设，制定开发者准入、Skill分级及商业化激励政策。招募管理开发者，制定全球增长策略并追踪Skill效果与ROI，同时推动平台基建与全球生态研究。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "ByteDance:7005053497557289223",
@@ -23897,9 +23873,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "参与搜索全链路（分析、召回、粗排、精排、混排）的个性化行为建模与算法优化，推动CTR/CVR预估、向量召回、RAG等技术落地。负责Query理解、召回与排序模型的构建，并探索大模型在AI搜索场景中的应用。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机、电子、数学等相关专业"
   },
   {
    "id": "ByteDance:7533129964410226952",
@@ -23921,9 +23897,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责TikTok内部AI搜索产品的增长策略，提升用户渗透率与认知占领。构建具备TikTok差异化的AI搜索场景，探索AI交互形态，并独立推进项目从体验假设到快速验证的闭环。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "ByteDance:7687258350316292357",
@@ -23944,8 +23920,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上电商平台体验策略经验，3 年以上团队管理经历",
+   "summary": "深入洞察电商用户售后问题，输出售后服务方案，并负责服务方案的智能化建设，将人工经验沉淀为AI策略与Skill。围绕用户体验核心痛点设计并迭代解决方案，联动产品、流程等团队推动落地。",
    "no_jd": false,
    "degree": ""
   },
@@ -23969,7 +23945,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责LLM在To C应用中的落地，提供多Tool与多模型的动态编排能力，优化架构可扩展性。设计全流式通信的LLM应用架构，联动高性能推理服务，提升高并发在线系统的健壮性与端到端效率。",
    "no_jd": false,
    "degree": ""
   },
@@ -23993,9 +23969,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "参与搜索全链路（分析、召回、粗排、精排、混排）的个性化行为建模与算法优化，推动CTR/CVR预估、向量召回、RAG等技术落地。负责Query理解、召回与排序模型的构建，并探索大模型在AI搜索场景中的应用。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机、电子、数学等相关专业"
   },
   {
    "id": "ByteDance:7667578130941036853",
@@ -24017,9 +23993,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责番茄畅听AI音频生成相关工作，利用AI模型辅助音频生产，并通过Prompt优化与效果评测提升内容生产效率与质量。搭建AI音频工作流与自动评估体系，发现模型问题并为模型优化提供牵引。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "ByteDance:7418880220143225125",
@@ -24040,8 +24016,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3年以上AI/云计算/经验",
+   "summary": "负责制定创造力服务平台在AI大模型领域的战略规划，涵盖豆包大模型、AI应用与GPU基础设施的全栈战略。同时追踪前沿趋势、参与业务孵化落地，并协调外部战略合作与内部跨团队协同项目。",
    "no_jd": false,
    "degree": ""
   },
@@ -24064,10 +24040,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3年以上商务拓展经验",
+   "summary": "负责推动垂类领域App与豆包助手的合作，促成App厂商达成定制开发合作。同时深入理解目标App，拆解Agent场景并规划MCP能力组合，将抽象需求转化为清晰的业务方案。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "ByteDance:7669997983576803637",
@@ -24113,7 +24089,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责调研AI Agent业务场景并深入客户现场，整理归纳出结构化需求结论。随后将需求转化为可执行的产品方案并编写PRD，协同研发推进上线并持续优化效果。",
    "no_jd": false,
    "degree": ""
   },
@@ -24161,9 +24137,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责Agent在抖音生活服务达人经营方向的产品规划与落地，建设能主动服务的达人成长经纪人与相关Skill能力。同时建立评估体系，通过AB实验验证AI对达人经营结果的真实增量。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "ByteDance:7591794384681978165",
@@ -24185,9 +24161,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责产出Agent、Coding等方向的高质量数据并分析相关问题，输出分析报告。同时借助代码与Prompt Engineering完成数据挖掘与Agent搭建，自动化构建训练集和评测集。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机相关专业优先，有开发经验优先"
   },
   {
    "id": "ByteDance:7037011094388672805",
@@ -24209,9 +24185,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责结合产品与运营优化用户增长和营销方案，构建用户画像并针对广告投放、人群分层、信用评分等目标进行建模优化。同时负责抖音支付、消费金融、保险、钱包等业务的营销定价与广告投放，推动用户拉新促活。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机、数学、机器学习和数据挖掘等相关专业"
   },
   {
    "id": "ByteDance:7493849140679395602",
@@ -24232,10 +24208,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "1-3年B端产品工作经验",
+   "summary": "负责调研AI销售场景需求并撰写PRD，定义模型能力标准与反馈评估体系。同时跟进算法训练与测试，监控核心指标并通过A/B测试验证功能效果、提出迭代建议。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "ByteDance:7665257172896860469",
@@ -24256,10 +24232,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5年以上技术行业战略、开发、投资等相关经验",
+   "summary": "负责研究CPU、GPU、存储等基础设施资源的架构变化趋势，并深入研究AI与半导体行业，输出前瞻性战略判断。同时通过专题分析与指标体系搭建，协调跨团队项目推动AI部署与数据中心策略落地。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "ByteDance:7636972915567167749",
@@ -24280,8 +24256,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3年以上数据平台产品或数据开发经验",
+   "summary": "负责规划覆盖数据开发、运维与治理全链路的AI Agent产品体系，面向全公司各产品线推动规模化落地。同时主导产品全生命周期管理，并建立用户反馈闭环与培训机制。",
    "no_jd": false,
    "degree": ""
   },
@@ -24305,9 +24281,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责参与AI生成内容的美学评测，制定评分标准并完成样本评分与数据标注，转化为训练素材。同时探索设计素材自动化生产工具，并结合直播营收与开播率等指标验证和迭代设计方案。",
    "no_jd": false,
-   "degree": ""
+   "degree": "建筑设计、人机交互设计、数字媒体设计相关专业优先考虑"
   },
   {
    "id": "ByteDance:7225929779840829752",
@@ -24329,7 +24305,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责国际化广告投放全链路（定向、召回、粗排、精排、出价）的模型与策略改进，极致优化变现效率与客户体验。同时深入优化深度转化模型，提升LTV、付费率、留存率的预估准确度，并探索联邦学习等隐私保护技术。",
    "no_jd": false,
    "degree": ""
   },
@@ -24352,10 +24328,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 年及以上（策略/数据分析产品经验或AI大模型评测经验）",
+   "summary": "负责搭建和完善AI创作Agent的评测体系，包括评测方法、标准、数据集和工具平台的设计与迭代。同时分析评测结论并提出模型与应用的改进建议，协同各方提升效果。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "ByteDance:7669752636237433093",
@@ -24376,10 +24352,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "1-3 年（互联网产品经验）",
+   "summary": "负责搜索智能体广告的生成式召回、样式创新与流量策略，提升广告匹配效率与CTR/CVR。同时保障搜索用户体验，平衡商业化效率与用户满意度，并通过数据分析推动策略闭环迭代。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科学历及以上（必需）；有广告/搜索/线索、本地行业广告相关经验者（优先）"
   },
   {
    "id": "ByteDance:7574349158086347013",
@@ -24400,10 +24376,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 年（运营经验）",
+   "summary": "负责搜索广告标注与评估项目的全流程管理，制定评估标准并协同产品、研发团队优化搜索策略。同时探索AI及LLM在数据标注、评估和运营流程中的应用，提升运营自动化水平。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）；有海外留学或工作背景者（优先）"
   },
   {
    "id": "ByteDance:7696139420155791669",
@@ -24425,9 +24401,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责生活服务客服场景的AI产品规划与迭代，将复杂业务问题抽象为Agent可执行的任务并设计完整方案。同时建立AI产品评测与迭代机制，推动模型、策略和流程优化。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "ByteDance:7510080105990146311",
@@ -24449,7 +24425,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "设计覆盖抖音电商各业务场景的数据产品，并将大模型与Agent用于自然语言查数、自动分析报告和经营建议。同时负责产品从需求到上线的全过程，并根据用户反馈持续改进。",
    "no_jd": false,
    "degree": ""
   },
@@ -24473,9 +24449,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "基于对广告创意的理解开发AIGC等核心算法，实现AI视频剪辑和一键生成，优化广告投放效果。同时推进自动化素材生产、建设优质素材库，并跟踪AIGC与多模态技术的应用落地。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）；计算机、人工智能、数学、电子信息与工程等相关专业（需具备）"
   },
   {
    "id": "ByteDance:7441115073496090898",
@@ -24497,9 +24473,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "参与研发多模态模型等下一代人工智能核心技术，推动语言、音乐、语音、音频的生成与理解在业务场景中的应用。同时深入调研音频、NLP和多模态等方向的前沿技术。",
    "no_jd": false,
-   "degree": ""
+   "degree": "硕士研究生学历及以上（必需）；计算机科学、计算机工程、电子信息技术等相关专业（需具备）"
   },
   {
    "id": "ByteDance:7366888077458966834",
@@ -24521,9 +24497,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "优化AI Coding场景下大模型生成代码的正确性、需求一致性和可维护性，研究Reasoning、Agent、Memory等前沿技术。同时构建从用户反馈到模型优化的数据飞轮，并探索SFT、DPO、RLHF等后训练方法的应用。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）；计算机、人工智能、数学等相关专业（需具备）"
   },
   {
    "id": "ByteDance:7438463738099648775",
@@ -24545,9 +24521,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责大模型产品的交付实施，包括安装部署与日常运维。同时处理环境告警和故障响应以保障平台稳定性，并为客户提供培训、协助项目经理完成验收。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）；计算机科学、软件工程等相关专业（优先）"
   },
   {
    "id": "ByteDance:7650342480791095557",
@@ -24569,7 +24545,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "研发 Long-Running Multi-Agent Harness 与 Multi-Agent RL Agent 基础设施。协助算法同学构建大规模复杂 RL 环境，保障多智能体场景训练与评估的稳定性。",
    "no_jd": false,
    "degree": ""
   },
@@ -24593,7 +24569,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "研发大模型驱动的机审系统，治理抖音视频、直播、评论、弹幕等互动内容的安全与生态问题。分析用户真实意图，探索大模型在内容理解及 Pre-Train、Post-Train 上的适配优化。",
    "no_jd": false,
    "degree": ""
   },
@@ -24616,10 +24592,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 年及以上产品运营相关工作经验",
+   "summary": "负责 AI To B Agent 产品 0-1 孵化，参与市场调研、模型训练与评测标注，并搭建模型评估体系。协同研发与业务方推动重点行业落地，同时监控线上负面案例以反哺产品迭代。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "ByteDance:7529323182915537160",
@@ -24640,10 +24616,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上（UI/Visual Design 相关经验）",
+   "summary": "定义 AiOS 新一代视觉语言体系，为 AI 原生产品建立 Design System 等统一视觉设计框架。深度参与 AI、手机 OS 等产品的 UI 视觉设计，推动跨团队体验一致性与设计系统规模化应用。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历；设计相关专业优先"
   },
   {
    "id": "ByteDance:7644436900522248453",
@@ -24664,10 +24640,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 年以上 AI 领域技术支持经验",
+   "summary": "负责 ArkClaw、TRAE 等产品的一线技术支持与售后服务，排查客户问题并协调后线团队解决。梳理高频问题与排障 SOP、完善产品知识库，并将客户反馈提炼为产品优化需求。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历；计算机相关专业优先"
   },
   {
    "id": "ByteDance:7561354254284425533",
@@ -24689,9 +24665,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "探索大规模多模态理解与生成交织的基础模型，涵盖数据建设、指令微调、偏好对齐与评测体系，提升大模型能力。研究多模态 RAG、视觉 CoT 与 Agent 等进阶能力，构建 GUI、游戏等虚拟世界的通用多模态 Agent。",
    "no_jd": false,
-   "degree": ""
+   "degree": "硕士学位及以上，计算机、电子、数学等相关专业"
   },
   {
    "id": "ByteDance:7412924008158742811",
@@ -24712,10 +24688,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年及以上产品经理工作经验",
+   "summary": "负责巨量引擎工作台业务管理方向的产品规划，搭建组织、成员、账号、资产、资质与权限等统一业务管理体系。探索 AI 与 Agent 驱动的下一代平台管理形态，并建设可复用的平台基础能力。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "ByteDance:7646676618301638917",
@@ -24737,9 +24713,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "利用 Seedance 模型完成世界观视觉落地与风格化研发，产出高质量美术资产并定义项目视觉基准。对模型进行美术向压力测试，建立 Asset Bible 并构建视觉素材数据，提升角色、场景、道具的一致性。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历；动画、游戏设计、视觉传达、数字媒体、影视美术等相关专业优先"
   },
   {
    "id": "ByteDance:7631215609552636165",
@@ -24761,7 +24737,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "参与 Code Agent 方向的大模型算法研发，构建能理解复杂代码任务并完成真实软件工程任务的智能体系统。负责提升 Code Agent 的代码能力、指令遵循与长程任务执行，并参与预训练与后训练优化。",
    "no_jd": false,
    "degree": ""
   },
@@ -24784,10 +24760,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上（用户体验设计相关经验）",
+   "summary": "定义 AiOS 新一代视觉语言体系，为 AI 原生产品建立 Design System 等统一视觉设计框架。深度参与 AI、手机 OS 等产品的体验设计，推动跨团队体验一致性与设计系统落地。",
    "no_jd": false,
-   "degree": ""
+   "degree": "设计相关学科背景本科及以上学历"
   },
   {
    "id": "ByteDance:7569639009220299061",
@@ -24809,7 +24785,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责广告激励与流量协同场景下的个性化激励、CTR/CVR/Uplift模型的优化，利用深度学习、强化学习、因果推断等方法提升用户LTV。参与超大规模深度学习框架下的出价与策略迭代，推动激励在广告营销场景的落地。",
    "no_jd": false,
    "degree": ""
   },
@@ -24832,8 +24808,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3年以上产品、研发、产品市场或相关工作经验",
+   "summary": "负责OS、手机助手功能及硬件方案的大版本规划，统筹优先级与上线时间，并协调研发与市场团队推进卖点落地。提炼AI与Agent产品的差异化卖点，撰写产品介绍、白皮书及发布材料，并跟踪市场与用户反馈。",
    "no_jd": false,
    "degree": ""
   },
@@ -24857,9 +24833,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责集团研发提效场景下代码生成相关算法的设计与研发，深入研究LLM后训练等前沿技术以提升算法准确性与效率。设计适配多场景的算法方案，并跟踪LLM领域最新进展推动其在业务中落地。",
    "no_jd": false,
-   "degree": ""
+   "degree": "硕士学位及以上，计算机、软件工程、人工智能等相关专业背景（必需）"
   },
   {
    "id": "ByteDance:7391706988071143730",
@@ -24880,10 +24856,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3-5年（技术赛道相关经验，或投行/券商研究所经验）",
+   "summary": "研究AI赛道的动态与前沿趋势，识别行业机会，开展行业、公司、产品及用户研究并形成有价值的洞察。支持AI相关创新业务的孵化落地，协助完成目标与战略制定及商业模式搭建。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）；电子工程、机械化、计算机等理工科专业（优先）"
   },
   {
    "id": "ByteDance:7525709461370571015",
@@ -24905,7 +24881,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责Claw助手类核心安全能力的设计与研发，参与企业级Agent安全治理方案的设计。建设Agent安全风险检测规则、样本库与评估体系，研究OpenClaw、Claude Code等Agent工具的安全边界并沉淀为产品能力。",
    "no_jd": false,
    "degree": ""
   },
@@ -24953,9 +24929,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责超大规模机器学习系统架构的设计与开发，解决系统可扩展性、高可靠与易用性等关键技术问题。与算法团队联合优化Pretrain、RL等场景的训练方案，覆盖分布式训练、资源调度等方向。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）；计算机、软件工程、人工智能等相关专业（优先）"
   },
   {
    "id": "ByteDance:7626658537711896837",
@@ -24977,9 +24953,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "主导大模型评测集的构建与迭代，设计算法与工具实现评测结果的自动化量化分析、缺陷定位与根因追溯。探索缺陷检测与红蓝对抗技术，挖掘模型安全漏洞与能力边界。",
    "no_jd": false,
-   "degree": ""
+   "degree": "硕士学位及以上，计算机科学、人工智能、数学、统计学等相关专业（必需）"
   },
   {
    "id": "ByteDance:7678307875123349813",
@@ -25000,10 +24976,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3年以内产品经理工作经验",
+   "summary": "负责国际化广告及达人相关产品建设，借助AI能力帮助广告主高效完成创意制作与达人匹配。优化达人与创意业务的客户旅程，并结合数据分析与区域运营设计可规模化复用的增长方案。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "ByteDance:7593243914590357813",
@@ -25025,9 +25001,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "面向个人开发者提供IAA小游戏立项支持，追踪抖音热点与玩法趋势，输出选题建议与渠道分析复盘。协助开发者完成抖音小游戏等渠道的上架发行，并将AI应用于发行流程并固化为标准化Workflow。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "ByteDance:7542471531500374280",
@@ -25048,10 +25024,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3年以上算法相关经验（硕士及以上学位）",
+   "summary": "负责三维重建与生成前沿技术的探索研究，涵盖静态/动态重建、重建大模型与多模态可控生成。将三维重建技术落地到PICO产品的3D实时重建与高精数据方向，并产出高质量论文和专利。",
    "no_jd": false,
-   "degree": ""
+   "degree": "硕士及以上学位，计算机等相关专业（必需）"
   },
   {
    "id": "ByteDance:7683799485642787077",
@@ -25073,9 +25049,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责电商推荐系统召回、排序、重排全链路的算法设计与优化，提升推荐精准度与用户体验。同时构建多场景推荐策略、设计埋点与样本、开展AB实验分析，并协同工程团队保障高QPS下的服务稳定性。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机、数学、统计学等相关专业（必需）"
   },
   {
    "id": "ByteDance:7321252497531521330",
@@ -25096,10 +25072,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上产品经理工作经验",
+   "summary": "研究大语言模型在研发场景的应用，制定应用层的产品策略与规划。同时对接技术团队并协调研发、设计、运营等部门，推动产品落地并持续优化用户体验。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机科学、人工智能或相关专业（必需）"
   },
   {
    "id": "ByteDance:7686814786910865717",
@@ -25121,9 +25097,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责AI医疗服务的产品设计与落地，覆盖诊疗链路、处方用药、专病管理等，并制定评测集以提升线上效果。同时负责相关商业模式设计与运营ROI提升，并持续挖掘用户需求。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "ByteDance:7642260688628123909",
@@ -25145,9 +25121,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责抖音电商商家后台（抖店）链路的产品设计，平衡平台经营秩序与商家经营效率。同时利用大模型等AI能力推动商家端策略迭代，并与算法、研发等团队协同沉淀可复用的平台级工具。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "ByteDance:7514278326501804295",
@@ -25168,10 +25144,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "1 年以上技术产品经理工作经验",
+   "summary": "探索AI与可观测性在系统稳定性、智能诊断归因中的应用价值，制定创新的产品策略与规划。重点设计基于Agent的可观测性产品能力，并协同团队推动AI驱动功能的落地与效果优化。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）；计算机科学、人工智能或相关专业（优先）"
   },
   {
    "id": "ByteDance:7649699702783002885",
@@ -25192,10 +25168,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年及以上产品经理相关工作经验",
+   "summary": "负责合同系统及合同AI产品的整体规划与全生命周期管理，覆盖起草、审查、签署、归档等核心场景。同时推动大模型、AI Agent、知识库等能力在合同审查、风险识别、智能起草等场景中的系统化落地。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "ByteDance:7534940642536081682",
@@ -25217,7 +25193,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责电商领域大模型方案的编排与设计，完善规则库、知识库与案例库以提升内容治理能力。同时监控模型异常指标，优化Prompt编排与Workflow架构，并对RAG召回效果负责。",
    "no_jd": false,
    "degree": ""
   },
@@ -25241,7 +25217,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "参与番茄系产品的推荐算法工作，负责召回、排序、混排全链路的算法研究与创新应用。同时结合产品形态与用户分析制定算法策略，并与产品、运营团队协作优化用户体验。",
    "no_jd": false,
    "degree": ""
   },
@@ -25264,8 +25240,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "1-3 年计算机视觉一个或多个领域的研究和实践经验",
+   "summary": "开展计算机视觉与机器学习领域的前沿研究与开发，重点关注AIGC方向（图像、视频或3D生成）。同时为字节跳动内部产品提供基础模型支持，并探索以人工智能为核心的新产品。",
    "no_jd": false,
    "degree": ""
   },
@@ -25288,8 +25264,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年及以上策略产品、分发产品或社交产品工作经验",
+   "summary": "负责红果短剧关系分发方向的产品与策略，建设关注、好友等关系资产。同时基于关系流、关注频道等机制优化关系信号在召回、排序、触达中的应用，并通过数据实验持续迭代策略。",
    "no_jd": false,
    "degree": ""
   },
@@ -25313,7 +25289,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责 Agent 记忆算法研发，从对话、语音、图像及视频中提取信息，构建事件、实体关系、任务状态和长期记忆。研究记忆的分层组织、更新、遗忘机制与记忆检索策略，并建立评测体系持续优化效果。",
    "no_jd": false,
    "degree": ""
   },
@@ -25336,10 +25312,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上互联网产品设计、创意设计、工具型产品或 AI 产品设计经验",
+   "summary": "负责 AI 创意工具产品的体验与视觉设计，输出高质量设计方案与高保真原型，推动项目品质落地。主动研究创作者习惯与工作流需求，挖掘业务创新点并提出可落地的设计方案。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "ByteDance:7450383628510759186",
@@ -25361,7 +25337,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责大模型推理存储系统的设计与开发，包括模型分发加载、KV Cache 存储与优化，以及数据 IO 性能优化。负责多级存储的 Kubernetes 接入、运维监控与多机房容灾。",
    "no_jd": false,
    "degree": ""
   },
@@ -25385,9 +25361,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责内容策略与达人推荐策略的 AI Agent 产品，覆盖数据接入、数据清洗到策略制定的全流程。定义产品核心指标，通过 Prompt 工程、RAG 等 AI 能力优化内容分发并推动策略效果迭代。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机、数学、统计等相关专业（必需）"
   },
   {
    "id": "ByteDance:7658138310718245125",
@@ -25408,8 +25384,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "1-5 年相关算法工作经验",
+   "summary": "深入优化召回、粗排、精排等推荐模块，提升全链路分发效率。针对不同场景、体裁、地域和语言做定制优化，并探索短剧变现与生成式推荐等方向。",
    "no_jd": false,
    "degree": ""
   },
@@ -25433,9 +25409,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "优化抖音系混排系统与广告推荐模型，结合生成式推荐与强化学习推进营收和体验优化。构建体验优化与营销样式推荐系统，并结合金币激励体系设计流量与激励策略。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机、软件工程等相关专业，具备扎实的计算机基础（必需）"
   },
   {
    "id": "ByteDance:6931243263777261837",
@@ -25457,7 +25433,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "推动实验平台的 AI-Native 重构，提供实验设计辅助、指标推荐、异常诊断与归因等智能化能力。搭建从离线评估、人工评估到线上 A/B 实验的完整 AI 应用评估框架，并通过 API/MCP 等方式与其他系统协同。",
    "no_jd": false,
    "degree": ""
   },
@@ -25481,9 +25457,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "跟进前沿多模态大模型算法进展，探索其在国际化短视频内容安全方向的应用。利用多模态模型识别能力结合推荐技术，降低推荐内容安全风险。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机科学、数学、统计学等相关专业；硕士研究生学历优先"
   },
   {
    "id": "ByteDance:7680833044947273989",
@@ -25505,9 +25481,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责 AI 音乐创作产品的运营，围绕用户创作需求制定运营策略，推动用户增长与创作转化。通过用户调研与数据分析识别创作体验问题，推动需求迭代上线并负责新功能推广。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "ByteDance:7360584742549227785",
@@ -25529,9 +25505,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责国际电商商品治理相关的算法优化，解决禁限售、色情低俗、虚假宣传等违规问题。优化商品审核模型以提升审核人效，并探索 NLP/CV/多模态前沿技术以迭代算法模型。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机或相关专业，本科及以上学历（必需）"
   },
   {
    "id": "ByteDance:7672390563581430069",
@@ -25552,10 +25528,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5年以上UX/Experience Design经验",
+   "summary": "负责AI Native产品与系统级软件的交互体验设计，将复杂产品逻辑与AI Agent工作流抽象为清晰自然的交互体验，并定义多设备协同的跨设备一致性框架。主导0→1探索型项目，从问题定义、概念设计到原型验证和方案落地全链路推进，并沉淀可复用的设计方法与Guideline。",
    "no_jd": false,
-   "degree": ""
+   "degree": "设计、人机交互、计算机或相关专业背景（优先）"
   },
   {
    "id": "ByteDance:7493802478275627272",
@@ -25577,7 +25553,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "利用大模型优化搜索的相关性、权威性和时效性等模型，解决复杂长尾查询的排序问题，并用大模型做文档理解以筛选优质文档、支持在线检索。同时推动大模型在搜索召回和粗排等阶段的应用。",
    "no_jd": false,
    "degree": ""
   },
@@ -25600,10 +25576,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "1年AIGC相关产品工作经验",
+   "summary": "搭建AI Evaluation评估体系，定义创意质量、生成可控性和广告效果的评估标准，建设评测集与自动化评估机制，驱动模型与产品持续优化。同时构建评估驱动的智能策略系统，推动全球AI广告创意业务的落地与增长。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "ByteDance:7311722519265970483",
@@ -25624,10 +25600,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3年以上推荐/搜索/内容分发策略、AI策略产品或内容平台相关经验（优先）",
+   "summary": "推动大模型能力在UGC内容分发场景的策略化落地，提升内容语义理解、用户意图识别和个性化分发效果。深入参与推荐与搜索分发链路，构建千人千面的内容分发策略，并建设内容生态健康与分发效果的评估体系。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "ByteDance:7654560585702508805",
@@ -25648,10 +25624,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2年及以上产品经理工作经验",
+   "summary": "负责红果短剧C端投稿方向的策略与产品建设，设计投稿入口、发布链路和任务激励等能力，提升用户从消费到投稿的转化效率。同时结合数据分析与实验验证，持续优化有效投稿规模与创作者留存。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "ByteDance:7498195175228098824",
@@ -25673,9 +25649,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "参与国际化短视频产品的核心算法研发，重点负责多模态大模型的训练与优化，支撑视频推荐、音乐推荐等下游任务落地。同时探索视觉、文本、音频的融合建模与跨模态对齐，并应用强化学习解决多模态理解中的建模问题。",
    "no_jd": false,
-   "degree": ""
+   "degree": "硕士研究生学历及以上，计算机相关专业（必需）"
   },
   {
    "id": "ByteDance:7573917063545243909",
@@ -25696,10 +25672,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3年以上To B领域产品解决方案或售前解决方案相关经验",
+   "summary": "深入洞察客户业务场景与核心痛点，结合语音、大语言模型、图文视频生成等AI技术，为客户量身打造可落地的To B解决方案。同时主导设计标准化、可复用的方案体系，推动方案在同类客户中快速复制，并沉淀客户实践反哺产品迭代。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）；计算机相关专业（优先）"
   },
   {
    "id": "ByteDance:7536140000359860488",
@@ -25721,7 +25697,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "围绕真实创作流程分析Agent的优化洞察，发现Agent在任务规划、工具调用、工作流编排和效果评测中的问题并推动优化。同时探索Agent的记忆、上下文工程及Canvas画布式产品形态，解决长任务与多轮修改中的创作一致性问题。",
    "no_jd": false,
    "degree": ""
   },
@@ -25745,7 +25721,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责番茄系列产品的推荐大模型研发，探索超大参数规模Scaling、LLM与排序模型结合及生成式推荐范式。具体包括设计Scale上限更高的模型结构、优化训练与推理算力利用率，并探索生成式推荐的最佳Tokenize方案。",
    "no_jd": false,
    "degree": ""
   },
@@ -25769,9 +25745,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责Agent与Workflow评测及安全发布体系建设，设计离线评测、灰度与在线评测的全链路机制，搭建评测集与准入门槛。同时推动内容治理基建与LLM质检、智能标注产品设计，并承担跨团队负责人责任，对最终业务结果负责。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "ByteDance:7475154875929168146",
@@ -25793,9 +25769,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "探索搜索引擎与大模型、强化学习等前沿技术的结合，推进AI搜索全链路革新与系统优化，提升相关性、权威性、时效性和意图理解能力。构建大规模高质量数据并训练优化AI搜索的机器学习模型，同时推动AI搜索与AIGC应用的落地。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机、电子、数学等相关专业"
   },
   {
    "id": "ByteDance:7270082805052524859",
@@ -25816,10 +25792,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上算法领域从业经验（硕士研究生及以上相关专业学历）",
+   "summary": "领导大语言模型开发，聚焦智能交互、文本生成等核心NLP/ML模型在隐私安全场景下的构建与提升。同时开发隐私领域的内容生成、推理和代码生成等算法应用，并探索大模型前沿技术在隐私安全场景中的应用。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、数学、物理、统计学硕士研究生及以上相关专业学历"
   },
   {
    "id": "ByteDance:7403730878693132570",
@@ -25840,10 +25816,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上从事工业设计工作的经验（本科以上学历）",
+   "summary": "负责穿戴类产品的整体外观形态设计与3D建模渲染，兼顾用户体验与人体工程学。同时负责材料工艺选择和原型制作验证，并与市场、研发、销售等团队协作推动产品量产。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科以上学历"
   },
   {
    "id": "ByteDance:7631938597755996469",
@@ -25864,10 +25840,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上科技硬件或互联网品牌营销经验",
+   "summary": "独立负责智能硬件业务的品牌策略规划与落地，包括品牌定位、市场洞察、传播路径和核心创意表达。同时统筹内外部资源主导大型品牌营销战役，并协同产品、研发和销售部门推动品牌与业务增长融合。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "ByteDance:7600413892461185285",
@@ -25889,7 +25865,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "参与构建统一的推荐基础模型，支撑国际电商从召回、排序到重混排的全链路推荐。同时开发基于LLM的生成式召回模型解决冷启动与长尾商品问题，并优化LLM推理效率以保障高并发下的实时推荐。",
    "no_jd": false,
    "degree": ""
   },
@@ -25913,9 +25889,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "研读因果推断前沿成果，优化实验设计与分析方案并撰写学术论文，同时基于大模型Agent等工具支持业务智能决策。另外帮助业务团队解决实验设计与评估中的问题，并优化统计方法的计算与数据存储以实现规模化方案。",
    "no_jd": false,
-   "degree": ""
+   "degree": "统计、计量经济学、数学、人工智能等相关量化领域的硕士或博士"
   },
   {
    "id": "ByteDance:7672672217591073077",
@@ -25936,8 +25912,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上技术平台或复杂To B产品工作经验",
+   "summary": "负责机器学习管理平台的产品规划与版本设计，覆盖模型训练、评估、发布、监控和回滚等生产化链路。同时深入业务场景抽象通用平台能力，撰写PRD与验收标准，推动研发、算法等团队高质量交付。",
    "no_jd": false,
    "degree": ""
   },
@@ -25961,9 +25937,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责飞书多维表格AI产品的全流程设计，从设计探索到方案执行，并与业务负责人、产品经理协作评估需求。同时持续优化产品体验，分析设计趋势并洞察用户功能痛点与审美倾向。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，设计类、计算机科学相关专业"
   },
   {
    "id": "ByteDance:7668657994766600501",
@@ -25985,9 +25961,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "主导探索下一代个人智能助手的能力与体验上限，系统评估模型、Harness与AgentOS的协同效果并归因差距。同时建设高质量数据链路，沉淀评测标准与场景库，推动评测、归因、数据到模型迭代的闭环落地。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "ByteDance:7324290222699104563",
@@ -26009,9 +25985,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责客户售前产品技术答疑，以及售中测试和售后维护阶段的技术问题对接，协助客户完成AI语音产品接入。同时归纳接入共性问题完善技术文档与内部知识库，并向产研团队传达客户反馈。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科以上学历"
   },
   {
    "id": "ByteDance:7657182466826701109",
@@ -26033,7 +26009,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责构建电商Agent核心框架与Skills工具集，聚焦任务规划、工具调用、多模态交互，并开展Agentic RL训练与Agent基础设施优化。 同时探索Auto-Workflow、多智能体与自进化闭环，并保障系统性能、成本与安全可控。",
    "no_jd": false,
    "degree": ""
   },
@@ -26056,10 +26032,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "4 年及以上",
+   "summary": "负责飞书AI产品线的商业化策略规划与执行，包括商业模式和定价策略设计。 同时推动定价在产品层面落地，并深度参与AI产品用户增长与付费转化全链路。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）；理工科相关专业优先"
   },
   {
    "id": "ByteDance:7634096095475337477",
@@ -26081,9 +26057,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责抖音基础产品核心容器（如个人页、侧边栏）中AI Feature的应用落地，覆盖从场景洞察到上线追踪的全生命周期。 与研发、算法、设计团队协作推动方案落地，并对关键数据指标负责。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "ByteDance:7568667430370642229",
@@ -26105,9 +26081,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责抖音增长投放的算法研发，包括LTV预估、多目标转化预估、实时流量优选与智能竞价等。 同时搭建端到端自主决策投放智能体，基于强化学习优化预算分配与自动化建广，提升ROI。",
    "no_jd": false,
-   "degree": ""
+   "degree": "硕士学位及以上，计算机、统计学等相关专业（必需）"
   },
   {
    "id": "ByteDance:7626273312501434629",
@@ -26128,8 +26104,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "工作年限不限",
+   "summary": "主导AIOS核心场景的交互创新，从概念提出到Demo方案落地全链路负责，并追踪LLM、Agent等前沿动态。 使用Figma输出设计方案并借助Vibe coding快速构建可交互Demo，与产品和工程团队协作推进产品化。",
    "no_jd": false,
    "degree": ""
   },
@@ -26153,9 +26129,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责广告推荐算法与LLM技术应用，包括生成式推荐、推荐模型Scaling Up与多模态理解。 同时负责营销内容与推荐内容的混合排序，通过生成式、强化学习等方式提升全局业务价值。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机、人工智能、统计学、电子信息等相关专业（必需）"
   },
   {
    "id": "ByteDance:7665240152864409909",
@@ -26177,9 +26153,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责智能硬件中多模态AI系统的设计与建设，涵盖数据采集融合、上下文管理、模型推理与质量监控。 同时负责模型方案的全生命周期，包括算法选型、训练适配、评测与线上迭代，并与产品工程团队协作交付。",
    "no_jd": false,
-   "degree": ""
+   "degree": "硕士学位及以上；人工智能、计算机、自动化、数学等相关专业优先"
   },
   {
    "id": "ByteDance:7644777172997130501",
@@ -26200,10 +26176,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上产品工作经验",
+   "summary": "负责抖音生活服务商家侧智能客服Agent的产品设计与落地，覆盖售前、售中、售后长链路场景。 同时主导Agent底层能力建设，包括记忆与上下文管理、任务编排、工具调用和评测体系。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历；计算机或相关技术背景优先"
   },
   {
    "id": "ByteDance:7639671752801569077",
@@ -26224,8 +26200,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 年及以上产品经理工作经验",
+   "summary": "负责TikTok Shop国际化AI智能服务体验的产品规划与PRD输出，迭代商家与创作者Chat Bot及AI赋能人工客服功能。 同时搭建服务满意度等核心数据监控体系，协同全球客服运营、研发与算法团队推动落地。",
    "no_jd": false,
    "degree": ""
   },
@@ -26249,9 +26225,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责抖音主Feed推荐系统的Agentic化算法研发，建设统一Agent中枢，包括用户理解、Memory与任务规划。 同时推动LLM-based RecSys在召回、排序、重排等真实链路落地，并建设推荐Auto Research能力。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科学历及以上，计算机、人工智能、机器学习、数学、统计学、运筹优化等相关专业（必需）"
   },
   {
    "id": "ByteDance:7654152481120225589",
@@ -26273,9 +26249,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责推荐场景下基础大模型的持续优化，探索Scaling Law并推动推荐向Foundation Model范式演进，探索生成式召回与端到端推荐模型。 设计适用于大模型体系的多目标优化方案，提升时长、互动、留存等多维收益。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、数学、统计学及相关专业本科学历及以上（必需）"
   },
   {
    "id": "ByteDance:7654124334461487365",
@@ -26297,9 +26273,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责推荐场景下基础大模型的持续优化，探索Scaling Law并推动推荐向Foundation Model范式演进，探索生成式召回与端到端推荐模型。 设计适用于大模型体系的多目标优化方案，提升时长、互动、留存等多维收益。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、数学、统计学及相关专业本科学历及以上（必需）"
   },
   {
    "id": "ByteDance:7550148490157672711",
@@ -26321,9 +26297,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责中国区广告客户侧优化，涵盖自动化投放、探索与利用、素材创意及系统容量等方向，并设计下一代AI自动化投放产品。 运用强化学习与生成式技术优化客户投放的素材、成本、跑量与后端效果，并搭建广告投放Agent框架与评估体系。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机相关专业（必需）"
   },
   {
    "id": "ByteDance:7534681966630750471",
@@ -26345,9 +26321,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责中国区广告客户侧优化，涵盖自动化投放、探索与利用、素材创意及系统容量等方向，并设计下一代AI自动化投放产品。 运用强化学习与生成式技术优化客户投放的素材、成本、跑量与后端效果，并搭建广告投放Agent框架与评估体系。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机相关专业（必需）"
   },
   {
    "id": "ByteDance:7494500900821698823",
@@ -26369,9 +26345,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "基于自研LLM与自定义知识库开发巨量引擎私信智能客服，自动接待抖音私信并提供商品信息与购买建议。 从事大模型训练推理优化（PE、SFT、RM、RLHF），并进行强化学习与LLM智能体结合的研究与落地。",
    "no_jd": false,
-   "degree": ""
+   "degree": "机器学习、人工智能、数理统计等相关专业背景（必需）"
   },
   {
    "id": "ByteDance:7525737900245043474",
@@ -26393,9 +26369,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责TikTok AI战略方向的产品交互、UI与视觉设计，与产品经理、研发伙伴协作构建Tako的AI体验。 推动Tako成为用户可信赖、有温度的数字伙伴，将想法转化为可落地的设计方案。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "ByteDance:7629664629001783557",
@@ -26417,7 +26393,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责千万至亿级电商个性化推荐算法优化，包括直播推荐、新用户推荐、直播冷启动与长期价值建模。 运用表征学习、多任务学习等技术挖掘用户长短期兴趣，通过算法优化内容电商生态。",
    "no_jd": false,
    "degree": ""
   },
@@ -57238,10 +57214,10 @@
    "degree": ""
   },
   {
-   "id": "Tencent:2067065222975369216",
+   "id": "Tencent:2067065229401042944",
    "org": "Tencent",
-   "title": "光子 AI-视频生成基础模型研究员",
-   "url": "https://careers.tencent.com/jobdesc.html?postId=2067065222975369216",
+   "title": "光子 AI-推理部署与优化研究员",
+   "url": "https://careers.tencent.com/jobdesc.html?postId=2067065229401042944",
    "location": "深圳, 中国",
    "grade": "",
    "unit": "IEG · 技术 · 预算专用-光子技术发展部公共产品",
@@ -57262,10 +57238,10 @@
    "degree": ""
   },
   {
-   "id": "Tencent:2067065229401042944",
+   "id": "Tencent:2067065222975369216",
    "org": "Tencent",
-   "title": "光子 AI-推理部署与优化研究员",
-   "url": "https://careers.tencent.com/jobdesc.html?postId=2067065229401042944",
+   "title": "光子 AI-视频生成基础模型研究员",
+   "url": "https://careers.tencent.com/jobdesc.html?postId=2067065222975369216",
    "location": "深圳, 中国",
    "grade": "",
    "unit": "IEG · 技术 · 预算专用-光子技术发展部公共产品",
@@ -57694,30 +57670,6 @@
    "degree": ""
   },
   {
-   "id": "Tencent:2100123159490637824",
-   "org": "Tencent",
-   "title": "星星海实验室- AI Infra CPU 研发工程师",
-   "url": "https://careers.tencent.com/jobdesc.html?postId=2100123159490637824",
-   "location": "深圳, 中国",
-   "grade": "",
-   "unit": "CSIG · 技术 · 腾讯云-星星海实验室",
-   "posted": "2026-12-15",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "eng",
-   "kind": "",
-   "regions": [
-    "china"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-21T03:16:23Z",
-   "title_zh": "",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
    "id": "Tencent:2100123327883554816",
    "org": "Tencent",
    "title": "腾讯云DataBuddy-Data+AI平台技术架构师",
@@ -57749,6 +57701,30 @@
    "location": "北京, 中国",
    "grade": "",
    "unit": "CSIG · 技术 · 腾讯云-大数据",
+   "posted": "2026-12-15",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "eng",
+   "kind": "",
+   "regions": [
+    "china"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-21T03:16:23Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Tencent:2100123159490637824",
+   "org": "Tencent",
+   "title": "星星海实验室- AI Infra CPU 研发工程师",
+   "url": "https://careers.tencent.com/jobdesc.html?postId=2100123159490637824",
+   "location": "深圳, 中国",
+   "grade": "",
+   "unit": "CSIG · 技术 · 腾讯云-星星海实验室",
    "posted": "2026-12-15",
    "deadline": "",
    "deadline_at": "",
@@ -62254,13 +62230,13 @@
    "degree": ""
   },
   {
-   "id": "Tencent:2080544639538081792",
+   "id": "Tencent:2080545048625332224",
    "org": "Tencent",
-   "title": "AI大模型架构师",
-   "url": "https://careers.tencent.com/jobdesc.html?postId=2080544639538081792",
-   "location": "深圳, 中国",
+   "title": "AI搜索引擎研发专家/工程师（上海/深圳/北京）",
+   "url": "https://careers.tencent.com/jobdesc.html?postId=2080545048625332224",
+   "location": "上海, 中国",
    "grade": "",
-   "unit": "TEG · 技术 · AI",
+   "unit": "TEG · 技术 · 云架构平台",
    "posted": "2026-11-23",
    "deadline": "",
    "deadline_at": "",
@@ -62278,13 +62254,13 @@
    "degree": ""
   },
   {
-   "id": "Tencent:2080545048625332224",
+   "id": "Tencent:2080544639538081792",
    "org": "Tencent",
-   "title": "AI搜索引擎研发专家/工程师（上海/深圳/北京）",
-   "url": "https://careers.tencent.com/jobdesc.html?postId=2080545048625332224",
-   "location": "上海, 中国",
+   "title": "AI大模型架构师",
+   "url": "https://careers.tencent.com/jobdesc.html?postId=2080544639538081792",
+   "location": "深圳, 中国",
    "grade": "",
-   "unit": "TEG · 技术 · 云架构平台",
+   "unit": "TEG · 技术 · AI",
    "posted": "2026-11-23",
    "deadline": "",
    "deadline_at": "",
@@ -133251,14 +133227,14 @@
    "degree": ""
   },
   {
-   "id": "Stripe:8332467",
+   "id": "Stripe:8138044",
    "org": "Stripe",
    "title": "Account Executive, AI Sales",
-   "url": "https://stripe.com/jobs/search?gh_jid=8332467",
+   "url": "https://stripe.com/jobs/search?gh_jid=8138044",
    "location": "San Francisco, CA",
    "grade": "",
    "unit": "1654 Account Executives (AI)",
-   "posted": "2026-11-06",
+   "posted": "2026-09-18",
    "deadline": "",
    "deadline_at": "",
    "track": "business",
@@ -133275,14 +133251,14 @@
    "degree": ""
   },
   {
-   "id": "Stripe:8138044",
+   "id": "Stripe:8332467",
    "org": "Stripe",
    "title": "Account Executive, AI Sales",
-   "url": "https://stripe.com/jobs/search?gh_jid=8138044",
+   "url": "https://stripe.com/jobs/search?gh_jid=8332467",
    "location": "San Francisco, CA",
    "grade": "",
    "unit": "1654 Account Executives (AI)",
-   "posted": "2026-09-18",
+   "posted": "2026-11-06",
    "deadline": "",
    "deadline_at": "",
    "track": "business",
