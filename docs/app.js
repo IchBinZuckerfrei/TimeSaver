@@ -216,11 +216,18 @@ function actionsHtml(j) {
     `${btn("restore", "undo", "移回主页", "取消标记，回到主页列表")}</div>`;
 }
 
-// experience and language requirements as stated in the job description (filled in by the daily run)
+// experience and language requirements as stated in the job description (filled in by the daily run).
+// Required languages other than English (lang_req) go next to the years; a 语言 chip that would only
+// say English is left out.
+const onlyEnglish = (s, req) => !req && s.startsWith("英语") && !/[；;]/.test(s) &&
+  !/(?<![口面])语(?!言)|中文/.test(s.replace(/英语/g, ""));
 function factsHtml(j) {
-  const chip = (cls, icon, label, text) =>
-    text ? `<span class="${cls}"><svg class="i"><use href="#i-${icon}"/></svg>${label}：${esc(text)}</span>` : "";
-  const html = chip("yoe", "brief", "经验要求", j.yoe) + chip("lang", "lang", "语言", j.languages);
+  const chip = (cls, icon, label, html) =>
+    html ? `<span class="${cls}"><svg class="i"><use href="#i-${icon}"/></svg>${label}：${html}</span>` : "";
+  const need = j.lang_req ? `<b>须会${esc(j.lang_req)}</b>` : "";
+  const yoe = [j.yoe ? esc(j.yoe) : "", need].filter(Boolean).join('<span class="sep">·</span>');
+  const lang = j.languages && !onlyEnglish(j.languages, j.lang_req) ? esc(j.languages) : "";
+  const html = chip("yoe", "brief", j.yoe ? "经验要求" : "语言要求", yoe) + chip("lang", "lang", "语言", lang);
   return html ? `<div class="facts">${html}</div>` : "";
 }
 

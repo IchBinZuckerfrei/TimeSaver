@@ -2,6 +2,7 @@
     {job id: {"yoe": "工作经验要求 as stated in the JD, else ''", "summary": "两句话中文概述",
               "grade": ..., "location": ..., "deadline": ...,   # as stated in the JD, else ''
               "languages": "英语（必需）；法语（优先）",          # as stated in the JD, else ''
+              "lang_req": "法语",   # required languages other than English (shown with yoe), else ''
               "v": 3}}
 
 grade / location / deadline only fill fields the scraper left empty (see merge()). Each posting is
@@ -25,7 +26,7 @@ from scraper.common import html_text, page_describe
 CACHE = Path(__file__).resolve().parent.parent / "docs" / "data" / "details.json"
 VERSION = 3
 FILL = ("grade", "location", "deadline")  # used only where the scraper left the job's field empty
-READ = FILL + ("languages",)              # read from the JD besides yoe / summary
+READ = FILL + ("languages", "lang_req")  # read from the JD besides yoe / summary
 MAX_PER_RUN = 2000    # postings per run; the rest waits for the next run
 MAX_TRIES = 3         # runs that may fail on a posting before it is given up
 BATCH = 10            # postings per Claude call
@@ -53,6 +54,10 @@ saying which languages are required and which are desirable or an asset, e.g. \
 "英语（必需）；法语（优先）", "英语和法语（必需）；其他联合国正式语言（加分）", "英语或法语（必需）". \
 If the posting states no language requirement, return "" — do not infer it from the duty station, \
 the organization or general knowledge.
+- lang_req: only the languages other than English that the posting REQUIRES (not those it calls \
+desirable, an advantage or an asset), in short Simplified Chinese, e.g. "法语", "法语和阿拉伯语", \
+"法语或西班牙语", "另一种联合国正式语言". Return "" if the posting requires no language besides \
+English, also when English alone meets the requirement (e.g. "English or French" → "").
 
 Every field must come only from that posting's own text.
 
@@ -111,6 +116,7 @@ def merge(job: dict, entry: dict) -> None:
     job["summary"] = entry.get("summary", "")
     job["no_jd"] = bool(entry.get("na"))
     job["languages"] = entry.get("languages", "")
+    job["lang_req"] = entry.get("lang_req", "")
     for k in FILL:
         if not job.get(k) and entry.get(k):
             job[k] = entry[k]

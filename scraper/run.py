@@ -18,8 +18,8 @@ from scraper import details, sources, translate
 
 RETRY_PAUSE = 90  # seconds
 DATA = Path(__file__).resolve().parent.parent / "docs" / "data" / "jobs.json"
-# postings the user doesn't want listed (by title): drivers, incl. Driver/Clerk and Spanish/French
-UNWANTED = re.compile(r"(?i)\bdrivers?\b(?! of\b)|\bchofer|\bconduct(or|ora|or\(a\)) vehicular|"
+# postings the user doesn't want listed (by title): drivers, incl. Driver/Clerk and Spanish/French/Portuguese
+UNWANTED = re.compile(r"(?i)\bdrivers?\b(?! of\b)|\bchofer|\bmotorista|\bconduct(or|ora|or\(a\)) vehicular|"
                       r"\bchauffeur")
 
 

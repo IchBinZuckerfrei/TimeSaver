@@ -141,7 +141,8 @@
 "location": "Beijing",
 "deadline": "2027-01-10",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "AIIB:6541": {
 "yoe": "至少 20 年",
@@ -150,7 +151,8 @@
 "location": "",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "AIIB:6549": {
 "yoe": "15–20 年",
@@ -159,7 +161,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语（必需）；法语、俄语、西班牙语或其他主要语言（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "AIIB:6555": {
 "yoe": "至少 20 年",
@@ -168,7 +171,8 @@
 "location": "Beijing",
 "deadline": "2027-01-31",
 "languages": "英语（必需）；其他语言（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "AIIB:6556": {
 "yoe": "至少 2 年全职相关法律工作经验",
@@ -177,7 +181,8 @@
 "location": "Beijing",
 "deadline": "2027-02-14",
 "languages": "英语（必需，口语和书面流利）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "AIIB:6557": {
 "yoe": "至少 15 年",
@@ -186,7 +191,8 @@
 "location": "Beijing",
 "deadline": "2026-12-22",
 "languages": "英语（必需）；法语、俄语、西班牙语或其他与亚投行成员相关的主要语言（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "AIIB:6558": {
 "yoe": "15–20 年",
@@ -195,7 +201,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语（必需）；法语、俄语、西班牙语或其他主要语言（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "AIIB:6561": {
 "yoe": "通常 5-8 年",
@@ -204,7 +211,8 @@
 "location": "Beijing",
 "deadline": "2026-12-28",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "AIIB:6562": {
 "yoe": "5–8 年（数字平台、AI 赋能工具或创新技术相关经验）",
@@ -213,7 +221,8 @@
 "location": "Beijing",
 "deadline": "2026-12-23",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "AIIB:6563": {
 "yoe": "至少 2-4 年",
@@ -222,7 +231,8 @@
 "location": "Beijing",
 "deadline": "2026-12-27",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "AIIB:6566": {
 "yoe": "至少 10-15 年",
@@ -231,7 +241,8 @@
 "location": "Beijing",
 "deadline": "2026-12-25",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "AIIB:6567": {
 "yoe": "至少 10-15 年",
@@ -240,7 +251,8 @@
 "location": "Beijing",
 "deadline": "2027-01-10",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "AIIB:6568": {
 "yoe": "至少 12-15 年",
@@ -249,7 +261,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语（必需）；其他语言（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "AIIB:6572": {
 "yoe": "至少 8 年",
@@ -258,7 +271,8 @@
 "location": "Beijing",
 "deadline": "2027-01-05",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "AIIB:6573": {
 "yoe": "至少 8-10 年",
@@ -267,7 +281,8 @@
 "location": "Beijing",
 "deadline": "2026-12-30",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "AIIB:6589": {
 "yoe": "至少 8-10 年",
@@ -276,7 +291,8 @@
 "location": "Beijing",
 "deadline": "2027-01-06",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "AIIB:6590": {
 "yoe": "5-8 年",
@@ -285,7 +301,8 @@
 "location": "Beijing",
 "deadline": "2027-01-12",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "AIIB:6591": {
 "yoe": "至少 20 年",
@@ -294,7 +311,8 @@
 "location": "Beijing",
 "deadline": "2027-01-12",
 "languages": "英语（必需）；其他语言（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "AIIB:6592": {
 "yoe": "至少 20 年",
@@ -303,7 +321,8 @@
 "location": "Beijing",
 "deadline": "2027-01-12",
 "languages": "英语（必需）；其他语言（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "AIIB:6599": {
 "yoe": "3-5 年",
@@ -312,7 +331,8 @@
 "location": "Beijing",
 "deadline": "2027-01-19",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "AIIB:6601": {
 "yoe": "3-5 年（Associate）或 5-6 年（Officer）",
@@ -321,7 +341,8 @@
 "location": "Beijing",
 "deadline": "2027-01-15",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "Afreximbank:1F38E00888": {
 "yoe": "至少 12 年（会计与财务行业高级管理领导职位）",
@@ -330,7 +351,8 @@
 "location": "",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "Afreximbank:218ABD154D": {
 "yoe": "至少 8 年（专业法律执业经验，侧重银行与金融服务业）",
@@ -339,7 +361,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语（必需）；法语、阿拉伯语、葡萄牙语中一种或多种（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "Afreximbank:32A8A475FD": {
 "yoe": "",
@@ -348,7 +371,8 @@
 "location": "",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "Afreximbank:4F8E4C90B0": {
 "yoe": "至少 3 年",
@@ -357,7 +381,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语（必需）；法语、阿拉伯语或葡萄牙语（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "Afreximbank:5F1A028ADE": {
 "yoe": "至少 5 年以上",
@@ -366,7 +391,8 @@
 "location": "",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "Afreximbank:656824C839": {
 "yoe": "至少 8 年（专业法律执业经验，侧重银行与金融服务业）",
@@ -375,7 +401,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语（必需）；法语、阿拉伯语、葡萄牙语中一种或多种（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "Afreximbank:83BFB539F9": {
 "yoe": "至少 3 年",
@@ -384,7 +411,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语（必需）；法语、阿拉伯语或葡萄牙语中的一种或多种（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "Afreximbank:842E67041E": {
 "yoe": "至少 8 年（专业法律执业经验，侧重银行与金融服务业）",
@@ -393,7 +421,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语（必需）；法语、阿拉伯语、葡萄牙语中一种或多种（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "Afreximbank:878EE60088": {
 "yoe": "至少 7 年，其中 5 年在投资银行、私募股权或类似金融岗位者高度优先",
@@ -402,7 +431,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "Afreximbank:9419FD618E": {
 "yoe": "至少 3 年",
@@ -411,7 +441,8 @@
 "location": "",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "Afreximbank:9BCDA5C8EF": {
 "yoe": "至少 8 年（银行业客户经理经验）",
@@ -420,7 +451,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语（必需）；本行其他工作语言之一或多种（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "Afreximbank:A4BCBCEDF3": {
 "yoe": "至少 8 年（专业法律执业经验，侧重银行与金融服务业）",
@@ -429,7 +461,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语（必需）；法语、阿拉伯语、葡萄牙语中一种或多种（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "Afreximbank:ECBBE3D529": {
 "yoe": "7-10 年（支付系统、银行基础设施、金融科技或实施交付领域）",
@@ -438,7 +471,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语和法语流利（强烈优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "Afreximbank:F9D38D9A2B": {
 "yoe": "不少于 8 年（专业法律执业经验，侧重银行与金融服务业）",
@@ -447,7 +481,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语（必需）；法语、阿拉伯语、葡萄牙语中一种或多种（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "Apollo Research:008a594d-0b50-4f15-be9d-ad0a44767cb3": {
 "yoe": "至少 5 年（GTM）；其中初创公司经验 2 年以上",
@@ -456,7 +491,8 @@
 "location": "London, UK 或 San Francisco, USA",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "Apollo Research:1f25075a-e4e3-4975-a970-0869fe70b909": {
 "yoe": "",
@@ -465,7 +501,8 @@
 "location": "London, UK 或 San Francisco, USA",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "Apollo Research:299aebdf-1a9c-4123-93fb-88b147726677": {
 "yoe": "至少 4 年（招聘、寻访或部分时间从事销售、业务拓展、市场、增长等市场推广类岗位）",
@@ -474,7 +511,8 @@
 "location": "San Francisco, USA",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "Apollo Research:3e2b7ed0-ccc6-47f7-814b-43c9ce51888e": {
 "yoe": "",
@@ -483,7 +521,8 @@
 "location": "London, UK 或 San Francisco, USA",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "Apollo Research:470d35f7-1caf-4138-b549-95109f45c617": {
 "yoe": "",
@@ -492,7 +531,8 @@
 "location": "London, UK 或 San Francisco, USA",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "Apollo Research:7800a936-b216-4fcc-92f2-b6e496302b26": {
 "yoe": "",
@@ -501,7 +541,8 @@
 "location": "London, UK 或 San Francisco, USA（驻场评估人员优先常驻 San Francisco）",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "Apollo Research:855f584d-08dd-4845-93b8-dbeb6737707d": {
 "yoe": "至少 5 年（安全岗位，须为动手型技术职位）",
@@ -510,7 +551,8 @@
 "location": "London, UK 或 San Francisco, USA",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "Apollo Research:8c19d363-a4b1-4207-b5de-24d2d2267c64": {
 "yoe": "至少 5 年（安全岗位，须为动手型技术职位）",
@@ -519,7 +561,8 @@
 "location": "London, UK 或 San Francisco, USA",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "Apollo Research:e34b1560-aefd-448e-ae4e-b1804fa50a73": {
 "yoe": "至少 2 年（取得会计师资格后，在英国小型公司）",
@@ -528,7 +571,8 @@
 "location": "",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "BSTDB:117": {
 "yoe": "至少 8 年",
@@ -537,7 +581,8 @@
 "location": "Thessaloniki, Greece",
 "deadline": "2027-01-04",
 "languages": "英语（必需，需精通）；成员国语言（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CAIS:4308524009": {
 "yoe": "",
@@ -546,7 +591,8 @@
 "location": "",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CAIS:4315227009": {
 "yoe": "",
@@ -555,7 +601,8 @@
 "location": "San Francisco, CA",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CAIS:4376556009": {
 "yoe": "5–7 年",
@@ -564,7 +611,8 @@
 "location": "San Francisco, CA",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CAIS:4377933009": {
 "yoe": "至少 7 年",
@@ -573,7 +621,8 @@
 "location": "San Francisco, CA",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CAIS:4380697009": {
 "yoe": "4–6 年",
@@ -582,7 +631,8 @@
 "location": "San Francisco, CA",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CAIS:4448166009": {
 "yoe": "至少 7 年（申请须知中注明 6 年以上）",
@@ -591,7 +641,8 @@
 "location": "San Francisco, CA",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CAIS:4480686009": {
 "yoe": "3–5 年（申请须知中注明 3 年以上）",
@@ -600,7 +651,8 @@
 "location": "San Francisco, CA",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CAIS:4517994009": {
 "yoe": "至少 4 年",
@@ -609,7 +661,8 @@
 "location": "San Francisco, CA",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CDB:1412": {
 "yoe": "至少 5 年",
@@ -618,7 +671,8 @@
 "location": "St. Michael, Barbados",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CDB:1413": {
 "yoe": "至少 5 年",
@@ -627,7 +681,8 @@
 "location": "St. Michael, Barbados",
 "deadline": "2026-12-31",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CDB:1421": {
 "yoe": "至少 8 年",
@@ -636,7 +691,8 @@
 "location": "St. Michael, Barbados",
 "deadline": "2027-01-07",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CDB:1422": {
 "yoe": "至少 8 年",
@@ -645,7 +701,8 @@
 "location": "St. Michael, Barbados",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CEB:1378625755": {
 "yoe": "至少 15 年",
@@ -654,7 +711,8 @@
 "location": "",
 "deadline": "2027-01-20",
 "languages": "英语或法语精通（必需），并具备另一种语言的知识且承诺达到良好工作水平；其他成员国语言（加分）",
-"v": 3
+"v": 3,
+"lang_req": "法语"
 },
 "CEPI:VAC-0461": {
 "tries": 2,
@@ -671,7 +729,8 @@
 "location": "Dakar, Senegal",
 "deadline": "",
 "languages": "法语（必需，书面和口语优秀）；沃洛夫语（必需，良好口语）；英语或法语流利（口头和书面），并良好掌握另一种语言",
-"v": 3
+"v": 3,
+"lang_req": "法语和沃洛夫语"
 },
 "CGIAR:africarice-1ffb6456-40e6-41f7-945b-ec393f65617c": {
 "yoe": "至少 5 年（硕士）；博士学位需 3 年",
@@ -680,7 +739,8 @@
 "location": "Mbé, Bouaké, Côte d'Ivoire",
 "deadline": "2027-01-31",
 "languages": "英语（必需，沟通能力优秀）；法语（高度优先）；须能流利使用英语或法语（口头和书面）并良好掌握另一种语言",
-"v": 3
+"v": 3,
+"lang_req": "法语"
 },
 "CGIAR:africarice-8550e7e0-c42b-464e-a8c6-28dc52b17973": {
 "yoe": "至少 5 年",
@@ -689,7 +749,8 @@
 "location": "Bouaké, Côte d'Ivoire（可远程办公）",
 "deadline": "2026-12-24",
 "languages": "熟练掌握法语或英语，并具备另一种语言的良好工作知识（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:africarice-e7717c74-3c49-431f-ad79-21a120421f9f": {
 "yoe": "至少 10 年",
@@ -698,7 +759,8 @@
 "location": "Bouaké, Côte d'Ivoire",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:africarice-f08eae13-f0ef-4b54-ae67-372bc81595d1": {
 "yoe": "",
@@ -707,7 +769,8 @@
 "location": "Dakar, Senegal",
 "deadline": "2026-12-24",
 "languages": "英语或法语流利（口头和书面），并良好掌握另一种语言",
-"v": 3
+"v": 3,
+"lang_req": "法语"
 },
 "CGIAR:cimmyt-1AA626D63B": {
 "yoe": "至少 10 年，其中至少 5 年领导和管理团队",
@@ -716,7 +779,8 @@
 "location": "Nairobi, Kenya",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:cimmyt-1C4685913D": {
 "yoe": "至少 3 年",
@@ -725,7 +789,8 @@
 "location": "Mexico",
 "deadline": "",
 "languages": "英语（必需，中级）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:cimmyt-24EECC2A75": {
 "yoe": "至少 5 年 IT 治理、风险与合规或 IT 审计经验，其中至少 3 年在企业应用平台",
@@ -734,7 +799,8 @@
 "location": "Mexico",
 "deadline": "",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:cimmyt-26D13918BF": {
 "yoe": "至少 5–6 年",
@@ -743,7 +809,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:cimmyt-2A53C89021": {
 "yoe": "5 年以上",
@@ -752,7 +819,8 @@
 "location": "Mexico",
 "deadline": "",
 "languages": "英语（必需，C1 高级）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:cimmyt-2E60B7B405": {
 "yoe": "至少 1 年",
@@ -761,7 +829,8 @@
 "location": "Bambey, Senegal",
 "deadline": "",
 "languages": "英语和法语工作知识（非常优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:cimmyt-3006A85D7C": {
 "yoe": "至少 3 年（博士）",
@@ -770,7 +839,8 @@
 "location": "CIMMYT office in Asia or Africa (To be confirmed)",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:cimmyt-31499A9458": {
 "yoe": "4 至 5 年",
@@ -779,7 +849,8 @@
 "location": "Senegal",
 "deadline": "",
 "languages": "英语和法语（必需）；其他当地或区域语言（需熟练）",
-"v": 3
+"v": 3,
+"lang_req": "法语和其他当地或区域语言"
 },
 "CGIAR:cimmyt-408BFE7B66": {
 "yoe": "",
@@ -788,7 +859,8 @@
 "location": "Texcoco, San Sebastian-Metepec, Agua Fria-Puebla, Ciudad Obregón",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:cimmyt-456D68B1E6": {
 "yoe": "3 至 5 年",
@@ -797,7 +869,8 @@
 "location": "Nairobi, Kenya",
 "deadline": "",
 "languages": "英语（必需，至少达到 CEFR C1 水平）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:cimmyt-5C2A4D43C2": {
 "yoe": "至少 4 年",
@@ -806,7 +879,8 @@
 "location": "Mexico",
 "deadline": "",
 "languages": "英语（必需，高级）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:cimmyt-5C8EB14C4C": {
 "yoe": "至少 8 年",
@@ -815,7 +889,8 @@
 "location": "Texcoco, Edo de Mexico",
 "deadline": "",
 "languages": "英语和西班牙语（必需）；英语需达到 CEFR C2 水平",
-"v": 3
+"v": 3,
+"lang_req": "西班牙语"
 },
 "CGIAR:cimmyt-5FED1E7901": {
 "yoe": "",
@@ -824,7 +899,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语和法语（必需）",
-"v": 3
+"v": 3,
+"lang_req": "法语"
 },
 "CGIAR:cimmyt-7517D90C0C": {
 "yoe": "至少 3 年",
@@ -833,7 +909,8 @@
 "location": "Dhaka, Bangladesh",
 "deadline": "",
 "languages": "英语和孟加拉语（必需）",
-"v": 3
+"v": 3,
+"lang_req": "孟加拉语"
 },
 "CGIAR:cimmyt-851AC0AAD5": {
 "yoe": "至少 10 年",
@@ -842,7 +919,8 @@
 "location": "CIMMYT office in Latin America, Asia or Africa",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:cimmyt-8688315F1E": {
 "yoe": "至少 4 年",
@@ -851,7 +929,8 @@
 "location": "Mexico",
 "deadline": "",
 "languages": "英语（必需，B2 水平）；英语和西班牙语良好的书面及口头沟通能力（必需）",
-"v": 3
+"v": 3,
+"lang_req": "西班牙语"
 },
 "CGIAR:cimmyt-9E1607F5DC": {
 "yoe": "至少 12–15 年",
@@ -860,7 +939,8 @@
 "location": "New Delhi, India",
 "deadline": "",
 "languages": "英语（必需）；印地语（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:cimmyt-9F869E95C5": {
 "yoe": "至少 8–10 年",
@@ -869,7 +949,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语（必需，至少 CEFR C1）；法语（必需，至少 CEFR B2）",
-"v": 3
+"v": 3,
+"lang_req": "法语"
 },
 "CGIAR:cimmyt-B7C83737E7": {
 "yoe": "至少 15 年人力资源经验，其中至少 8 年在高级管理层领导多国人力资源职能（高级学位）；学士学位需额外 2 年相关经验",
@@ -878,7 +959,8 @@
 "location": "El Batán, Texcoco, Mexico",
 "deadline": "",
 "languages": "英语（必需）；与 CIMMYT 业务地区相关的其他语言（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:cimmyt-BAB9F7907B": {
 "yoe": "至少 10 年",
@@ -887,7 +969,8 @@
 "location": "CIMMYT office in Latin America, Asia or Africa",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:cimmyt-CE1BB09626": {
 "yoe": "至少 1 年（类似职位）",
@@ -896,7 +979,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:cimmyt-E2F9565F09": {
 "yoe": "至少 8 年",
@@ -905,7 +989,8 @@
 "location": "Nairobi, Kenya",
 "deadline": "",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:cimmyt-F16CFE078D": {
 "yoe": "至少 2 年（硕士）；博士学位未规定年限",
@@ -914,7 +999,8 @@
 "location": "Pusa Samastipur, Bihar, India",
 "deadline": "",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:cimmyt-F9F695D2E1": {
 "yoe": "",
@@ -923,7 +1009,8 @@
 "location": "El Batán, Texcoco, México",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:cimmyt-FE07DF1BC8": {
 "yoe": "至少 5 年",
@@ -932,7 +1019,8 @@
 "location": "Mexico",
 "deadline": "",
 "languages": "英语（必需，书面和口语优秀）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:cip-268451000032600022": {
 "yoe": "至少 6 年专业经验",
@@ -941,7 +1029,8 @@
 "location": "Lima, Peru",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:cip-268451000032856020": {
 "yoe": "至少 8 年",
@@ -950,7 +1039,8 @@
 "location": "Lima, Peru",
 "deadline": "",
 "languages": "英语（必需，高级水平）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:cip-268451000032856052": {
 "yoe": "至少 3 年类似职位经验",
@@ -959,7 +1049,8 @@
 "location": "Dakar, Senegal",
 "deadline": "",
 "languages": "法语流利（必需）；良好的英语书面和口语能力（必需）",
-"v": 3
+"v": 3,
+"lang_req": "法语"
 },
 "CGIAR:cip-268451000033085001": {
 "yoe": "至少 8 年类似职位经验",
@@ -968,7 +1059,8 @@
 "location": "Nairobi, Kenya, or another CIP country office in Africa",
 "deadline": "",
 "languages": "英语高级书面和口头沟通能力（必需）；流利掌握任职国官方语言（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:cip-268451000033330033": {
 "yoe": "至少 5 年",
@@ -977,7 +1069,8 @@
 "location": "",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:cip-268451000033510001": {
 "yoe": "至少 1 年",
@@ -986,7 +1079,8 @@
 "location": "Uganda",
 "deadline": "",
 "languages": "英语（必需，高级水平）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:cip-268451000033523001": {
 "yoe": "",
@@ -995,7 +1089,8 @@
 "location": "La Molina, Lima, Peru",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:cip-268451000033523016": {
 "yoe": "至少 1 年植物离体繁殖或生物技术相关类似岗位经验；至少 6 个月数据库管理经验",
@@ -1004,7 +1099,8 @@
 "location": "La Molina, Lima, Peru",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:cip-268451000033523032": {
 "yoe": "",
@@ -1013,7 +1109,8 @@
 "location": "San Ramón, Junín, Peru",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:cip-268451000033586030": {
 "yoe": "至少 1 年",
@@ -1022,7 +1119,8 @@
 "location": "San Ramón, Junín",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:cip-268451000033586065": {
 "yoe": "至少 1 年",
@@ -1031,7 +1129,8 @@
 "location": "La Molina, Lima",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:cip-268451000033598002": {
 "yoe": "至少 6 年相关研究或实施经验（包括热带农村景观的实地工作）",
@@ -1040,7 +1139,8 @@
 "location": "Lima, Peru（优先；也可考虑 Ucayali、San Martín 或 Amazonas 项目区）",
 "deadline": "",
 "languages": "西班牙语流利（必需）；英语书面和口头沟通能力优秀（必需）",
-"v": 3
+"v": 3,
+"lang_req": "西班牙语"
 },
 "CGIAR:cip-268451000033623006": {
 "yoe": "至少 6 年类似法律职位相关经验",
@@ -1049,7 +1149,8 @@
 "location": "Lima, Peru",
 "deadline": "",
 "languages": "西班牙语流利和高级英语（书面和口头，C1 或以上）（必需）",
-"v": 3
+"v": 3,
+"lang_req": "西班牙语"
 },
 "CGIAR:cip-268451000033623037": {
 "yoe": "至少 5 年",
@@ -1058,7 +1159,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语和西班牙语完全专业水平（必需）",
-"v": 3
+"v": 3,
+"lang_req": "西班牙语"
 },
 "CGIAR:cip-268451000033643018": {
 "yoe": "至少 7 年一般工作经验，其中至少 5 年从事监测与评估",
@@ -1067,7 +1169,8 @@
 "location": "Remote（需要时在 Lima 进行访谈）",
 "deadline": "",
 "languages": "西班牙语和英语口头及书面沟通能力（必需）",
-"v": 3
+"v": 3,
+"lang_req": "西班牙语"
 },
 "CGIAR:icarda-334DFE26EC": {
 "yoe": "至少 3 年",
@@ -1076,7 +1179,8 @@
 "location": "Terbol, Lebanon",
 "deadline": "",
 "languages": "英语及相关本国语言（必需）",
-"v": 3
+"v": 3,
+"lang_req": "相关本国语言"
 },
 "CGIAR:icarda-84A6C3BC07": {
 "yoe": "至少 7 年",
@@ -1085,7 +1189,8 @@
 "location": "Cairo, Egypt | Rabbat, Morocco",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:icrisat-333": {
 "yoe": "至少 5 年（硕士）",
@@ -1094,7 +1199,8 @@
 "location": "Bamako, Mali",
 "deadline": "",
 "languages": "英语和法语（必需）；其他当地语言（加分）",
-"v": 3
+"v": 3,
+"lang_req": "法语"
 },
 "CGIAR:icrisat-341": {
 "yoe": "至少 10-20 年",
@@ -1103,7 +1209,8 @@
 "location": "Patancheru, Hyderabad, Telangana, India",
 "deadline": "",
 "languages": "英语和泰卢固语（必需）",
-"v": 3
+"v": 3,
+"lang_req": "泰卢固语"
 },
 "CGIAR:icrisat-377": {
 "yoe": "至少 2 年（博士）",
@@ -1112,7 +1219,8 @@
 "location": "Patancheru, Hyderabad, Telangana, India",
 "deadline": "",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:icrisat-378": {
 "yoe": "至少 5 年",
@@ -1121,7 +1229,8 @@
 "location": "Accra 或 Dakar，或远程",
 "deadline": "",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:icrisat-389": {
 "yoe": "2-4 年",
@@ -1130,7 +1239,8 @@
 "location": "Patancheru, Hyderabad, India",
 "deadline": "2026-09-14",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:icrisat-395": {
 "yoe": "至少 5 年",
@@ -1139,7 +1249,8 @@
 "location": "Patancheru, Hyderabad, India",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:icrisat-396": {
 "yoe": "至少 5 年",
@@ -1148,7 +1259,8 @@
 "location": "Patancheru, Hyderabad, India",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:icrisat-406": {
 "yoe": "4 年以上",
@@ -1157,7 +1269,8 @@
 "location": "New Delhi",
 "deadline": "",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:icrisat-407": {
 "yoe": "至少 3 年",
@@ -1166,7 +1279,8 @@
 "location": "India",
 "deadline": "",
 "languages": "英语（必需）；泰卢固语（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:icrisat-408": {
 "yoe": "0-5 年",
@@ -1175,7 +1289,8 @@
 "location": "India",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:icrisat-409": {
 "yoe": "0-5 年",
@@ -1184,7 +1299,8 @@
 "location": "Telangana, India",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:icrisat-411": {
 "yoe": "至少 5 年（硕士）",
@@ -1193,7 +1309,8 @@
 "location": "Bhubaneshwar, Odisha, India",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:icrisat-420": {
 "yoe": "至少 5 年",
@@ -1202,7 +1319,8 @@
 "location": "Jaisalmer/Barmer, Rajasthan",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:icrisat-421": {
 "yoe": "至少 6 年",
@@ -1211,7 +1329,8 @@
 "location": "Jaisalmer/Barmer, Rajasthan",
 "deadline": "",
 "languages": "印地语/拉贾斯坦语流利（必需）",
-"v": 3
+"v": 3,
+"lang_req": "印地语或拉贾斯坦语"
 },
 "CGIAR:icrisat-423": {
 "yoe": "至少 5 年",
@@ -1220,7 +1339,8 @@
 "location": "Jaisalmer/Barmer, Rajasthan",
 "deadline": "",
 "languages": "印地语/拉贾斯坦语流利（必需）",
-"v": 3
+"v": 3,
+"lang_req": "印地语或拉贾斯坦语"
 },
 "CGIAR:icrisat-424": {
 "yoe": "2–10 年",
@@ -1229,7 +1349,8 @@
 "location": "Patancheru, Hyderabad, Telangana, India",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:icrisat-425": {
 "yoe": "至少 3–5 年",
@@ -1238,7 +1359,8 @@
 "location": "Rajasthan, India",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:icrisat-426": {
 "yoe": "至少 3 年",
@@ -1247,7 +1369,8 @@
 "location": "Rajasthan, India",
 "deadline": "",
 "languages": "印地语/拉贾斯坦语（必需）",
-"v": 3
+"v": 3,
+"lang_req": "印地语或拉贾斯坦语"
 },
 "CGIAR:icrisat-436": {
 "yoe": "至少 8 年（中学毕业证书 SSC）",
@@ -1256,7 +1379,8 @@
 "location": "Patancheru, Hyderabad, Telangana, India",
 "deadline": "",
 "languages": "泰卢固语、印地语和英语（必需，需能用英语书写和传达基本信息）",
-"v": 3
+"v": 3,
+"lang_req": "泰卢固语和印地语"
 },
 "CGIAR:icrisat-437": {
 "yoe": "3–5 年（优先）",
@@ -1265,7 +1389,8 @@
 "location": "Rajasthan, India",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:icrisat-466": {
 "yoe": "至少 5 年（本科学历）",
@@ -1274,7 +1399,8 @@
 "location": "Patancheru, Hyderabad, India",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:icrisat-469": {
 "yoe": "1–2 年",
@@ -1283,7 +1409,8 @@
 "location": "Rajasthan, India",
 "deadline": "",
 "languages": "印地语/拉贾斯坦语流利（必需）；具备英语工作能力，用于填写数据表和撰写报告（必需）",
-"v": 3
+"v": 3,
+"lang_req": "印地语或拉贾斯坦语"
 },
 "CGIAR:icrisat-470": {
 "yoe": "至少 3 年（高中/10+2 或同等学历）",
@@ -1292,7 +1419,8 @@
 "location": "Patancheru, Hyderabad, India",
 "deadline": "",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:icrisat-471": {
 "yoe": "0-2 年木豆杂交育种相关经验（博士）",
@@ -1301,7 +1429,8 @@
 "location": "Patancheru, Hyderabad, India",
 "deadline": "",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:ifpri-3711": {
 "yoe": "I级：学士学位（会计/金融）需 2 年，或副学士学位需 5 年；II级：学士学位（会计/金融）需 5 年，或副学士学位需 7 年",
@@ -1310,7 +1439,8 @@
 "location": "New Delhi, India",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:ifpri-3781": {
 "yoe": "",
@@ -1319,7 +1449,8 @@
 "location": "Beijing, China",
 "deadline": "",
 "languages": "中文和英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": "中文"
 },
 "CGIAR:ifpri-3830": {
 "yoe": "学士学位需 7 年；硕士学位需 5 年",
@@ -1328,7 +1459,8 @@
 "location": "New Delhi, India",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:ifpri-3840": {
 "yoe": "22R级：博士毕业后至少 3 年；23R级：博士毕业后至少 5 年",
@@ -1337,7 +1469,8 @@
 "location": "Africa (Senegal, Kenya, Ethiopia preferred) or Washington, DC",
 "deadline": "",
 "languages": "英语（必需）；联合国系统第二种语言，最好是法语或西班牙语（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:ifpri-3845": {
 "yoe": "研究分析师 I：学士学位需 2 年（或具备相关硕士学位）；研究分析师 II：硕士毕业后 3 年",
@@ -1346,7 +1479,8 @@
 "location": "Yangon, Myanmar",
 "deadline": "",
 "languages": "英语和缅甸语（必需）；掸语、克伦语、克钦语、钦语和/或孟语（优先）",
-"v": 3
+"v": 3,
+"lang_req": "缅甸语"
 },
 "CGIAR:ifpri-3856": {
 "yoe": "学士学位需 2 年；或副学士学位需 5 年；或具备硕士学位",
@@ -1355,7 +1489,8 @@
 "location": "Washington, DC",
 "deadline": "",
 "languages": "英语（必需）；法语（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:ifpri-3860": {
 "yoe": "22R 级：博士毕业后至少 3 年相关经验",
@@ -1364,7 +1499,8 @@
 "location": "Washington, DC 或 Dhaka, Bangladesh",
 "deadline": "2026-12-15",
 "languages": "英语（必需，书面和口语）；其他语言（加分，如阿姆哈拉语、阿拉伯语、孟加拉语、法语、印地语、斯瓦希里语或尼日利亚各语言）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:iita-0E2DF8B228": {
 "yoe": "至少 5 年",
@@ -1373,7 +1509,8 @@
 "location": "Lusaka, Zambia",
 "deadline": "2026-12-25",
 "languages": "REAP目标省份一种或多种当地语言（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:iita-1652A8BBB4": {
 "yoe": "至少 3 年",
@@ -1382,7 +1519,8 @@
 "location": "Lusaka, Zambia",
 "deadline": "2026-12-25",
 "languages": "一种或多种当地语言的沟通能力（必需）",
-"v": 3
+"v": 3,
+"lang_req": "一种或多种当地语言"
 },
 "CGIAR:iita-1B8D5BD147": {
 "yoe": "至少 5 年",
@@ -1391,7 +1529,8 @@
 "location": "Lusaka, Zambia",
 "deadline": "2026-12-25",
 "languages": "目标省份的一种或多种当地语言（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:iita-30049F628F": {
 "yoe": "至少 5 年",
@@ -1400,7 +1539,8 @@
 "location": "Cotonou, Benin",
 "deadline": "2026-12-31",
 "languages": "英语和法语（必需）",
-"v": 3
+"v": 3,
+"lang_req": "法语"
 },
 "CGIAR:iita-38DD715005": {
 "yoe": "至少 3 年",
@@ -1409,7 +1549,8 @@
 "location": "Lusaka, Zambia",
 "deadline": "2026-12-25",
 "languages": "所在省份一种或多种当地语言（必需）",
-"v": 3
+"v": 3,
+"lang_req": "所在省份的一种或多种当地语言"
 },
 "CGIAR:iita-51DB4951F3": {
 "yoe": "至少 5 年（博士）；硕士学位需 10 年",
@@ -1418,7 +1559,8 @@
 "location": "Kinshasa, Democratic Republic of the Congo",
 "deadline": "2025-03-31",
 "languages": "法语和英语（必需）；林加拉语和斯瓦希里语（具备相关知识）",
-"v": 3
+"v": 3,
+"lang_req": "法语"
 },
 "CGIAR:iita-560A1154C2": {
 "yoe": "至少 10 年（其中数年担任管理职位或从事项目/运营管理）",
@@ -1427,7 +1569,8 @@
 "location": "Antananarivo, Madagascar",
 "deadline": "2026-12-10",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:iita-5A32CB99A4": {
 "yoe": "至少 3 年",
@@ -1436,7 +1579,8 @@
 "location": "Lusaka, Zambia",
 "deadline": "2026-12-25",
 "languages": "目标省份的一种或多种当地语言（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:iita-613ED47646": {
 "yoe": "至少 3 年",
@@ -1445,7 +1589,8 @@
 "location": "",
 "deadline": "2026-12-25",
 "languages": "目标省份的一种或多种当地语言（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:iita-64A6CCE013": {
 "yoe": "至少 3 年",
@@ -1454,7 +1599,8 @@
 "location": "Madagascar",
 "deadline": "",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:iita-69024F4D00": {
 "yoe": "7–10 年（学士、硕士或MBA）",
@@ -1463,7 +1609,8 @@
 "location": "",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:iita-6DE8B7C96D": {
 "yoe": "",
@@ -1472,7 +1619,8 @@
 "location": "",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:iita-7277F60A14": {
 "yoe": "至少 5 年",
@@ -1481,7 +1629,8 @@
 "location": "Lusaka, Zambia",
 "deadline": "2026-12-25",
 "languages": "目标省份的一种或多种当地语言（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:iita-78D3ECE83C": {
 "yoe": "至少 5 年",
@@ -1490,7 +1639,8 @@
 "location": "Lusaka, Zambia",
 "deadline": "2026-12-25",
 "languages": "目标省份的一种或多种当地语言（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:iita-8D4D01E60C": {
 "yoe": "至少 2 年",
@@ -1499,7 +1649,8 @@
 "location": "Njala and Magbosi, Sierra Leone",
 "deadline": "2026-03-23",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:iita-91D1CFAD6C": {
 "yoe": "至少 3 年",
@@ -1508,7 +1659,8 @@
 "location": "",
 "deadline": "2026-12-25",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:iita-9565783FF5": {
 "yoe": "至少 5 年",
@@ -1517,7 +1669,8 @@
 "location": "Lusaka, Zambia",
 "deadline": "2026-12-25",
 "languages": "目标省份的一种或多种当地语言（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:iita-AAC34CB05F": {
 "yoe": "",
@@ -1526,7 +1679,8 @@
 "location": "Antananarivo, Madagascar",
 "deadline": "",
 "languages": "法语和英语（必需）；马达加斯加语（加分）",
-"v": 3
+"v": 3,
+"lang_req": "法语"
 },
 "CGIAR:iita-E030FE257C": {
 "yoe": "至少 5 年",
@@ -1535,7 +1689,8 @@
 "location": "Lusaka, Zambia",
 "deadline": "2026-12-25",
 "languages": "目标省份的一种或多种当地语言（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:iita-E0FC7DD566": {
 "yoe": "至少 6 年",
@@ -1544,7 +1699,8 @@
 "location": "Adamawa State, Nigeria",
 "deadline": "2026-12-16",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:iita-E3C2679BED": {
 "yoe": "至少 4 年",
@@ -1553,7 +1709,8 @@
 "location": "Lusaka, Zambia",
 "deadline": "2026-12-25",
 "languages": "英语（必需，需流利）；相关当地语言（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:iita-E7A84882CE": {
 "yoe": "至少 2 年",
@@ -1562,7 +1719,8 @@
 "location": "Lusaka, Zambia",
 "deadline": "2026-12-25",
 "languages": "英语（必需）；相关当地语言（必需）",
-"v": 3
+"v": 3,
+"lang_req": "相关当地语言"
 },
 "CGIAR:iita-FD87170913": {
 "yoe": "最好至少 5 年",
@@ -1571,7 +1729,8 @@
 "location": "Lusaka, Zambia",
 "deadline": "2026-12-25",
 "languages": "目标省份的一种或多种当地语言（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:ilri-63011": {
 "yoe": "硕士需 10 年；博士需 5 年",
@@ -1580,7 +1739,8 @@
 "location": "Ethiopia",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:ilri-63156": {
 "yoe": "",
@@ -1589,7 +1749,8 @@
 "location": "Nigeria",
 "deadline": "2026-12-30",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:ilri-63157": {
 "yoe": "",
@@ -1598,7 +1759,8 @@
 "location": "Nigeria",
 "deadline": "2026-12-30",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:ilri-63177": {
 "yoe": "",
@@ -1607,7 +1769,8 @@
 "location": "Ethiopia",
 "deadline": "2026-12-16",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:ilri-63233": {
 "yoe": "至少 5 年（学士）",
@@ -1616,7 +1779,8 @@
 "location": "",
 "deadline": "2026-12-23",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:ilri-63332": {
 "yoe": "至少 5 年（硕士）；学士学位需 8 年",
@@ -1625,7 +1789,8 @@
 "location": "",
 "deadline": "",
 "languages": "法语（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:irri-3809": {
 "tries": 2,
@@ -1642,7 +1807,8 @@
 "location": "Ethiopia",
 "deadline": "2027-01-03",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:irri-3812": {
 "yoe": "至少 3–5 年（学士）",
@@ -1651,7 +1817,8 @@
 "location": "Los Baños, Philippines",
 "deadline": "2027-01-03",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:irri-3813": {
 "yoe": "至少 5 年监测评估或项目管理综合经验（学士），其中至少 3 年专注于监测、评估与学习",
@@ -1660,7 +1827,8 @@
 "location": "Los Baños, Philippines",
 "deadline": "2027-01-03",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:irri-3814": {
 "yoe": "至少 3 年（硕士）；博士学位需至少 1 年",
@@ -1669,7 +1837,8 @@
 "location": "Hanoi, Vietnam",
 "deadline": "2026-12-29",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:irri-3815": {
 "yoe": "至少 3 至 5 年（学士）",
@@ -1678,7 +1847,8 @@
 "location": "Los Baños, Philippines",
 "deadline": "2027-01-03",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:irri-3816": {
 "yoe": "4–6 年（学士）",
@@ -1687,7 +1857,8 @@
 "location": "Los Baños, Philippines",
 "deadline": "2027-01-03",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:irri-3817": {
 "yoe": "至少 1 年（学士学位，需持有注册会计师资格）",
@@ -1696,7 +1867,8 @@
 "location": "Los Baños, Philippines",
 "deadline": "2027-01-03",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:iwmi-385D94941D": {
 "yoe": "",
@@ -1705,7 +1877,8 @@
 "location": "Battaramulla, Sri Lanka",
 "deadline": "2026-12-27",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:iwmi-4E354DB8C3": {
 "yoe": "",
@@ -1714,7 +1887,8 @@
 "location": "Battaramulla, Sri Lanka",
 "deadline": "2026-12-24",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:iwmi-CA34792791": {
 "yoe": "",
@@ -1723,7 +1897,8 @@
 "location": "Colombo, Sri Lanka",
 "deadline": "2026-12-29",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:so-C8F23BB372": {
 "yoe": "",
@@ -1732,7 +1907,8 @@
 "location": "",
 "deadline": "2026-12-23",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:worldfish-3F44D4E6F0": {
 "yoe": "至少 10 年",
@@ -1741,7 +1917,8 @@
 "location": "United Arab Emirates",
 "deadline": "",
 "languages": "英语（必需）；阿拉伯语（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:worldfish-7AB6AD6F89": {
 "yoe": "",
@@ -1750,7 +1927,8 @@
 "location": "Penang, Malaysia",
 "deadline": "2026-12-31",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:worldfish-D7EC807206": {
 "yoe": "",
@@ -1759,7 +1937,8 @@
 "location": "Penang, Malaysia",
 "deadline": "",
 "languages": "英语（必需，尤其是书面英语）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:worldfish-E27225F174": {
 "yoe": "",
@@ -1768,7 +1947,8 @@
 "location": "Penang, Malaysia",
 "deadline": "",
 "languages": "英语（必需）；其他语言（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CGIAR:worldfish-FCC1FC2A06": {
 "yoe": "",
@@ -1777,7 +1957,8 @@
 "location": "Al Ain, Emirate of Abu Dhabi, United Arab Emirates",
 "deadline": "2027-01-15",
 "languages": "阿拉伯语（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CPI:123149": {
 "yoe": "12 年以上",
@@ -1786,7 +1967,8 @@
 "location": "Jakarta, Indonesia",
 "deadline": "2026-07-24",
 "languages": "英语和印尼语（必需）",
-"v": 3
+"v": 3,
+"lang_req": "印尼语"
 },
 "CPI:124959": {
 "yoe": "",
@@ -1795,7 +1977,8 @@
 "location": "Rio de Janeiro, Brazil",
 "deadline": "2026-10-12",
 "languages": "葡萄牙语和英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": "葡萄牙语"
 },
 "CPI:127646": {
 "yoe": "5–7 年",
@@ -1804,7 +1987,8 @@
 "location": "New Delhi, India",
 "deadline": "",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CPI:127863": {
 "yoe": "2–5 年（加分项）",
@@ -1813,7 +1997,8 @@
 "location": "Rio de Janeiro, Brazil",
 "deadline": "2026-12-09",
 "languages": "葡萄牙语和英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": "葡萄牙语"
 },
 "CPI:128018": {
 "yoe": "",
@@ -1822,7 +2007,8 @@
 "location": "Rio de Janeiro, Brazil",
 "deadline": "2027-01-03",
 "languages": "葡萄牙语和英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": "葡萄牙语"
 },
 "CPI:128729": {
 "yoe": "8–10 年",
@@ -1831,7 +2017,8 @@
 "location": "Jakarta, Indonesia",
 "deadline": "2026-12-25",
 "languages": "印尼语和英语（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CPI:128798": {
 "yoe": "",
@@ -1840,7 +2027,8 @@
 "location": "South Africa",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CPI:128852": {
 "yoe": "",
@@ -1849,7 +2037,8 @@
 "location": "",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CTBTO:2483": {
 "yoe": "至少 5 年（其中 3 年须在国际层面）；另需至少 2 年 ERP 系统工作经验",
@@ -1858,7 +2047,8 @@
 "location": "",
 "deadline": "2027-01-17",
 "languages": "英语（必需）；其他 CTBTO 正式语言（阿拉伯语、中文、法语、俄语、西班牙语）（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CTBTO:2485": {
 "yoe": "至少 10 年",
@@ -1867,7 +2057,8 @@
 "location": "",
 "deadline": "2027-01-17",
 "languages": "英语（必需）；其他 CTBTO 正式语言（阿拉伯语、中文、法语、俄语、西班牙语）（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CTBTO:2486": {
 "yoe": "至少 2 年",
@@ -1876,7 +2067,8 @@
 "location": "",
 "deadline": "2027-01-17",
 "languages": "英语（必需）；其他 CTBTO 正式语言（阿拉伯语、中文、法语、俄语、西班牙语）（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CTBTO:2488": {
 "yoe": "至少 7 年",
@@ -1885,7 +2077,8 @@
 "location": "",
 "deadline": "2027-01-17",
 "languages": "英语（必需）；其他 CTBTO 正式语言（阿拉伯语、中文、法语、俄语、西班牙语）（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CTBTO:2489": {
 "yoe": "至少 5 年",
@@ -1894,7 +2087,8 @@
 "location": "",
 "deadline": "2027-01-17",
 "languages": "英语（必需）；其他 CTBTO 正式语言（阿拉伯语、中文、法语、俄语、西班牙语）（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CTBTO:2491": {
 "yoe": "至少 10 年（高级学位），其中至少 5 年须在国际环境；第一级大学学位需另加 2 年相关经验",
@@ -1903,7 +2097,8 @@
 "location": "",
 "deadline": "2027-01-17",
 "languages": "英语（必需）；其他 CTBTO 正式语言（阿拉伯语、中文、法语、俄语、西班牙语）（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CTBTO:2492": {
 "yoe": "至少 7 年",
@@ -1912,7 +2107,8 @@
 "location": "",
 "deadline": "2027-01-17",
 "languages": "英语（必需）；其他 CTBTO 正式语言（阿拉伯语、中文、法语、俄语、西班牙语）（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CTBTO:2494": {
 "yoe": "至少 5 年；另需至少 3 年敏捷开发及 SQL/数据库编程经验",
@@ -1921,7 +2117,8 @@
 "location": "",
 "deadline": "2027-01-17",
 "languages": "英语（必需）；其他 CTBTO 正式语言（阿拉伯语、中文、法语、俄语、西班牙语）（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CTBTO:2495": {
 "yoe": "至少 2 年",
@@ -1930,7 +2127,8 @@
 "location": "",
 "deadline": "2027-01-17",
 "languages": "英语（必需）；其他 CTBTO 正式语言（阿拉伯语、中文、法语、俄语、西班牙语）（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "CTBTO:2496": {
 "yoe": "",
@@ -1939,7 +2137,8 @@
 "location": "",
 "deadline": "2027-01-05",
 "languages": "英语（必需）；其他 CTBTO 正式语言（阿拉伯语、中文、法语、俄语、西班牙语）（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "ClimateWorks:341ECEB750": {
 "yoe": "学士学位需 8 年相关经验，或硕士学位需 6 年相关经验；另需至少 5 年项目管理经验",
@@ -1948,7 +2147,8 @@
 "location": "San Francisco, United States（US Flexible，可异地办公）",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "ClimateWorks:CCC21753AC": {
 "yoe": "至少 10 年相关经验",
@@ -1957,7 +2157,8 @@
 "location": "东南亚（优先印度尼西亚、新加坡、泰国）",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "EBRD:1222742001": {
 "yoe": "",
@@ -1966,7 +2167,8 @@
 "location": "Sofia, Bulgaria",
 "deadline": "2026-12-31",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "EBRD:1250666401": {
 "yoe": "",
@@ -1975,7 +2177,8 @@
 "location": "Sofia, Bulgaria",
 "deadline": "2026-12-31",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "EBRD:1404423333": {
 "yoe": "至少 7 年",
@@ -1984,7 +2187,8 @@
 "location": "Sofia, Bulgaria",
 "deadline": "2026-12-28",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "EBRD:1423760133": {
 "yoe": "",
@@ -1993,7 +2197,8 @@
 "location": "Sofia, Bulgaria",
 "deadline": "2026-12-28",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "EBRD:1433453433": {
 "yoe": "",
@@ -2002,7 +2207,8 @@
 "location": "Sofia, Bulgaria",
 "deadline": "2026-12-31",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "EBRD:1441051633": {
 "yoe": "",
@@ -2011,7 +2217,8 @@
 "location": "Sofia, Bulgaria",
 "deadline": "2026-12-31",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "EBRD:1443430333": {
 "yoe": "",
@@ -2020,7 +2227,8 @@
 "location": "Sofia, Bulgaria",
 "deadline": "2026-12-31",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "EBRD:1450823233": {
 "yoe": "",
@@ -2029,7 +2237,8 @@
 "location": "Sofia, Bulgaria",
 "deadline": "2026-12-31",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "EBRD:1458459633": {
 "yoe": "",
@@ -2038,7 +2247,8 @@
 "location": "London, United Kingdom",
 "deadline": "2027-01-03",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "EBRD:1463312933": {
 "yoe": "",
@@ -2047,7 +2257,8 @@
 "location": "Sofia, Bulgaria",
 "deadline": "2026-12-21",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "EBRD:1463914833": {
 "yoe": "",
@@ -2056,7 +2267,8 @@
 "location": "London, United Kingdom",
 "deadline": "2026-12-21",
 "languages": "英语（必需）；一种或多种 EBRD 业务所在国语言（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "EBRD:1466001333": {
 "yoe": "",
@@ -2065,7 +2277,8 @@
 "location": "London, United Kingdom",
 "deadline": "2027-01-04",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "EBRD:1466411133": {
 "yoe": "至少 5 年 QA 经验；其中通过 API 进行服务 QA 至少 3 年",
@@ -2074,7 +2287,8 @@
 "location": "Sofia, Bulgaria",
 "deadline": "2026-12-28",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "EBRD:1466747733": {
 "yoe": "",
@@ -2083,7 +2297,8 @@
 "location": "London, United Kingdom",
 "deadline": "2026-12-30",
 "languages": "英语（必需，需流利）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "EBRD:1467714333": {
 "yoe": "",
@@ -2092,7 +2307,8 @@
 "location": "London, United Kingdom",
 "deadline": "2027-01-03",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "EIB:111561": {
 "yoe": "至少 5 年",
@@ -2101,7 +2317,8 @@
 "location": "Luxembourg",
 "deadline": "",
 "languages": "英语和/或法语精通，并良好掌握另一种（必需）；其他欧盟语言（加分）",
-"v": 3
+"v": 3,
+"lang_req": "法语"
 },
 "EIB:111609": {
 "yoe": "至少 3 年",
@@ -2110,7 +2327,8 @@
 "location": "Luxembourg",
 "deadline": "",
 "languages": "英语和/或法语精通，并良好掌握另一种（必需）；其他欧盟语言（优先）",
-"v": 3
+"v": 3,
+"lang_req": "法语"
 },
 "EIB:111635": {
 "yoe": "至少 5 年",
@@ -2119,7 +2337,8 @@
 "location": "Luxembourg",
 "deadline": "",
 "languages": "英语和/或法语精通，并良好掌握另一种（必需）；其他欧盟语言（优先）",
-"v": 3
+"v": 3,
+"lang_req": "法语"
 },
 "EIB:111692": {
 "yoe": "至少 5 年（理想为 10 年）",
@@ -2128,7 +2347,8 @@
 "location": "Luxembourg",
 "deadline": "",
 "languages": "英语精通和/或法语良好（必需）；其他欧盟语言（加分）；德语精通（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "EIB:111720": {
 "yoe": "至少 5 年（行政支持岗位）；最好其中至少 2 年为管理层私人助理",
@@ -2137,7 +2357,8 @@
 "location": "Luxembourg",
 "deadline": "",
 "languages": "德语精通（必需）；英语和/或法语精通，并良好掌握另一种（必需）；其他欧盟语言（明显优势）",
-"v": 3
+"v": 3,
+"lang_req": "德语和法语"
 },
 "EIB:111725": {
 "yoe": "至少 3 年",
@@ -2146,7 +2367,8 @@
 "location": "Luxembourg",
 "deadline": "",
 "languages": "英语和/或法语精通，并良好掌握另一种（必需）；西班牙语或葡萄牙语精通（优先）",
-"v": 3
+"v": 3,
+"lang_req": "法语"
 },
 "EIB:111803": {
 "yoe": "至少 5 年",
@@ -2155,7 +2377,8 @@
 "location": "Luxembourg",
 "deadline": "",
 "languages": "英语和/或法语精通，并良好掌握另一种（必需）；其他欧盟语言（优先）",
-"v": 3
+"v": 3,
+"lang_req": "法语"
 },
 "EIB:111807": {
 "yoe": "至少 3 年",
@@ -2164,7 +2387,8 @@
 "location": "Luxembourg, Luxembourg",
 "deadline": "",
 "languages": "英语和/或法语（必需精通其一，并良好掌握另一种）；精通法语及掌握其他欧盟语言（优先）",
-"v": 3
+"v": 3,
+"lang_req": "法语"
 },
 "EIB:111816": {
 "yoe": "至少 5 年",
@@ -2173,7 +2397,8 @@
 "location": "Luxembourg",
 "deadline": "",
 "languages": "英语和法语精通（必需）；其他欧盟语言（优先）",
-"v": 3
+"v": 3,
+"lang_req": "法语"
 },
 "EIB:111826": {
 "yoe": "至少 3 年（IT 相关经验，含 Java 开发；其中至少 1 年使用 J2EE 或 Spring Boot 进行软件架构设计）",
@@ -2182,7 +2407,8 @@
 "location": "Luxembourg",
 "deadline": "",
 "languages": "英语精通（必需）；其他欧盟语言（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "EIB:111832": {
 "yoe": "至少 5 年",
@@ -2191,7 +2417,8 @@
 "location": "Luxembourg",
 "deadline": "",
 "languages": "英语和/或法语精通，并良好掌握另一种（必需）；其他欧盟语言（优先）",
-"v": 3
+"v": 3,
+"lang_req": "法语"
 },
 "EIB:111846": {
 "yoe": "至少 10 年",
@@ -2200,7 +2427,8 @@
 "location": "Luxembourg",
 "deadline": "2027-01-11",
 "languages": "英语（必需，书面和口语流利）；法语和/或其他欧盟语言知识（必需）",
-"v": 3
+"v": 3,
+"lang_req": "法语和/或其他欧盟语言"
 },
 "EIB:111904": {
 "yoe": "至少 10 年相关工作经验，其中至少 5 年相关管理经验",
@@ -2209,7 +2437,8 @@
 "location": "Luxembourg",
 "deadline": "2027-01-04",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "EIB:111932": {
 "yoe": "至少 15 年相关工作经验，其中至少 10 年管理职能（含至少 5 年领导风险管理职能）",
@@ -2218,7 +2447,8 @@
 "location": "Luxembourg",
 "deadline": "2027-01-04",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "EIB:111959": {
 "yoe": "至少 8 年",
@@ -2227,7 +2457,8 @@
 "location": "Luxembourg, Luxembourg",
 "deadline": "2027-01-05",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "EIB:111960": {
 "yoe": "至少 8 年",
@@ -2236,7 +2467,8 @@
 "location": "Luxembourg",
 "deadline": "2027-01-04",
 "languages": "法语非录用必需条件（除非另有明确要求）；英语和法语均达到熟练水平是日后职业发展的前提",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "EIB:111961": {
 "yoe": "至少 3 年",
@@ -2245,7 +2477,8 @@
 "location": "Luxembourg, Luxembourg",
 "deadline": "2026-12-21",
 "languages": "英语（必需）；其他欧盟语言（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "EIB:111966": {
 "yoe": "至少 5 年（取得首个大学学位后）同等职责级别的税法或相关领域工作经验",
@@ -2254,7 +2487,8 @@
 "location": "Luxembourg, Luxembourg",
 "deadline": "2026-12-22",
 "languages": "英语（必需）；其他欧盟语言（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "EIB:111974": {
 "yoe": "至少 10 年相关工作经验，其中至少 5 年管理经验",
@@ -2263,7 +2497,8 @@
 "location": "Luxembourg, Luxembourg",
 "deadline": "2026-12-23",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "EIB:111975": {
 "yoe": "至少 8 年",
@@ -2272,7 +2507,8 @@
 "location": "Luxembourg, Luxembourg",
 "deadline": "2026-12-24",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "EIB:111979": {
 "yoe": "至少 3 年（取得首个大学学位后）相关工作经验",
@@ -2281,7 +2517,8 @@
 "location": "Luxembourg, Luxembourg",
 "deadline": "2027-01-07",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "EIB:111985": {
 "yoe": "至少 3 年",
@@ -2290,7 +2527,8 @@
 "location": "Luxembourg, Luxembourg",
 "deadline": "2027-01-04",
 "languages": "英语（必需）；法语（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "EIB:111988": {
 "yoe": "",
@@ -2299,7 +2537,8 @@
 "location": "Luxembourg, Luxembourg",
 "deadline": "2026-12-21",
 "languages": "英语（必需）；另一种欧盟语言（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "EIB:111999": {
 "yoe": "至少 3 年",
@@ -2308,7 +2547,8 @@
 "location": "Luxembourg, Luxembourg",
 "deadline": "",
 "languages": "英语（必需，书面和口语流利）；法语和/或其他欧盟语言（必需）",
-"v": 3
+"v": 3,
+"lang_req": "法语和/或其他欧盟语言"
 },
 "EIB:112019": {
 "yoe": "至少 10 年",
@@ -2317,7 +2557,8 @@
 "location": "Luxembourg",
 "deadline": "2027-01-12",
 "languages": "法语非录用前提（除非明确列为必需条件）；英语和法语熟练程度（B1.2 水平）为日后职业发展和晋升的前提",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "Ember:asia-programme-director": {
 "yoe": "通常为 5 年或以上项目领导经验",
@@ -2326,7 +2567,8 @@
 "location": "Asia（完全远程）",
 "deadline": "2027-01-04",
 "languages": "英语流利（必需）；熟练掌握其他亚洲语言（必需）",
-"v": 3
+"v": 3,
+"lang_req": "其他亚洲语言"
 },
 "Epoch AI:bd6856b7-c6bb-4793-acfa-9870671959ee": {
 "yoe": "",
@@ -2335,7 +2577,8 @@
 "location": "Fully remote",
 "deadline": "",
 "languages": "英语（必需，专业水平）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "Epoch AI:de7b4c71-ece2-454a-be70-e7b75c5f3b23": {
 "yoe": "",
@@ -2344,7 +2587,8 @@
 "location": "Fully remote",
 "deadline": "",
 "languages": "英语（必需，专业水平）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "Epoch AI:e18b5576-569d-43f8-94ff-3a179445584d": {
 "yoe": "",
@@ -2353,7 +2597,8 @@
 "location": "Washington D.C.（优先）或远程",
 "deadline": "",
 "languages": "英语（必需，专业水平）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "FAO:2303829": {
 "yoe": "至少 3 年（社区和实地工作经验）",
@@ -2454,7 +2699,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语工作知识（必需，C 级）；另一种粮农组织正式语言（阿拉伯语、中文、法语、俄语或西班牙语）（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "FAO:2602191": {
 "yoe": "分级：2–4 年；1–4 年；至少 5 年；至少 10 年（学士需多 2 年）",
@@ -2703,7 +2949,8 @@
 "location": "Rome, Italy",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "FAO:2602537": {
 "yoe": "至少 4 年（仅持学士学位者另加 2 年）",
@@ -2748,7 +2995,8 @@
 "location": "Madagascar",
 "deadline": "",
 "languages": "法语（必需）；能用马达加斯加语开展磋商（选拔标准）；技术英语（优先）",
-"v": 3
+"v": 3,
+"lang_req": "法语"
 },
 "FAO:2602551": {
 "yoe": "至少 5 年",
@@ -2757,7 +3005,8 @@
 "location": "Burundi",
 "deadline": "",
 "languages": "英语和法语（必需）",
-"v": 3
+"v": 3,
+"lang_req": "法语"
 },
 "FAO:2602552": {
 "yoe": "至少 5 年",
@@ -2766,7 +3015,8 @@
 "location": "Burundi",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "FAO:2602553": {
 "yoe": "3 年",
@@ -2775,7 +3025,8 @@
 "location": "Addis Ababa, Ethiopia",
 "deadline": "",
 "languages": "英语工作知识（必需，C 级）；另一种粮农组织正式语言（阿拉伯语、中文、法语、俄语或西班牙语）中级水平（必需，B 级）；其他粮农组织正式语言知识（加分）",
-"v": 3
+"v": 3,
+"lang_req": "阿拉伯语、中文、法语、俄语或西班牙语之一"
 },
 "FAO:2602554": {
 "yoe": "至少 10 年",
@@ -2784,7 +3035,8 @@
 "location": "Rome, Italy",
 "deadline": "",
 "languages": "英语工作知识（必需，C 级）；另一种粮农组织正式语言（阿拉伯语、中文、法语、俄语或西班牙语）中级水平（必需，B 级）",
-"v": 3
+"v": 3,
+"lang_req": "阿拉伯语、中文、法语、俄语或西班牙语之一"
 },
 "FAO:2602555": {
 "yoe": "至少 5 年",
@@ -2793,7 +3045,8 @@
 "location": "Barbados",
 "deadline": "",
 "languages": "英语（必需）；法语、西班牙语、阿拉伯语、中文或俄语的有限知识（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "FAO:2602556": {
 "yoe": "至少 10 年",
@@ -2802,7 +3055,8 @@
 "location": "Rome, Italy",
 "deadline": "",
 "languages": "英语工作知识（必需，C 级）；另一种粮农组织正式语言（阿拉伯语、中文、法语、俄语或西班牙语）中级水平（必需，B 级）",
-"v": 3
+"v": 3,
+"lang_req": "阿拉伯语、中文、法语、俄语或西班牙语之一"
 },
 "FAO:2602558": {
 "yoe": "5 年",
@@ -2811,7 +3065,8 @@
 "location": "Rome, Italy",
 "deadline": "",
 "languages": "英语工作知识（必需，C 级）；另一种粮农组织正式语言（阿拉伯语、中文、法语、俄语或西班牙语）中级水平（必需，B 级）",
-"v": 3
+"v": 3,
+"lang_req": "阿拉伯语、中文、法语、俄语或西班牙语之一"
 },
 "FAO:2602559": {
 "yoe": "至少 7 年",
@@ -2820,7 +3075,8 @@
 "location": "Libreville, Gabon",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "FAO:2602560": {
 "yoe": "7 年（相关经验，其中至少 3 年为战略规划或机构与经济分析经验）；仅持学士学位者需额外 2 年",
@@ -2829,7 +3085,8 @@
 "location": "Paraguay",
 "deadline": "",
 "languages": "西班牙语（必需）；英语（有限了解，属选拔标准之一）",
-"v": 3
+"v": 3,
+"lang_req": "西班牙语"
 },
 "FAO:2602561": {
 "yoe": "至少 5 年",
@@ -2838,7 +3095,8 @@
 "location": "Madagascar",
 "deadline": "",
 "languages": "法语（必需）；马达加斯加语（选拔标准之一，能用马达加斯加语开展磋商）；英语（希望具备）",
-"v": 3
+"v": 3,
+"lang_req": "法语"
 },
 "FAR.AI:03e909f9-fba9-42d9-9ba1-208af8cc0522": {
 "yoe": "",
@@ -2847,7 +3105,8 @@
 "location": "远程或现场（Berkeley, CA, USA 或 Singapore）",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "FAR.AI:47833c15-5147-4154-9536-796731fbc978": {
 "yoe": "",
@@ -2856,7 +3115,8 @@
 "location": "远程或现场（Berkeley, CA, USA 或 Singapore）",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "FAR.AI:4f6fece8-5ed9-41f4-aed8-902d52dc42ef": {
 "yoe": "",
@@ -2865,7 +3125,8 @@
 "location": "Berkeley, CA 或 Singapore，或远程",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "FAR.AI:50a65dc0-eaa2-4a33-856f-316cf7fe4fb6": {
 "yoe": "",
@@ -2874,7 +3135,8 @@
 "location": "远程（仅限美国）或现场（Berkeley, CA, USA）",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "FAR.AI:52e76732-999b-402f-a908-c4e8b3e7714b": {
 "yoe": "",
@@ -2883,7 +3145,8 @@
 "location": "Berkeley, CA 或 Singapore，或远程",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "FAR.AI:544abe12-1a7a-4759-abc0-b3bd33626645": {
 "yoe": "至少 3 年（写作类职位：专业写作经验；技术专家类：机器学习或相关领域的研究或工程经验）",
@@ -2892,7 +3155,8 @@
 "location": "",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "FAR.AI:567d0952-41fa-45a5-a872-42df353a64bf": {
 "yoe": "5-8 年",
@@ -2901,7 +3165,8 @@
 "location": "Berkeley, CA（现场）或美国境内远程",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "FAR.AI:67519d2f-da83-4dc2-9d98-d89a1454f44f": {
 "yoe": "",
@@ -2910,7 +3175,8 @@
 "location": "",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "FAR.AI:856c9fc4-9994-4511-a062-6ce4b65428ec": {
 "yoe": "至少 4 年（职场体验、酒店、共享办公、社区管理或相关领域）；另需至少 2 年活动策划经验",
@@ -2919,7 +3185,8 @@
 "location": "Berkeley, CA, USA（每周 5 天驻场）",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "FAR.AI:8ddbd19c-6d89-4f9e-b879-ab8a369c81b4": {
 "yoe": "",
@@ -2928,7 +3195,8 @@
 "location": "Berkeley, CA, USA（现场办公；特殊情况可考虑远程）",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "FAR.AI:944c8ddd-8dd6-4fa2-aa54-6e8ed4fd3c15": {
 "yoe": "",
@@ -2937,7 +3205,8 @@
 "location": "",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "FAR.AI:9b4eded1-8b20-4238-9259-549bea94607c": {
 "yoe": "",
@@ -2946,7 +3215,8 @@
 "location": "Remote globally",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "FAR.AI:a63c5b67-a5df-4772-9554-6d13bbec3db7": {
 "yoe": "",
@@ -2955,7 +3225,8 @@
 "location": "Remote globally",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "FAR.AI:a9146902-8d64-4324-9eeb-ce648944bcf4": {
 "yoe": "至少 3 年（在前沿 AI 环境中从事后训练、模型训练或相关工作）",
@@ -2964,7 +3235,8 @@
 "location": "远程（美国时区内）或现场（Berkeley, CA, USA）",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "FAR.AI:a94080f7-288b-4a98-ad4a-aaaa4bbf9968": {
 "yoe": "至少 3 年（生产环境 Linux 系统或基础设施工程）",
@@ -2973,7 +3245,8 @@
 "location": "远程或现场（Berkeley, CA, USA 或 Singapore）；优先与 Berkeley 工作时间重叠",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "FAR.AI:da27d5b5-a58a-40b3-84e7-b1da189ac6dd": {
 "yoe": "5 年以上",
@@ -2982,7 +3255,8 @@
 "location": "Berkeley, CA（现场/混合）或美国境内远程",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "FAR.AI:e003adfd-3208-4f07-b58b-c36a0f709de6": {
 "yoe": "",
@@ -2991,7 +3265,8 @@
 "location": "Washington DC（特别优秀者可在美国境内远程）",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "GCF:3332": {
 "yoe": "至少 15 年（硕士；学士需多 2 年）",
@@ -3240,7 +3515,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语（必需）；另一种联合国语言（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "GGGI:4009967201": {
 "yoe": "",
@@ -3301,7 +3577,8 @@
 "location": "Uzbekistan (home-based)",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "GGGI:4010376201": {
 "yoe": "最好有至少 2 年（优先条件）",
@@ -3326,7 +3603,8 @@
 "location": "Abidjan, Côte d'Ivoire",
 "deadline": "",
 "languages": "英语和法语（必需）",
-"v": 3
+"v": 3,
+"lang_req": "法语"
 },
 "GGGI:4010638201": {
 "yoe": "至少 5 年",
@@ -3335,7 +3613,8 @@
 "location": "Colombia",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "GGGI:4010688201": {
 "yoe": "至少 7–10 年",
@@ -3344,7 +3623,8 @@
 "location": "UAE",
 "deadline": "",
 "languages": "英语（必需）；阿拉伯语（重要加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "GGGI:4010691201": {
 "yoe": "至少 8 年",
@@ -3353,7 +3633,8 @@
 "location": "Dubai, UAE",
 "deadline": "",
 "languages": "英语（必需）；阿拉伯语（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "Gavi:VN2553": {
 "yoe": "通常 8 至 10 年",
@@ -3362,7 +3643,8 @@
 "location": "Geneva",
 "deadline": "",
 "languages": "英语（必需）；法语（优先）；其他非洲联盟工作语言（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "Global Fund:JR4796": {
 "yoe": "至少 10-12 年（优先）",
@@ -3371,7 +3653,8 @@
 "location": "",
 "deadline": "2027-01-10",
 "languages": "英语（必需）；法语（优先）；其他语言（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "Global Fund:JR4802": {
 "yoe": "至少 5 年法律工作经验",
@@ -3380,7 +3663,8 @@
 "location": "",
 "deadline": "2027-01-03",
 "languages": "英语（必需）；法语（优先）；阿拉伯语、俄语、西班牙语或其他语言（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "Global Fund:JR4840": {
 "yoe": "Workday 报告、仪表板及人力资源分析工具经验 2 年以上（优先）",
@@ -3389,7 +3673,8 @@
 "location": "",
 "deadline": "2027-01-05",
 "languages": "英语（必需）；法语（优先）；其他语言（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "GovAI:eir": {
 "yoe": "",
@@ -3398,7 +3683,8 @@
 "location": "London 或 Washington, DC",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "IAEA:2026/0101 (005490)": {
 "yoe": "至少 5 年",
@@ -3471,7 +3757,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语（必需）；法语中级（优先，仅毒理学方向）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "ICAO:28331": {
 "yoe": "至少 7 年（全职当量）",
@@ -3480,7 +3767,8 @@
 "location": "Montreal, Canada",
 "deadline": "",
 "languages": "英语和法语（必需）；本组织其他语言（阿拉伯语、中文、俄语、西班牙语）（优先）",
-"v": 3
+"v": 3,
+"lang_req": "法语"
 },
 "ICAO:288538": {
 "yoe": "至少 2 年（国际民航环境、机场、航空公司或环境组织领域经验）",
@@ -3489,7 +3777,8 @@
 "location": "",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "ICAO:288790": {
 "yoe": "",
@@ -3498,7 +3787,8 @@
 "location": "",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "ICAO:288792": {
 "yoe": "",
@@ -3507,7 +3797,8 @@
 "location": "",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "ICAO:289143": {
 "yoe": "",
@@ -3516,7 +3807,8 @@
 "location": "",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "ICAO:33395": {
 "yoe": "至少 12 年（硕士）；学士学位另需 2 年相关经验",
@@ -3525,7 +3817,8 @@
 "location": "",
 "deadline": "",
 "languages": "西班牙语须完全掌握（母语水平，必需）；其余语言要求原文截断",
-"v": 3
+"v": 3,
+"lang_req": "西班牙语"
 },
 "ICAO:36996": {
 "yoe": "至少 5 年",
@@ -3534,7 +3827,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语（必需）；本组织其他语言（阿拉伯语、中文、法语、俄语、西班牙语）（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "ICAO:37817": {
 "yoe": "",
@@ -3543,7 +3837,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语（必需）；本组织第二种语言（阿拉伯语、中文、法语、俄语或西班牙语）（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "ICAO:38170": {
 "yoe": "至少 5 年",
@@ -3552,7 +3847,8 @@
 "location": "Montreal, Canada",
 "deadline": "",
 "languages": "英语（必需）；本组织其他语言（阿拉伯语、中文、法语、俄语、西班牙语）（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "ICAO:38484": {
 "yoe": "至少 7 年",
@@ -3561,7 +3857,8 @@
 "location": "Montréal, Canada",
 "deadline": "",
 "languages": "英语（必需）；本组织其他语言（阿拉伯语、中文、法语、俄语、西班牙语）（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "ICAO:38521": {
 "yoe": "至少 5 年",
@@ -3570,7 +3867,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语（必需）；本组织第二种语言（阿拉伯语、中文、法语、俄语或西班牙语）（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "ICAO:38635": {
 "yoe": "至少 6 年（会计和/或人力资源领域）",
@@ -3579,7 +3877,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语（必需）；法语（优先）；本组织其他语言（阿拉伯语、中文、俄语、西班牙语）（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "ICAO:38658": {
 "yoe": "至少 6 年采购领域经验",
@@ -3588,7 +3887,8 @@
 "location": "",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "IDB:2955": {
 "yoe": "至少 10 年",
@@ -3597,7 +3897,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "IDB:3764": {
 "yoe": "5 至 9 年",
@@ -3606,7 +3907,8 @@
 "location": "Remote",
 "deadline": "",
 "languages": "西班牙语和英语（必需）；法语和葡萄牙语（优先）",
-"v": 3
+"v": 3,
+"lang_req": "西班牙语"
 },
 "IDB:3798": {
 "yoe": "至少五（3）年（原文数字矛盾）",
@@ -3615,7 +3917,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语（必需）；西班牙语、法语或葡萄牙语（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "IDB:3802": {
 "yoe": "至少 10 年",
@@ -3624,7 +3927,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语及另一种银行官方语言（西班牙语、法语或葡萄牙语）（必需）",
-"v": 3
+"v": 3,
+"lang_req": "西班牙语、法语或葡萄牙语之一"
 },
 "IDB:3810": {
 "yoe": "至少 4 年（优先 7 年）",
@@ -3633,7 +3937,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语及另一种银行官方语言（西班牙语、法语或葡萄牙语）（必需）",
-"v": 3
+"v": 3,
+"lang_req": "西班牙语、法语或葡萄牙语之一"
 },
 "IDB:3811": {
 "yoe": "",
@@ -3642,7 +3947,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语和西班牙语（优先）；葡萄牙语和/或法语（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "IDB:3823": {
 "yoe": "至少 6 年",
@@ -3651,7 +3957,8 @@
 "location": "",
 "deadline": "",
 "languages": "西班牙语和英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": "西班牙语"
 },
 "IDB:3855": {
 "yoe": "2 至 4 年",
@@ -3660,7 +3967,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语，以及西班牙语或葡萄牙语之一（必需）",
-"v": 3
+"v": 3,
+"lang_req": "西班牙语或葡萄牙语"
 },
 "IDB:3856": {
 "yoe": "至少 4 年",
@@ -3669,7 +3977,8 @@
 "location": "Paraguay",
 "deadline": "",
 "languages": "西班牙语和英语（必需）；葡萄牙语（加分）",
-"v": 3
+"v": 3,
+"lang_req": "西班牙语"
 },
 "IDB:3862": {
 "yoe": "至少 6 年（优先 8 年）",
@@ -3678,7 +3987,8 @@
 "location": "",
 "deadline": "",
 "languages": "葡萄牙语和英语（必需）；西班牙语（优先）",
-"v": 3
+"v": 3,
+"lang_req": "葡萄牙语"
 },
 "IDB:3864": {
 "yoe": "至少 1 年",
@@ -3687,7 +3997,8 @@
 "location": "Macapá, Brazil（岗位标注为远程，但须在合同期内常驻马卡帕工作）",
 "deadline": "",
 "languages": "葡萄牙语（必需）",
-"v": 3
+"v": 3,
+"lang_req": "葡萄牙语"
 },
 "IDB:3866": {
 "yoe": "至少 2 年（优先 4 年及以上）",
@@ -3696,7 +4007,8 @@
 "location": "",
 "deadline": "",
 "languages": "西班牙语和英语（必需）；法语和葡萄牙语（优先）",
-"v": 3
+"v": 3,
+"lang_req": "西班牙语"
 },
 "IDB:3867": {
 "yoe": "至少 5 年",
@@ -3705,7 +4017,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语及另一种银行官方语言（西班牙语、法语或葡萄牙语）（必需）",
-"v": 3
+"v": 3,
+"lang_req": "西班牙语、法语或葡萄牙语之一"
 },
 "IDB:3869": {
 "yoe": "至少 5 年",
@@ -3714,7 +4027,8 @@
 "location": "",
 "deadline": "",
 "languages": "西班牙语和英语（必需）；法语和葡萄牙语（优先）",
-"v": 3
+"v": 3,
+"lang_req": "西班牙语"
 },
 "IDB:3874": {
 "yoe": "至少 2 年",
@@ -3723,7 +4037,8 @@
 "location": "",
 "deadline": "",
 "languages": "西班牙语和英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": "西班牙语"
 },
 "IDB:3876": {
 "yoe": "至少 5 年",
@@ -3732,7 +4047,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语（必需）；其他IDB集团官方语言（西班牙语、葡萄牙语或法语）（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "IDB:3877": {
 "yoe": "",
@@ -3741,7 +4057,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语（必需）；西班牙语（非常希望具备）；葡萄牙语和/或法语（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "IDB:3880": {
 "yoe": "至少 6 年",
@@ -3750,7 +4067,8 @@
 "location": "",
 "deadline": "",
 "languages": "西班牙语和英语（必需）；葡萄牙语（优先）",
-"v": 3
+"v": 3,
+"lang_req": "西班牙语"
 },
 "IDB:3882": {
 "yoe": "至少 5 年",
@@ -3759,7 +4077,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语（必需）；西班牙语、葡萄牙语和/或法语（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "IDB:3885": {
 "yoe": "至少 5 年（优先 10 年）",
@@ -3768,7 +4087,8 @@
 "location": "Washington, D.C.",
 "deadline": "",
 "languages": "英语（必需）；西班牙语、葡萄牙语和/或法语（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "IDB:3887": {
 "yoe": "至少 5 年",
@@ -3777,7 +4097,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "IDB:3888": {
 "yoe": "至少 5 年",
@@ -3786,7 +4107,8 @@
 "location": "Remote",
 "deadline": "",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "IDB:3892": {
 "yoe": "至少 4 年（优先 5 年）",
@@ -3795,7 +4117,8 @@
 "location": "Mexico City, Mexico",
 "deadline": "",
 "languages": "英语和西班牙语（必需）",
-"v": 3
+"v": 3,
+"lang_req": "西班牙语"
 },
 "IDB:3897": {
 "yoe": "至少 10 年",
@@ -3804,7 +4127,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语（必需）；西班牙语和葡萄牙语（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "IDB:3899": {
 "yoe": "至少 2 年",
@@ -3813,7 +4137,8 @@
 "location": "",
 "deadline": "",
 "languages": "葡萄牙语和西班牙语（必需）；英语（优先）",
-"v": 3
+"v": 3,
+"lang_req": "葡萄牙语和西班牙语"
 },
 "IFAD:2095": {
 "yoe": "",
@@ -3869,7 +4194,8 @@
 "location": "Colombo, Sri Lanka",
 "deadline": "2027-01-04",
 "languages": "工作地工作语言（需熟练掌握）；英语（良好掌握）",
-"v": 3
+"v": 3,
+"lang_req": "工作地语言"
 },
 "ILO:13964": {
 "yoe": "至少 6 年",
@@ -3894,7 +4220,8 @@
 "location": "Abidjan",
 "deadline": "2027-01-11",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "ILO:13978": {
 "yoe": "至少 6 年",
@@ -3971,7 +4298,8 @@
 "location": "Sarajevo, Bosnia and Herzegovina",
 "deadline": "2027-01-10",
 "languages": "工作地工作语言（精通，必需）；英语（良好，必需）",
-"v": 3
+"v": 3,
+"lang_req": "工作地语言"
 },
 "IMF:26-R10038": {
 "yoe": "",
@@ -4028,7 +4356,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语（必需，书面和口语优秀）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "IMF:26-R10130": {
 "yoe": "至少 4 年；10 年以上（优先）",
@@ -4037,7 +4366,8 @@
 "location": "Bangkok, Thailand",
 "deadline": "",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "IMF:26-R10132": {
 "yoe": "至少 4 年",
@@ -4046,7 +4376,8 @@
 "location": "",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "IMF:26-R10143": {
 "yoe": "高级学位者未列年限；学士需 6 年；2–3 年（优先）",
@@ -4055,7 +4386,8 @@
 "location": "",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "IMF:26-R8965": {
 "yoe": "2 年",
@@ -4248,7 +4580,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语、法语和西班牙语（必需）；其他联合国正式语言（阿拉伯语、中文、俄语）工作水平（加分）",
-"v": 3
+"v": 3,
+"lang_req": "法语和西班牙语"
 },
 "IOM:24330": {
 "yoe": "7 年（硕士）；学士需 9 年",
@@ -4269,7 +4602,8 @@
 "location": "Iraq",
 "deadline": "",
 "languages": "阿拉伯语和另一种联合国正式语言（工作水平，加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "IOM:24355": {
 "yoe": "至少 5 年",
@@ -4290,7 +4624,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语（必需，口语和书面）；其他联合国正式语言（阿拉伯语、中文、法语、俄语、西班牙语之一，工作水平，加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "IOM:24377": {
 "yoe": "学士需 5 年；高中学历需 7 年",
@@ -4455,7 +4790,8 @@
 "location": "",
 "deadline": "",
 "languages": "西班牙语流利（必需）；英语实用水平（必需）",
-"v": 3
+"v": 3,
+"lang_req": "西班牙语"
 },
 "IOM:24505": {
 "yoe": "",
@@ -4512,7 +4848,8 @@
 "location": "Tunis",
 "deadline": "",
 "languages": "阿拉伯语、法语和英语（必需，口语和书面）",
-"v": 3
+"v": 3,
+"lang_req": "阿拉伯语和法语"
 },
 "IOM:24526": {
 "yoe": "至少 2 年（大学学历）；中学毕业需 4 年",
@@ -4521,7 +4858,8 @@
 "location": "",
 "deadline": "",
 "languages": "西班牙语流利（必需）；英语实用水平（必需）",
-"v": 3
+"v": 3,
+"lang_req": "西班牙语"
 },
 "IOM:24530": {
 "yoe": "至少 2 年",
@@ -4534,7 +4872,8 @@
 "location": "Chuuk",
 "deadline": "",
 "languages": "英语和密克罗尼西亚语（必需）；其他 IOM 官方语言（优先）",
-"v": 3
+"v": 3,
+"lang_req": "密克罗尼西亚语"
 },
 "IOM:24532": {
 "yoe": "2 年（大学学历）；高中需 4 年",
@@ -4567,7 +4906,8 @@
 "location": "",
 "deadline": "",
 "languages": "其他联合国正式语言（阿拉伯语、中文、法语、俄语、西班牙语）工作能力（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "IOM:24550": {
 "yoe": "至少 3 年（大学学历）；中学学历需 5 年",
@@ -4640,7 +4980,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语（必需，口语和书面流利）；阿拉伯语工作能力（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "IOM:24586": {
 "yoe": "4 年（学士学位）；高中文凭需 6 年",
@@ -4649,7 +4990,8 @@
 "location": "Doha, Qatar",
 "deadline": "",
 "languages": "英语（必需，口语和书面流利）；阿拉伯语工作能力（期望）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "IOM:24590": {
 "yoe": "至少 4 年（学士）；高中学历需 6 年",
@@ -4686,7 +5028,8 @@
 "location": "Caracas, Bolivarian Republic of Venezuela",
 "deadline": "",
 "languages": "西班牙语（必需）；英语（优先）",
-"v": 3
+"v": 3,
+"lang_req": "西班牙语"
 },
 "IOM:24609": {
 "yoe": "",
@@ -4767,7 +5110,8 @@
 "location": "Kenya",
 "deadline": "",
 "languages": "英语和斯瓦希里语（必需，口语和书面流利）；索马里语（加分）",
-"v": 3
+"v": 3,
+"lang_req": "斯瓦希里语"
 },
 "IOM:24648": {
 "yoe": "至少 4 年（学士）；高中学历需 6 年",
@@ -4792,7 +5136,8 @@
 "location": "Syria",
 "deadline": "",
 "languages": "英语和阿拉伯语（必需，口语和书面流利）",
-"v": 3
+"v": 3,
+"lang_req": "阿拉伯语"
 },
 "IOM:24655": {
 "yoe": "至少 5 年",
@@ -4809,7 +5154,8 @@
 "location": "Mae Sot, Thailand",
 "deadline": "2027-01-03",
 "languages": "缅甸语（或与泰国诈骗园区贩运受害者相关的其他语言）工作能力（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "IOM:24674": {
 "yoe": "学士需 2 年；高中学历需 4 年",
@@ -4826,7 +5172,8 @@
 "location": "Bonn, Germany",
 "deadline": "2026-12-29",
 "languages": "英语（必需）；其他语言（中文、西班牙语、法语、阿拉伯语）（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "ISA:1f18923f-50dd-4a98-920b-f26402c2b2f2": {
 "yoe": "",
@@ -4835,7 +5182,8 @@
 "location": "International Solar Alliance (ISA) Headquarters, India（Gurgaon 秘书处或 Delhi 设施）",
 "deadline": "2026-12-29",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "ISA:62e1cbe3-f7ae-458d-8ff1-b80f05e657de": {
 "yoe": "",
@@ -4844,7 +5192,8 @@
 "location": "International Solar Alliance (ISA) Headquarters, India（Gurgaon 秘书处或 Delhi 设施）",
 "deadline": "2027-01-14",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "ISA:805ddfd3-69cf-436c-b649-433fabe151f3": {
 "yoe": "",
@@ -4853,7 +5202,8 @@
 "location": "International Solar Alliance (ISA) Headquarters, India（Gurgaon 秘书处或 Delhi 设施）",
 "deadline": "2029-12-29",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "ITC:289538": {
 "yoe": "",
@@ -4862,7 +5212,8 @@
 "location": "Home-Based (Caribbean region)",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "ITC:289549": {
 "yoe": "至少 8 年（专业工作经验，最好在私营部门和贸易发展领域）",
@@ -4871,7 +5222,8 @@
 "location": "Home-Based in Maputo, Mozambique",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "ITC:289640": {
 "yoe": "",
@@ -4880,7 +5232,8 @@
 "location": "Home-based in the Caribbean Region",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "ITC:289926": {
 "yoe": "至少 2 年",
@@ -4889,7 +5242,8 @@
 "location": "Abuja, Nigeria",
 "deadline": "",
 "languages": "英语（必需）；尼日利亚皮钦语及尼日利亚其他语言（加分）；另一种联合国正式语言（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "ITC:290188": {
 "yoe": "至少 2 年",
@@ -4898,7 +5252,8 @@
 "location": "Colombo, Sri Lanka",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "ITC:290241": {
 "yoe": "",
@@ -4907,7 +5262,8 @@
 "location": "Home-based",
 "deadline": "",
 "languages": "英语和法语（交付成果需提供法语和英语两种版本）",
-"v": 3
+"v": 3,
+"lang_req": "法语"
 },
 "ITC:290445": {
 "yoe": "至少 10 年翻译工作经验，其中至少 5 年数字传播经验",
@@ -4916,7 +5272,8 @@
 "location": "Home-based",
 "deadline": "",
 "languages": "精通法语；英语良好",
-"v": 3
+"v": 3,
+"lang_req": "法语"
 },
 "ITC:290456": {
 "yoe": "至少 10 年翻译工作经验，其中至少 5 年数字传播经验",
@@ -4925,7 +5282,8 @@
 "location": "Home-based",
 "deadline": "",
 "languages": "精通西班牙语；英语良好",
-"v": 3
+"v": 3,
+"lang_req": "西班牙语"
 },
 "ITC:290464": {
 "yoe": "至少 7 年（基于成果的项目/方案管理、行政或相关领域）",
@@ -4934,7 +5292,8 @@
 "location": "Suva, Fiji",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "ITC:290466": {
 "yoe": "至少 2 年相关经验（商业咨询、顾问及辅导）",
@@ -4943,7 +5302,8 @@
 "location": "Home-based in Nigeria",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "ITC:290645": {
 "yoe": "至少 10 年（高级学位）；学士学位需 12 年",
@@ -4952,7 +5312,8 @@
 "location": "",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "ITC:290647": {
 "yoe": "5 年（具大学学位者为 3 年）",
@@ -4961,7 +5322,8 @@
 "location": "Nairobi, Kenya",
 "deadline": "",
 "languages": "英语（必需，UN 等级 III）；法语（优先，UN 等级 I）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "ITU:1030": {
 "yoe": "至少 3 年",
@@ -5134,7 +5496,8 @@
 "location": "Geneva, Switzerland",
 "deadline": "2027-01-04",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "IUCN:7735": {
 "yoe": "至少 5 年",
@@ -5143,7 +5506,8 @@
 "location": "Kathmandu, Nepal",
 "deadline": "2026-12-21",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "IUCN:7738": {
 "yoe": "至少 3 年",
@@ -5152,7 +5516,8 @@
 "location": "Cambridge, United Kingdom",
 "deadline": "2027-01-03",
 "languages": "英语（必需）；法语或西班牙语（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "IUCN:7743": {
 "yoe": "至少 15 年",
@@ -5161,7 +5526,8 @@
 "location": "Gland, Switzerland",
 "deadline": "2027-01-10",
 "languages": "英语（必需）；法语和/或西班牙语（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "IUCN:7757": {
 "yoe": "至少 5–7 年",
@@ -5170,7 +5536,8 @@
 "location": "Belgrade, Serbia",
 "deadline": "2026-12-22",
 "languages": "英语流利（必需）；其他东欧语言（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "IUCN:7758": {
 "yoe": "",
@@ -5179,7 +5546,8 @@
 "location": "Cambridge, United Kingdom",
 "deadline": "2027-01-01",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "IUCN:7759": {
 "yoe": "至少 2–3 年（研究生学历后的相关工作经验）",
@@ -5188,7 +5556,8 @@
 "location": "Cambridge, United Kingdom",
 "deadline": "2027-01-08",
 "languages": "英语流利（必需）；法语和/或西班牙语流利（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "IUCN:7760": {
 "yoe": "至少 7 年",
@@ -5197,7 +5566,8 @@
 "location": "Kampala, Uganda",
 "deadline": "2026-12-31",
 "languages": "工作地国家语言（阿姆哈拉语/斯瓦希里语/卢干达语或其他）的工作知识（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "IUCN:7761": {
 "yoe": "至少 7 年",
@@ -5206,7 +5576,8 @@
 "location": "Nairobi, Kenya（两个职位分别设于肯尼亚和埃塞俄比亚）",
 "deadline": "2026-12-31",
 "languages": "工作地国家语言（阿姆哈拉语/斯瓦希里语/卢干达语或其他）的工作知识（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "IUCN:7762": {
 "yoe": "至少 3–5 年",
@@ -5215,7 +5586,8 @@
 "location": "Suva, Fiji",
 "deadline": "2026-12-24",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "IUCN:7763": {
 "yoe": "",
@@ -5224,7 +5596,8 @@
 "location": "Malaga, Spain",
 "deadline": "2027-01-09",
 "languages": "英语或西班牙语流利，并熟练掌握另一种语言（必需）；法语（加分）",
-"v": 3
+"v": 3,
+"lang_req": "西班牙语"
 },
 "IUCN:7767": {
 "yoe": "至少 8 年，其中至少 5 年管理大型多方合作的环境或气候融资项目",
@@ -5233,7 +5606,8 @@
 "location": "Amman, Jordan",
 "deadline": "2027-01-04",
 "languages": "阿拉伯语（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "IUCN:7769": {
 "yoe": "",
@@ -5242,7 +5616,8 @@
 "location": "Cambridge, United Kingdom of Great Britain and Northern Ireland",
 "deadline": "2027-01-05",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "IUCN:7770": {
 "yoe": "8–10 年（担任企业内部法律顾问）",
@@ -5251,7 +5626,8 @@
 "location": "Nairobi, Kenya",
 "deadline": "2027-01-15",
 "languages": "英语和法语（必需）；西班牙语和葡萄牙语（加分）",
-"v": 3
+"v": 3,
+"lang_req": "法语"
 },
 "IUCN:7772": {
 "yoe": "至少 3 年",
@@ -5260,7 +5636,8 @@
 "location": "Washington D.C., United States of America",
 "deadline": "2027-01-05",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "IUCN:7773": {
 "yoe": "",
@@ -5269,7 +5646,8 @@
 "location": "San José, Costa Rica",
 "deadline": "2027-01-11",
 "languages": "英语中级水平，口语和书面（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "IUCN:7774": {
 "yoe": "至少 8 年",
@@ -5278,7 +5656,8 @@
 "location": "Nairobi, Kenya",
 "deadline": "2027-01-15",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "IUCN:7777": {
 "yoe": "至少 5 年（多边捐助方资助的自然资源类项目官员经验）；另需至少 2 年与斯里兰卡政府部门或机构合作的经验",
@@ -5287,7 +5666,8 @@
 "location": "Colombo, Sri Lanka",
 "deadline": "2026-12-30",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "IUCN:c6910": {
 "yoe": "至少 15 年",
@@ -5296,7 +5676,8 @@
 "location": "Viet Nam",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "IUCN:c6911": {
 "yoe": "",
@@ -5305,7 +5686,8 @@
 "location": "Ecuador-Colombia-Perú",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "IsDB:1378583055": {
 "yoe": "至少 8 年，其中 4 年在多边机构工作者优先",
@@ -5314,7 +5696,8 @@
 "location": "Jeddah, Saudi Arabia",
 "deadline": "2026-12-24",
 "languages": "英语（必需）；阿拉伯语（优先）；法语（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "IsDB:1379466055": {
 "yoe": "至少 7 年，其中 3 年在多边开发银行或财政部/经济规划部/中央银行等相关机构",
@@ -5323,7 +5706,8 @@
 "location": "Dakar, Senegal",
 "deadline": "2026-12-31",
 "languages": "英语和法语（必需）",
-"v": 3
+"v": 3,
+"lang_req": "法语"
 },
 "IsDB:1380775355": {
 "yoe": "至少 8 年",
@@ -5332,7 +5716,8 @@
 "location": "Jeddah, Kingdom of Saudi Arabia",
 "deadline": "2027-01-10",
 "languages": "英语和阿拉伯语（必需）；法语（优先）",
-"v": 3
+"v": 3,
+"lang_req": "阿拉伯语"
 },
 "IsDB:1380775855": {
 "yoe": "至少 5 年",
@@ -5341,7 +5726,8 @@
 "location": "Dakar, Senegal",
 "deadline": "2027-01-10",
 "languages": "英语和法语（必需）",
-"v": 3
+"v": 3,
+"lang_req": "法语"
 },
 "IsDB:1380778455": {
 "yoe": "至少 5 年",
@@ -5350,7 +5736,8 @@
 "location": "Jeddah, Saudi Arabia",
 "deadline": "2027-01-10",
 "languages": "英语（必需）；阿拉伯语（优先）；法语（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "METR:07e6aef4-edc8-48ec-aa7f-3d1207c43eea": {
 "yoe": "",
@@ -5359,7 +5746,8 @@
 "location": "Washington, DC",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "METR:0d183dce-e9f8-4b0e-8fa5-7218ce6c970e": {
 "yoe": "6 年以上，其中至少 2 年担任支持 C 级高管的行政助理（优先条件）",
@@ -5368,7 +5756,8 @@
 "location": "Berkeley（未来几个月将迁至 San Francisco）",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "METR:69792e29-e72c-44a2-8305-82cb40ab17c5": {
 "yoe": "",
@@ -5377,7 +5766,8 @@
 "location": "Berkeley（未来几个月将迁至 San Francisco）",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "METR:a25c768b-bd47-4035-9320-59f164f2338a": {
 "yoe": "",
@@ -5386,7 +5776,8 @@
 "location": "Berkeley, USA（办公室将迁至旧金山）",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "METR:b13ea10e-b4f7-4429-b7fe-71970597d1cd": {
 "yoe": "至少 8 年",
@@ -5395,7 +5786,8 @@
 "location": "Berkeley, USA（办公室将迁至旧金山）",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "METR:c6623000-45be-4525-b614-aecccd1a9097": {
 "yoe": "5 年以上端到端招聘经验（优先条件）",
@@ -5404,7 +5796,8 @@
 "location": "Berkeley（未来几个月将迁至 San Francisco）",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "MIT AI Risk:ai-and-science-research-assistant": {
 "yoe": "",
@@ -5513,7 +5906,8 @@
 "location": "",
 "deadline": "2027-01-31",
 "languages": "英语或法语（必需，精通其一），并了解或愿意学习另一种；其他语言（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "OPEC Fund:2403": {
 "yoe": "至少 10 年（硕士），其中至少 5 年在国际开发金融机构；学士学位需至少 15 年",
@@ -5522,7 +5916,8 @@
 "location": "",
 "deadline": "2027-01-08",
 "languages": "英语（必需）；阿拉伯语、法语、德语或西班牙语（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "OPEC Fund:2461": {
 "yoe": "至少 10 年（硕士），其中至少 5 年在国际金融或开发机构",
@@ -5531,7 +5926,8 @@
 "location": "",
 "deadline": "2026-12-25",
 "languages": "英语（必需）；阿拉伯语、法语或西班牙语（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "OPEC Fund:2505": {
 "yoe": "15 年（硕士），其中至少 7 年担任高级职位；国际开发机构经验至少 5 年（优先）",
@@ -5540,7 +5936,8 @@
 "location": "",
 "deadline": "2027-01-03",
 "languages": "英语（必需）；阿拉伯语、法语或西班牙语（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "OPEC Fund:senior-legal-counsel": {
 "yoe": "至少 10 年相关专业经验",
@@ -5549,7 +5946,8 @@
 "location": "",
 "deadline": "2027-01-31",
 "languages": "英语（必需，流利）；阿拉伯语、法语或西班牙语良好工作知识（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "PAHO:Req-05839": {
 "yoe": "",
@@ -5558,7 +5956,8 @@
 "location": "Washington, D.C.",
 "deadline": "2026-12-31",
 "languages": "泛美卫生组织工作语言之一（英语、西班牙语、葡萄牙语、法语）流利（必需）；部分工作地点的当地语言（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "PAHO:Req-06134": {
 "yoe": "至少 5 年",
@@ -5567,7 +5966,8 @@
 "location": "Lima, Peru",
 "deadline": "2027-01-30",
 "languages": "西班牙语（必需）；英语或其他联合国正式语言（加分）",
-"v": 3
+"v": 3,
+"lang_req": "西班牙语"
 },
 "PAHO:Req-06165": {
 "yoe": "9 年",
@@ -5576,7 +5976,8 @@
 "location": "Washington, D.C.",
 "deadline": "2027-01-19",
 "languages": "英语或西班牙语流利，并具备另一种语言的工作水平（必需）；法语或葡萄牙语（加分）",
-"v": 3
+"v": 3,
+"lang_req": "西班牙语"
 },
 "PAHO:Req-06176": {
 "yoe": "7 年（国家和国际经验合计）",
@@ -5585,7 +5986,8 @@
 "location": "Washington, D.C.",
 "deadline": "2026-12-31",
 "languages": "英语或西班牙语流利，并具备另一种语言的工作知识（必需）；法语和/或葡萄牙语（加分）",
-"v": 3
+"v": 3,
+"lang_req": "西班牙语"
 },
 "PAHO:Req-06179": {
 "yoe": "9 年（国家和国际经验合计）",
@@ -5594,7 +5996,8 @@
 "location": "La Paz, Bolivia",
 "deadline": "2027-01-05",
 "languages": "英语或西班牙语流利，并具备另一种语言的工作知识（必需）；法语和/或葡萄牙语（加分）",
-"v": 3
+"v": 3,
+"lang_req": "西班牙语"
 },
 "PAHO:Req-06186": {
 "yoe": "至少 13 年",
@@ -5603,7 +6006,8 @@
 "location": "Off Site",
 "deadline": "2026-12-22",
 "languages": "英语和西班牙语（高级，必需）；葡萄牙语和法语（优先）",
-"v": 3
+"v": 3,
+"lang_req": "西班牙语"
 },
 "PAHO:Req-06204": {
 "yoe": "至少 7 年相关专业经验，其中至少 3 年直接涉及所选专业领域",
@@ -5612,7 +6016,8 @@
 "location": "Off Site",
 "deadline": "2026-12-24",
 "languages": "英语（能够审阅技术文件，必需）；西班牙语工作水平（非常理想）；葡萄牙语或法语（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "PAHO:Req-06211": {
 "yoe": "至少 7 年",
@@ -5621,7 +6026,8 @@
 "location": "Off Site",
 "deadline": "2026-12-27",
 "languages": "英语和西班牙语（流利/工作水平，必需）",
-"v": 3
+"v": 3,
+"lang_req": "西班牙语"
 },
 "PAHO:Req-06214": {
 "yoe": "6 年",
@@ -5630,7 +6036,8 @@
 "location": "Off Site",
 "deadline": "2026-12-21",
 "languages": "英语和西班牙语流利（必需）；葡萄牙语或法语工作水平（优先）",
-"v": 3
+"v": 3,
+"lang_req": "西班牙语"
 },
 "PAHO:Req-06217": {
 "yoe": "至少 8 年",
@@ -5639,7 +6046,8 @@
 "location": "Off Site",
 "deadline": "2026-12-27",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "RMI:R-101674": {
 "yoe": "至少 5 年（学士）",
@@ -5648,7 +6056,8 @@
 "location": "Nigeria",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "RMI:R-101675": {
 "yoe": "至少 2 年电力行业相关工作经验（学士）",
@@ -5657,7 +6066,8 @@
 "location": "Nigeria",
 "deadline": "",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "RMI:R-101681": {
 "yoe": "至少 6 年直接相关经验（学士或以上）；另需至少 2 年人员管理经验",
@@ -5666,7 +6076,8 @@
 "location": "Texas, USA",
 "deadline": "",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "RMI:R-101682": {
 "yoe": "至少 3 年（Associate）；Senior Associate 需 5 年以上",
@@ -5675,7 +6086,8 @@
 "location": "Nigeria",
 "deadline": "",
 "languages": "英语流利（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "RMI:R-101687": {
 "yoe": "3 年以上",
@@ -5684,7 +6096,8 @@
 "location": "",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "Rystad Energy:2E460E5EC4": {
 "yoe": "5–8 年",
@@ -5717,7 +6130,8 @@
 "location": "",
 "deadline": "2026-12-20",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UK AISI:5075306101": {
 "yoe": "",
@@ -5726,7 +6140,8 @@
 "location": "",
 "deadline": "2027-01-10",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UK AISI:5083001101": {
 "yoe": "研究工程师方向：至少 1 年 Python 专业编程经验",
@@ -5735,7 +6150,8 @@
 "location": "London, UK（亦可在 Birmingham、Cardiff、Darlington、Edinburgh、Salford 或 Bristol 的政府办公室）",
 "deadline": "2027-01-10",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UK AISI:5084600101": {
 "yoe": "",
@@ -5744,7 +6160,8 @@
 "location": "London, UK（亦可在 Birmingham、Cardiff、Darlington、Edinburgh、Salford 或 Bristol 的政府办公室）",
 "deadline": "2027-01-04",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UK AISI:5084807101": {
 "yoe": "",
@@ -5753,7 +6170,8 @@
 "location": "London, UK（也可选 Birmingham、Cardiff、Darlington、Edinburgh、Salford 或 Bristol 的政府办公室）",
 "deadline": "2027-01-10",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UK AISI:csj-483483": {
 "tries": 2,
@@ -5842,7 +6260,8 @@
 "location": "Home-based",
 "deadline": "",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UN Careers:283364": {
 "yoe": "至少 5 年（高级学位）；第一级学位需另加 2 年",
@@ -5871,7 +6290,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语（必需）；法语、西班牙语、阿拉伯语、俄语或中文（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UN Careers:285165": {
 "yoe": "至少 7 年（高级学位）；第一级学位需另加 2 年；另需近 10 年内至少 2 年国际招标经验",
@@ -5964,7 +6384,8 @@
 "location": "New York",
 "deadline": "",
 "languages": "英语（必需）；法语（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UN Careers:287730": {
 "yoe": "至少 15 年（硕士）；学士需 17 年",
@@ -6085,7 +6506,8 @@
 "location": "",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UN Careers:288527": {
 "yoe": "至少 2 年（高级学位）；学士另加 2 年",
@@ -6186,7 +6608,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语（必需）；法语（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UN Careers:289003": {
 "yoe": "至少 10 年（硕士）；学士需 12 年",
@@ -6299,7 +6722,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语（必需）；其他联合国正式语言（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UN Careers:289532": {
 "yoe": "至少 7 年；有学士及以上学位者减为 5 年",
@@ -6328,7 +6752,8 @@
 "location": "Ethiopia (UNECA)",
 "deadline": "",
 "languages": "英语（必需）；法语（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UN Careers:289669": {
 "yoe": "",
@@ -6345,7 +6770,8 @@
 "location": "New York, USA",
 "deadline": "",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UN Careers:289676": {
 "yoe": "",
@@ -6358,7 +6784,8 @@
 "location": "New York, USA",
 "deadline": "",
 "languages": "英语（必需）；法语（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UN Careers:289687": {
 "yoe": "至少 2 年（硕士）；学士需 4 年",
@@ -6403,7 +6830,8 @@
 "location": "Bogota, Colombia",
 "deadline": "",
 "languages": "英语和西班牙语（必需）",
-"v": 3
+"v": 3,
+"lang_req": "西班牙语"
 },
 "UN Careers:289779": {
 "yoe": "",
@@ -6416,7 +6844,8 @@
 "location": "Addis Ababa",
 "deadline": "",
 "languages": "英语（必需）；法语（优先）；其他联合国正式语言（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UN Careers:289799": {
 "yoe": "至少 10 年；持学士学位者减少 2 年",
@@ -6425,7 +6854,8 @@
 "location": "Nairobi, Kenya",
 "deadline": "",
 "languages": "英语（必需）；法语（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UN Careers:289806": {
 "yoe": "至少 5 年（高中文凭，行政相关工作）",
@@ -6462,7 +6892,8 @@
 "location": "Vienna",
 "deadline": "",
 "languages": "英语和法语（必需）；其他联合国正式语言（加分）",
-"v": 3
+"v": 3,
+"lang_req": "法语"
 },
 "UN Careers:289857": {
 "yoe": "至少 7 年；另需 5 年企业集成开发经验和 5 年首席解决方案架构师经验",
@@ -6499,7 +6930,8 @@
 "location": "New York",
 "deadline": "",
 "languages": "英语（必需）；其他联合国正式语言（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UN Careers:289962": {
 "yoe": "",
@@ -6508,7 +6940,8 @@
 "location": "UNHQ, New York, USA",
 "deadline": "",
 "languages": "英语（必需）；阿拉伯语、西班牙语或法语等其他联合国正式语言（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UN Careers:289967": {
 "yoe": "至少 5 年；另有至少 2 年公共部门能源管理及 1 年拉美能源技术援助要求",
@@ -6525,7 +6958,8 @@
 "location": "San Salvador, El Salvador",
 "deadline": "",
 "languages": "英语（必需）；西班牙语（必需，需流利）；其他联合国正式语言（加分）",
-"v": 3
+"v": 3,
+"lang_req": "西班牙语"
 },
 "UN Careers:289972": {
 "yoe": "",
@@ -6554,7 +6988,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语和阿拉伯语（必需）",
-"v": 3
+"v": 3,
+"lang_req": "阿拉伯语"
 },
 "UN Careers:290057": {
 "yoe": "至少 7 年；持学士或以上学位减为 5 年",
@@ -6583,7 +7018,8 @@
 "location": "Geneva, Switzerland",
 "deadline": "",
 "languages": "英语和法语（必需）",
-"v": 3
+"v": 3,
+"lang_req": "法语"
 },
 "UN Careers:290132": {
 "yoe": "至少 7 年；持学士或以上学位减为 5 年",
@@ -6636,7 +7072,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UN Careers:290232": {
 "yoe": "至少 10 年（硕士）；学士需 12 年",
@@ -6653,7 +7090,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语（必需）；法语、阿拉伯语、中文（普通话）、俄语或西班牙语之一（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UN Careers:290253": {
 "yoe": "至少 15 年（含至少 5 年高级领导）",
@@ -6670,7 +7108,8 @@
 "location": "Flexible (Hybrid, all remote, or in-person); New York, USA",
 "deadline": "",
 "languages": "英语（必需）；其他联合国正式语言（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UN Careers:290260": {
 "yoe": "至少 4 年",
@@ -6679,7 +7118,8 @@
 "location": "Híbrida a tiempo parcial, con horario flexible",
 "deadline": "",
 "languages": "英语（必需，需流利）；葡萄牙语（必需，需流利）",
-"v": 3
+"v": 3,
+"lang_req": "葡萄牙语"
 },
 "UN Careers:290263": {
 "yoe": "至少 7 年（硕士；学士需另加 2 年）",
@@ -6700,7 +7140,8 @@
 "location": "Incheon, Republic of Korea",
 "deadline": "",
 "languages": "英语（必需）；其他联合国正式语言（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UN Careers:290276": {
 "yoe": "至少 7 年（临床医生，其中至少 3 年为内科或急诊专科医生）",
@@ -6737,7 +7178,8 @@
 "location": "Home Based",
 "deadline": "",
 "languages": "西班牙语（必需）；英语（优先）",
-"v": 3
+"v": 3,
+"lang_req": "西班牙语"
 },
 "UN Careers:290314": {
 "yoe": "至少 5 年（硕士）；学士需 7 年",
@@ -6758,7 +7200,8 @@
 "location": "New York",
 "deadline": "",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UN Careers:290326": {
 "yoe": "至少 2 年（硕士）；学士需 4 年",
@@ -6775,7 +7218,8 @@
 "location": "New York",
 "deadline": "",
 "languages": "英语（必需，口语和书面流利）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UN Careers:290341": {
 "yoe": "至少 5 年（硕士）；学士需 7 年",
@@ -6816,7 +7260,8 @@
 "location": "Bangkok, Thailand",
 "deadline": "",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UN Careers:290373": {
 "yoe": "至少 2 年；以学士代替高级学位需额外 2 年，以军警学院文凭代替学士需额外 4 年",
@@ -6825,7 +7270,8 @@
 "location": "Bunia, Democratic Republic of the Congo",
 "deadline": "",
 "languages": "英语和法语（必需）",
-"v": 3
+"v": 3,
+"lang_req": "法语"
 },
 "UN Careers:290377": {
 "yoe": "",
@@ -6882,7 +7328,8 @@
 "location": "Port-au-Prince",
 "deadline": "",
 "languages": "英语和法语（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UN Careers:290443": {
 "yoe": "至少 5 年",
@@ -6891,7 +7338,8 @@
 "location": "Home-based",
 "deadline": "",
 "languages": "西班牙语或英语（必需）；葡萄牙语和/或法语（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UN Careers:290447": {
 "yoe": "",
@@ -6900,7 +7348,8 @@
 "location": "Bangkok, Thailand",
 "deadline": "",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UN Careers:290458": {
 "yoe": "至少 8 年（行政、招聘、预算、人员管理）；冲突后环境国际行动至少 5 年；ICT 项目支持至少 5 年；预算支出管理至少 5 年",
@@ -6929,7 +7378,8 @@
 "location": "Goma and Kinshasa (Democratic Republic of Congo)",
 "deadline": "",
 "languages": "法语（必需）；英语（优先）",
-"v": 3
+"v": 3,
+"lang_req": "法语"
 },
 "UN Careers:290491": {
 "yoe": "学士学历需额外 2 年经验（可代替硕士学历）",
@@ -6942,7 +7392,8 @@
 "location": "CELADE - División de Población",
 "deadline": "",
 "languages": "西班牙语（必需）",
-"v": 3
+"v": 3,
+"lang_req": "西班牙语"
 },
 "UN Careers:290504": {
 "yoe": "至少 7 年",
@@ -6999,7 +7450,8 @@
 "location": "Geneva, Switzerland",
 "deadline": "",
 "languages": "英语（必需）；阿拉伯语（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UN Careers:290588": {
 "yoe": "至少 5 年；持学士及以上学位者 3 年",
@@ -7028,7 +7480,8 @@
 "location": "Bogotá, Colombia",
 "deadline": "",
 "languages": "英语（必需）；西班牙语（必需）",
-"v": 3
+"v": 3,
+"lang_req": "西班牙语"
 },
 "UN Careers:290657": {
 "yoe": "至少 2 年（高级学位持有者无需经验；第一级学位需额外 2 年）",
@@ -7049,7 +7502,8 @@
 "location": "Entebbe, Uganda",
 "deadline": "",
 "languages": "英语（必需）；法语（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UN Careers:290673": {
 "yoe": "至少 10 年（硕士）；学士需 12 年",
@@ -7058,7 +7512,8 @@
 "location": "Home-based",
 "deadline": "",
 "languages": "英语（必需）；其他联合国正式语言（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UN Careers:290676": {
 "yoe": "至少 5 年（开发或配置 Open edX 的实践经验）；一级学位需额外 2 年",
@@ -7071,7 +7526,8 @@
 "location": "Damascus, Syria",
 "deadline": "",
 "languages": "英语和阿拉伯语（必需）",
-"v": 3
+"v": 3,
+"lang_req": "阿拉伯语"
 },
 "UN Careers:290679": {
 "yoe": "至少 5 年（优先）",
@@ -7080,7 +7536,8 @@
 "location": "ADDIS ABABA",
 "deadline": "",
 "languages": "英语（必需）；其他联合国正式语言（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UN Careers:290680": {
 "yoe": "至少 5 年（高级学位）；一级学位需额外 2 年",
@@ -7093,7 +7550,8 @@
 "location": "Bangkok, Thailand",
 "deadline": "",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UN Careers:290693": {
 "yoe": "至少 7 年（硕士）；学士需 9 年",
@@ -7102,7 +7560,8 @@
 "location": "Home-based",
 "deadline": "",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UN Careers:290696": {
 "yoe": "至少 5 年（硕士）；学士需 7 年",
@@ -7111,7 +7570,8 @@
 "location": "Home-based",
 "deadline": "",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UN Careers:290697": {
 "yoe": "至少 3 年；持学士及以上学位者 1 年",
@@ -7120,7 +7580,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语和法语（必需）；西班牙语（优先）",
-"v": 3
+"v": 3,
+"lang_req": "法语"
 },
 "UN Careers:290699": {
 "yoe": "至少 7 年（硕士）；学士需 9 年",
@@ -7129,7 +7590,8 @@
 "location": "Home-based",
 "deadline": "",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UN Careers:290700": {
 "yoe": "至少 7 年（硕士）；学士需 9 年",
@@ -7138,7 +7600,8 @@
 "location": "Home-based",
 "deadline": "",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UN Careers:290707": {
 "yoe": "5 年",
@@ -7151,7 +7614,8 @@
 "location": "Geneva, Switzerland",
 "deadline": "",
 "languages": "英语或法语（必需）；西班牙语、中文、俄语或阿拉伯语之一（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UN Careers:290715": {
 "yoe": "硕士无工作经验要求；学士需 2 年",
@@ -7160,7 +7624,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语和法语（必需）；阿拉伯语、中文（普通话）、俄语或西班牙语之一（优先）",
-"v": 3
+"v": 3,
+"lang_req": "法语"
 },
 "UN Careers:290716": {
 "yoe": "至少 5 年（硕士）；学士需 7 年",
@@ -7173,7 +7638,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语和西班牙语（必需）",
-"v": 3
+"v": 3,
+"lang_req": "西班牙语"
 },
 "UN Careers:290750": {
 "yoe": "至少 10 年（硕士）；学士需 12 年",
@@ -7182,7 +7648,8 @@
 "location": "Nassau, the Bahamas",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UN Careers:290752": {
 "yoe": "至少 5 年（相关专业经验，包括组织会议、研讨会或区域活动的经验）；学位要求为硕士（或第一学位加 2 年额外合格工作经验）",
@@ -7191,7 +7658,8 @@
 "location": "Malaysia",
 "deadline": "",
 "languages": "英语和马来语（必需）；联合国其他正式语言（加分）",
-"v": 3
+"v": 3,
+"lang_req": "马来语"
 },
 "UN Careers:290763": {
 "yoe": "至少 5 年（硕士）；学士需 7 年",
@@ -7200,7 +7668,8 @@
 "location": "New York",
 "deadline": "",
 "languages": "英语（必需）；法语、西班牙语、阿拉伯语、俄语或中文（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UN Careers:290770": {
 "yoe": "至少 2 年（学士）",
@@ -7209,7 +7678,8 @@
 "location": "Bogota, Colombia",
 "deadline": "",
 "languages": "英语和西班牙语（必需）",
-"v": 3
+"v": 3,
+"lang_req": "西班牙语"
 },
 "UN Careers:290774": {
 "yoe": "至少 5 年",
@@ -7218,7 +7688,8 @@
 "location": "Rabat",
 "deadline": "",
 "languages": "英语（必需）；其他联合国正式语言（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UN Careers:290775": {
 "yoe": "",
@@ -7227,7 +7698,8 @@
 "location": "Bangkok",
 "deadline": "",
 "languages": "英语（必需）；其他联合国正式语言（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UN Careers:290777": {
 "yoe": "至少 3 年；其中 2 年为国际环境或联合国相关经验",
@@ -7236,7 +7708,8 @@
 "location": "Netherlands",
 "deadline": "",
 "languages": "英语和法语中一种精通（UN 三级）、另一种具备基础知识（UN 一级）（必需）",
-"v": 3
+"v": 3,
+"lang_req": "法语"
 },
 "UN Careers:290778": {
 "yoe": "至少 5 年（硕士）；学士需 7 年",
@@ -7245,7 +7718,8 @@
 "location": "Entebbe",
 "deadline": "",
 "languages": "英语（必需）；法语（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UN Careers:290779": {
 "yoe": "至少 10 年（硕士）；学士需 12 年",
@@ -7254,7 +7728,8 @@
 "location": "Geneva, Switzerland",
 "deadline": "",
 "languages": "英语和法语（必需）",
-"v": 3
+"v": 3,
+"lang_req": "法语"
 },
 "UN Careers:290781": {
 "yoe": "至少 5 年",
@@ -7263,7 +7738,8 @@
 "location": "Entebbe",
 "deadline": "",
 "languages": "英语（必需）；法语（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UN Careers:290785": {
 "yoe": "至少 8 年工作经验（环境科学等相关领域）；其中至少 5 年为沙尘暴或可持续土地/自然资源管理相关经验",
@@ -7272,7 +7748,8 @@
 "location": "Remote",
 "deadline": "",
 "languages": "英语（必需，读、写、听、说均需流利）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UN Careers:290789": {
 "yoe": "",
@@ -7281,7 +7758,8 @@
 "location": "Vienna HQ and home-based",
 "deadline": "",
 "languages": "英语（必需）；其他联合国正式语言（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UN Careers:290790": {
 "yoe": "",
@@ -7290,7 +7768,8 @@
 "location": "Pristina",
 "deadline": "",
 "languages": "英语（必需，口语和书面流利）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UN Careers:290791": {
 "yoe": "至少 8 年",
@@ -7303,7 +7782,8 @@
 "location": "Tripoli, Libya",
 "deadline": "",
 "languages": "英语和阿拉伯语（必需）",
-"v": 3
+"v": 3,
+"lang_req": "阿拉伯语"
 },
 "UN Careers:290817": {
 "yoe": "至少 5 年",
@@ -7316,7 +7796,8 @@
 "location": "UNHQ, New York",
 "deadline": "",
 "languages": "英语（必需）；法语（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UN Careers:290825": {
 "yoe": "至少 15 年",
@@ -7325,7 +7806,8 @@
 "location": "Geneva, Switzerland",
 "deadline": "",
 "languages": "英语（必需）；阿拉伯语和法语（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UN Careers:290827": {
 "yoe": "至少 5 年（硕士）；学士需 7 年",
@@ -7334,7 +7816,8 @@
 "location": "Geneva, Switzerland",
 "deadline": "",
 "languages": "英语（必需）；阿拉伯语（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UN Careers:290840": {
 "yoe": "至少 7 年（政治学、国际关系、法律、裁军、安全、发展管理、冲突解决或相关领域的渐进式责任经验）",
@@ -7343,7 +7826,8 @@
 "location": "Damascus",
 "deadline": "",
 "languages": "英语（必需）；阿拉伯语（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UN Careers:290843": {
 "yoe": "至少 10 年（政治学、国际关系、法律、裁军、安全、发展管理、冲突解决或相关领域的渐进式责任经验）",
@@ -7352,7 +7836,8 @@
 "location": "Damascus",
 "deadline": "",
 "languages": "英语（必需）；阿拉伯语（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UN Careers:290845": {
 "yoe": "至少 10 年（国际事务等相关领域的渐进式责任经验，如维和与建设和平行动）；另需至少 2 年 DDR 和/或稳定化项目管理经验，以及至少 2 年跨机构协调经验",
@@ -7361,7 +7846,8 @@
 "location": "Kinshasa",
 "deadline": "",
 "languages": "英语和法语（必需）；其中一种需达到 UN Level III，另一种需达到 UN Level II",
-"v": 3
+"v": 3,
+"lang_req": "法语"
 },
 "UN Women:38163": {
 "yoe": "至少 1 年",
@@ -7478,7 +7964,8 @@
 "location": "Cairo, Egypt（Home-based）",
 "deadline": "",
 "languages": "阿拉伯语/英语（必需）；其他联合国正式语言（法语）（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UN Women:38603": {
 "yoe": "至少 5 年",
@@ -7487,7 +7974,8 @@
 "location": "Cairo, Egypt（Home-based）",
 "deadline": "",
 "languages": "阿拉伯语/英语流利（必需）；其他联合国正式语言（法语）（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UN Women:38604": {
 "yoe": "至少 7 年",
@@ -7496,7 +7984,8 @@
 "location": "Cairo, Egypt（Home-based）",
 "deadline": "",
 "languages": "阿拉伯语/英语流利（必需）；其他联合国正式语言（法语）（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UN Women:38656": {
 "yoe": "至少 2 年（学士或硕士）；中学学历需 7 年",
@@ -7525,7 +8014,8 @@
 "location": "Cairo, Egypt",
 "deadline": "",
 "languages": "英语和阿拉伯语（必需）；法语（加分）",
-"v": 3
+"v": 3,
+"lang_req": "阿拉伯语"
 },
 "UN-Habitat:288039": {
 "yoe": "至少 15 年（硕士）；学士需 17 年",
@@ -7550,7 +8040,8 @@
 "location": "Amman, Jordan",
 "deadline": "",
 "languages": "英语（口语和书面语流利，必需）；阿拉伯语（优先）；其他联合国语言（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UN-Habitat:290345": {
 "yoe": "至少 2 年",
@@ -7579,7 +8070,8 @@
 "location": "Madrid, Spain",
 "deadline": "",
 "languages": "英语和西班牙语（必需）；其他联合国语言（优先）",
-"v": 3
+"v": 3,
+"lang_req": "西班牙语"
 },
 "UN-Habitat:290554": {
 "yoe": "至少 8 年",
@@ -7592,7 +8084,8 @@
 "location": "Home based",
 "deadline": "",
 "languages": "英语（必需）；其他联合国正式语言（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UNDP:27843": {
 "yoe": "",
@@ -7749,7 +8242,8 @@
 "location": "Tajikistan",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UNDP:38458": {
 "yoe": "至少 2 年（学士）",
@@ -7878,7 +8372,8 @@
 "location": "Viet Nam",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UNDP:38567": {
 "yoe": "硕士无需工作经验；学士至少 2 年",
@@ -7987,7 +8482,8 @@
 "location": "Tunisia",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UNDP:38679": {
 "yoe": "中学学历需 4 年；学士学位需 1 年",
@@ -8068,7 +8564,8 @@
 "location": "Jordan",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UNDP:38716": {
 "yoe": "至少 2 年（硕士）；学士学位需 4 年",
@@ -8077,7 +8574,8 @@
 "location": "Indonesia",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UNDP:38718": {
 "yoe": "至少 6 年（中等教育）；学士学位需 3 年",
@@ -8086,7 +8584,8 @@
 "location": "Malaysia",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UNDP:38722": {
 "yoe": "至少 7 年（中等教育）；学士学位需 4 年",
@@ -8095,7 +8594,8 @@
 "location": "Tashkent, Uzbekistan",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UNDP:38723": {
 "yoe": "至少 7 年（中等教育）；学士学位需 4 年",
@@ -8104,7 +8604,8 @@
 "location": "Tashkent, Uzbekistan",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UNDP:38724": {
 "yoe": "学士学位需 2 年",
@@ -8113,7 +8614,8 @@
 "location": "Tashkent, Uzbekistan",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UNDP:38725": {
 "yoe": "至少 7 年（中等教育）；学士学位需 4 年；另需在联合国或政府机构担任 IT 专业人员至少 2 年",
@@ -8122,7 +8624,8 @@
 "location": "Bangladesh",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UNDP:38726": {
 "yoe": "硕士学位无需工作经验；学士学位需 2 年（健康相关领域）",
@@ -8131,7 +8634,8 @@
 "location": "Tashkent, Uzbekistan",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UNDP:38727": {
 "yoe": "硕士学位无需工作经验；学士学位需 2 年（相关专业经验）",
@@ -8140,7 +8644,8 @@
 "location": "Tashkent, Uzbekistan",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UNDP:38729": {
 "yoe": "学士学位需 2 年（信息系统开发、实施或管理相关经验）",
@@ -8149,7 +8654,8 @@
 "location": "Tashkent, Uzbekistan",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UNDP:38730": {
 "yoe": "至少 6 年（具中等教育学历）；学士学位需 3 年",
@@ -8158,7 +8664,8 @@
 "location": "Tashkent, Uzbekistan",
 "deadline": "",
 "languages": "英语和乌兹别克语（必需）；俄语（优先）",
-"v": 3
+"v": 3,
+"lang_req": "乌兹别克语"
 },
 "UNEP:284061": {
 "yoe": "至少 7 年（硕士）；学士需 9 年",
@@ -8219,7 +8726,8 @@
 "location": "Paris, France",
 "deadline": "",
 "languages": "英语（必需）；法语（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UNEP:289428": {
 "yoe": "至少 10 年（硕士）；学士需 12 年",
@@ -8296,7 +8804,8 @@
 "location": "Home-based",
 "deadline": "",
 "languages": "英语（必需）；其他联合国官方语言（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UNEP:290200": {
 "yoe": "",
@@ -8349,7 +8858,8 @@
 "location": "Remote",
 "deadline": "",
 "languages": "英语（必需）；其他语言（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UNEP:290362": {
 "yoe": "至少 4 年（学士）；2 年（硕士）",
@@ -8366,7 +8876,8 @@
 "location": "Home-based",
 "deadline": "",
 "languages": "英语（必需）；阿拉伯语（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UNEP:290455": {
 "yoe": "至少 4 年（学士）",
@@ -8403,7 +8914,8 @@
 "location": "Home-based",
 "deadline": "",
 "languages": "英语（必需）；其他联合国语言（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UNEP:290537": {
 "yoe": "至少 3 年",
@@ -8420,7 +8932,8 @@
 "location": "Nairobi, Kenya",
 "deadline": "",
 "languages": "英语（必需）；其他联合国官方语言（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UNEP:290594": {
 "yoe": "",
@@ -8449,7 +8962,8 @@
 "location": "Home-based",
 "deadline": "",
 "languages": "英语和乌克兰语（必需）；其他喀尔巴阡语言（加分）",
-"v": 3
+"v": 3,
+"lang_req": "乌克兰语"
 },
 "UNEP:290793": {
 "yoe": "至少 5 年",
@@ -8458,7 +8972,8 @@
 "location": "Home-based",
 "deadline": "",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UNEP:290859": {
 "yoe": "至少 5 年（硕士）；学士学位需 7 年",
@@ -8467,7 +8982,8 @@
 "location": "Vienna, Austria",
 "deadline": "",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UNEP:290873": {
 "yoe": "",
@@ -8476,7 +8992,8 @@
 "location": "Geneva, Switzerland",
 "deadline": "",
 "languages": "英语（必需）；其他联合国正式语言（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UNEP:290876": {
 "yoe": "",
@@ -8485,7 +9002,8 @@
 "location": "Geneva, Switzerland",
 "deadline": "",
 "languages": "英语（必需）；其他联合国正式语言（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UNESCO:1331682557": {
 "yoe": "",
@@ -9003,7 +9521,8 @@
 "location": "Kabul, Afghanistan",
 "deadline": "",
 "languages": "英语及达里语和/或普什图语（必需）；其他联合国语言（加分）",
-"v": 3
+"v": 3,
+"lang_req": "达里语和/或普什图语"
 },
 "UNFPA:38667": {
 "yoe": "至少 7 年",
@@ -9427,7 +9946,8 @@
 "location": "Lima, Peru",
 "deadline": "2026-12-27",
 "languages": "西班牙语（必需，流利）；英语（工作水平）",
-"v": 3
+"v": 3,
+"lang_req": "西班牙语"
 },
 "UNICC:ICC/25/Cons/20": {
 "yoe": "",
@@ -9436,7 +9956,8 @@
 "location": "",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UNICC:ICC/26/Cons/7": {
 "yoe": "",
@@ -9445,7 +9966,8 @@
 "location": "",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UNICC:ICC/26/Cons/8": {
 "yoe": "",
@@ -9454,7 +9976,8 @@
 "location": "",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UNICC:ICC/26/Cons/9": {
 "yoe": "",
@@ -9463,7 +9986,8 @@
 "location": "The Hague, Netherlands",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UNICC:ICC/26/GVA/3": {
 "yoe": "",
@@ -9472,7 +9996,8 @@
 "location": "",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UNICC:ICC/26/NY/2": {
 "yoe": "",
@@ -9481,7 +10006,8 @@
 "location": "New York, USA",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UNICEF:administrative-assistant-g-5-ft-00139160-tirana-albania-ecar-albania": {
 "yoe": "",
@@ -9735,7 +10261,8 @@
 "location": "Tunis、Sidi Bouzid、Sfax、Sousse, Tunisia",
 "deadline": "2027-01-03",
 "languages": "阿拉伯语和法语（必需）；英语（基础知识，优先）",
-"v": 3
+"v": 3,
+"lang_req": "阿拉伯语和法语"
 },
 "UNICEF:consultant-international-senior-appui-au-pilotage-strategique-et-a-la-coordination-de-la-mise-en-oeuvre-du-budget-programme-en-republique-de-guinee-social-policy-conakry-5-5-mois-au-bureau-59": {
 "yoe": "",
@@ -9819,7 +10346,8 @@
 "location": "Tunis, Tunisia",
 "deadline": "2027-01-20",
 "languages": "法语和阿拉伯语（流利，必需）；英语（中级工作水平，必需）；其他联合国正式语言（中文、法语、俄语或西班牙语）或当地语言（加分）",
-"v": 3
+"v": 3,
+"lang_req": "法语和阿拉伯语"
 },
 "UNICEF:education-manager-p-4-ft-084124-kinshasa-dr-of-the-congo-wcar-democratic-republic-of-congo-bas-congo-congo-the-democratic-republic-of-the": {
 "yoe": "",
@@ -10067,7 +10595,8 @@
 "location": "Kyiv, Ukraine (Remote-based)",
 "deadline": "2026-12-27",
 "languages": "乌克兰语（流利，读写和口语，必需）；英语（工作水平，足以分析欧盟法律文件，必需）",
-"v": 3
+"v": 3,
+"lang_req": "乌克兰语"
 },
 "UNICEF:logistics-manager-emergency-p-4-fixed-term-position-emergency-coordination-centre-supply-division-copenhagen-denmark-00021455-denmark": {
 "yoe": "",
@@ -10136,7 +10665,8 @@
 "location": "Ulaanbaatar, Mongolia",
 "deadline": "2026-12-22",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UNICEF:national-consultant-to-support-implementation-of-gavi-6-0-2026-2030-unicef-rwanda-health-and-nutrition-section-kigali-office-based-11-5-months-597588-rwanda": {
 "yoe": "",
@@ -10235,7 +10765,8 @@
 "location": "Budapest, Hungary",
 "deadline": "2026-12-28",
 "languages": "英语（口语和书面语流利，必需）；其他联合国语言（阿拉伯语、中文、法语、俄语或西班牙语）（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UNICEF:people-and-culture-officer-payroll-offboarding-section-p-2-ta-6-months-00139717-global-shared-services-centre-budapest-hungary-not-for-hungarian-nationals-hungary": {
 "yoe": "",
@@ -10349,7 +10880,8 @@
 "location": "Tokyo, Japan",
 "deadline": "2027-01-04",
 "languages": "英语和日语（高水平，读写和口语，必需）",
-"v": 3
+"v": 3,
+"lang_req": "日语"
 },
 "UNICEF:public-partnership-specialist-humanitarian-financing-p-3-ta-364-days-00139779-public-partnerships-resource-mobilization-new-york-usa-united-states-new-york": {
 "yoe": "",
@@ -10438,7 +10970,8 @@
 "location": "Aden, Yemen",
 "deadline": "2027-01-03",
 "languages": "英语和阿拉伯语（必需）；其他联合国正式语言（中文、法语、俄语或西班牙语）或当地语言（加分）",
-"v": 3
+"v": 3,
+"lang_req": "阿拉伯语"
 },
 "UNICEF:senior-adviser-governance-oversight-p-5-fixed-term-office-of-the-executive-director-oed-united-states-new-york": {
 "yoe": "",
@@ -10477,7 +11010,8 @@
 "location": "Ha Noi, Viet Nam",
 "deadline": "2027-01-17",
 "languages": "英语和越南语（流利，必需）；其他联合国官方语言（阿拉伯语、中文、法语、俄语或西班牙语）（优先）",
-"v": 3
+"v": 3,
+"lang_req": "越南语"
 },
 "UNICEF:social-behavior-change-officer-no-2-temporary-position-364-days-130625-kigali-rwanda-esar-rwanda": {
 "yoe": "",
@@ -10516,7 +11050,8 @@
 "location": "Ha Noi, Viet Nam",
 "deadline": "2027-01-10",
 "languages": "英语和越南语（流利，必需）；其他联合国正式语言（阿拉伯语、中文、法语、俄语或西班牙语）（加分）",
-"v": 3
+"v": 3,
+"lang_req": "越南语"
 },
 "UNICEF:supply-chain-specialist-no-3-ta-6-months-00139776-yaounde-cameroon-wcar-cameroon": {
 "yoe": "",
@@ -10555,7 +11090,8 @@
 "location": "Port Moresby, Papua New Guinea",
 "deadline": "2027-01-04",
 "languages": "英语（必需）；其他联合国正式语言（阿拉伯语、中文、法语、俄语或西班牙语）或当地语言（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UNICEF:wash-officer-no-2-ft-103280-mandalay-myanmar-apr-open-to-myanmar-nationals-only-myanmar": {
 "yoe": "",
@@ -10589,7 +11125,8 @@
 "location": "Geneva",
 "deadline": "2026-12-30",
 "languages": "英语（必需）；其他联合国正式语言（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UNIDO:1378495655": {
 "yoe": "中学学历需 5 年；学士及以上需 3 年",
@@ -10694,7 +11231,8 @@
 "location": "Geneva, Switzerland",
 "deadline": "2027-01-03",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UNITAR:60": {
 "yoe": "至少 5 年",
@@ -10719,7 +11257,8 @@
 "location": "Cotabato City, Philippines",
 "deadline": "2027-01-31",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UNOPS:5238": {
 "yoe": "学士需 9 年；硕士需 7 年",
@@ -10792,7 +11331,8 @@
 "location": "Home-based",
 "deadline": "2027-01-31",
 "languages": "英语（必需，至少中级水平）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UNOPS:5395": {
 "yoe": "中学学历需 6 年；学士学位可减少所需年限",
@@ -10949,7 +11489,8 @@
 "location": "Kabul, Afghanistan",
 "deadline": "2027-01-03",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UNOPS:5552": {
 "yoe": "至少 4 年（学士）；硕士需 2 年",
@@ -11014,7 +11555,8 @@
 "location": "Manila, Philippines",
 "deadline": "2027-01-05",
 "languages": "菲律宾语（必需，流利）；英语（必需，流利）",
-"v": 3
+"v": 3,
+"lang_req": "菲律宾语"
 },
 "UNOPS:5595": {
 "yoe": "至少 7 年（学士）；硕士学位需 5 年",
@@ -11023,7 +11565,8 @@
 "location": "Mitrovica",
 "deadline": "2027-01-07",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UNOPS:5596": {
 "yoe": "学士学位（或同等学历）需 4 年相关经验；硕士学位（或同等学历）需 2 年相关经验",
@@ -11032,7 +11575,8 @@
 "location": "Maputo, Mozambique",
 "deadline": "2027-01-05",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UNOPS:5597": {
 "yoe": "学士需 7 年；硕士需 5 年",
@@ -11045,7 +11589,8 @@
 "location": "Tirana, Albania",
 "deadline": "2026-12-27",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UNOPS:5601": {
 "yoe": "中学（或同等学历）需 5 年相关经验；或学士学位（或同等学历）需 1 年相关经验",
@@ -11054,7 +11599,8 @@
 "location": "Tirana, Albania",
 "deadline": "2027-01-04",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UNOPS:5603": {
 "yoe": "学士学位（或同等学历）需 2 年相关经验；硕士学位（或同等学历）需 0 年相关经验",
@@ -11063,7 +11609,8 @@
 "location": "Islamabad, Pakistan",
 "deadline": "2026-12-27",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UNOPS:5613": {
 "yoe": "中学（或同等学历）需 5 年相关经验；或学士学位（或同等学历）需 1 年相关经验",
@@ -11072,7 +11619,8 @@
 "location": "Islamabad, Pakistan",
 "deadline": "2026-12-27",
 "languages": "英语（必需，流利）；乌尔都语（必需，流利）",
-"v": 3
+"v": 3,
+"lang_req": "乌尔都语"
 },
 "UNRWA:287750": {
 "yoe": "至少 10 年（其中 5 年需在大型政府或国际组织担任高级职位）",
@@ -11081,7 +11629,8 @@
 "location": "Headquarters Amman, Jordan",
 "deadline": "",
 "languages": "英语和阿拉伯语（必需，联合国 III 级）",
-"v": 3
+"v": 3,
+"lang_req": "阿拉伯语"
 },
 "UNRWA:288001": {
 "yoe": "至少 6 年（药房服务相关的渐进式责任工作经验），其中 3 年需为主管级",
@@ -11090,7 +11639,8 @@
 "location": "FO Jordan",
 "deadline": "",
 "languages": "英语和阿拉伯语（必需）",
-"v": 3
+"v": 3,
+"lang_req": "阿拉伯语"
 },
 "UNRWA:288906": {
 "yoe": "至少 7 年（方案或项目管理相关工作经验），其中至少 4 年为高级别国际工作经验",
@@ -11099,7 +11649,8 @@
 "location": "Gaza (temporary based in Amman)",
 "deadline": "",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UNRWA:289011": {
 "yoe": "至少 2 年会计与财务工作经验（需有计算机化财务系统工作经验）",
@@ -11108,7 +11659,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语和阿拉伯语（必需）",
-"v": 3
+"v": 3,
+"lang_req": "阿拉伯语"
 },
 "UNRWA:289347": {
 "yoe": "至少 7 年（业务分析、应用开发和实施方面的渐进式责任工作经验），其中至少 3 年为高级管理大型应用开发项目经验",
@@ -11117,7 +11669,8 @@
 "location": "Amman",
 "deadline": "",
 "languages": "英语和阿拉伯语（必需）",
-"v": 3
+"v": 3,
+"lang_req": "阿拉伯语"
 },
 "UNRWA:289351": {
 "yoe": "至少 7 年（管理大型基础设施项目的经验）",
@@ -11126,7 +11679,8 @@
 "location": "Jerusalem",
 "deadline": "",
 "languages": "英语和阿拉伯语（必需）",
-"v": 3
+"v": 3,
+"lang_req": "阿拉伯语"
 },
 "UNRWA:289450": {
 "yoe": "至少 2 年（相关工作经验）",
@@ -11135,7 +11689,8 @@
 "location": "Nablus",
 "deadline": "",
 "languages": "英语和阿拉伯语（必需）",
-"v": 3
+"v": 3,
+"lang_req": "阿拉伯语"
 },
 "UNRWA:289453": {
 "yoe": "至少 2 年（相关工作经验）",
@@ -11144,7 +11699,8 @@
 "location": "West Bank",
 "deadline": "",
 "languages": "英语和阿拉伯语（必需）",
-"v": 3
+"v": 3,
+"lang_req": "阿拉伯语"
 },
 "UNRWA:289466": {
 "yoe": "至少 4 年（合格护士的渐进式相关工作经验）",
@@ -11153,7 +11709,8 @@
 "location": "Field Locations All Areas including Aqaba",
 "deadline": "",
 "languages": "英语和阿拉伯语（必需）；英语要求联合国二级，阿拉伯语要求联合国三级",
-"v": 3
+"v": 3,
+"lang_req": "阿拉伯语"
 },
 "UNRWA:289471": {
 "yoe": "至少 5 年",
@@ -11162,7 +11719,8 @@
 "location": "Field Locations All Areas（约旦）",
 "deadline": "",
 "languages": "英语和阿拉伯语（必需）",
-"v": 3
+"v": 3,
+"lang_req": "阿拉伯语"
 },
 "UNRWA:289600": {
 "yoe": "至少 5 年（环境、社会和健康安全影响评估方面的记录工作经验）",
@@ -11171,7 +11729,8 @@
 "location": "Jerusalem",
 "deadline": "",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UNRWA:289619": {
 "yoe": "至少 2 年（会计和财务工作，需有计算机化财务系统工作经验）",
@@ -11180,7 +11739,8 @@
 "location": "West Bank",
 "deadline": "",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UNRWA:289767": {
 "yoe": "至少 2 年会计与财务工作经验（需有计算机化财务系统工作经验）",
@@ -11189,7 +11749,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语和阿拉伯语（必需）",
-"v": 3
+"v": 3,
+"lang_req": "阿拉伯语"
 },
 "UNRWA:289879": {
 "yoe": "至少 7 年（方案或项目管理、成果导向管理及监测评估相关经验）；其中至少 4 年为高级别国际经验",
@@ -11198,7 +11759,8 @@
 "location": "Damascus, Syria",
 "deadline": "",
 "languages": "英语（必需，联合国语言框架 III 级）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UNRWA:290016": {
 "yoe": "至少 4 年（人力资源管理或相关行政工作）",
@@ -11207,7 +11769,8 @@
 "location": "West Bank",
 "deadline": "",
 "languages": "英语和阿拉伯语（必需）",
-"v": 3
+"v": 3,
+"lang_req": "阿拉伯语"
 },
 "UNRWA:290066": {
 "yoe": "至少 5 年相关专业经验（其中至少 3 年为教师或培训师，至少 2 年为技术、行政或管理岗位经验）",
@@ -11216,7 +11779,8 @@
 "location": "EDC",
 "deadline": "",
 "languages": "英语和阿拉伯语（必需）",
-"v": 3
+"v": 3,
+"lang_req": "阿拉伯语"
 },
 "UNRWA:290071": {
 "yoe": "至少 5 年烹饪工作经验（大型机构、餐厅、酒店等）",
@@ -11225,7 +11789,8 @@
 "location": "Siblin Training Center, Lebanon",
 "deadline": "",
 "languages": "英语（必需）；阿拉伯语（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UNRWA:290075": {
 "yoe": "至少 5 年",
@@ -11234,7 +11799,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语（必需，UN 等级 III）；阿拉伯语（优先，UN 等级 I）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UNRWA:290092": {
 "yoe": "至少 2 年（行政工作经验）",
@@ -11243,7 +11809,8 @@
 "location": "Tulkarem, West Bank",
 "deadline": "",
 "languages": "英语（必需，联合国语言框架 II 级）；阿拉伯语（必需，联合国语言框架 III 级）",
-"v": 3
+"v": 3,
+"lang_req": "阿拉伯语"
 },
 "UNRWA:290103": {
 "yoe": "至少 2 年（行政工作）",
@@ -11252,7 +11819,8 @@
 "location": "Jenin",
 "deadline": "",
 "languages": "英语和阿拉伯语（必需）",
-"v": 3
+"v": 3,
+"lang_req": "阿拉伯语"
 },
 "UNRWA:290161": {
 "yoe": "至少 6 年",
@@ -11261,7 +11829,8 @@
 "location": "Jordan Field Office (JFO), Jordan",
 "deadline": "",
 "languages": "英语和阿拉伯语（必需，UN 等级 III）",
-"v": 3
+"v": 3,
+"lang_req": "阿拉伯语"
 },
 "UNRWA:290382": {
 "yoe": "至少 5 年",
@@ -11270,7 +11839,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语（必需，UN 等级 II）；阿拉伯语（优先，UN 等级 I）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UNRWA:290826": {
 "yoe": "至少 7-8 年（其中至少 3 年在可再生能源、可持续基础设施或工程领域）",
@@ -11279,7 +11849,8 @@
 "location": "Headquarters Amman, Jordan",
 "deadline": "",
 "languages": "英语和阿拉伯语（必需，联合国 III 级）",
-"v": 3
+"v": 3,
+"lang_req": "阿拉伯语"
 },
 "UNRWA:290833": {
 "yoe": "至少 3 年（学士学位）",
@@ -11288,7 +11859,8 @@
 "location": "Amman, Jordan",
 "deadline": "",
 "languages": "英语和阿拉伯语（必需）",
-"v": 3
+"v": 3,
+"lang_req": "阿拉伯语"
 },
 "UNSSC:IC_admin_Roster_2026": {
 "yoe": "",
@@ -11297,7 +11869,8 @@
 "location": "Home-based / Turin, Italy / Bonn, Germany / Madrid, Spain",
 "deadline": "",
 "languages": "英语（必需）；其他联合国语言及意大利语（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UNU:2825435": {
 "yoe": "至少 2 年",
@@ -11342,7 +11915,8 @@
 "location": "",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UPU:289236": {
 "yoe": "至少 3 年（大学一级学位）；完成高中后职业教育者需 8 年",
@@ -11351,7 +11925,8 @@
 "location": "",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "UPU:290012": {
 "yoe": "",
@@ -11360,7 +11935,8 @@
 "location": "Bern",
 "deadline": "",
 "languages": "法语或英语（必需，UN Level III – Advanced，需流利口笔语）；另一种语言至少具备工作能力（UN Level II – Intermediate）；其他联合国语言（加分）",
-"v": 3
+"v": 3,
+"lang_req": "法语"
 },
 "WEF:R3881": {
 "yoe": "5 年以上",
@@ -11490,7 +12066,8 @@
 "location": "Geneva",
 "deadline": "",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "WEF:R4453": {
 "yoe": "至少 3 年",
@@ -11499,7 +12076,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语（必需，良好的书面和口头沟通能力）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "WEF:R4456": {
 "yoe": "",
@@ -11512,7 +12090,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语和法语（必需，流利）",
-"v": 3
+"v": 3,
+"lang_req": "法语"
 },
 "WEF:R4461": {
 "yoe": "6-8 年",
@@ -11521,7 +12100,8 @@
 "location": "",
 "deadline": "",
 "languages": "法语和英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": "法语"
 },
 "WEF:R4463": {
 "yoe": "3 至 5 年",
@@ -11530,7 +12110,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语（必需，书面和口语优秀）；瑞士德语（必需，母语或流利）；法语（优先，工作水平）",
-"v": 3
+"v": 3,
+"lang_req": "瑞士德语"
 },
 "WFP:JR109486-3": {
 "yoe": "约 2 年（至少 2 年管理咨询或创新金融经验）",
@@ -11571,7 +12152,8 @@
 "location": "Dushanbe, Tajikistan",
 "deadline": "2026-12-28",
 "languages": "英语（必需）；塔吉克语和/或俄语（必需）；同时精通塔吉克语和俄语（加分）",
-"v": 3
+"v": 3,
+"lang_req": "塔吉克语和/或俄语"
 },
 "WFP:JR128853": {
 "yoe": "至少 13 年",
@@ -11884,7 +12466,8 @@
 "location": "Juba, South Sudan",
 "deadline": "2027-01-03",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "WFP:JR129456-1": {
 "yoe": "至少 6 年",
@@ -11893,7 +12476,8 @@
 "location": "Juba, South Sudan",
 "deadline": "2027-01-06",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "WFP:JR129459": {
 "yoe": "至少 5 年",
@@ -11902,7 +12486,8 @@
 "location": "Algiers",
 "deadline": "2027-01-02",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "WFP:JR129463": {
 "yoe": "至少 4 年（人力资源或相关领域工作经验）",
@@ -11911,7 +12496,8 @@
 "location": "Dhaka, Bangladesh",
 "deadline": "2027-01-03",
 "languages": "英语和孟加拉语（必需，口语和书面均需流利）",
-"v": 3
+"v": 3,
+"lang_req": "孟加拉语"
 },
 "WFP:JR129469": {
 "yoe": "至少 5 年相关工作经验（调查运营、项目支持、市场监测、数据管理或相关领域）",
@@ -11920,7 +12506,8 @@
 "location": "Cox's Bazar, Bangladesh",
 "deadline": "2027-01-03",
 "languages": "英语和孟加拉语（必需，口语和书面均需流利）",
-"v": 3
+"v": 3,
+"lang_req": "孟加拉语"
 },
 "WFP:JR129487": {
 "yoe": "7 年（发展、政府援助项目相关领域的渐进式责任工作经验）",
@@ -11929,7 +12516,8 @@
 "location": "",
 "deadline": "2027-01-11",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "WHO:2601662": {
 "yoe": "至少 15 年",
@@ -11946,7 +12534,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语（必需，精通）；法语、俄语、德语（优先，中级）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "WHO:2603971": {
 "yoe": "至少 7 年；其中至少 4 年在国际组织",
@@ -12047,7 +12636,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语（必需，精通）；法语（优先，精通）；世卫组织另一种工作语言（优先，中级）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "WHO:2605346": {
 "yoe": "至少 2 年",
@@ -12056,7 +12646,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语（必需，精通）；法语（优先，精通）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "WHO:2605347": {
 "yoe": "至少 5 年；另需至少 2 年编辑或出版经验",
@@ -12189,7 +12780,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语（必需，精通）；西太平洋区域所用其他语言的工作知识（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "WHO:2605572": {
 "yoe": "至少 5 年",
@@ -12210,7 +12802,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语（必需，专家级）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "WHO:2605613": {
 "yoe": "至少 2 年（设施或地区层面的卫生服务提供或卫生项目支持相关经验）",
@@ -12219,7 +12812,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语和塞索托语（必需，专家级）",
-"v": 3
+"v": 3,
+"lang_req": "塞索托语"
 },
 "WIPO:26319-FIT": {
 "yoe": "至少 1 年",
@@ -12304,7 +12898,8 @@
 "location": "",
 "deadline": "",
 "languages": "英语和西班牙语（必需）",
-"v": 3
+"v": 3,
+"lang_req": "西班牙语"
 },
 "WRI:2026-JR100533": {
 "yoe": "至少 10 年",
@@ -12313,7 +12908,8 @@
 "location": "New Delhi, India",
 "deadline": "2026-11-12",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "WRI:2026-JR100565": {
 "yoe": "至少 2 年领导数据工程、地理空间、遥感或研究工程团队的经验",
@@ -12322,7 +12918,8 @@
 "location": "Washington, D.C., USA; The Hague, Netherlands; London, UK; Mexico City, Mexico; Addis Ababa, Ethiopia; or Kigali, Rwanda",
 "deadline": "2026-12-31",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "WRI:2026-JR100582": {
 "yoe": "8 年以上相关经验，其中大部分直接从事电力相关工作",
@@ -12331,7 +12928,8 @@
 "location": "Washington DC, USA；The Hague, Netherlands；或 London, UK",
 "deadline": "2026-12-22",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "WRI:2026-JR100586": {
 "yoe": "",
@@ -12340,7 +12938,8 @@
 "location": "The Hague, Netherlands",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "WRI:2026-JR100587": {
 "yoe": "",
@@ -12349,7 +12948,8 @@
 "location": "The Hague, Netherlands",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "WRI:2026-JR100590": {
 "yoe": "",
@@ -12358,7 +12958,8 @@
 "location": "The Hague, Netherlands",
 "deadline": "2027-01-01",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "WRI:2026-JR100591": {
 "yoe": "",
@@ -12367,7 +12968,8 @@
 "location": "The Hague, Netherlands",
 "deadline": "2027-01-01",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "WRI:2026-JR100594": {
 "yoe": "至少 7 年（硕士）；学士学位需另加 2 年",
@@ -12376,7 +12978,8 @@
 "location": "Washington D.C., USA",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "WRI:2026-JR100598": {
 "yoe": "至少 10 年筹款、慈善发展、资源动员或相关领域的全职工作经验，其中至少 3 年担任战略领导职务",
@@ -12385,7 +12988,8 @@
 "location": "California, USA（远程）",
 "deadline": "2027-01-08",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "WRI:2026-JR100601": {
 "yoe": "",
@@ -12394,7 +12998,8 @@
 "location": "The Hague, Netherlands",
 "deadline": "2027-01-01",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "WRI:2026-JR100617": {
 "yoe": "本科毕业后 5 年工作经验（优先）",
@@ -12403,7 +13008,8 @@
 "location": "São Paulo/SP, Brazil",
 "deadline": "2027-01-05",
 "languages": "英语中级，用于阅读和撰写技术文件（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "WRI:2026-JR100622": {
 "yoe": "至少 3 年",
@@ -12412,7 +13018,8 @@
 "location": "Jakarta, Indonesia",
 "deadline": "2026-12-23",
 "languages": "印尼语和英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": "印尼语"
 },
 "WRI:2026-JR100625": {
 "yoe": "至少 10 年相关全职专业经验（其中至少 3 年担任管理职务）",
@@ -12421,7 +13028,8 @@
 "location": "Beijing, China",
 "deadline": "2027-01-31",
 "languages": "英语（必需）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "WRI:2026-JR100629": {
 "yoe": "具备丰富的传播经验，其中至少 3 年为政府官员、企业领导人或主要负责人撰写演讲稿或从事高管传播",
@@ -12430,7 +13038,8 @@
 "location": "Washington DC, USA",
 "deadline": "2027-01-04",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "WRI:2026-JR100631": {
 "yoe": "7 年以上",
@@ -12439,7 +13048,8 @@
 "location": "Addis Ababa, Ethiopia",
 "deadline": "",
 "languages": "",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "WRI:2026-JR100632": {
 "yoe": "8 年以上",
@@ -12448,7 +13058,8 @@
 "location": "Nairobi, Kenya",
 "deadline": "2026-12-21",
 "languages": "英语（必需）；法语、基尼亚卢旺达语、阿姆哈拉语或斯瓦希里语（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "WRI:2026-JR100633": {
 "yoe": "7 年以上",
@@ -12457,7 +13068,8 @@
 "location": "Kigali, Rwanda",
 "deadline": "2026-12-21",
 "languages": "英语（必需）；法语和基尼亚卢旺达语（优先）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "WRI:2026-JR100644": {
 "yoe": "6 年以上",
@@ -12466,7 +13078,8 @@
 "location": "Ethiopia, Kenya, or Rwanda（WRI国家办公室）",
 "deadline": "2027-01-03",
 "languages": "英语（必需）；法语（加分）",
-"v": 3
+"v": 3,
+"lang_req": ""
 },
 "WRI:2026-JR100649": {
 "yoe": "7 年以上",
@@ -12475,7 +13088,8 @@
 "location": "Addis Ababa, Ethiopia",
 "deadline": "2027-01-01",
 "languages": "英语和阿姆哈拉语（必需）；埃塞俄比亚相关本地语言（加分）",
-"v": 3
+"v": 3,
+"lang_req": "阿姆哈拉语"
 },
 "WTO:JR103985": {
 "yoe": "",

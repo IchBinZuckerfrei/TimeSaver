@@ -191,6 +191,8 @@ h1 { margin: 0; font-size: clamp(25px, 3.4vw, 34px); line-height: 1.12; font-wei
 .yoe { background: var(--accent-soft); color: var(--accent-strong); }
 .lang { background: var(--green-soft); color: var(--green); }
 .yoe svg.i, .lang svg.i { width: 14px; height: 14px; }
+.yoe .sep { color: var(--faint); }
+.yoe b { font-weight: 600; }
 .summary { max-width: 72ch; margin: 7px 0 0; font-size: 14px; line-height: 1.65; color: var(--text-2); }
 
 .side { grid-area: side; display: flex; flex-direction: column; align-items: flex-end; gap: 4px; min-width: 150px; text-align: right; }
