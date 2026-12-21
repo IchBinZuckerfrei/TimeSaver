@@ -4,8 +4,9 @@ Each call starts in an empty temporary directory with no tools, no MCP servers a
 so only the prompt is sent. Replies are validated against a JSON schema by the CLI (--json-schema).
 Same approach as ~/astro-daily/tldr.py.
 
-Usage is capped per process run (TOKEN_BUDGET, counted from the CLI's reported usage; one daily
-run is one process, so the main site and the AI tab share it). Once the budget is spent, or once
+Usage is capped per process (TOKEN_BUDGET, counted from the CLI's reported usage). The AI tab's
+scrape runs in a child process; aijobs.daily passes it what is left of this process's budget, so a
+daily run shares one budget. Once the budget is spent, or once
 Claude answers without reaching the API (the user's usage limit, or a logged-out CLI), every later
 call raises Stopped at once instead of starting the CLI. Callers leave those postings for the next
 run without counting a failed try.
