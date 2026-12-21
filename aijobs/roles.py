@@ -1,7 +1,8 @@
 """Which postings count as AI jobs, minus software engineering, and how they are grouped.
 
 aijobs/run.py calls select(org, jobs) on every source's fetch() result. A posting is kept when
-  - it is an AI role: an AI lab's posting (AI_LABS), or AI named in the title or team (AI), and
+  - it is an AI role: a posting of an AI lab or AI-native company (AI_LABS, AI_NATIVE), or AI
+    named in the title or team (AI), and
   - it is not software engineering (is_swe): titles saying Software / SDE / SWE / Developer /
     Programmer, or another engineering role, except ML / AI / research engineering (ML_ENG) and
     customer-facing technical roles (SOLUTIONS_ENG), which get their own tracks, and
@@ -12,6 +13,25 @@ Each kept posting gets track (see TRACKS), kind ("intern" or "") and regions (se
 import re
 
 AI_LABS = {"Anthropic", "OpenAI", "Google DeepMind"}
+# Watch-list AI labs and AI-native companies: every posting is an AI role (like AI_LABS).
+# Other watch-list companies (fintech, general software, autonomy, GPU clouds, biotech) are
+# not listed, so only postings naming AI in the title or team are kept there.
+AI_NATIVE = {
+    "AGI Inc", "AMI Labs", "Aaru", "Adaption Labs", "Aire", "Axiom Math", "Basecamp Research",
+    "Baseten", "Bolt", "Cartesia", "Chai Discovery", "Cognition", "Cohere", "CuspAI",
+    "Eka Robotics", "ElevenLabs", "Embo", "Engram", "Fireworks AI", "Forus", "Fundamental",
+    "Generalist AI", "Genesis AI", "Goodfire", "H Company", "Hark", "Harmonic", "Harvey",
+    "Higgsfield", "Humans&", "Imbue", "Ineffable Intelligence", "Inflection AI", "Inherent",
+    "Isomorphic Labs", "Legora", "Lila Sciences", "Liquid AI", "Luma AI", "Mercor", "Midjourney",
+    "Mind Robotics", "Mirendil", "Modal", "Nous Research", "Odyssey", "OpenArt", "Outset",
+    "Peec AI", "Periodic Labs", "Perplexity", "Physical Intelligence",
+    "Physical Superintelligence", "Pika", "Poetiq", "Poolside", "Prime Intellect",
+    "Radical Numerics", "Recursive Superintelligence", "Reflection AI", "Reka", "Rhoda AI",
+    "River AI", "Rogo", "Runway", "Sarvam AI", "Scale AI", "Scaled Cognition", "Serval", "Sierra",
+    "Simile", "Stability AI", "Suno", "Surge AI", "Taste Labs", "Tessera Labs",
+    "Thinking Machines Lab", "Together AI", "Typesafe", "Veeda AI", "Warp Sciences", "Wispr Flow",
+    "World Labs", "Xaira Therapeutics", "Zyphra", "fal",
+}
 
 AI = re.compile(
     r"(?<![A-Za-z])(AI|ML|LLMs?|AGI|NLP|GenAI|AI/ML)(?![a-z])|"
@@ -110,7 +130,7 @@ REGIONS = [(name, re.compile(rx)) for name, rx in REGIONS]
 
 
 def is_ai(org: str, j: dict) -> bool:
-    return org in AI_LABS or bool(AI.search(j["title"]) or AI.search(j.get("unit") or ""))
+    return org in AI_LABS or org in AI_NATIVE or bool(AI.search(j["title"]) or AI.search(j.get("unit") or ""))
 
 
 def is_swe(title: str) -> bool:

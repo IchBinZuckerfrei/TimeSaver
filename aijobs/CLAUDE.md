@@ -6,8 +6,15 @@ AI roles at big tech companies and AI labs, **without software engineering**, sh
 `scraper.common`, `scraper.boards` and `scraper.llm` are imported, not copied (`aijobs/boards.py`
 only adds Ashby pay ranges).
 
-Sources: one module per company in `aijobs/sources/` (OpenAI, Anthropic, Google DeepMind, Google,
-Microsoft, Amazon, Apple); `python3 -m aijobs.run openai apple` tests modules without writing files.
+Sources: one module per company in `aijobs/sources/`: OpenAI, Anthropic, Google DeepMind, Google,
+Microsoft, Amazon, Apple, plus the user's watch list (about 100 AI labs, AI startups and tech
+companies, each a few lines over `aijobs.boards.ashby`, `scraper.boards.greenhouse` or
+`aijobs.boards.smartrecruiters`); `python3 -m aijobs.run openai apple` tests modules without
+writing files. Watch-list labs and AI-native companies are in `roles.AI_NATIVE` (all postings
+count as AI roles); the other watch-list companies only keep postings naming AI. New companies
+also go in `GROUPS` in `docs/ai/app.js`. Not found on a public board (stealth or own site):
+Mistral, SSI, Skild AI, Rippling, Deel, Superhuman, Decart, Modular, Sakana, AI21, Kyutai,
+EvolutionaryScale and others.
 Google and DeepMind share one read of Google Careers (`aijobs/google_careers.py`).
 Not covered: Meta (metacareers.com answers 400 to non-browser requests) and NVIDIA (Workday 429).
 No bot-protection workarounds.

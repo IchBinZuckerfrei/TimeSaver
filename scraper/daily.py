@@ -174,12 +174,23 @@ def main(argv) -> None:
         alert(problems(old, new))
 
         must("add", *FILES)
-        if git("diff", "--cached", "--quiet").returncode == 0:
+        if git("diff", "--cached", "--quiet", "--", *FILES).returncode == 0:
             print("no data changes")
-            return
-        must("commit", "-m", f"Update jobs {new['updated'][:16]}Z", "--", *FILES)
+        else:
+            must("commit", "-m", f"Update jobs {new['updated'][:16]}Z", "--", *FILES)
+
+        try:  # the AI tab (aijobs/, docs/ai/): commits its own data files; must never break this run
+            from aijobs import daily as ai_daily
+            ai_daily.update()
+        except Exception as e:
+            traceback.print_exc()
+            notify(f"AI 岗位更新出错：{type(e).__name__}: {e}"[:200])
+
         if not push:
-            print("committed; not pushed (--no-push)")
+            print("not pushed (--no-push)")
+            return
+        if must("rev-list", "--count", "@{u}..HEAD") == "0":
+            print("nothing to push")
             return
         if git("push").returncode:  # the remote moved on during the run: merge once and retry
             sync()
