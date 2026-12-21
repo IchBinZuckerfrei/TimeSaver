@@ -163,10 +163,9 @@ function render(keep) {
 
   const sort = $("sort")?.value || "marked";
   if (sort === "deadline") rows.sort((a, b) => (closesAt(a) ?? Infinity) - (closesAt(b) ?? Infinity));
-  else if (sort === "posted") rows.sort((a, b) => postedAt(b) - postedAt(a) || b.first_seen.localeCompare(a.first_seen));
   else if (sort === "org") rows.sort((a, b) => a.org.localeCompare(b.org) || b.first_seen.localeCompare(a.first_seen));
   else if (sort === "marked") rows.sort((a, b) => b.mark.at.localeCompare(a.mark.at));
-  else rows.sort((a, b) => b.first_seen.localeCompare(a.first_seen) || postedAt(b) - postedAt(a));
+  else rows.sort((a, b) => postedAt(b) - postedAt(a) || b.first_seen.localeCompare(a.first_seen));  // "posted"
 
   const want = keep ? Math.max(state.shown, PAGE) : PAGE;
   state.rows = rows;
