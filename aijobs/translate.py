@@ -6,6 +6,7 @@ organization tab); without it, new titles stay
 untranslated.
 """
 import json
+import re
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -53,7 +54,8 @@ def update(titles) -> dict:
     """Translate titles missing from the cache, save, and return the full cache."""
     titles = list(titles)
     cache = load()
-    missing = sorted({t for t in titles if t and t not in cache})
+    # titles already in Chinese (ByteDance China, Tencent) need none; run.py leaves title_zh empty
+    missing = sorted({t for t in titles if t and t not in cache and not re.search(r"[\u4e00-\u9fff]", t)})
     if missing and llm.available():
         def work(batch):
             if llm.stopped():

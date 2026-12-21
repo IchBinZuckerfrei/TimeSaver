@@ -9,6 +9,8 @@ aijobs/run.py calls select(org, jobs) on every source's fetch() result. A postin
   - it is not a corporate support function (SUPPORT: finance, HR, recruiting, facilities,
     data-center build-out, IT ...), which AI labs post in large numbers, nor hardware (HARDWARE).
 Each kept posting gets track (see TRACKS), kind ("intern" or "") and regions (see REGIONS).
+Chinese titles (ByteDance China, Tencent) have their own patterns (ZH_*), applied to the role
+named in the title without the team names around it (role()).
 """
 import re
 
@@ -34,11 +36,16 @@ AI_NATIVE = {
 }
 
 AI = re.compile(
-    r"(?<![A-Za-z])(AI|ML|LLMs?|AGI|NLP|GenAI|AI/ML)(?![a-z])|"
+    r"(?<![A-Za-z])(AI|ML(?!RO)|LLMs?|AGI|NLP|GenAI|AI/ML)(?![a-z])|"
     r"(?i:artificial intelligence|machine learning|deep learning|generative|language models?|"
     r"foundation models?|neural|computer vision|reinforcement learning|gemini|copilot|deepmind|"
     r"\bsiri\b|apple intelligence|bedrock|sagemaker|agentic|interpretability|"
-    r"(research|applied) scientists?|\bresearchers?\b|research engineer)")
+    r"multi-?modal\w*|(research|applied) scientists?|\bresearchers?\b|research engineer)|"
+    r"(?<![A-Za-z])(AIGC|RAG)(?![a-z])")
+# a company's own AI lab, named as the team in its titles ("具身智能算法研究员 - Seed Model"), and
+# its algorithm (= ML) job category
+_BYTEDANCE = re.compile(r"(?<![A-Za-z])Seed(?![a-z])|R&D · Algorithm")
+ORG_AI = {"ByteDance": _BYTEDANCE, "TikTok": _BYTEDANCE}
 
 # "Developer Relations", "Curriculum Developer" etc. are not software development
 DEV = (r"(?<!curriculum )(?<!business )(?<!content )developers?(?! (relations|advocate|experience|"
@@ -50,7 +57,7 @@ SOFTWARE = re.compile(r"(?i)\b(software|SDE\w*|SWE\w*|full[- ]?stack|front[- ]?e
 _ENG_END = r"[\w ,/&()+-]{0,30}\b(engineers?|engineering|architects?|architecture)\b"
 # engineering titles that stay, in their own tracks: ML / AI / research engineering ...
 ML_ENG = re.compile(r"(?i)\b(machine learning|ML|AI|research|applied AI|deep learning|LLMs?|NLP|"
-                    r"computer vision|prompt|model\w*|RE/RS)\b" + _ENG_END +
+                    r"computer vision|prompt|model\w*|algorithm\w*|RE/RS)\b" + _ENG_END +
                     r"|\b(research|ML|AI) (engineering )?(manager|lead)\b")
 # ... and customer-facing technical roles (solutions architects, forward-deployed engineers)
 SOLUTIONS_ENG = re.compile(r"(?i)\b(solutions?|sales|forward[- ]deployed|customer|field|"
@@ -64,9 +71,41 @@ HARDWARE = re.compile(r"(?i)\b(silicon|ASIC|hardware|HW|PCBA?|RTL|SoC|firmware|m
                       r"thermal|photonics?|optical|packaging|manufacturing|UCIe|PHY|DFT|analog|"
                       r"physical design|circuit|validation engineer)\b")
 
+# Chinese titles. Python's \b treats Chinese characters as word characters, so these patterns
+# have none and are kept apart from the English ones.
+ZH_AI = re.compile(r"人工智能|大模型|语言模型|基础模型|基座模型|世界模型|生成模型|生成式|多模态|"
+                   r"机器学习|深度学习|强化学习|自然语言|计算机视觉|语音识别|语音合成|智能体|具身智能|"
+                   r"预训练|后训练|模型(训练|评测|评估|推理|算法|优化|压缩|部署|服务|数据)|算法|"
+                   r"豆包|扣子|即梦|混元|元宝|"
+                   r"(?<![A-Za-z])(?i:doubao|coze|dreamina|trae|hunyuan|codebuddy)(?![a-z])")
+# the role part of "微信搜索-AI Infra 工程师-大模型推理方向" or "用户运营-AI创新业务"
+ZH_DASH = re.compile(r"\s+[-–]+\s+|(?<=[\u4e00-\u9fff）)」》])\s*[-–]+\s*|[-–]+(?=[\u4e00-\u9fff（(《])")
+ZH_ROLE = re.compile(r"工程师|专家|经理|研究员|科学家|分析师|设计师|架构师|运营|负责人|(?i:leader)|"
+                     r"实习生|主管|总监|顾问|策划|编辑|销售|BD|讲师|导演|HRBP")
+ZH_SOFTWARE = re.compile(r"(?<!商务)(?<!市场)(?<!客户)(?<!业务)(?<!渠道)(?<!生态)开发(?!者)|前端|"
+                         r"后端|后台|服务端|客户端|移动端|全栈|测试|运维|SRE|软件|嵌入式|Android|iOS|"
+                         r"鸿蒙|HarmonyOS|DevOps")
+ZH_ENGINEER = re.compile(r"工程师|架构师|技术专家|研发|技术负责人|(?i:tech lead)")
+ZH_ML = re.compile(r"算法|模型|机器学习|深度学习|强化学习|多模态|视觉|语音|训练|推理|人工智能|智能体|"
+                   r"具身|感知|评测|研究|(?<![A-Za-z])(AI|NLP|CV|LLM|RL|Agent|AIGC)(?![a-z])")
+ZH_SOLUTIONS = r"解决方案|售前|业务架构|行业[^-–]{0,6}架构师|交付|实施|技术支持|客户成功|FDE"
+ZH_OTHER_ROLE = re.compile(r"产品(经理|负责人|总监|专家|(?i:leader))|项目经理|科学家|研究员|分析师|"
+                           r"设计师|策划|运营(?!开发)|销售|法务|律师|政策|" + ZH_SOLUTIONS)
+# ByteDance's own categories: backend / frontend / client / QA / ops engineering
+SWE_UNIT = re.compile(r"(研发|R&D) · (后端|前端|客户端|测试|运维|Backend|Frontend|Client|Testing|"
+                      r"DevOps)$")
+ZH_HARDWARE = re.compile(r"硬件|芯片|电路|射频|嵌入式|固件|光学|机械|结构(设计|工程)|减速|电机|传感器|"
+                         r"模组|封装|量产|制造|PCB|SoC|服务器|网络设备")
+ZH_SUPPORT = re.compile(r"招聘|HRBP|人力资源|薪酬|福利|财务|会计|税务|审计|内审|内控|采购|行政|前台|"
+                        r"IT支持|桌面支持|供应链|物流|仓储|投资者关系|秘书|出纳|司库|数据中心|机房|IDC")
+ZH_SUPPORT_UNIT = re.compile(r"(研发|R&D) · (硬件|Hardware)$|职能 / 支持 · (人力|财务|采购|IT支持|内审|"
+                             r"行政|内控)$|Corporate Function / Support · (HR|Finance|Procurement|"
+                             r"IT support|Facilities|Internal Approval)$|· (行政支持|人力资源|财务)( · |$)")
+
 SUPPORT = re.compile(
-    r"(?i)\b(recruit\w*|sourcer|talent (acquisition|partner|sourcing)|people (partner|operations|"
-    r"business)|HRBP|HR|human resources|total rewards|benefits|payroll|compensation|"
+    r"(?i)\b((?!recruitment program)recruit\w*|sourcer|talent (acquisition|partner|sourcing)|"
+    r"people (partner|operations|business)|HRBP|HR|human resources|total rewards|benefits|payroll|"
+    r"compensation|"
     r"employee relations|accounting|accountant|accounts (payable|receivable)|tax|treasury|"
     r"controller\w*|audit|FP&A|procurement|sourcing lead|order[- ]to[- ]cash|"
     r"revenue (accounting|operations)|facilities|workplace|real estate|office manager|"
@@ -81,30 +120,38 @@ POLICY = (r"polic(y|ies)|governance|global affairs|government (affairs|relations
           r"(external|public) affairs|regulat\w*|\blegal\b|counsel|ethic\w*|trust (&|and) safety|"
           r"safeguards|integrity|investigat\w*|threat intel\w*|compliance|public benefit")
 # first matching track wins; None = matched by ML_ENG / SOLUTIONS_ENG
+# (name, English, Chinese); Chinese titles are matched against both
 TRACKS = [
-    ("data", r"data scien\w*|economist|statistician|quantitative"),
-    ("research", r"scientists?|researchers?|applied science|\bRE/RS\b"),
-    ("solutions", SOLUTIONS_ENG),
-    ("product", r"product manag\w*|program manag\w*|\bTPM\b|\bPMT\b|\bPM\b|project manag\w*"),
-    ("eng", ML_ENG),
+    ("data", r"data scien\w*|economist|statistician|quantitative", r"数据科学|经济学家|统计|量化"),
+    ("research", r"scientists?|researchers?|applied science|\bRE/RS\b", r"研究员|科学家"),
+    ("solutions", SOLUTIONS_ENG, ZH_SOLUTIONS),
+    ("product", r"product manag\w*|program manag\w*|\bTPM\b|\bPMT\b|\bPM\b|project manag\w*",
+                r"产品经理|项目经理|项目管理|产品(负责人|总监|主管|专家|策划|架构师|(?i:leader))|PMO"),
+    ("eng", ML_ENG, r"算法|工程师|架构师|研发|技术专家|技术负责人|模型|训练|评测"),
     ("product", r"product (lead|owner|director|operations)|head of product|designer|\bUX\b|"
-                r"product\b"),
-    ("policy", POLICY),
-    ("policy", r"safety|risk|security|responsible|incident|detection|abuse|red team\w*|fraud"),
-    ("data", r"analyst|analytics"),
-    ("research", r"research|fellow\w*|residen\w*|postdoc\w*"),
+                r"product\b", r"产品(?!运营)|设计|交互|体验|策划"),
+    ("policy", POLICY, r"政策|治理|合规|法务|法律|律师|公共事务|政府事务|政府关系|伦理|隐私|信任与安全"),
+    ("policy", r"safety|risk|security|responsible|incident|detection|abuse|red team\w*|fraud",
+               r"安全|风控|风险|审核|反作弊|欺诈|黑产"),
+    ("data", r"analyst|analytics|annotat\w*|labell?ing|data quality|model reinforcement|"
+             r"reinforcement training", r"数据分析|分析师|商业分析|经营分析|(?<![A-Za-z])BI(?![a-z])"),
+    ("research", r"research|fellow\w*|residen\w*|postdoc\w*", r"研究|博士后"),
     ("business", r"sales|account|customer|solutions?|partner\w*|business|strateg\w*|operations|"
                  r"marketing|communications?|go[- ]to[- ]market|\bGTM\b|success|specialist|"
                  r"consult\w*|\bcons\b|delivery|deploy\w*|enablement|education|community|"
                  r"developer relations|growth|evangelist|advocate|ads\b|advisor|executive|"
                  r"copywriter|writer|content|brand|creative|editor|events|social media|"
-                 r"head of|director|lead|manager"),
+                 r"head of|director|lead|manager",
+                 r"运营|销售|商务|BD|市场|营销|战略|投资|客户|渠道|增长|品牌|公关|内容|编辑|生态|合作|"
+                 r"咨询|顾问|讲师|培训|招商|行业|商业化|经理|负责人|总监|专家|主管|(?i:leader)|导演|"
+                 r"创作|制片|主播|达人"),
 ]
-TRACKS = [(name, rx if not isinstance(rx, str) else re.compile(r"(?i)\b(" + rx + r")"))
-          for name, rx in TRACKS]
+TRACKS = [(name, rx if not isinstance(rx, str) else re.compile(r"(?i)\b(" + rx + r")"),
+           re.compile((rx.pattern if not isinstance(rx, str) else r"(?i:\b(" + rx + r"))") + "|" + zh))
+          for name, rx, zh in TRACKS]
 
 INTERN = re.compile(r"(?i)\b(interns?|internship|student|co-?op|apprentice\w*|residen(t|cy)|"
-                    r"fellows?(hip)?|rotational)\b|Intern & Apprentice")
+                    r"fellows?(hip)?|rotational|trainee)\b|Intern & Apprentice|实习|管培")
 
 US_STATES = ("AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV "
              "NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY").split()
@@ -112,42 +159,90 @@ REGIONS = [
     ("us", r"\bUSA?\b|United States|\bU\.S\.|\b(%s)\b(?!\w)|San Francisco|Seattle|New York|NYC|"
            r"Mountain View|Sunnyvale|Cupertino|Redmond|Bellevue|Boston|Cambridge, MA|Austin|"
            r"Washington|Los Angeles|Chicago|Atlanta|Pittsburgh|Palo Alto|San Diego|San Jose|"
-           r"Bay Area|Denver|Boulder|Kirkland|Arlington|Herndon|Reston" % "|".join(US_STATES)),
+           r"Bay Area|Denver|Boulder|Kirkland|Arlington|Herndon|Reston|"
+           r"美国|帕罗奥多|洛杉矶|西雅图|贝尔维尤|尔湾|圣何塞|旧金山|纽约|硅谷|山景城|圣地亚哥|"
+           r"奥斯汀|波士顿|芝加哥" % "|".join(US_STATES)),
     ("europe", r"\bUK\b|United Kingdom|England|London|Cambridge, UK|Dublin|Ireland|Zurich|"
                r"Z(ü|u)rich|Switzerland|Paris|France|Germany|Munich|M(ü|u)nchen|Berlin|Amsterdam|"
                r"Netherlands|Spain|Madrid|Barcelona|Italy|Milan|Poland|Warsaw|Krak(ó|o)w|Sweden|"
                r"Stockholm|Denmark|Copenhagen|Belgium|Brussels|Austria|Vienna|Czech|Prague|"
                r"Finland|Helsinki|Norway|Oslo|Portugal|Lisbon|Luxembourg|Romania|Bucharest|"
-               r"Greece|Athens|Hungary|Budapest|Edinburgh|Aachen|Gdansk|Iasi|Bulgaria|Sofia|EMEA"),
+               r"Greece|Athens|Hungary|Budapest|Edinburgh|Aachen|Gdansk|Iasi|Bulgaria|Sofia|EMEA|"
+               r"英国|伦敦|爱尔兰|都柏林|荷兰|阿姆斯特丹|德国|法兰克福|慕尼黑|柏林|法国|巴黎|"
+               r"西班牙|马德里|意大利|米兰|波兰|华沙|瑞典|瑞士|苏黎世|比利时|芬兰|挪威|丹麦|葡萄牙"),
     ("china", r"China|Beijing|Shanghai|Shenzhen|Hangzhou|Guangzhou|Hong Kong|Taiwan|Taipei|"
-              r"Hsinchu|Macau"),
+              r"Hsinchu|Macau|"
+              r"中国|北京|上海|深圳|杭州|广州|成都|西安|重庆|武汉|珠海|南京|济南|郑州|青岛|沈阳|合肥|"
+              r"长沙|厦门|福州|昆明|南昌|贵阳|天津|石家庄|大同|长春|太原|南宁|苏州|丽水|兰州|"
+              r"呼和浩特|三亚|哈尔滨|临沂|乌兰察布|乌鲁木齐|澄迈|泉州|鄂尔多斯|无锡|宁波|东莞|"
+              r"佛山|大连|香港|澳门|台北"),
     ("apac", r"Singapore|Japan|Tokyo|Osaka|Korea|Seoul|India|Bengaluru|Bangalore|Hyderabad|Pune|"
              r"Chennai|Mumbai|Gurgaon|Gurugram|Delhi|Noida|Australia|Sydney|Melbourne|"
              r"New Zealand|Auckland|Indonesia|Jakarta|Malaysia|Kuala Lumpur|Philippines|Manila|"
-             r"Vietnam|Thailand|Bangkok|APAC"),
+             r"Vietnam|Ho Chi Minh|Hanoi|Thailand|Bangkok|Taguig|Makati|APAC|"
+             r"新加坡|日本|东京|大阪|韩国|首尔|马来西亚|吉隆坡|印度|雅加达|泰国|曼谷|越南|胡志明|"
+             r"菲律宾|马尼拉|澳大利亚|悉尼|墨尔本|新西兰"),
 ]
 REGIONS = [(name, re.compile(rx)) for name, rx in REGIONS]
 
 
+def is_zh(title: str) -> bool:
+    return bool(re.search(r"[\u4e00-\u9fff]", title))
+
+
+def role(title: str) -> str:
+    """The role in a Chinese title, without the team names around it:
+    "微信搜索-AI Infra 工程师-大模型推理方向" -> "AI Infra 工程师". Other titles are returned as is."""
+    if not is_zh(title):
+        return title
+    return next((p for p in ZH_DASH.split(title) if ZH_ROLE.search(p)), title)
+
+
+def bare(text: str) -> str:
+    """Without the parenthetical: "AI研发工程师（客服业务架构方向）" -> "AI研发工程师"."""
+    return re.sub(r"[（(][^（()）]*[）)]", "", text).strip() or text
+
+
 def is_ai(org: str, j: dict) -> bool:
-    return org in AI_LABS or org in AI_NATIVE or bool(AI.search(j["title"]) or AI.search(j.get("unit") or ""))
+    if org in AI_LABS or org in AI_NATIVE:
+        return True
+    text = j["title"] + "\n" + (j.get("unit") or "")
+    return bool(AI.search(text) or ZH_AI.search(text) or (org in ORG_AI and ORG_AI[org].search(text)))
 
 
-def is_swe(title: str) -> bool:
+def is_swe(title: str, unit: str = "") -> bool:
+    if is_zh(title):
+        r = role(title)
+        if ZH_OTHER_ROLE.search(bare(r)):
+            return False  # "客户端产品经理", "AI应用交付架构师"
+        return bool(ZH_SOFTWARE.search(r) or SWE_UNIT.search(unit)
+                    or ZH_ENGINEER.search(r) and not ZH_ML.search(r))
     if OTHER_ROLE.search(title) and not re.search(r"(?i)(engineering|software) manager", title):
         return False  # "Software Engineer (AI Solutions Product Manager)"
-    if SOFTWARE.search(title):
+    if SOFTWARE.search(title) or SWE_UNIT.search(unit):
         return True
     return bool(ENGINEER.search(title)) and not (ML_ENG.search(title) or SOLUTIONS_ENG.search(title))
 
 
 def is_support(j: dict) -> bool:
-    return bool(SUPPORT.search(j["title"]) or HARDWARE.search(j["title"])
-                or SUPPORT_UNIT.match(j.get("unit") or ""))
+    t, unit = j["title"], j.get("unit") or ""
+    # ML and research roles stay when they work on a support domain ("Applied Scientist, Supply Chain")
+    ml = re.search(r"(?i)\b(scientists?|researchers?|(machine learning|ML|AI|algorithm|research) "
+                   r"engineers?)\b", t)
+    return bool(SUPPORT.search(t) and not ml or HARDWARE.search(t) or SUPPORT_UNIT.match(unit)
+                or ZH_SUPPORT_UNIT.search(unit)
+                or is_zh(t) and (ZH_SUPPORT.search(t) or ZH_HARDWARE.search(t)))
 
 
 def track(title: str) -> str:
-    return next((name for name, rx in TRACKS if rx.search(title)), "other")
+    if not is_zh(title):
+        return next((name for name, en, _ in TRACKS if en.search(title)), "other")
+    r = role(title)  # the role itself decides; "方向" in parentheses only if it names none
+    for text in (bare(r), r):
+        name = next((name for name, _, both in TRACKS if both.search(text)), None)
+        if name:
+            return name
+    return "other"
 
 
 # Hard PhD requirement, read from the Chinese `degree` text that aijobs/details.py extracts from the
@@ -183,7 +278,7 @@ def regions(location: str) -> list:
 def select(org: str, jobs: list) -> list:
     out = []
     for j in jobs:
-        if not is_ai(org, j) or is_swe(j["title"]) or is_support(j):
+        if not is_ai(org, j) or is_swe(j["title"], j.get("unit") or "") or is_support(j):
             continue
         j["track"] = track(j["title"])
         j["kind"] = "intern" if INTERN.search(j["title"] + " " + j.get("grade", "")) else ""

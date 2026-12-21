@@ -4,10 +4,12 @@ AI roles at big tech companies and AI labs, **without software engineering**, sh
 「AI 岗位」 tab of the site (`docs/ai/`, data in `docs/ai/data/`). Same pipeline as `scraper/`
 (international organizations): `aijobs/{run,details,translate,pending,daily}.py` are adapted copies;
 `scraper.common`, `scraper.boards` and `scraper.llm` are imported, not copied (`aijobs/boards.py`
-only adds Ashby pay ranges).
+adds Ashby pay ranges, SmartRecruiters and ByteDance's hiring system).
 
 Sources: one module per company in `aijobs/sources/`: OpenAI, Anthropic, Google DeepMind, Google,
-Microsoft, Amazon, Apple, plus the user's watch list (about 100 AI labs, AI startups and tech
+Microsoft, Amazon, Apple, ByteDance (global site plus the China experienced-hire site 社招; campus
+hiring 校招 is not read), TikTok (both over `aijobs.boards.bytedance_ats`), Tencent (腾讯, its
+careers JSON API), plus the user's watch list (about 100 AI labs, AI startups and tech
 companies, each a few lines over `aijobs.boards.ashby`, `scraper.boards.greenhouse` or
 `aijobs.boards.smartrecruiters`); `python3 -m aijobs.run openai apple` tests modules without
 writing files. Watch-list labs and AI-native companies are in `roles.AI_NATIVE` (all postings
@@ -24,10 +26,14 @@ No bot-protection workarounds.
 `roles.select()` keeps AI roles (every AI-lab posting; elsewhere AI named in the title or team),
 drops software engineering (titles saying Software / SDE / SWE / Developer, and other engineering
 except ML / research / applied-AI engineering and customer-facing solutions roles), corporate
-support functions and hardware. Each job gets `track` (research, eng, solutions, product, policy,
-data, business, other), `kind` ("intern" or "") and `regions` (us, europe, china, apac, other) for
-the site's filters. After changing rules, re-run `python3 -m aijobs.run` (Claude extras are cached
-by job id, so only new postings cost calls).
+support functions and hardware. Chinese titles (ByteDance China, Tencent) have their own `ZH_*`
+patterns, applied to the role part of the title without the team names around it (`roles.role()`:
+"微信搜索-AI Infra 工程师-大模型推理方向" → "AI Infra 工程师"); ByteDance's own job categories
+(研发 · 后端/前端/客户端/测试/运维) count as software engineering (`SWE_UNIT`). Each job gets
+`track` (research, eng, solutions, product, policy, data, business, other), `kind` ("intern" or
+"") and `regions` (us, europe, china, apac, other) for the site's filters. After changing rules,
+re-run `python3 -m aijobs.run` (Claude extras are cached by job id, so only new postings cost
+calls).
 
 Postings whose JD **requires a PhD** (or being a PhD student) with no alternative are left out
 (user's rule): `roles.phd_required()` reads the Chinese `degree` text from the Claude extras
@@ -41,8 +47,8 @@ the site shows 「未注明截止日期」 then.
 
 `aijobs/details.py` writes `yoe`, two-sentence Chinese `summary`, `degree` (Chinese, required vs.
 preferred), and `location` / `deadline` / `salary` from the JD (only where the board left them
-empty); `aijobs/translate.py` writes Chinese titles. yoe and degree **only as stated in the text**,
-"" otherwise. At most 400 postings per run.
+empty); `aijobs/translate.py` writes Chinese titles (titles already in Chinese are skipped). yoe
+and degree **only as stated in the text**, "" otherwise. At most 400 postings per run.
 
 ## Scheduled run
 

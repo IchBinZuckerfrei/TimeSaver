@@ -4,6 +4,7 @@ const VIEW = document.body.dataset.view || "main";
 const ORG_ZH = {
   "OpenAI": "OpenAI", "Anthropic": "Anthropic", "Google DeepMind": "谷歌 DeepMind",
   "Google": "谷歌", "Microsoft": "微软", "Amazon": "亚马逊（含 AWS）", "Apple": "苹果",
+  "ByteDance": "字节跳动（含国内社招）", "TikTok": "TikTok", "Tencent": "腾讯",
 };
 const GROUPS = [
   ["AI 实验室", ["OpenAI", "Anthropic", "Google DeepMind"]],
@@ -24,7 +25,7 @@ const GROUPS = [
     "Perplexity", "Pika", "Rogo", "Runway", "Scale AI", "Serval", "Sierra", "Simile", "Suno",
     "Surge AI", "Taste Labs", "Tessera Labs", "Together AI", "Typesafe", "Wispr Flow"
   ]],
-  ["科技大厂", ["Google", "Microsoft", "Amazon", "Apple"]],
+  ["科技大厂", ["Google", "Microsoft", "Amazon", "Apple", "ByteDance", "TikTok", "Tencent"]],
   ["其他科技公司（只收 AI 岗位）", [
     "Anduril", "Applied Intuition", "Baba", "Canva", "ClickHouse", "Crusoe", "Databricks", "Discord",
     "LatchBio", "NewLimit", "Notion", "Panthalassa", "Ramp", "Ripple", "Stripe", "TensorWave", "Verda",
