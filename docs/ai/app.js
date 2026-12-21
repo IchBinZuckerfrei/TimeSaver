@@ -5,33 +5,39 @@ const ORG_ZH = {
   "OpenAI": "OpenAI", "Anthropic": "Anthropic", "Google DeepMind": "谷歌 DeepMind",
   "Google": "谷歌", "Microsoft": "微软", "Amazon": "亚马逊（含 AWS）", "Apple": "苹果",
   "ByteDance": "字节跳动（含国内社招）", "TikTok": "TikTok", "Tencent": "腾讯",
+  "Longrun": "Longrun（原 Magic）", "doubleAI": "doubleAI（AAI，AA-I Technologies）",
+  "EvolutionaryScale": "EvolutionaryScale（已并入 Biohub）", "Superhuman": "Superhuman（原 Grammarly）",
+  "Subquadratic": "Subquadratic（SubQ）", "Tripo AI": "Tripo AI（VAST）",
 };
 const GROUPS = [
   ["AI 实验室", ["OpenAI", "Anthropic", "Google DeepMind"]],
   ["新兴 AI 实验室", [
-    "Adaption Labs", "Aire", "AMI Labs", "Arcee AI", "Axiom Math", "Basecamp Research", "Cartesia",
-    "Chai Discovery", "Cohere", "CuspAI", "DiscoveryLoop", "Eka Robotics", "Embo", "Engram",
-    "Fundamental", "Generalist AI", "Genesis AI", "Goodfire", "H Company", "Hark", "Harmonic",
-    "Humans&", "Imbue", "Inception Labs", "Ineffable Intelligence", "Inflection AI", "Inherent",
-    "Isomorphic Labs", "Lila Sciences", "Liquid AI", "Luma AI", "Mind Robotics", "Mirendil",
-    "Nous Research", "Odyssey", "Periodic Labs", "Physical Intelligence",
-    "Physical Superintelligence", "Poetiq", "Poolside", "Prime Intellect", "Radical Numerics",
-    "Recursive Superintelligence", "Reflection AI", "Reka", "Rhoda AI", "River AI", "Sarvam AI",
-    "Scaled Cognition", "Stability AI", "Thinking Machines Lab", "Veeda AI", "Warp Sciences",
-    "World Labs", "Xaira Therapeutics", "Zyphra"
+    "Adaption Labs", "AI21 Labs", "Aire", "AMI Labs", "Applied Compute", "Arcee AI", "Axiom Math",
+    "Basecamp Research", "Cartesia", "Chai Discovery", "Cohere", "CuspAI", "DiscoveryLoop",
+    "doubleAI", "Dream Labs", "Edison Scientific", "Eka Robotics", "Elorian", "Embo", "Emulate",
+    "Engram", "EvolutionaryScale", "Fundamental", "Fundamental Research Labs", "General Intuition",
+    "Generalist AI", "Genesis AI", "Goodfire", "H Company", "Hark", "Harmonic", "Humans&", "Imbue",
+    "Inception Labs", "Ineffable Intelligence", "Inflection AI", "Inherent", "Isara",
+    "Isomorphic Labs", "Kyutai", "Lila Sciences", "Liquid AI", "Longrun", "Luma AI",
+    "Mind Robotics", "Mirendil", "Mistral AI", "Ndea", "Nous Research", "Odyssey", "Periodic Labs",
+    "Physical Intelligence", "Physical Superintelligence", "Poetiq", "Poolside", "Prime Intellect",
+    "Radical Numerics", "Recursive Superintelligence", "Reflection AI", "Reka", "Rhoda AI",
+    "River AI", "Sakana AI", "Sarvam AI", "Scaled Cognition", "Skild AI", "SSI", "Stability AI",
+    "Subquadratic", "Thinking Machines Lab", "Veeda AI", "Warp Sciences", "World Labs",
+    "Xaira Therapeutics", "Zyphra"
   ]],
   ["AI 创业公司", [
     "Aaru", "AGI Inc", "Baseten", "Bolt", "Cognition", "ElevenLabs", "fal", "Fireworks AI", "Forus",
-    "Harvey", "Higgsfield", "Legora", "Mercor", "Midjourney", "Modal", "Modular", "OpenArt",
-    "Outset", "Peec AI", "Perplexity", "Pika", "Rogo", "Runway", "Scale AI", "Serval", "Sierra",
-    "Simile", "Suno", "Surge AI", "Taste Labs", "Tessera Labs", "Together AI", "Typesafe",
-    "Wispr Flow"
+    "Gradium", "Gray Swan AI", "Harvey", "Higgsfield", "Legora", "Mercor", "Midjourney", "Modal",
+    "Modular", "OpenArt", "Outset", "Peec AI", "Perplexity", "Pika", "Rogo", "Runway", "Scale AI",
+    "Serval", "Sierra", "Simile", "Suno", "Surge AI", "Taste Labs", "Tessera Labs", "Together AI",
+    "Tripo AI", "Typesafe", "Unconventional AI", "Wispr Flow"
   ]],
   ["科技大厂", ["Google", "Microsoft", "Amazon", "Apple", "ByteDance", "TikTok", "Tencent"]],
   ["其他科技公司（只收 AI 岗位）", [
-    "Anduril", "Applied Intuition", "Baba", "Canva", "ClickHouse", "Crusoe", "Databricks",
-    "Discord", "LatchBio", "NewLimit", "Notion", "Panthalassa", "Ramp", "Ripple", "Rippling",
-    "Stripe", "TensorWave", "Verda", "Waymo"
+    "Anduril", "Applied Intuition", "Baba", "Canva", "ClickHouse", "Crusoe", "Databricks", "Deel",
+    "Discord", "Erebor", "LatchBio", "Merge Labs", "NewLimit", "Notion", "Panthalassa", "Ramp",
+    "Ripple", "Rippling", "Stripe", "Superhuman", "TensorWave", "Verda", "Waymo"
   ]],
 ];
 // tracks are assigned by scraper/roles.py; software-engineering titles are not in the data at all

@@ -1,7 +1,8 @@
 """Ashby with pay ranges. scraper/boards.ashby() doesn't request compensation and
 scraper.common.job() has no pay field, so OpenAI's board is read here; the rest of the posting
-is built the same way. Also SmartRecruiters, Gem, Rippling's ATS and ByteDance's own hiring system
-(jobs.bytedance.com, lifeattiktok.com)."""
+is built the same way. Also SmartRecruiters, Gem, Rippling's ATS, Homerun, Comeet, Deel's ATS and
+ByteDance's own hiring system (jobs.bytedance.com, lifeattiktok.com)."""
+import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 
 from scraper.boards import ASHBY_TYPES
@@ -95,6 +96,73 @@ def rippling(org: str, board: str) -> list:
     return out
 
 
+def homerun(org: str, slug: str) -> list:
+    """Homerun's public Atom feed (feed.homerun.co/<slug>; boards at <slug>.homerun.co), with
+    department, location, type and the description."""
+    r = session.get("https://feed.homerun.co/" + slug, timeout=TIMEOUT)
+    r.raise_for_status()
+    ns = {"a": "http://www.w3.org/2005/Atom"}
+    out = []
+    for e in ET.fromstring(r.content).findall("a:entry", ns):
+        def text(path):
+            return (e.findtext(path, default="", namespaces=ns) or "").strip()
+        link = e.find("a:link", ns)
+        out.append(job(org, text("a:id"), text("a:title"),
+                       link.get("href") if link is not None else "https://%s.homerun.co/" % slug,
+                       location=text("a:location/a:name"), grade=text("a:type/a:name"),
+                       unit=text("a:department/a:name"), posted=iso_date(text("a:updated")[:10]),
+                       description=text("a:description") or text("a:content")))
+    return out
+
+
+def comeet(org: str, company: str, token: str) -> list:
+    """Comeet careers API (www.comeet.co/careers-api/2.0); the company uid and token are public in
+    the company's careers page. details=true adds the description sections."""
+    r = session.get("https://www.comeet.co/careers-api/2.0/company/%s/positions" % company,
+                    params={"token": token, "details": "true"}, timeout=TIMEOUT)
+    r.raise_for_status()
+    out = []
+    for p in r.json():
+        loc = p.get("location") or {}
+        where = loc.get("name") or ""
+        if loc.get("is_remote") and "remote" not in where.lower():
+            where = (where + " (remote)").strip()
+        out.append(job(org, p["uid"], p.get("name", ""),
+                       p.get("url_active_page") or p.get("url_comeet_hosted_page") or "",
+                       location=where, grade=p.get("employment_type") or "",
+                       unit=p.get("department") or "", posted=iso_date(p.get("time_updated") or ""),
+                       description="\n".join("<h3>%s</h3>%s" % (d.get("name", ""), d.get("value") or "")
+                                             for d in p.get("details") or [])))
+    return out
+
+
+def deel_ats(org: str, organization: str, board: str, slug: str) -> list:
+    """Deel's own ATS (jobs.deel.com/<slug>): its guest API lists every published posting of a job
+    board with the full description; the organization and board ids are in the careers page."""
+    r = session.get("https://api-prod.letsdeel.com/deelapi/guest/ats/organizations/%s/job_boards/%s"
+                    "/job_postings" % (organization, board), timeout=TIMEOUT)
+    r.raise_for_status()
+    out = []
+    for p in r.json():
+        jb = p.get("job") or {}
+        locs = [((l or {}).get("location") or {}).get("name") or "" for l in jb.get("jobLocations") or []]
+        loc = "; ".join(dict.fromkeys(x for x in locs if x))
+        if jb.get("workArrangementEnum") == "REMOTE" and "remote" not in loc.lower():
+            loc = (loc + " (remote)").strip()
+        kinds = [((t or {}).get("employmentType") or {}).get("name") or ""
+                 for t in jb.get("jobEmploymentTypes") or []]
+        units = [((d or {}).get("department") or (d or {}).get("team") or {}).get("name") or ""
+                 for d in (jb.get("jobDepartments") or []) + (jb.get("jobTeams") or [])]
+        units = [x for x in units if x != "Org Department"]  # Deel's placeholder department
+        out.append(job(org, p["id"], (p.get("title") or "").strip(),
+                       "https://jobs.deel.com/%s/job-details/%s/overview" % (slug, p["id"]),
+                       location=loc, grade=", ".join(x for x in kinds if x),
+                       unit=" · ".join(dict.fromkeys(x for x in units if x)),
+                       posted=iso_date(p.get("createdAt") or ""),
+                       description=p.get("richtextDescription") or ""))
+    return out
+
+
 SR = "https://api.smartrecruiters.com/v1/companies/%s/postings"
 
 
@@ -128,23 +196,27 @@ def smartrecruiters_describe(company: str, j: dict) -> str:
 
 
 def bytedance_ats(org: str, host: str, site: str, url: str, lang: str = "en-US",
-                  per_page: int = 100) -> list:
-    """ByteDance's own hiring system, shared by jobs.bytedance.com and lifeattiktok.com:
-    POST /api/v1/search/job/posts after fetching a CSRF token (the site's own form token, as for
-    SuccessFactors). `site` is the website-path header ("en" = ByteDance global, "society" =
-    ByteDance China experienced hires, "tiktok" = TikTok); url % id is the posting page.
+                  per_page: int = 100, portal_type: int = 2, headers: dict = None) -> list:
+    """ByteDance's own hiring system, shared by jobs.bytedance.com and lifeattiktok.com and sold as
+    Feishu Hire (飞书招聘, <tenant>.jobs.feishu.cn; there portal_type 6 and the portal-channel /
+    portal-platform headers): POST /api/v1/search/job/posts after fetching a CSRF token (the
+    site's own form token, as for SuccessFactors). `site` is the website-path header ("en" =
+    ByteDance global, "society" = ByteDance China experienced hires, "tiktok" = TikTok, "index" =
+    a Feishu tenant's main portal); url % id is the posting page.
     The list carries the full description and requirements; no closing date."""
     h = {"Content-Type": "application/json", "Referer": "https://%s/" % host, "Origin": "https://%s" % host,
          "website-path": site, "Accept-Language": lang}
+    h.update(headers or {})
     r = session.post("https://%s/api/v1/csrf/token" % host, json={"portal_entrance": 1}, headers=h,
                      timeout=TIMEOUT)
     r.raise_for_status()
-    h["x-csrf-token"] = (r.json().get("data") or {}).get("token") or ""
+    h["x-csrf-token"] = ((r.json().get("data") or {}).get("token") or r.cookies.get("atsx-csrf-token")
+                         or "")
     out, seen, offset, total = [], set(), 0, None
     while total is None or offset < total:
         body = {"keyword": "", "limit": per_page, "offset": offset, "job_category_id_list": [],
                 "location_code_list": [], "subject_id_list": [], "recruitment_id_list": [],
-                "portal_type": 2, "job_function_id_list": [], "portal_entrance": 1}
+                "portal_type": portal_type, "job_function_id_list": [], "portal_entrance": 1}
         r = session.post("https://%s/api/v1/search/job/posts" % host, json=body, headers=h, timeout=TIMEOUT)
         r.raise_for_status()
         d = r.json()

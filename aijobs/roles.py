@@ -19,20 +19,24 @@ AI_LABS = {"Anthropic", "OpenAI", "Google DeepMind"}
 # Other watch-list companies (fintech, general software, autonomy, GPU clouds, biotech) are
 # not listed, so only postings naming AI in the title or team are kept there.
 AI_NATIVE = {
-    "AGI Inc", "AMI Labs", "Aaru", "Adaption Labs", "Aire", "Arcee AI", "Axiom Math",
-    "Basecamp Research", "Baseten", "Bolt", "Cartesia", "Chai Discovery", "Cognition", "Cohere",
-    "CuspAI", "DiscoveryLoop", "Eka Robotics", "ElevenLabs", "Embo", "Engram", "Fireworks AI",
-    "Forus", "Fundamental", "Generalist AI", "Genesis AI", "Goodfire", "H Company", "Hark",
+    "AGI Inc", "AI21 Labs", "AMI Labs", "Aaru", "Adaption Labs", "Aire", "Applied Compute",
+    "Arcee AI", "Axiom Math", "Basecamp Research", "Baseten", "Bolt", "Cartesia", "Chai Discovery",
+    "Cognition", "Cohere", "CuspAI", "DiscoveryLoop", "Dream Labs", "Edison Scientific",
+    "Eka Robotics", "ElevenLabs", "Elorian", "Embo", "Emulate", "Engram", "EvolutionaryScale",
+    "Fireworks AI", "Forus", "Fundamental", "Fundamental Research Labs", "General Intuition",
+    "Generalist AI", "Genesis AI", "Goodfire", "Gradium", "Gray Swan AI", "H Company", "Hark",
     "Harmonic", "Harvey", "Higgsfield", "Humans&", "Imbue", "Inception Labs",
-    "Ineffable Intelligence", "Inflection AI", "Inherent", "Isomorphic Labs", "Legora",
-    "Lila Sciences", "Liquid AI", "Luma AI", "Mercor", "Midjourney", "Mind Robotics", "Mirendil",
-    "Modal", "Modular", "Nous Research", "Odyssey", "OpenArt", "Outset", "Peec AI", "Periodic Labs",
-    "Perplexity", "Physical Intelligence", "Physical Superintelligence", "Pika", "Poetiq",
-    "Poolside", "Prime Intellect", "Radical Numerics", "Recursive Superintelligence",
-    "Reflection AI", "Reka", "Rhoda AI", "River AI", "Rogo", "Runway", "Sarvam AI", "Scale AI",
-    "Scaled Cognition", "Serval", "Sierra", "Simile", "Stability AI", "Suno", "Surge AI",
-    "Taste Labs", "Tessera Labs", "Thinking Machines Lab", "Together AI", "Typesafe", "Veeda AI",
-    "Warp Sciences", "Wispr Flow", "World Labs", "Xaira Therapeutics", "Zyphra", "fal",
+    "Ineffable Intelligence", "Inflection AI", "Inherent", "Isara", "Isomorphic Labs", "Kyutai",
+    "Legora", "Lila Sciences", "Liquid AI", "Longrun", "Luma AI", "Mercor", "Midjourney",
+    "Mind Robotics", "Mirendil", "Mistral AI", "Modal", "Modular", "Ndea", "Nous Research",
+    "Odyssey", "OpenArt", "Outset", "Peec AI", "Periodic Labs", "Perplexity",
+    "Physical Intelligence", "Physical Superintelligence", "Pika", "Poetiq", "Poolside",
+    "Prime Intellect", "Radical Numerics", "Recursive Superintelligence", "Reflection AI", "Reka",
+    "Rhoda AI", "River AI", "Rogo", "Runway", "SSI", "Sakana AI", "Sarvam AI", "Scale AI",
+    "Scaled Cognition", "Serval", "Sierra", "Simile", "Skild AI", "Stability AI", "Subquadratic",
+    "Suno", "Surge AI", "Taste Labs", "Tessera Labs", "Thinking Machines Lab", "Together AI",
+    "Tripo AI", "Typesafe", "Unconventional AI", "Veeda AI", "Warp Sciences", "Wispr Flow",
+    "World Labs", "Xaira Therapeutics", "Zyphra", "doubleAI", "fal",
 }
 
 AI = re.compile(

@@ -4,26 +4,28 @@ AI roles at big tech companies and AI labs, **without software engineering**, sh
 「AI 岗位」 tab of the site (`docs/ai/`, data in `docs/ai/data/`). Same pipeline as `scraper/`
 (international organizations): `aijobs/{run,details,translate,pending,daily}.py` are adapted copies;
 `scraper.common`, `scraper.boards` and `scraper.llm` are imported, not copied (`aijobs/boards.py`
-adds Ashby pay ranges, SmartRecruiters, Gem, Rippling's ATS and ByteDance's hiring system).
+adds Ashby pay ranges, SmartRecruiters, Gem, Rippling's ATS, Homerun, Comeet, Deel's ATS and
+ByteDance's hiring system, which Feishu Hire 飞书招聘 also runs).
 
 Sources: one module per company in `aijobs/sources/`: OpenAI, Anthropic, Google DeepMind, Google,
 Microsoft, Amazon, Apple, ByteDance (global site plus the China experienced-hire site 社招; campus
 hiring 校招 is not read), TikTok (both over `aijobs.boards.bytedance_ats`), Tencent (腾讯, its
-careers JSON API), plus the user's watch list (about 100 AI labs, AI startups and tech
-companies, each a few lines over `aijobs.boards.ashby`, `scraper.boards.greenhouse`,
-`aijobs.boards.smartrecruiters`, `.gem` or `.rippling`); `python3 -m aijobs.run openai apple`
-tests modules without writing files. Watch-list labs and AI-native companies are in
-`roles.AI_NATIVE` (all postings count as AI roles); the other watch-list companies only keep
-postings naming AI. New companies also go in `GROUPS` in `docs/ai/app.js`. Not found on Ashby,
-Greenhouse, Lever (US and EU), Workable, Gem, Recruitee, Personio or Rippling (checked
-2026-12-21; stealth or own site): Mistral, SSI, Skild AI, Deel, Superhuman, Decart, Sakana, AI21,
-Kyutai, EvolutionaryScale, Tripo AI, Glov, Erebor, Gray Swan, Roze, Project Prometheus, General
-Intuition, Flapping Airplanes, Unconventional AI, Core Automation, Emulate, Applied Compute,
-Flourish, Magic, Arda, Fundamental Research Labs, Ndea, AAI, Essential AI, Merge Labs, Isara,
-Intelligent Machines, Dream Labs, Elorian, Standard Intelligence, EquiLibre, Subquadratic,
-Gradium, Corma, Revolution Labs, Sooth Labs, Edison Scientific. Same-name boards that belong to
-other companies: Ashby `magic` (Loyalist), `merge` (Merge API), `vastai` (Vast.ai, not Tripo's
-VAST), Greenhouse `flourish` (a fintech).
+careers JSON API), plus the user's watch list (about 130 AI labs, AI startups and tech
+companies, most a few lines over a board adapter; Sakana AI, Dream Labs, Fundamental Research
+Labs and Ndea read their own server-rendered careers pages, doubleAI its site's JSON);
+`python3 -m aijobs.run openai apple` tests modules without writing files. Watch-list labs and
+AI-native companies are in `roles.AI_NATIVE` (all postings count as AI roles); the other
+watch-list companies only keep postings naming AI. New companies also go in `GROUPS` (and, if
+renamed, `ORG_ZH`) in `docs/ai/app.js`. Board slugs are often not the company name ("Gray Swan
+AI", "mistral.ai", "skildai-careers"): start from the company's careers page. Renamed or merged:
+Magic is Longrun, AAI is doubleAI, EvolutionaryScale hires through Biohub (AI departments only),
+Subquadratic is SubQ, Grammarly is Superhuman. Boards added while empty: SSI (its one posting is
+unlisted), Isara, Erebor, Emulate, Arcee AI. No public listing (checked 2026-12-21): Decart
+(Amazon took its team), Glov (now Gengage), Roze, Flapping Airplanes, Core Automation, Flourish,
+Arda, Essential AI (team joined NVIDIA), Intelligent Machines, Standard Intelligence, EquiLibre,
+Corma, Sooth Labs, Revolution Labs (insolvent); Project Prometheus (prometheus.ai) answers a
+Vercel checkpoint (429). Same-name boards that belong to other companies: Ashby `magic`
+(Loyalist), `merge` (Merge API), `vastai` (Vast.ai, not Tripo's VAST), Greenhouse `flourish`.
 Google and DeepMind share one read of Google Careers (`aijobs/google_careers.py`).
 Not covered: Meta (metacareers.com answers 400 to non-browser requests) and NVIDIA (Workday 429).
 No bot-protection workarounds.
