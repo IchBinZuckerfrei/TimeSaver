@@ -18,6 +18,13 @@ from scraper import details, sources, translate
 
 RETRY_PAUSE = 90  # seconds
 DATA = Path(__file__).resolve().parent.parent / "docs" / "data" / "jobs.json"
+# postings the user doesn't want listed (by title): drivers, incl. Driver/Clerk and Spanish/French
+UNWANTED = re.compile(r"(?i)\bdrivers?\b(?! of\b)|\bchofer|\bconduct(or|ora|or\(a\)) vehicular|"
+                      r"\bchauffeur")
+
+
+def wanted(j: dict) -> bool:
+    return not UNWANTED.search(j.get("title") or "")
 
 
 DESCRIBERS = {}  # org -> the source module's describe(job), if it has one
@@ -84,11 +91,11 @@ def main(argv):
                        "last_ok": now if err is None else old["sources"].get(org, {}).get("last_ok")}
         if err is not None:
             # keep last known postings for a failing source instead of dropping them
-            jobs += [j for j in old["jobs"] if j["org"] == org]
+            jobs += [j for j in old["jobs"] if j["org"] == org and wanted(j)]
             continue
         seen = set()
         for j in fetched:
-            if j["id"] in seen:
+            if j["id"] in seen or not wanted(j):
                 continue
             seen.add(j["id"])
             seen_before = prev.get(j["id"]) or prev_url.get(j["url"]) or {}
