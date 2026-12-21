@@ -29,6 +29,14 @@ data, business, other), `kind` ("intern" or "") and `regions` (us, europe, china
 the site's filters. After changing rules, re-run `python3 -m aijobs.run` (Claude extras are cached
 by job id, so only new postings cost calls).
 
+Postings whose JD **requires a PhD** (or being a PhD student) with no alternative are left out
+(user's rule): `roles.phd_required()` reads the Chinese `degree` text from the Claude extras
+("…博士（必需）" counts; "博士，或硕士加 4 年经验", "博士或同等经验", "（优先）" do not; J.D./M.D./
+postdoc are not a PhD). `run.py` applies it after the details merge, so the caches keep those
+postings (no re-reads) and a posting not read yet stays until its degree is known; per-source
+counts go to `sources[org]["phd"]`, shown on the site. Deadlines: most tech boards state none;
+the site shows 「未注明截止日期」 then.
+
 ## Claude extras
 
 `aijobs/details.py` writes `yoe`, two-sentence Chinese `summary`, `degree` (Chinese, required vs.

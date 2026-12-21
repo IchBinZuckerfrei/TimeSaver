@@ -86,9 +86,16 @@ def main(argv):
     for j in jobs:
         j["title_zh"] = zh.get(j["title"], "")
         details.merge(j, extra.get(j["id"], {}))
+    # postings whose JD requires a PhD are left out (the caches above keep them, so they are not read
+    # again); a posting not read yet stays until its degree requirement is known
+    phd = [j for j in jobs if roles.phd_required(j.get("degree", ""))]
+    jobs = [j for j in jobs if not roles.phd_required(j.get("degree", ""))]
+    for org, s in status.items():
+        s["phd"] = sum(1 for j in phd if j["org"] == org)
     DATA.write_text(json.dumps({"updated": now, "sources": status, "jobs": jobs},
                                ensure_ascii=False, indent=1))
-    print(f"{len(jobs)} jobs; failing: {[o for o, s in status.items() if not s['ok']]}")
+    print(f"{len(jobs)} jobs ({len(phd)} requiring a PhD left out); "
+          f"failing: {[o for o, s in status.items() if not s['ok']]}")
 
 
 if __name__ == "__main__":

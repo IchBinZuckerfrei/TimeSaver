@@ -92,6 +92,7 @@ const isOpen = (j, now) => { const c = closesAt(j); return c === null || c > now
 // posted within 7 days (first seen, when the board gives no date)
 const postedAt = j => /^\d{4}-\d\d-\d\d$/.test(j.posted || "") ? Date.parse(j.posted + "T00:00:00Z") : Date.parse(j.first_seen);
 const isRecent = (j, now) => now - postedAt(j) <= 7 * DAY;
+const closesSoon = (j, now) => { const c = closesAt(j); return c !== null && c > now && c - now <= 7 * DAY; };
 const region = () => $("region")?.value || "all";
 // "new" = first seen after the visit before this data update; stays put when the page is reloaded
 const isNew = j => !!state.newSince && j.first_seen > state.newSince;
@@ -105,7 +106,7 @@ function leftText(ms) {
 
 function deadlineHtml(j) {
   const t = closesAt(j);
-  if (t === null) return "";  // technology companies rarely state a closing date
+  if (t === null) return '<div class="due none" title="招聘信息没有写截止日期，科技公司大多滚动招聘、招满即止"><span class="left">未注明截止日期</span></div>';
   const ms = t - Date.now();
   const cls = ms <= 0 ? "closed" : ms <= 3 * DAY ? "urgent hot" : ms <= 7 * DAY ? "urgent" : "";
   let when;
@@ -151,6 +152,7 @@ function render(keep) {
     (!openOnly || isOpen(j, now)) &&
     (state.quick !== "new" || isNew(j)) &&
     (state.quick !== "recent" || isRecent(j, now)) &&
+    (state.quick !== "soon" || closesSoon(j, now)) &&
     (state.kind === "all" || kindOf(j) === state.kind) &&
     (state.track === "all" || j.track === state.track) &&
     (region() === "all" || (j.regions || ["other"]).includes(region())) &&
@@ -159,7 +161,8 @@ function render(keep) {
       j.yoe, j.degree, j.salary].join(" ").toLowerCase().includes(q)));
 
   const sort = $("sort")?.value || "marked";
-  if (sort === "posted") rows.sort((a, b) => postedAt(b) - postedAt(a) || b.first_seen.localeCompare(a.first_seen));
+  if (sort === "deadline") rows.sort((a, b) => (closesAt(a) ?? Infinity) - (closesAt(b) ?? Infinity));
+  else if (sort === "posted") rows.sort((a, b) => postedAt(b) - postedAt(a) || b.first_seen.localeCompare(a.first_seen));
   else if (sort === "org") rows.sort((a, b) => a.org.localeCompare(b.org) || b.first_seen.localeCompare(a.first_seen));
   else if (sort === "marked") rows.sort((a, b) => b.mark.at.localeCompare(a.mark.at));
   else rows.sort((a, b) => b.first_seen.localeCompare(a.first_seen) || postedAt(b) - postedAt(a));
@@ -243,9 +246,10 @@ function showMore(n = PAGE) {
   state.shown = Math.min(rows.length, start + n);
   $("list").insertAdjacentHTML("beforeend", rows.slice(start, state.shown).map(cardHtml).join(""));
   const left = rows.length - state.shown;
-  $("count").innerHTML = VIEW === "main" && filtersActive()
+  $("count").innerHTML = (VIEW === "main" && filtersActive()
     ? `筛选出 <b>${num(rows.length)}</b> 个岗位`
-    : `共 <b>${num(rows.length)}</b> 个岗位`;
+    : `共 <b>${num(rows.length)}</b> 个岗位`) +
+    (VIEW === "main" && state.phd ? `<span class="phd-note" title="学历要求写明必须有博士学位（或在读博士）、且不接受硕士/学士或同等经验替代的岗位，不在列表里">已排除 ${num(state.phd)} 个硬性要求博士的岗位</span>` : "");
   $("clear").hidden = !filtersActive();
   $("more").hidden = !left;
   $("more").textContent = `再显示 ${Math.min(left, PAGE)} 个（还剩 ${num(left)} 个）`;
@@ -266,7 +270,8 @@ function updateStats() {
   if (!$("stats") || !state.jobs.length) return;
   const now = Date.now(), m = marks.all();
   const open = state.jobs.filter(j => !m[j.id] && isOpen(j, now));
-  const n = { all: open.length, new: open.filter(isNew).length, recent: open.filter(j => isRecent(j, now)).length };
+  const n = { all: open.length, new: open.filter(isNew).length, recent: open.filter(j => isRecent(j, now)).length,
+    soon: open.filter(j => closesSoon(j, now)).length };
   $("stats").querySelectorAll("button[data-v]").forEach(b => {
     const v = b.dataset.v;
     b.querySelector("b").textContent = num(n[v]);
@@ -334,6 +339,7 @@ function renderOrgs(sources) {
     const bad = !sources[o].ok;
     const s = sources[o];
     const tip = (ORG_ZH[o] || o) + (s.fetched ? ` · 招聘网站共 ${s.fetched} 个岗位，其中 AI 相关、非软件工程 ${s.count} 个` : "") +
+      (s.phd ? `，另有 ${s.phd} 个硬性要求博士学位的已排除` : "") +
       (bad ? " · 最近一次抓取失败：" + s.error : "");
     return `<button type="button" class="chip${bad ? " bad" : ""}" style="--h:${hue(o)}" data-org="${esc(o)}" aria-pressed="false"
       title="${esc(tip)}"><span class="d"></span>${esc(o)}<span class="n">${counts[o] || 0}</span></button>`;
@@ -409,6 +415,7 @@ function setupStats() {
     const v = b.dataset.v === "all" || state.quick === b.dataset.v ? "" : b.dataset.v;
     state.quick = v;
     if (v === "recent") $("sort").value = "posted";
+    if (v === "soon") $("sort").value = "deadline";
     render();
     const r = $("list").getBoundingClientRect();
     if (v && r.top > innerHeight * .75) $("list").scrollIntoView({ behavior: reduceMotion() ? "auto" : "smooth" });
@@ -480,6 +487,7 @@ async function init() {
     const data = await r.json();
     state.jobs = data.jobs;
     state.live = new Set(data.jobs.map(j => j.id));
+    state.phd = Object.values(data.sources || {}).reduce((n, s) => n + (s.phd || 0), 0);
     if (VIEW === "main") {
       // move the "new" cutoff only when the data changed, so a reload keeps today's new postings marked
       if (store.get("seenData") !== data.updated) {

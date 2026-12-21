@@ -150,6 +150,32 @@ def track(title: str) -> str:
     return next((name for name, rx in TRACKS if rx.search(title)), "other")
 
 
+# Hard PhD requirement, read from the Chinese `degree` text that aijobs/details.py extracts from the
+# JD ("…博士（必需）；…硕士（优先）"). A clause counts when it names a doctorate, is not marked as
+# preferred, and offers no alternative (a Master's / Bachelor's, or equivalent experience).
+PHD_ALT = re.compile(r"硕士|学士|本科|大专|研究生|其他学位|或相当|或.{0,12}经验|"
+                     r"同等[^，；]{0,4}(经验|学历|教育|资历)")
+PHD_SOFT = re.compile(r"优先|加分|理想|欢迎|未明确|方向性|非必需|不要求")
+NOT_PHD = re.compile(r"法学博士|医学博士|博士后|\bJ\.?D\.?\b|\bM\.?D\.?\b")
+
+
+def _clauses(degree: str) -> list:
+    out = []
+    for c in re.split(r"[；;]", degree or ""):
+        c = c.strip()
+        if out and re.match(r"(或|另)", c):
+            out[-1] += "；" + c  # "博士；或硕士加 4 年经验" is one requirement
+        elif c:
+            out.append(c)
+    return out
+
+
+def phd_required(degree: str) -> bool:
+    """True when the JD requires a PhD (or being a PhD student) with no alternative."""
+    return any("博士" in NOT_PHD.sub("", c) and not PHD_SOFT.search(c) and not PHD_ALT.search(c)
+               for c in _clauses(degree))
+
+
 def regions(location: str) -> list:
     return [name for name, rx in REGIONS if rx.search(location or "")] or ["other"]
 

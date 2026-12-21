@@ -7,7 +7,8 @@
    "count": 26,
    "fetched": 38,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Adaption Labs": {
    "ok": true,
@@ -15,7 +16,8 @@
    "count": 6,
    "fetched": 9,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "AGI Inc": {
    "ok": true,
@@ -23,7 +25,8 @@
    "count": 3,
    "fetched": 5,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Aire": {
    "ok": true,
@@ -31,7 +34,8 @@
    "count": 0,
    "fetched": 1,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Amazon": {
    "ok": true,
@@ -39,7 +43,8 @@
    "count": 871,
    "fetched": 6738,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 50
   },
   "AMI Labs": {
    "ok": true,
@@ -47,7 +52,8 @@
    "count": 5,
    "fetched": 9,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Anduril": {
    "ok": true,
@@ -55,7 +61,8 @@
    "count": 35,
    "fetched": 2643,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 4
   },
   "Anthropic": {
    "ok": true,
@@ -63,7 +70,8 @@
    "count": 444,
    "fetched": 722,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 11
   },
   "Apple": {
    "ok": true,
@@ -71,7 +79,8 @@
    "count": 131,
    "fetched": 250,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 2
   },
   "Applied Intuition": {
    "ok": true,
@@ -79,7 +88,8 @@
    "count": 20,
    "fetched": 243,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 1
   },
   "Axiom Math": {
    "ok": true,
@@ -87,7 +97,8 @@
    "count": 1,
    "fetched": 3,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Baba": {
    "ok": true,
@@ -95,7 +106,8 @@
    "count": 0,
    "fetched": 16,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Basecamp Research": {
    "ok": true,
@@ -103,7 +115,8 @@
    "count": 6,
    "fetched": 10,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Baseten": {
    "ok": true,
@@ -111,7 +124,8 @@
    "count": 62,
    "fetched": 111,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Bolt": {
    "ok": true,
@@ -119,7 +133,8 @@
    "count": 2,
    "fetched": 2,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Canva": {
    "ok": true,
@@ -127,7 +142,8 @@
    "count": 0,
    "fetched": 39,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Cartesia": {
    "ok": true,
@@ -135,7 +151,8 @@
    "count": 17,
    "fetched": 23,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Chai Discovery": {
    "ok": true,
@@ -143,7 +160,8 @@
    "count": 18,
    "fetched": 24,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "ClickHouse": {
    "ok": true,
@@ -151,7 +169,8 @@
    "count": 10,
    "fetched": 227,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Cognition": {
    "ok": true,
@@ -159,7 +178,8 @@
    "count": 146,
    "fetched": 180,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Cohere": {
    "ok": true,
@@ -167,7 +187,8 @@
    "count": 90,
    "fetched": 135,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Crusoe": {
    "ok": true,
@@ -175,7 +196,8 @@
    "count": 9,
    "fetched": 245,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "CuspAI": {
    "ok": true,
@@ -183,7 +205,8 @@
    "count": 19,
    "fetched": 27,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Databricks": {
    "ok": true,
@@ -191,7 +214,8 @@
    "count": 48,
    "fetched": 744,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Google DeepMind": {
    "ok": true,
@@ -199,7 +223,8 @@
    "count": 108,
    "fetched": 135,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Discord": {
    "ok": true,
@@ -207,7 +232,8 @@
    "count": 1,
    "fetched": 23,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Eka Robotics": {
    "ok": true,
@@ -215,7 +241,8 @@
    "count": 6,
    "fetched": 14,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "ElevenLabs": {
    "ok": true,
@@ -223,7 +250,8 @@
    "count": 52,
    "fetched": 87,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Embo": {
    "ok": true,
@@ -231,7 +259,8 @@
    "count": 4,
    "fetched": 8,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Engram": {
    "ok": true,
@@ -239,7 +268,8 @@
    "count": 2,
    "fetched": 6,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "fal": {
    "ok": true,
@@ -247,7 +277,8 @@
    "count": 39,
    "fetched": 56,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Fireworks AI": {
    "ok": true,
@@ -255,7 +286,8 @@
    "count": 59,
    "fetched": 102,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Forus": {
    "ok": true,
@@ -263,7 +295,8 @@
    "count": 35,
    "fetched": 53,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Fundamental": {
    "ok": true,
@@ -271,7 +304,8 @@
    "count": 13,
    "fetched": 18,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Generalist AI": {
    "ok": true,
@@ -279,7 +313,8 @@
    "count": 16,
    "fetched": 35,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Genesis AI": {
    "ok": true,
@@ -287,7 +322,8 @@
    "count": 28,
    "fetched": 66,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Goodfire": {
    "ok": true,
@@ -295,7 +331,8 @@
    "count": 10,
    "fetched": 16,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Google": {
    "ok": true,
@@ -303,7 +340,8 @@
    "count": 300,
    "fetched": 2523,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 6
   },
   "H Company": {
    "ok": true,
@@ -311,7 +349,8 @@
    "count": 21,
    "fetched": 26,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Hark": {
    "ok": true,
@@ -319,7 +358,8 @@
    "count": 25,
    "fetched": 76,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Harmonic": {
    "ok": true,
@@ -327,7 +367,8 @@
    "count": 5,
    "fetched": 13,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Harvey": {
    "ok": true,
@@ -335,7 +376,8 @@
    "count": 156,
    "fetched": 317,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Higgsfield": {
    "ok": true,
@@ -343,7 +385,8 @@
    "count": 71,
    "fetched": 103,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Humans&": {
    "ok": true,
@@ -351,7 +394,8 @@
    "count": 0,
    "fetched": 2,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Imbue": {
    "ok": true,
@@ -359,7 +403,8 @@
    "count": 2,
    "fetched": 3,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Ineffable Intelligence": {
    "ok": true,
@@ -367,7 +412,8 @@
    "count": 0,
    "fetched": 4,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Inflection AI": {
    "ok": true,
@@ -375,7 +421,8 @@
    "count": 2,
    "fetched": 4,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Inherent": {
    "ok": true,
@@ -383,7 +430,8 @@
    "count": 0,
    "fetched": 0,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Isomorphic Labs": {
    "ok": true,
@@ -391,7 +439,8 @@
    "count": 28,
    "fetched": 38,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "LatchBio": {
    "ok": true,
@@ -399,7 +448,8 @@
    "count": 17,
    "fetched": 53,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Legora": {
    "ok": true,
@@ -407,7 +457,8 @@
    "count": 178,
    "fetched": 319,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Lila Sciences": {
    "ok": true,
@@ -415,7 +466,8 @@
    "count": 57,
    "fetched": 94,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Liquid AI": {
    "ok": true,
@@ -423,7 +475,8 @@
    "count": 11,
    "fetched": 23,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Luma AI": {
    "ok": true,
@@ -431,7 +484,8 @@
    "count": 8,
    "fetched": 10,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Mercor": {
    "ok": true,
@@ -439,7 +493,8 @@
    "count": 48,
    "fetched": 95,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Microsoft": {
    "ok": true,
@@ -447,7 +502,8 @@
    "count": 284,
    "fetched": 2019,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 29
   },
   "Midjourney": {
    "ok": true,
@@ -455,7 +511,8 @@
    "count": 6,
    "fetched": 10,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Mind Robotics": {
    "ok": true,
@@ -463,7 +520,8 @@
    "count": 12,
    "fetched": 34,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Mirendil": {
    "ok": true,
@@ -471,7 +529,8 @@
    "count": 2,
    "fetched": 19,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Modal": {
    "ok": true,
@@ -479,7 +538,8 @@
    "count": 37,
    "fetched": 70,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "NewLimit": {
    "ok": true,
@@ -487,7 +547,8 @@
    "count": 0,
    "fetched": 14,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Notion": {
    "ok": true,
@@ -495,7 +556,8 @@
    "count": 3,
    "fetched": 172,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Nous Research": {
    "ok": true,
@@ -503,7 +565,8 @@
    "count": 6,
    "fetched": 12,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Odyssey": {
    "ok": true,
@@ -511,7 +574,8 @@
    "count": 8,
    "fetched": 19,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "OpenAI": {
    "ok": true,
@@ -519,7 +583,8 @@
    "count": 542,
    "fetched": 905,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "OpenArt": {
    "ok": true,
@@ -527,7 +592,8 @@
    "count": 22,
    "fetched": 30,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Outset": {
    "ok": true,
@@ -535,7 +601,8 @@
    "count": 26,
    "fetched": 32,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Panthalassa": {
    "ok": true,
@@ -543,7 +610,8 @@
    "count": 0,
    "fetched": 56,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Peec AI": {
    "ok": true,
@@ -551,7 +619,8 @@
    "count": 24,
    "fetched": 36,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Periodic Labs": {
    "ok": true,
@@ -559,7 +628,8 @@
    "count": 13,
    "fetched": 27,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Perplexity": {
    "ok": true,
@@ -567,7 +637,8 @@
    "count": 71,
    "fetched": 152,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Physical Intelligence": {
    "ok": true,
@@ -575,7 +646,8 @@
    "count": 16,
    "fetched": 40,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Physical Superintelligence": {
    "ok": true,
@@ -583,7 +655,8 @@
    "count": 1,
    "fetched": 7,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Pika": {
    "ok": true,
@@ -591,7 +664,8 @@
    "count": 7,
    "fetched": 12,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Poetiq": {
    "ok": true,
@@ -599,7 +673,8 @@
    "count": 1,
    "fetched": 2,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Poolside": {
    "ok": true,
@@ -607,7 +682,8 @@
    "count": 1,
    "fetched": 4,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Prime Intellect": {
    "ok": true,
@@ -615,7 +691,8 @@
    "count": 22,
    "fetched": 33,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Radical Numerics": {
    "ok": true,
@@ -623,7 +700,8 @@
    "count": 7,
    "fetched": 18,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Ramp": {
    "ok": true,
@@ -631,7 +709,8 @@
    "count": 5,
    "fetched": 183,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Recursive Superintelligence": {
    "ok": true,
@@ -639,7 +718,8 @@
    "count": 3,
    "fetched": 7,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Reflection AI": {
    "ok": true,
@@ -647,7 +727,8 @@
    "count": 17,
    "fetched": 40,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Reka": {
    "ok": true,
@@ -655,7 +736,8 @@
    "count": 3,
    "fetched": 3,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Rhoda AI": {
    "ok": true,
@@ -663,7 +745,8 @@
    "count": 16,
    "fetched": 45,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Ripple": {
    "ok": true,
@@ -671,7 +754,8 @@
    "count": 0,
    "fetched": 99,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "River AI": {
    "ok": true,
@@ -679,7 +763,8 @@
    "count": 9,
    "fetched": 22,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Rogo": {
    "ok": true,
@@ -687,7 +772,8 @@
    "count": 75,
    "fetched": 99,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Runway": {
    "ok": true,
@@ -695,7 +781,8 @@
    "count": 22,
    "fetched": 28,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Sarvam AI": {
    "ok": true,
@@ -703,7 +790,8 @@
    "count": 26,
    "fetched": 45,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Scale AI": {
    "ok": true,
@@ -711,7 +799,8 @@
    "count": 93,
    "fetched": 152,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Scaled Cognition": {
    "ok": true,
@@ -719,7 +808,8 @@
    "count": 3,
    "fetched": 5,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Serval": {
    "ok": true,
@@ -727,7 +817,8 @@
    "count": 47,
    "fetched": 73,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Sierra": {
    "ok": true,
@@ -735,7 +826,8 @@
    "count": 121,
    "fetched": 192,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Simile": {
    "ok": true,
@@ -743,7 +835,8 @@
    "count": 10,
    "fetched": 18,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Stability AI": {
    "ok": true,
@@ -751,7 +844,8 @@
    "count": 1,
    "fetched": 5,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Stripe": {
    "ok": true,
@@ -759,7 +853,8 @@
    "count": 30,
    "fetched": 740,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Suno": {
    "ok": true,
@@ -767,7 +862,8 @@
    "count": 20,
    "fetched": 44,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Surge AI": {
    "ok": true,
@@ -775,7 +871,8 @@
    "count": 21,
    "fetched": 35,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Taste Labs": {
    "ok": true,
@@ -783,7 +880,8 @@
    "count": 3,
    "fetched": 5,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "TensorWave": {
    "ok": true,
@@ -791,7 +889,8 @@
    "count": 3,
    "fetched": 48,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Tessera Labs": {
    "ok": true,
@@ -799,7 +898,8 @@
    "count": 19,
    "fetched": 34,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Thinking Machines Lab": {
    "ok": true,
@@ -807,7 +907,8 @@
    "count": 26,
    "fetched": 53,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Together AI": {
    "ok": true,
@@ -815,7 +916,8 @@
    "count": 43,
    "fetched": 80,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Typesafe": {
    "ok": true,
@@ -823,7 +925,8 @@
    "count": 13,
    "fetched": 19,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Veeda AI": {
    "ok": true,
@@ -831,7 +934,8 @@
    "count": 4,
    "fetched": 14,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Verda": {
    "ok": true,
@@ -839,7 +943,8 @@
    "count": 0,
    "fetched": 36,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Warp Sciences": {
    "ok": true,
@@ -847,7 +952,8 @@
    "count": 5,
    "fetched": 14,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Waymo": {
    "ok": true,
@@ -855,7 +961,8 @@
    "count": 63,
    "fetched": 312,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Wispr Flow": {
    "ok": true,
@@ -863,7 +970,8 @@
    "count": 10,
    "fetched": 30,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "World Labs": {
    "ok": true,
@@ -871,7 +979,8 @@
    "count": 5,
    "fetched": 8,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Xaira Therapeutics": {
    "ok": true,
@@ -879,7 +988,8 @@
    "count": 7,
    "fetched": 7,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   },
   "Zyphra": {
    "ok": true,
@@ -887,7 +997,8 @@
    "count": 10,
    "fetched": 16,
    "checked": "2026-12-21T02:48:54Z",
-   "last_ok": "2026-12-21T02:48:54Z"
+   "last_ok": "2026-12-21T02:48:54Z",
+   "phd": 0
   }
  },
  "jobs": [
@@ -2012,54 +2123,6 @@
    "degree": "学士（机器人学、机电一体化、计算机科学、工程或相关领域）或同等经验（必需）"
   },
   {
-   "id": "Anduril:5318858007",
-   "org": "Anduril",
-   "title": "Machine Learning Research Scientist, Battlespace Awareness",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5318858007?gh_jid=5318858007",
-   "location": "Waltham, Massachusetts, United States",
-   "grade": "Full-time",
-   "unit": "Mission Systems : Battlespace Awareness Engineering : Battlespace Awareness C2 Systems",
-   "posted": "2026-12-07",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$167,000–$222,000 USD/年",
-   "first_seen": "2026-12-21T02:48:54Z",
-   "title_zh": "机器学习研究科学家，战场态势感知",
-   "yoe": "",
-   "summary": "该研究科学家负责开发实时机器学习模型，量化预测的不确定性并保证结果可理解，同时利用有限、有噪声或仿真数据学习并泛化到新条件。主要工作还包括评估模型校准与鲁棒性，并将算法从原型推进到测试、代码评审、CI/CD 和部署。",
-   "no_jd": false,
-   "degree": "博士，专业为电气工程、计算机科学、统计学、应用数学、航空航天工程或相关领域，需有优秀的学术记录（必需）"
-  },
-  {
-   "id": "Anduril:5318860007",
-   "org": "Anduril",
-   "title": "Machine Learning Research Scientist, Battlespace Awareness",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5318860007?gh_jid=5318860007",
-   "location": "Broomfield, Colorado, United States",
-   "grade": "Full-time",
-   "unit": "Mission Systems : Battlespace Awareness Engineering : Battlespace Awareness C2 Systems",
-   "posted": "2026-12-07",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$144,000–$192,000 USD/年",
-   "first_seen": "2026-12-21T02:48:54Z",
-   "title_zh": "机器学习研究科学家，战场态势感知",
-   "yoe": "",
-   "summary": "该研究科学家负责开发实时机器学习模型，量化预测的不确定性并保证结果可理解，同时利用有限、有噪声或仿真数据学习并泛化到新条件。主要工作还包括评估模型校准与鲁棒性，并将算法从原型推进到测试、代码评审、CI/CD 和部署。",
-   "no_jd": false,
-   "degree": "博士，专业为电气工程、计算机科学、统计学、应用数学、航空航天工程或相关领域，需有优秀的学术记录（必需）"
-  },
-  {
    "id": "Anduril:5322215007",
    "org": "Anduril",
    "title": "Machine Learning Tracking Engineer",
@@ -2418,54 +2481,6 @@
    "summary": "负责将机器学习原型转化为可靠的生产系统，搭建数据管道、训练编排和推理服务等基础设施，并管理数据集与模型版本。同时参与工厂车间机器学习系统的部署、值班响应、监控与数据漂移检测，并协调数据工程与制造团队。",
    "no_jd": false,
    "degree": "计算机科学、工程或相关技术领域学位，或同等实践经验（必需）"
-  },
-  {
-   "id": "Anduril:5318758007",
-   "org": "Anduril",
-   "title": "Senior Machine Learning Research Scientist, Battlespace Awareness",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5318758007?gh_jid=5318758007",
-   "location": "Waltham, Massachusetts, United States",
-   "grade": "Full-time",
-   "unit": "Mission Systems : Battlespace Awareness Engineering : Battlespace Awareness C2 Systems",
-   "posted": "2026-12-07",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$191,000–$254,000/年",
-   "first_seen": "2026-12-21T02:48:54Z",
-   "title_zh": "高级机器学习研究科学家，战场态势感知",
-   "yoe": "博士毕业后 5 年以上（工业界、国家实验室或研究机构，需博士学位）",
-   "summary": "负责为团队的软件开发实时机器学习模型，使其能量化不确定性并便于使用者理解，同时开发适用于小样本或仿真数据的方法。另定义模型质量评估标准，利用高保真仿真验证性能，并端到端完成从研究到CI/CD部署与监控的工作。",
-   "no_jd": false,
-   "degree": "电气工程、计算机科学、统计学、应用数学、航空航天工程或相关领域博士（必需）"
-  },
-  {
-   "id": "Anduril:5318757007",
-   "org": "Anduril",
-   "title": "Senior Machine Learning Research Scientist, Battlespace Awareness",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5318757007?gh_jid=5318757007",
-   "location": "Broomfield, Colorado, United States",
-   "grade": "Full-time",
-   "unit": "Mission Systems : Battlespace Awareness Engineering : Battlespace Awareness C2 Systems",
-   "posted": "2026-12-07",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$165,000–$219,000/年",
-   "first_seen": "2026-12-21T02:48:54Z",
-   "title_zh": "高级机器学习研究科学家，战场态势感知",
-   "yoe": "博士毕业后 5 年以上（工业界、国家实验室或研究机构，需博士学位）",
-   "summary": "负责为团队的软件开发实时机器学习模型，使其能量化不确定性并便于使用者理解，同时开发适用于小样本或仿真数据的方法。另定义模型质量评估标准，利用高保真仿真验证性能，并端到端完成从研究到CI/CD部署与监控的工作。",
-   "no_jd": false,
-   "degree": "电气工程、计算机科学、统计学、应用数学、航空航天工程或相关领域博士（必需）"
   },
   {
    "id": "Anduril:5322234007",
@@ -3090,30 +3105,6 @@
    "summary": "负责让大规模机器学习工作负载（分布式训练与PB级离线批量推理）在数据中心内更快、更具成本效益，提升集群有效吞吐与每单位数据的处理成本。聚焦于定位计算与时钟时间的浪费环节（如数据加载停顿、GPU空闲、通信与调度瓶颈），建立性能模型并推动优化落地，同时构建基准测试与性能回归检测工具。",
    "no_jd": false,
    "degree": "计算机科学或相近领域学士及以上（必需）"
-  },
-  {
-   "id": "Applied Intuition:4cd7cf1d-717c-4887-93b4-520a40a906b1",
-   "org": "Applied Intuition",
-   "title": "Research Scientist - Humanoid Robotics",
-   "url": "https://jobs.ashbyhq.com/applied/4cd7cf1d-717c-4887-93b4-520a40a906b1",
-   "location": "Sunnyvale",
-   "grade": "Full-time",
-   "unit": "AI Research",
-   "posted": "2026-08-22",
-   "deadline": "",
-   "deadline_at": "",
-   "salary": "$250K - $423K",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "first_seen": "2026-12-21T02:48:54Z",
-   "title_zh": "研究科学家，人形机器人",
-   "yoe": "1 年以上工业界研究经验，或已完成相关领域博士后",
-   "summary": "主导人形机器人研究议程，重点关注灵巧操作，开展世界-动作基础模型与强化学习等原创研究，产出可部署到人形机器人与灵巧手上的操作策略。同时作为人形项目的核心资深研究员，与研究工程师和产品团队合作，并在 CoRL、ICRA、RSS 等顶级会议发表成果。",
-   "no_jd": false,
-   "degree": "机器学习、计算机视觉、机器人或相近领域博士（必需）"
   },
   {
    "id": "Applied Intuition:0101ab30-af4e-44b3-8242-ae465936cc68",
@@ -59820,30 +59811,6 @@
    "degree": "博士，或硕士（必需）"
   },
   {
-   "id": "Amazon:10632054",
-   "org": "Amazon",
-   "title": "Principal Applied Scientist, AGI Web Search",
-   "url": "https://www.amazon.jobs/en/jobs/10632054/principal-applied-scientist-agi-web-search",
-   "location": "Sunnyvale, California, USA",
-   "grade": "",
-   "unit": "Amazon.com Services LLC · Applied Science",
-   "posted": "2026-12-17",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$228,700–$309,400/年",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "首席应用科学家，AGI 网页搜索",
-   "yoe": "至少 5 年预测建模与分析实践经验；10 年以上业界或学术界相关经验（优先）",
-   "summary": "作为首席科学家，为面向智能体应用的新一代网页搜索系统发明并部署可扩展的信息检索与排序算法，同时制定多年研究路线图。该岗位还要担任组织层面的科学顾问，主导跨团队科研项目和科学评审，并指导各级科学家。",
-   "no_jd": false,
-   "degree": "电子工程、计算机科学、数学或相关技术领域博士（必需）"
-  },
-  {
    "id": "Amazon:10630446",
    "org": "Amazon",
    "title": "Senior Applied Scientist, Amazon Ads",
@@ -61188,30 +61155,6 @@
    "degree": "学士学位"
   },
   {
-   "id": "Amazon:10622131",
-   "org": "Amazon",
-   "title": "Sr. Applied Scientist, SPB Agent",
-   "url": "https://www.amazon.jobs/en/jobs/10622131/sr-applied-scientist-spb-agent",
-   "location": "New York, New York, USA; Seattle, Washington, USA; Palo Alto, California, USA",
-   "grade": "",
-   "unit": "Amazon.com Services LLC · Applied Science",
-   "posted": "2026-12-07",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$192,200–$260,000/年（美国其他地区不同）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "高级应用科学家，SPB智能体",
-   "yoe": "至少 5 年应用机器学习经验（构建面向客户的推荐系统）",
-   "summary": "带领 50 多名开发者，定义并主导为 160 万以上广告主打造智能体推荐与指导体验的科学路线图。负责微调、强化学习和偏好优化方法的研发及安全可靠的评估框架建设，并指导培养应用 AI 人才。",
-   "no_jd": false,
-   "degree": "计算机科学、统计学或相关专业博士"
-  },
-  {
    "id": "Amazon:10623032",
    "org": "Amazon",
    "title": "Imaging and Color, AI Studios, AMS Partnerships",
@@ -62076,54 +62019,6 @@
    "degree": "云技术认证（如解决方案架构、云安全专业或云 DevOps 工程）或学士学位"
   },
   {
-   "id": "Amazon:10617407",
-   "org": "Amazon",
-   "title": "Applied Scientist - Computational Modeling, OMHS SCS",
-   "url": "https://www.amazon.jobs/en/jobs/10617407/applied-scientist-computational-modeling-omhs-scs",
-   "location": "Boston, Massachusetts, USA; North Reading, Massachusetts, USA",
-   "grade": "",
-   "unit": "Amazon.com Services LLC · Applied Science",
-   "posted": "2026-12-01",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$142,800–$193,200/年",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "应用科学家 - 计算建模，OMHS SCS",
-   "yoe": "",
-   "summary": "作为通才型应用科学家，将模糊的业务问题转化为科学问题，并在生产环境中研发涵盖机器学习、计算机视觉、优化及物理/第一性原理建模的解决方案。同时开发传感硬件原型和可边缘部署的轻量模型，并与多个团队协作完成集成部署。",
-   "no_jd": false,
-   "degree": "工程、技术、计算机科学、机器学习、机器人、运筹学、统计、数学或同等定量领域博士"
-  },
-  {
-   "id": "Amazon:10617408",
-   "org": "Amazon",
-   "title": "Applied Scientist - Computational Modeling, OMHS SCS",
-   "url": "https://www.amazon.jobs/en/jobs/10617408/applied-scientist-computational-modeling-omhs-scs",
-   "location": "Boston, Massachusetts, USA",
-   "grade": "",
-   "unit": "Amazon.com Services LLC · Applied Science",
-   "posted": "2026-12-01",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$142,800–$193,200/年",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "应用科学家 - 计算建模，OMHS SCS",
-   "yoe": "",
-   "summary": "作为通才型应用科学家，将模糊的业务问题转化为科学问题，并在生产环境中研发涵盖机器学习、计算机视觉、优化及物理/第一性原理建模的解决方案。同时开发传感硬件原型和可边缘部署的轻量模型，并与多个团队协作完成集成部署。",
-   "no_jd": false,
-   "degree": "工程、技术、计算机科学、机器学习、机器人、运筹学、统计、数学或同等定量领域博士"
-  },
-  {
    "id": "Amazon:10615431",
    "org": "Amazon",
    "title": "Senior UX/Product Researcher, EU INTech Experience",
@@ -62410,30 +62305,6 @@
    "summary": "负责制定并执行 Alexa for Shopping 对话式与智能体 AI 平台的科学战略，对大语言模型/视觉语言模型做后训练，以改进购物多智能体系统。同时建立实验、评估与生产部署的科学最佳实践，并指导技术带头人。",
    "no_jd": false,
    "degree": ""
-  },
-  {
-   "id": "Amazon:10613218",
-   "org": "Amazon",
-   "title": "Sr. Research Scientist , WW Sustainability",
-   "url": "https://www.amazon.jobs/en/jobs/10613218/sr-research-scientist-ww-sustainability",
-   "location": "Seattle, Washington, USA",
-   "grade": "",
-   "unit": "Amazon.com Services LLC · Research Science",
-   "posted": "2026-11-24",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$159,200–$215,300/年",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "高级研究科学家，全球可持续发展",
-   "yoe": "博士学位外加至少 5 年动手实验（bench scientist）经验",
-   "summary": "作为资深实验科学家，负责设计可规模化的有机合成方法，并开展高通量和自动化实验，把计算预测转化为实体材料。同时表征材料性能、对照计算预测检验结果，并制定实验规范与数据质量标准。",
-   "no_jd": false,
-   "degree": "化学、化学工程或相关领域博士（必需）"
   },
   {
    "id": "Amazon:10618248",
@@ -62818,30 +62689,6 @@
    "summary": "与客户紧密合作，设计并实施复杂、可扩展且安全的 AWS 解决方案，特别是生成式 AI 与智能体系统，并在项目交付中提供技术指导和故障排查。收集需求、提出迁移策略，担任客户的可信顾问，并通过指导、培训和可复用资产在内部分享知识。",
    "no_jd": false,
    "degree": "计算机科学、工程或相关专业学士，或同等经验"
-  },
-  {
-   "id": "Amazon:10619185",
-   "org": "Amazon",
-   "title": "Principal Applied Scientist, Amazon Sponsored Products and Brands",
-   "url": "https://www.amazon.jobs/en/jobs/10619185/principal-applied-scientist-amazon-sponsored-products-and-brands",
-   "location": "Seattle, Washington, USA; New York, New York, USA",
-   "grade": "",
-   "unit": "Amazon.com Services LLC · Applied Science",
-   "posted": "2026-12-02",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$218,800–$295,900/年（西雅图不同）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "首席应用科学家，Amazon Sponsored Products and Brands",
-   "yoe": "至少 5 年",
-   "summary": "领导 Brand Intelligence 团队的科学路线图，开发面向对话场景的隐私保护型智能体间商品发现方案，包括有据问答、商品匹配推荐和多源知识整合。运用微调、强化学习、偏好优化、检索排序等方法并建立大规模评测框架，同时指导和培养广告部门的应用 AI 人才。",
-   "no_jd": false,
-   "degree": "计算机科学、统计或相关专业博士"
   },
   {
    "id": "Amazon:10615775",
@@ -63516,30 +63363,6 @@
    "degree": "博士，或硕士加 6 年以上应用研究经验（必需）"
   },
   {
-   "id": "Amazon:10607745",
-   "org": "Amazon",
-   "title": "Principal Applied Scientist, Ads Trust Science, Ads Trust Science",
-   "url": "https://www.amazon.jobs/en/jobs/10607745/principal-applied-scientist-ads-trust-science-ads-trust-science",
-   "location": "New York, New York, USA; Palo Alto, California, USA",
-   "grade": "",
-   "unit": "Amazon.com Services LLC · Applied Science",
-   "posted": "2026-11-18",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$228,700–$309,400/年（纽约不同）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "首席应用科学家，广告信任科学",
-   "yoe": "至少 10 年",
-   "summary": "为大规模广告自动内容审核制定多年科学战略，主导跨文本、图像、视频、音频的多模态多语言审核模型设计。推动蒸馏、检索增强标注等方法以实现高性价比的生产系统，制定评估标准并指导资深科学家。",
-   "no_jd": false,
-   "degree": "电子工程、计算机科学、数学或相关技术领域博士（必需）"
-  },
-  {
    "id": "Amazon:10624524",
    "org": "Amazon",
    "title": "AI Platform Data Engineer II, Agent Platform Organization (APO)",
@@ -63730,30 +63553,6 @@
    "summary": "与客户合作设计、实施和管理 AWS 上的 AI/ML 解决方案，提供技术指导和迁移策略。负责主导项目实施、确保最佳实践并管理风险，同时通过指导和可复用资产分享知识。",
    "no_jd": false,
    "degree": "计算机科学、工程、数学或相关专业学士（必需）"
-  },
-  {
-   "id": "Amazon:10608181",
-   "org": "Amazon",
-   "title": "Sr. Applied Scientist, Amazon Connect Talent",
-   "url": "https://www.amazon.jobs/en/jobs/10608181/sr-applied-scientist-amazon-connect-talent",
-   "location": "New York, New York, USA",
-   "grade": "",
-   "unit": "Amazon Development Center U.S., Inc. · Applied Science",
-   "posted": "2026-11-19",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$183,800–$248,700/年",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "高级应用科学家，Amazon Connect人才",
-   "yoe": "至少 5 年构建机器学习模型或开发算法的业务应用经验",
-   "summary": "在产品层面主导 Amazon Connect Talent AI 招聘系统的科学议程，并负责全栈设计与上线落地。解决缺乏现成方案的模糊问题，跨团队推动技术方向共识，并指导其他科学家。",
-   "no_jd": false,
-   "degree": "工程、技术、计算机科学、机器学习、机器人、运筹学、统计、数学或同等量化领域博士（必需）"
   },
   {
    "id": "Amazon:10610681",
@@ -64066,30 +63865,6 @@
    "summary": "将 AI 驱动的开发生命周期（AI-DLC）方法论落实到 AI 编码智能体中，具体包括 steering 文件、hooks、skills 和提示词，并开发检查方法论执行情况的智能体。同时设计并推广分角色的培训课程，以专家身份参与客户项目，并通过博客、演讲等对外推广 AI 原生交付。",
    "no_jd": false,
    "degree": "计算机科学、工程或相关专业学士学位，或同等经验"
-  },
-  {
-   "id": "Amazon:10603233",
-   "org": "Amazon",
-   "title": "Applied Scientist II, AWS Applied Data Science Labs",
-   "url": "https://www.amazon.jobs/en/jobs/10603233/applied-scientist-ii-aws-applied-data-science-labs",
-   "location": "Seattle, Washington, USA",
-   "grade": "",
-   "unit": "Amazon Web Services, Inc. · Applied Science",
-   "posted": "2026-11-12",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "data",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$142,800–$193,200/年",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "应用科学家 II，AWS 应用数据科学实验室",
-   "yoe": "",
-   "summary": "运用最新机器学习与生成式AI技术，为AWS销售及管理层构建可大规模扩展的预测模型。以敏捷迭代方式设计并执行科学实验，与业务负责人合作挖掘增长机会并提供分析洞察。",
-   "no_jd": false,
-   "degree": "已获得或正在攻读计算机科学、机器学习、工程或相关领域博士学位"
   },
   {
    "id": "Amazon:10601687",
@@ -64450,30 +64225,6 @@
    "summary": "负责广告策略基础模型训练计划的战略制定与执行，掌管项目路线图、里程碑及成功标准。协调科学、工程与产品团队，推动训练数据、算力、模型评估与基础设施等决策，使模型从研究走向生产。",
    "no_jd": false,
    "degree": ""
-  },
-  {
-   "id": "Amazon:10606166",
-   "org": "Amazon",
-   "title": "Applied Scientist II, Seller Fee Science",
-   "url": "https://www.amazon.jobs/en/jobs/10606166/applied-scientist-ii-seller-fee-science",
-   "location": "Seattle, Washington, USA",
-   "grade": "",
-   "unit": "Amazon.com Services LLC · Applied Science",
-   "posted": "2026-11-16",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$142,800–$193,200/年",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "应用科学家 II，卖家费用科学",
-   "yoe": "至少 2 年构建业务应用模型经验",
-   "summary": "运用机器学习与人工智能在全球范围内预测和核对商品测量数据，以提升卖家费用计算的准确性。开发 AI/ML 模型实现政策到代码的自动转换，并通过实验、因果推断和仿真验证业务影响，与工程和产品团队合作将方案投入生产。",
-   "no_jd": false,
-   "degree": "博士"
   },
   {
    "id": "Amazon:10598632",
@@ -65122,78 +64873,6 @@
    "summary": "为 Amazon Connect 云联络中心研发 AI/ML 功能，重点运用随机建模、排队论、异常检测和优化方法。解决联络中心运营管理与优化中的难题，并根据客户反馈快速落地和迭代方案。",
    "no_jd": false,
    "degree": "博士，或硕士加 6 年以上应用研究经验"
-  },
-  {
-   "id": "Amazon:10609712",
-   "org": "Amazon",
-   "title": "Applied Scientist, Selling Partner Support Engagement",
-   "url": "https://www.amazon.jobs/en/jobs/10609712/applied-scientist-selling-partner-support-engagement",
-   "location": "Vancouver, British Columbia, CAN",
-   "grade": "",
-   "unit": "Amazon Development Centre Canada ULC · Research Science",
-   "posted": "2026-11-19",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "other"
-   ],
-   "salary": "CAD 116,600–194,700/年",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "应用科学家，卖家支持互动",
-   "yoe": "",
-   "summary": "研发基于强化学习的智能体改进系统，为卖家支持对话智能体设计偏好学习、奖励建模和策略优化方法。通过部署和领域自适应降低智能体运行成本，构建评估框架，并与工程团队合作将模型投入生产。",
-   "no_jd": false,
-   "degree": "工程、计算机科学、机器学习、运筹学、统计或相关专业博士"
-  },
-  {
-   "id": "Amazon:10594866",
-   "org": "Amazon",
-   "title": "Principal Applied Scientist, Items and Relationships Platform",
-   "url": "https://www.amazon.jobs/en/jobs/10594866/principal-applied-scientist-items-and-relationships-platform",
-   "location": "Seattle, Washington, USA",
-   "grade": "",
-   "unit": "Amazon.com Services LLC · Applied Science",
-   "posted": "2026-11-02",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$198,900–$269,000/年",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "首席应用科学家，商品与关系平台",
-   "yoe": "至少 5 年预测建模与分析实践经验；10 年以上行业或学术界相关工作经验",
-   "summary": "负责商品身份识别和商品关系推断的科学方向，运用多模态大模型和表示学习判断商品是否相同以及如何关联。制定置信度校准与评估方法（如 LLM 评判和目录质量指标），并指导资深科学家。",
-   "no_jd": false,
-   "degree": "电子工程、计算机科学、数学或相关技术领域博士"
-  },
-  {
-   "id": "Amazon:10609713",
-   "org": "Amazon",
-   "title": "Applied Scientist, Selling Partner Support Engagement",
-   "url": "https://www.amazon.jobs/en/jobs/10609713/applied-scientist-selling-partner-support-engagement",
-   "location": "Seattle, Washington, USA",
-   "grade": "",
-   "unit": "Amazon.com Services LLC · Research Science",
-   "posted": "2026-11-19",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$136,000–$184,000/年",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "应用科学家，卖家支持互动",
-   "yoe": "",
-   "summary": "研发基于强化学习的智能体改进系统，并为卖家支持对话智能体设计偏好学习、奖励建模和策略优化方法。构建衡量智能体有用性、正确性和安全性的评估框架，并与工程和产品团队合作将模型部署上线。",
-   "no_jd": false,
-   "degree": "计算机、数学、统计、机器学习或同等定量领域硕士；工程、计算机科学、机器学习、运筹学、统计或相关专业博士"
   },
   {
    "id": "Amazon:10602208",
@@ -65868,30 +65547,6 @@
    "degree": "计算机科学学士学位或同等学历"
   },
   {
-   "id": "Amazon:10591673",
-   "org": "Amazon",
-   "title": "Principal Applied Scientist, Ads Measurement Science",
-   "url": "https://www.amazon.jobs/en/jobs/10591673/principal-applied-scientist-ads-measurement-science",
-   "location": "New York, New York, USA",
-   "grade": "",
-   "unit": "Amazon Advertising LLC · Applied Science",
-   "posted": "2026-10-28",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$218,800–$295,900/年",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "首席应用科学家，广告效果衡量科学",
-   "yoe": "至少 7 年预测建模与分析实践经验；至少 10 年业界或学术界相关工作经验",
-   "summary": "引领亚马逊广告效果衡量的科学愿景与技术执行，运用机器学习、因果推断、实验设计和生成式 AI 衡量广告的全面影响。同时带领科学家团队攻克隐私变化下的衡量难题，主导科学评审和路线图，并培养人才。",
-   "no_jd": false,
-   "degree": "电气工程、计算机科学、数学或相关技术领域博士"
-  },
-  {
    "id": "Amazon:10597866",
    "org": "Amazon",
    "title": "Applied Scientist - GenAI, Trust and Store Integrity Science",
@@ -66036,30 +65691,6 @@
    "degree": ""
   },
   {
-   "id": "Amazon:10607664",
-   "org": "Amazon",
-   "title": "Applied Science Manager, FAIM (Full Funnel Agentic Intelligence and Models)",
-   "url": "https://www.amazon.jobs/en/jobs/10607664/applied-science-manager-faim-full-funnel-agentic-intelligence-and-models",
-   "location": "New York, New York, USA; Seattle, Washington, USA",
-   "grade": "",
-   "unit": "Amazon.com Services LLC · Applied Science",
-   "posted": "2026-12-08",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$202,200–$273,600/年（美国其他地区不同）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "应用科学经理，FAIM（全漏斗智能体智能与模型）",
-   "yoe": "",
-   "summary": "带领科学家和工程师团队，为 Amazon 广告智能体（Ads Agent）建立评估体系，并制定科学愿景。与广告部门资深科学家共同制定线上和线下智能体评估的最佳实践，为新功能能否上线提供数据依据。",
-   "no_jd": false,
-   "degree": "博士"
-  },
-  {
    "id": "Amazon:10599329",
    "org": "Amazon",
    "title": "AI Security Engineer, US ADC Security",
@@ -66106,30 +65737,6 @@
    "summary": "作为个人贡献者，为 Amazon 广告智能体的评估工作制定科学方向，并运用先进机器学习技术提升广告主效果。与广告部门科学家共同制定线上和线下评估的最佳实践，为功能上线决策提供数据支持。",
    "no_jd": false,
    "degree": "博士，或硕士（需 6 年以上应用研究经验）"
-  },
-  {
-   "id": "Amazon:10591721",
-   "org": "Amazon",
-   "title": "Principal Applied Scientist, FAIM (Full Funnel Agentic Intelligence and Models)",
-   "url": "https://www.amazon.jobs/en/jobs/10591721/principal-applied-scientist-faim-full-funnel-agentic-intelligence-and-models",
-   "location": "New York, New York, USA; Seattle, Washington, USA; Palo Alto, California, USA",
-   "grade": "",
-   "unit": "Amazon.com Services LLC · Applied Science",
-   "posted": "2026-10-28",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$228,700–$309,400/年（美国其他地区不同）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "首席应用科学家，FAIM（全漏斗智能体智能与模型）",
-   "yoe": "至少 5 年预测建模与分析实践经验；另列 10 年以上行业或学术相关经验",
-   "summary": "制定广告智能体评估的长期科学愿景，研发并落地跨广告产品预算分配、增量效果衡量和长期销售建模等优化模型。主导大规模实验，与工程和产品团队合作将模型投入生产，同时培养科学人才。",
-   "no_jd": false,
-   "degree": "电子工程、计算机科学、数学或相关技术领域博士"
   },
   {
    "id": "Amazon:10620764",
@@ -66708,30 +66315,6 @@
    "degree": "计算机学士或同等经验"
   },
   {
-   "id": "Amazon:10591057",
-   "org": "Amazon",
-   "title": "Principal Applied Scientist, Real-Time Conversational AI , AGI",
-   "url": "https://www.amazon.jobs/en/jobs/10591057/principal-applied-scientist-real-time-conversational-ai-agi",
-   "location": "Boston, Massachusetts, USA; Sunnyvale, California, USA; Seattle, Washington, USA",
-   "grade": "",
-   "unit": "Amazon.com Services LLC · Applied Science",
-   "posted": "2026-10-28",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$228,700–$309,400/年（美国其他地区不同）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "首席应用科学家，实时对话式 AI，AGI",
-   "yoe": "至少 10 年应用研究经验（工业界，或学术界与工业界合计）",
-   "summary": "负责实时多模态对话 AI 的研究与开发，构建并扩展面向语音和音频的大规模基础模型。同时搭建奖励模型和强化学习等后训练体系，并与推理工程师合作，确保模型满足实时部署要求。",
-   "no_jd": false,
-   "degree": "计算机科学、机器学习、电子工程、语音/音频处理或同等定量领域博士"
-  },
-  {
    "id": "Amazon:10586531",
    "org": "Amazon",
    "title": "Applied Scientist, Minerva",
@@ -67090,30 +66673,6 @@
    "summary": "研发将生成式 AI 用于广告的新方法，重点增强生成式图像和视频，并将模型从概念验证部署到生产。开展 A/B 实验与统计分析，与产品经理合作实现产品化，并发表研究和提交知识产权。",
    "no_jd": false,
    "degree": "博士，或 CS、CE、ML 或相关领域硕士及相关经验"
-  },
-  {
-   "id": "Amazon:10587870",
-   "org": "Amazon",
-   "title": "Applied Scientist, Agentic AI, AWS Governance",
-   "url": "https://www.amazon.jobs/en/jobs/10587870/applied-scientist-agentic-ai-aws-governance",
-   "location": "Seattle, Washington, USA; Arlington, Virginia, USA",
-   "grade": "",
-   "unit": "Amazon Development Center U.S., Inc. · Applied Science",
-   "posted": "2026-10-26",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$142,800–$193,200/年",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "应用科学家，智能体 AI，AWS 治理",
-   "yoe": "至少 2 年（构建业务应用模型、编程及预测建模与大数据分析经验）",
-   "summary": "端到端负责合规引擎核心的自然语言推理（NLI）模型，包括微调、阈值校准和生产漂移监控。同时设计框架分解、证据自动关联以及面向 AI 智能体的检索、落地与幻觉度量等智能体上下文能力。",
-   "no_jd": false,
-   "degree": "计算机科学、机器学习、工程或相关领域博士"
   },
   {
    "id": "Amazon:10587869",
@@ -68052,30 +67611,6 @@
    "degree": "计算机、工程、数学等专业学士或同等学历，或专业领域/军队经验"
   },
   {
-   "id": "Amazon:10579958",
-   "org": "Amazon",
-   "title": "Principal Applied Scientist, Foundation AI Assets (FAI)",
-   "url": "https://www.amazon.jobs/en/jobs/10579958/principal-applied-scientist-foundation-ai-assets-fai",
-   "location": "Boston, Massachusetts, USA",
-   "grade": "",
-   "unit": "Amazon.com Services LLC · Applied Science",
-   "posted": "2026-10-15",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$198,900–$269,000/年",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "首席应用科学家，基础 AI 资产（FAI）",
-   "yoe": "至少 5 年（预测建模与分析实践）；10 年以上行业或学术相关经验（优先）",
-   "summary": "作为技术领导者，为 Nova 基础模型的软件开发能力定义研究方向，发明或采用新的机器学习技术并开展严谨实验。负责构建用于训练和评估生成式 AI 模型的前沿数据资产，并参与规划、招聘和指导科学家。",
-   "no_jd": false,
-   "degree": "电子工程、计算机科学、数学或相关技术领域博士"
-  },
-  {
    "id": "Amazon:10583802",
    "org": "Amazon",
    "title": "Senior Applied Scientist- Robotics/AI Motor , Fauna",
@@ -68626,30 +68161,6 @@
    "summary": "深度参与客户项目，帮助客户把 Amazon Connect 的智能体 AI 方案推进到生产就绪，涵盖模型选择、提示工程和工具集成（MCP、A2A）。同时评估并准备客户数据，编写无服务器集成代码，并指导智能体的测试与验证。",
    "no_jd": false,
    "degree": "AWS 认证（如 AWS 解决方案架构师）或类似云认证，或副学士及以上学历"
-  },
-  {
-   "id": "Amazon:10571832",
-   "org": "Amazon",
-   "title": "Senior Applied Scientist, Robotics Simulation",
-   "url": "https://www.amazon.jobs/en/jobs/10571832/senior-applied-scientist-robotics-simulation",
-   "location": "Bellevue, Washington, USA; North Reading, Massachusetts, USA",
-   "grade": "",
-   "unit": "Amazon.com Services LLC · Research Science",
-   "posted": "2026-10-07",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$167,100–$226,100/年",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "高级应用科学家，机器人仿真",
-   "yoe": "",
-   "summary": "负责推进面向接触密集型操作和足式运动的物理仿真保真度，构建集成到生产机器人技术栈中的高性能仿真工具与大规模强化学习仿真管线。同时研究量化并缩小仿真与现实差距的方法，并利用真实部署数据持续改进仿真平台。",
-   "no_jd": false,
-   "degree": "计算机科学、机器人学、机械工程或相关领域博士"
   },
   {
    "id": "Amazon:10589075",
@@ -69298,30 +68809,6 @@
    "summary": "组建并带领战略客户部门的生成式 AI 专家解决方案架构师团队，制定技术方向，并就模型选型、推理优化和智能体系统等问题为客户高管提供咨询。负责招聘和培养人才，输出参考架构，并将客户反馈带回 AWS 服务团队以影响产品路线图。",
    "no_jd": false,
    "degree": "学士"
-  },
-  {
-   "id": "Amazon:10565135",
-   "org": "Amazon",
-   "title": "Applied Scientist III, Advertising Trust",
-   "url": "https://www.amazon.jobs/en/jobs/10565135/applied-scientist-iii-advertising-trust",
-   "location": "Bengaluru, Karnataka, IND",
-   "grade": "",
-   "unit": "ADCI - Karnataka · Applied Science",
-   "posted": "2026-09-30",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "应用科学家 III，广告信任",
-   "yoe": "硕士需 6 年以上应用研究经验；博士可免",
-   "summary": "端到端负责广告信任领域的科学问题，结合多模态理解、大语言模型和大规模检索，构建自动审核广告内容的系统。负责将模型部署上线并分析其失效情况，主导技术讨论，同时亲自参与设计与编码并指导同事。",
-   "no_jd": false,
-   "degree": "博士，或硕士且有 6 年以上应用研究经验；工程、技术、计算机科学、机器学习、机器人、运筹学、统计、数学或同等定量领域博士"
   },
   {
    "id": "Amazon:10567079",
@@ -70620,30 +70107,6 @@
    "degree": "计算机科学、工程、数学或同等专业高级学位（硕士或博士）（优先）"
   },
   {
-   "id": "Amazon:10538102",
-   "org": "Amazon",
-   "title": "Principal Applied Scientist - AI for Life Sciences, AWS Applied AI Solutions - Life Sciences",
-   "url": "https://www.amazon.jobs/en/jobs/10538102/principal-applied-scientist-ai-for-life-sciences-aws-applied-ai-solutions-life-sciences",
-   "location": "Seattle, Washington, USA",
-   "grade": "",
-   "unit": "Amazon Development Center U.S., Inc. · Applied Science",
-   "posted": "2026-09-11",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$198,900–$269,000/年",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "首席应用科学家 - 生命科学 AI，AWS 应用 AI 解决方案 - 生命科学",
-   "yoe": "",
-   "summary": "负责为生命科学领域的 LLM 推理、智能体 AI 和生物基础模型定制制定科研愿景与研究议程，攻关药物设计与临床试验场景中的可信推理、多步规划和模型定制方法。需将研究成果转化为面向制药与生物技术客户的产品，同时发表顶会论文并指导团队科学家。",
-   "no_jd": false,
-   "degree": "机器学习、计算机科学、计算生物学或相关领域博士（必需）"
-  },
-  {
    "id": "Amazon:10559482",
    "org": "Amazon",
    "title": "Applied Scientist, Payments & Fraud Prevention, AWS Payments & Fraud Prevention",
@@ -70860,30 +70323,6 @@
    "degree": ""
   },
   {
-   "id": "Amazon:10536961",
-   "org": "Amazon",
-   "title": "Applied Scientist II, Text-to-Speech on Device team",
-   "url": "https://www.amazon.jobs/en/jobs/10536961/applied-scientist-ii-text-to-speech-on-device-team",
-   "location": "Gdansk, Pomeranian Voivodeship, POL",
-   "grade": "",
-   "unit": "AMZN Dev Cntr Poland sp. z.o.o · Applied Science",
-   "posted": "2026-09-11",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "europe"
-   ],
-   "salary": "最低 20,508.33 PLN/月",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "应用科学家 II，端侧语音合成团队",
-   "yoe": "",
-   "summary": "研究和开发适用于资源受限设备的端侧语音合成模型，覆盖从实验原型到生产部署的完整生命周期。运用生成式AI、模型压缩和知识蒸馏等技术，在硬件限制下优化语音质量与效率。",
-   "no_jd": false,
-   "degree": "工程、计算机科学、机器学习、数学或同等定量领域博士（必需）"
-  },
-  {
    "id": "Amazon:10538041",
    "org": "Amazon",
    "title": "Principal TPM, Agentic WorkSpaces (AAWS)",
@@ -70906,30 +70345,6 @@
    "summary": "负责推动 WorkSpaces 向 Agentic WorkSpaces 转型的复杂跨组织项目，统筹智能体AI集成、架构现代化、容量预测和新产品孵化等多条工作线。同时主动识别并化解风险，以技术深度影响设计决策，并向高层领导汇报。",
    "no_jd": false,
    "degree": ""
-  },
-  {
-   "id": "Amazon:10531329",
-   "org": "Amazon",
-   "title": "Principal Applied Scientist, CX Science",
-   "url": "https://www.amazon.jobs/en/jobs/10531329/principal-applied-scientist-cx-science",
-   "location": "Santa Clara, California, USA; Bellevue, Washington, USA",
-   "grade": "",
-   "unit": "Amazon.com Services LLC · Applied Science",
-   "posted": "2026-09-08",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$228,700–$309,400/年",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "首席应用科学家，客户体验科学",
-   "yoe": "至少 5 年预测建模与分析实操经验；至少 10 年业界或学术界相关工作经验",
-   "summary": "带领团队研发自然语言理解、对话系统和大语言模型等对话式AI的新算法与建模技术。利用生成式AI和基础模型重塑 AWS 客户体验，并培养资深与初级科学家。",
-   "no_jd": false,
-   "degree": "电子工程、计算机科学、数学或相关技术领域博士（必需）"
   },
   {
    "id": "Amazon:10530583",
@@ -72876,30 +72291,6 @@
    "degree": "博士，或硕士加 6 年以上应用研究经验（必需）"
   },
   {
-   "id": "Amazon:10511727",
-   "org": "Amazon",
-   "title": "Principal Applied Scientist, Trusted Supply, Amazon Ads",
-   "url": "https://www.amazon.jobs/en/jobs/10511727/principal-applied-scientist-trusted-supply-amazon-ads",
-   "location": "London, England, GBR",
-   "grade": "",
-   "unit": "Amazon Development Centre (London) Limited · Applied Science",
-   "posted": "2026-08-24",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "europe"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "首席应用科学家，可信供应，Amazon Ads",
-   "yoe": "",
-   "summary": "制定品牌安全、内容适宜性和风险排查等广告供应质量方向的科研愿景与多年研究规划。招聘并带领应用科学家团队，与工程团队合作搭建每天处理数十亿次请求的低延迟模型系统，并影响产品和业务战略。",
-   "no_jd": false,
-   "degree": "计算机科学、机器学习、统计或高度定量领域博士（必需）"
-  },
-  {
    "id": "Amazon:10493145",
    "org": "Amazon",
    "title": "Senior Healthcare & Life Sciences Solutions Architect, AI Solutions, HCLS",
@@ -73620,30 +73011,6 @@
    "degree": "计算机科学、工程、数学或同等学士（必需）；计算机科学、机器学习、工程或相关专业硕士，或 SSCP 认证加 1 年以上 AI 系统工作经验（优先）"
   },
   {
-   "id": "Amazon:10498973",
-   "org": "Amazon",
-   "title": "Principal Research Scientist, Amazon Connect",
-   "url": "https://www.amazon.jobs/en/jobs/10498973/principal-research-scientist-amazon-connect",
-   "location": "New York, New York, USA",
-   "grade": "",
-   "unit": "Amazon.com Services LLC · Research Science",
-   "posted": "2026-08-11",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$208,300–$281,800/年",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "首席研究科学家，Amazon Connect",
-   "yoe": "至少 10 年科技行业或同等经验",
-   "summary": "为 Amazon Connect 制定联络中心需求预测、劳动力排班和网络优化方面的多年运筹学研究方向，设计组合优化、排队论、随机建模和时间序列预测的新算法。端到端推动方案从研究原型到生产部署，同时指导其他科学家并通过论文影响高层决策。",
-   "no_jd": false,
-   "degree": "统计、数学、经济、计算机科学等定量学科博士（必需）；运筹学、应用数学、理论计算机科学或同等专业博士，或相关科学领域经验（优先）"
-  },
-  {
    "id": "Amazon:10472250",
    "org": "Amazon",
    "title": "Applied Scientist, Personalization, Personalization",
@@ -73810,30 +73177,6 @@
    "summary": "负责在 NVIDIA Isaac Lab 中设计和构建 GPU 加速的强化学习与模仿学习仿真环境及策略训练流水线，用于机器人操作和移动技能学习。同时通过系统辨识、物理参数标定和域随机化等方法缩小仿真与现实的差距，并在仿真和真实机器人上评估策略。",
    "no_jd": false,
    "degree": "博士或硕士"
-  },
-  {
-   "id": "Amazon:10483586",
-   "org": "Amazon",
-   "title": "Principal Applied Scientist, Prime AI/ML Science",
-   "url": "https://www.amazon.jobs/en/jobs/10483586/principal-applied-scientist-prime-ai-ml-science",
-   "location": "Seattle, Washington, USA",
-   "grade": "",
-   "unit": "Amazon.com Services LLC · Applied Science",
-   "posted": "2026-07-24",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$198,900–$269,000/年",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "首席应用科学家，Prime AI/ML 科学",
-   "yoe": "至少 5 年预测建模与分析实践经验；10 年以上业界或学术相关经验",
-   "summary": "负责为 Amazon Prime 制定 AI/ML 科学战略，构建基于生成式 AI/LLM 的基础模型来刻画会员意图与长期行为。同时设计实时、多目标、全球规模的排序与个性化决策系统，并带领科学家团队推动技术突破。",
-   "no_jd": false,
-   "degree": "电子工程、计算机科学、数学或相关技术领域博士"
   },
   {
    "id": "Amazon:10475416",
@@ -74386,54 +73729,6 @@
    "summary": "主导 Ring、Blink 等 RBKS 产品中 AI 功能的定义、设计、开发与发布，并制定产品战略、愿景和路线图。负责编写业务需求、排定待办事项的优先级，并协调工程、市场等团队把产品推向市场。",
    "no_jd": false,
    "degree": "学士"
-  },
-  {
-   "id": "Amazon:10450229",
-   "org": "Amazon",
-   "title": "Applied Scientist, EU INTech Consumer Selection Discovery, NintAI",
-   "url": "https://www.amazon.jobs/en/jobs/10450229/applied-scientist-eu-intech-consumer-selection-discovery-nintai",
-   "location": "Madrid, Community of Madrid, ESP",
-   "grade": "",
-   "unit": "Amazon Spain Services, S.L.U. · Applied Science",
-   "posted": "2026-06-16",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "europe"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "应用科学家，EU INTech消费者选品发现，NintAI",
-   "yoe": "",
-   "summary": "负责分析业务问题并制定科学方案，端到端设计、开发并上线计算机视觉、排序、推荐和生成式AI模型，以改进亚马逊全球搜索与商品发现体验。同时负责团队的重大科学课题，与多方团队协作，并通过论文发表推动前沿技术。",
-   "no_jd": false,
-   "degree": "计算机视觉、生成式AI、排序、深度学习、推荐系统、自然语言处理或相关领域博士"
-  },
-  {
-   "id": "Amazon:10464254",
-   "org": "Amazon",
-   "title": "Principal Applied Scientist, Selling Partner Selection Success",
-   "url": "https://www.amazon.jobs/en/jobs/10464254/principal-applied-scientist-selling-partner-selection-success",
-   "location": "Seattle, Washington, USA",
-   "grade": "",
-   "unit": "Amazon.com Services LLC · Applied Science",
-   "posted": "2026-07-01",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$198,900–$269,000/年",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "首席应用科学家，卖家选品成功",
-   "yoe": "至少 8 年应用研究经验",
-   "summary": "为卖家增长推荐制定技术愿景，设计并构建基于大语言模型和智能体AI的个性化卖家指导方案。推进推荐科学研究，定义推荐质量与卖家信任的衡量方法，与工程和业务团队协作把模型推向实时生产，并指导团队中的科学家。",
-   "no_jd": false,
-   "degree": "计算机科学、机器学习、工程或相关领域博士"
   },
   {
    "id": "Amazon:10453211",
@@ -75564,30 +74859,6 @@
    "degree": "博士，或硕士并有 6 年以上应用研究经验（必需）；另列有工程、计算机、机器学习、机器人、运筹学、统计、数学或同等定量领域博士"
   },
   {
-   "id": "Amazon:10403261",
-   "org": "Amazon",
-   "title": "Applied Scientist II, Simulation",
-   "url": "https://www.amazon.jobs/en/jobs/10403261/applied-scientist-ii-simulation",
-   "location": "Sunnyvale, California, USA; North Reading, Massachusetts, USA",
-   "grade": "",
-   "unit": "Amazon.com Services LLC · Applied Science",
-   "posted": "2026-04-24",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$171,600–$222,200/年（马萨诸塞州 North Reading 不同）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "应用科学家 II，仿真",
-   "yoe": "至少 2 年科学、技术、工程或相关领域经验",
-   "summary": "为兼具行走与操作能力的先进机器人研发基于物理的仿真方法和高性能仿真工具，搭建达到数字孪生精度的仿真流水线。负责量化并缩小仿真与现实之间的差距，并用真实硬件持续改进仿真。",
-   "no_jd": false,
-   "degree": "计算机、计算机工程或相关领域博士（已获得或在读，必需）"
-  },
-  {
    "id": "Amazon:10395162",
    "org": "Amazon",
    "title": "AI Strategist, Generative AI Innovation Center",
@@ -75610,30 +74881,6 @@
    "summary": "与客户技术及业务负责人和AWS各团队合作，识别生成式AI与机器学习的业务机会并制定实现业务价值的路线图。主导复杂销售机会从构思、范围界定到概念验证和生产交付，并开展研讨会、沉淀最佳实践。",
    "no_jd": false,
    "degree": "学士学位，或专业领域/军队相关经验；工商管理、金融、经济、计算机、数据科学、工程或相关专业学士学位，或无服务器分布式方案的咨询、设计与实施经验"
-  },
-  {
-   "id": "Amazon:10413683",
-   "org": "Amazon",
-   "title": "Principal Applied Scientist, Sponsored Products and Brands",
-   "url": "https://www.amazon.jobs/en/jobs/10413683/principal-applied-scientist-sponsored-products-and-brands",
-   "location": "New York, New York, USA; Seattle, Washington, USA; Palo Alto, California, USA",
-   "grade": "",
-   "unit": "Amazon.com Services LLC · Applied Science",
-   "posted": "2026-05-07",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$228,700–$309,400/年（美国其他地区不同）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "首席应用科学家，Sponsored Products and Brands",
-   "yoe": "至少 7 年数据与AI相关技术经验；至少 7 年与工程团队直接合作经验；至少 7 年技术产品或项目管理经验；至少 8 年复杂技术项目实际管理经验",
-   "summary": "作为生成式AI应用科学负责人，决定亚马逊关键广告位展示哪些商品和广告，并为广告业务制定长期科学愿景。跨产品、科学和工程团队推动生成式AI模型落地生产，负责项目规划与管理。",
-   "no_jd": false,
-   "degree": "电子工程、计算机科学、数学或相关技术领域博士（必需）"
   },
   {
    "id": "Amazon:10389713",
@@ -75876,30 +75123,6 @@
    "degree": "博士，或硕士（需 10 年以上应用研究经验）（必需）"
   },
   {
-   "id": "Amazon:3206544",
-   "org": "Amazon",
-   "title": "Principal Applied Scientist, Sponsored Products and Brands",
-   "url": "https://www.amazon.jobs/en/jobs/3206544/principal-applied-scientist-sponsored-products-and-brands",
-   "location": "Seattle, Washington, USA; New York, New York, USA",
-   "grade": "",
-   "unit": "Amazon.com Services LLC · Applied Science",
-   "posted": "2026-03-17",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$218,800–$295,900/年（西雅图不同）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "首席应用科学家，Sponsored Products and Brands",
-   "yoe": "至少 8 年",
-   "summary": "负责为亚马逊搜索页面的广告分配与排序设计和开发生成式 AI 架构，兼顾大规模场景下的效率与效果。牵头应用大语言模型和多模态 AI 理解广告、查询与用户行为之间的语义关系，并与跨职能团队将方案集成到广告系统中。",
-   "no_jd": false,
-   "degree": "计算机科学、应用数学、统计学或密切相关专业博士（必需）"
-  },
-  {
    "id": "Amazon:3195366",
    "org": "Amazon",
    "title": "Senior AI Solution Architect",
@@ -76020,30 +75243,6 @@
    "degree": "教育或相关领域学士学位或丰富经验（必需）"
   },
   {
-   "id": "Amazon:3173173",
-   "org": "Amazon",
-   "title": "Principal, Applied Scientist, Recursive Self-Improvement (RSI), AWS Applied AI Solutions",
-   "url": "https://www.amazon.jobs/en/jobs/3173173/principal-applied-scientist-recursive-self-improvement-rsi-aws-applied-ai-solutions",
-   "location": "Seattle, Washington, USA",
-   "grade": "",
-   "unit": "Amazon.com Services LLC · Applied Science",
-   "posted": "2026-02-03",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$198,900–$269,000/年",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "首席应用科学家，递归自我改进 (RSI)，AWS 应用 AI 解决方案",
-   "yoe": "8 年以上应用研究经验",
-   "summary": "领导自我改进型智能体 AI 系统的科研工作，制定递归自我改进的研究路线图，涵盖后训练、奖励模型、评估和数据飞轮。负责将方案从研究推进到生产，同时在顶级会议发表成果并培养科学家。",
-   "no_jd": false,
-   "degree": "计算机科学、机器学习、工程或相关专业博士（必需）"
-  },
-  {
    "id": "Amazon:3168313",
    "org": "Amazon",
    "title": "Principal Go-To-Market Specialist, GenAI/ML, AWS",
@@ -76068,30 +75267,6 @@
    "degree": ""
   },
   {
-   "id": "Amazon:10403045",
-   "org": "Amazon",
-   "title": "Principal Applied Scientist, Search & Assistant, Prime Video Personalization and Discovery",
-   "url": "https://www.amazon.jobs/en/jobs/10403045/principal-applied-scientist-search-assistant-prime-video-personalization-and-discovery",
-   "location": "Sunnyvale, California, USA; Seattle, Washington, USA; New York, New York, USA",
-   "grade": "",
-   "unit": "Amazon.com Services LLC · Applied Science",
-   "posted": "2026-06-29",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$228,700–$309,400/年（纽约、西雅图不同）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "首席应用科学家，搜索与助手，Prime Video 个性化与发现",
-   "yoe": "至少 5 年预测建模与分析实践经验；10 年以上行业或学术界相关经验",
-   "summary": "负责制定基础模型和大语言模型在 Prime Video 搜索与发现中的应用策略，推进基于 LLM 的生成式检索，并通过微调、蒸馏和推理优化提升效率。同时提供技术领导，主导 A/B 测试，指导科学家和实习生，并在顶级会议发表研究成果。",
-   "no_jd": false,
-   "degree": "电子工程、计算机科学、数学或相关技术领域博士"
-  },
-  {
    "id": "Amazon:3117066",
    "org": "Amazon",
    "title": "Senior Applied Scientist, LLM Code Agents, Kiro Science",
@@ -76114,30 +75289,6 @@
    "summary": "为亚马逊 AI 编程智能体 Kiro 基于真实代码库设计可验证的强化学习环境，并利用这些环境进行后训练。同时设计不易被奖励投机利用的奖励函数，扩展抗数据污染的环境生成流水线，并在顶级会议发表成果。",
    "no_jd": false,
    "degree": "博士，或硕士加 6 年以上应用研究经验"
-  },
-  {
-   "id": "Amazon:3115279",
-   "org": "Amazon",
-   "title": "Principal Applied Scientist, Advertiser Growth, Amazon Sponsored Products & Brands",
-   "url": "https://www.amazon.jobs/en/jobs/3115279/principal-applied-scientist-advertiser-growth-amazon-sponsored-products-brands",
-   "location": "Seattle, Washington, USA; New York, New York, USA; Palo Alto, California, USA",
-   "grade": "",
-   "unit": "Amazon.com Services LLC · Applied Science",
-   "posted": "2025-10-24",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$228,700–$309,400/年（纽约、西雅图不同）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "首席应用科学家，广告主增长，Amazon Sponsored Products & Brands",
-   "yoe": "至少 5 年构建面向客户的推荐系统（涉及 AI、ML、NLP）的应用机器学习经验",
-   "summary": "带领 50 多人的团队，为 Sponsored Products 和 Brands 广告主开发智能体式推荐与指导体验，并制定科学路线图。负责研发微调、强化学习和偏好优化方法，搭建保障安全与可靠性的评估框架，并培养应用 AI 人才。",
-   "no_jd": false,
-   "degree": "计算机科学、统计学或相关领域博士"
   },
   {
    "id": "Amazon:3104672",
@@ -76210,30 +75361,6 @@
    "summary": "负责设计、试验并交付智能体式体验，帮助亚马逊卖家发现并执行最有价值的增长机会。与工程、数据科学和 UX 团队合作确保体验可信、相关，在速度与质量之间做权衡，并与高层领导对齐。",
    "no_jd": false,
    "degree": "计算机科学、工程、统计等定量/技术领域学士；计算机、工程、分析、数学、统计、IT 等硕士或 MBA"
-  },
-  {
-   "id": "Amazon:10633244",
-   "org": "Amazon",
-   "title": "Applied Scientist II, PRIMAS (Prime and Marketing Analytics and Science)",
-   "url": "https://www.amazon.jobs/en/jobs/10633244/applied-scientist-ii-primas-prime-and-marketing-analytics-and-science",
-   "location": "Madrid, Community of Madrid, ESP",
-   "grade": "",
-   "unit": "Amazon Spain Services, S.L.U. · Applied Science",
-   "posted": "2026-12-19",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "europe"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "应用科学家 II，PRIMAS（Prime 与营销分析及科学）",
-   "yoe": "",
-   "summary": "为欧洲站外广告营销实验平台负责增量性、多臂创意测试和预算弹性等实验方法，解决小样本、稀疏转化和隐私数据洁净室等测量难题。与工程师合作把方法上线为生产代码，制定自助实验标准，并向营销和财务领导汇报结果。",
-   "no_jd": false,
-   "degree": "工程、技术、计算机科学、机器学习、机器人学、运筹学、统计学、数学或同等定量领域博士"
   },
   {
    "id": "Amazon:10633441",
@@ -76524,30 +75651,6 @@
    "degree": "博士，或硕士加 3 年以上应用研究经验"
   },
   {
-   "id": "Amazon:10620894",
-   "org": "Amazon",
-   "title": "Applied Scientist III - AMZ9898360",
-   "url": "https://www.amazon.jobs/en/jobs/10620894/applied-scientist-iii-amz9898360",
-   "location": "Seattle, Washington, USA",
-   "grade": "",
-   "unit": "Amazon.com Services LLC · Corporate Operations",
-   "posted": "2026-12-04",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$167,100–$226,100/年",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "应用科学家 III - AMZ9898360",
-   "yoe": "博士需 1 年研究或工作经验；硕士需 4 年研究或工作经验；另需 1 年机器人运动规划、感知、控制或决策算法开发经验",
-   "summary": "研究、设计、实现并评估复杂的机器人运动规划、控制和决策算法，并制作原型和开展实验。与软件、硬件、感知和机器学习团队合作，推动可扩展的实时实现，并通过论文和学术报告代表亚马逊。",
-   "no_jd": false,
-   "degree": "计算机科学、机器学习、工程或相关专业博士或同等外国学位（必需）；硕士或同等外国学位加 4 年经验可视为同等"
-  },
-  {
    "id": "Amazon:10621955",
    "org": "Amazon",
    "title": "Applied Scientist II, Risk and Compliance Solutions (RCS)",
@@ -76788,30 +75891,6 @@
    "degree": "计算机科学、运筹学、数学或相关领域硕士或同等外国学位（必需）；或学士加 5 年经验视为同等"
   },
   {
-   "id": "Amazon:10621244",
-   "org": "Amazon",
-   "title": "Principal Applied Scientist, Amazon Devices",
-   "url": "https://www.amazon.jobs/en/jobs/10621244/principal-applied-scientist-amazon-devices",
-   "location": "Sunnyvale, California, USA; Seattle, Washington, USA; Arlington, Virginia, USA",
-   "grade": "",
-   "unit": "Amazon.com Services LLC · Applied Science",
-   "posted": "2026-12-04",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$228,700–$309,400/年（美国其他地区不同）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "首席应用科学家，亚马逊设备",
-   "yoe": "博士毕业后至少 10 年研究经验；另列 15 年以上相关经验",
-   "summary": "为亚马逊设备设计并落地覆盖产品全生命周期（从上市前到成熟期）的统一需求预测方案，支持供应、库存、规划和定价决策。同时确立跨团队的科学愿景和技术方向，并指导资深科学家。",
-   "no_jd": false,
-   "degree": "计算机科学、机器学习、统计或相关领域博士（必需）"
-  },
-  {
    "id": "Amazon:10612297",
    "org": "Amazon",
    "title": "Applied Scientist II - AMZ18496.14",
@@ -77026,30 +76105,6 @@
    "summary": "设计、开发和部署面向机器学习或自然语言应用的数据驱动模型与分析方案，运用统计建模和优化方法解决业务问题。同时研究新的机器学习方法，并指导初级工程师和科学家。",
    "no_jd": false,
    "degree": "计算机科学、机器学习、统计或相关领域硕士或国外同等学历（必需）；或学士（需 5 年经验）"
-  },
-  {
-   "id": "Amazon:10610805",
-   "org": "Amazon",
-   "title": "Principal Applied Scientist, Supply Tech - Advertising",
-   "url": "https://www.amazon.jobs/en/jobs/10610805/principal-applied-scientist-supply-tech-advertising",
-   "location": "Austin, Texas, USA; Seattle, Washington, USA; New York, New York, USA; Palo Alto, California, USA",
-   "grade": "",
-   "unit": "Amazon.com Services LLC · Applied Science",
-   "posted": "2026-11-20",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$228,700–$309,400/年（美国其他地区不同）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "首席应用科学家，供应技术 - 广告",
-   "yoe": "至少 5 年预测建模与分析实操经验；另列 10 年以上行业或学术相关经验",
-   "summary": "制定广告决策平台的多年机器学习战略，涵盖定价、收益优化、预测、广告选择和承诺交付。主导实时系统中的模型研发、严格评估与上线，并设立技术标准、指导资深科学家。",
-   "no_jd": false,
-   "degree": "电气工程、计算机科学、数学或相关技术领域博士"
   },
   {
    "id": "Amazon:10607380",
@@ -77508,30 +76563,6 @@
    "degree": "博士，或硕士加 4 年以上相关领域经验（必需）；理想人选为运筹学、统计、工程或供应链专业博士"
   },
   {
-   "id": "Amazon:10593798",
-   "org": "Amazon",
-   "title": "Research Scientist, SCOT First Inbound",
-   "url": "https://www.amazon.jobs/en/jobs/10593798/research-scientist-scot-first-inbound",
-   "location": "Bellevue, Washington, USA; New York, New York, USA",
-   "grade": "",
-   "unit": "Amazon.com Services LLC · Research Science",
-   "posted": "2026-10-30",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$157,300–$212,800/年（Bellevue 不同）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "研究科学家，SCOT First Inbound",
-   "yoe": "",
-   "summary": "为 SCOT 入库库存布局决策和产能管理系统发起并实施科学研究项目，用建模、统计和仿真设计新策略。评估这些策略对履约网络成本、可靠性和速度的影响，涉及网络与组合优化、统计推断和机器学习。",
-   "no_jd": false,
-   "degree": "工程、技术、计算机科学、机器学习、机器人、运筹学、统计、数学或同等定量领域博士（必需）"
-  },
-  {
    "id": "Amazon:10592196",
    "org": "Amazon",
    "title": "Senior Applied Scientist, Computer Vision and Robotics, Amazon Robotics",
@@ -77722,30 +76753,6 @@
    "summary": "为在室内人类环境中工作的足式机器人构建导航系统，负责规划、控制和行为算法，并主导导航栈中某一主要领域的技术方向。推进语义感知和社交感知的导航，在嵌入式平台上完成部署和调试，并指导科学家和工程师。",
    "no_jd": false,
    "degree": "博士，或硕士加 6 年以上应用研究经验（必需）"
-  },
-  {
-   "id": "Amazon:10608079",
-   "org": "Amazon",
-   "title": "Applied Scientist, Simulation Methods and Tools, Amazon Center for Quantum Computing",
-   "url": "https://www.amazon.jobs/en/jobs/10608079/applied-scientist-simulation-methods-and-tools-amazon-center-for-quantum-computing",
-   "location": "Pasadena, California, USA",
-   "grade": "",
-   "unit": "Amazon Development Center U.S., Inc. · Applied Science",
-   "posted": "2026-11-18",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$142,800–$193,200/年",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "应用科学家，仿真方法与工具，Amazon量子计算中心",
-   "yoe": "",
-   "summary": "研究量子器件仿真中的关键问题与工作流程，开发能提升仿真效率或能力的方法和算法。与器件理论、测量和设计团队合作，在共享代码库中实现并测试高质量仿真工具，支持量子处理器设计决策。",
-   "no_jd": false,
-   "degree": "电气工程、计算机科学、数学或物理博士（已获得或正在攻读）"
   },
   {
    "id": "Amazon:10602944",
@@ -78060,30 +77067,6 @@
    "degree": "博士，或硕士加 4 年以上 CS、CE、ML 或相关领域经验（必需）"
   },
   {
-   "id": "Amazon:10559787",
-   "org": "Amazon",
-   "title": "Senior Applied Scientist - Optimization, Fulfillment Planning and Execution Science - Fulfillment Optimization",
-   "url": "https://www.amazon.jobs/en/jobs/10559787/senior-applied-scientist-optimization-fulfillment-planning-and-execution-science-fulfillment-optimization",
-   "location": "Bellevue, Washington, USA",
-   "grade": "",
-   "unit": "Amazon.com Services LLC · Applied Science",
-   "posted": "2026-09-24",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$167,100–$226,100/年",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "高级应用科学家 - 优化，履约规划与执行科学 - 履约优化",
-   "yoe": "至少 5 年应用研究经验；至少 5 年行业或学术研究经验；至少 5 年数学优化（如线性与非线性规划）经验；或博士/同等研究经验且 10 年以上构建机器学习模型或开发业务算法经验",
-   "summary": "为亚马逊出库运输规划与执行系统设计、开发和评估数学优化模型，将业务需求转化为可规模化的生产级方案。与工程团队合作将模型集成到大规模生产系统中，并在技术上领导和指导团队中的其他科学家。",
-   "no_jd": false,
-   "degree": "运筹学、统计学、应用数学、工程、计算机科学或相关专业博士（必需）；运筹学、应用数学、理论计算机科学或同等专业博士，或博士/同等研究经验加 10 年以上相关经验（优先）"
-  },
-  {
    "id": "Amazon:10560713",
    "org": "Amazon",
    "title": "Senior Applied Scientist, AWS Billing",
@@ -78322,30 +77305,6 @@
    "summary": "作为研究带头人和一线实践者，为 Prime Video 开发分析视频、音频和文本的多模态内容理解基础模型及用户行为时序基础模型。与工程和产品团队端到端落地推荐个性化方案，开展离线与 A/B 实验并发表研究成果。",
    "no_jd": false,
    "degree": "博士，或硕士（需 6 年以上应用研究经验）"
-  },
-  {
-   "id": "Amazon:10583157",
-   "org": "Amazon",
-   "title": "Applied Scientist, Fulfilled-by-Amazon (FBA)",
-   "url": "https://www.amazon.jobs/en/jobs/10583157/applied-scientist-fulfilled-by-amazon-fba",
-   "location": "Bellevue, Washington, USA",
-   "grade": "",
-   "unit": "Amazon.com Services LLC · Research Science",
-   "posted": "2026-10-19",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$142,800–$193,200/年",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "应用科学家，亚马逊物流（FBA）",
-   "yoe": "至少 2 年构建业务应用模型经验",
-   "summary": "为 FBA 开发库存补货、布局和运输规划的大规模优化模型与算法，初期聚焦联合补货与布局决策。与产品经理和工程师合作，将模糊业务问题转化为科学方案并部署到生产系统。",
-   "no_jd": false,
-   "degree": "运筹学、工业工程、计算机科学、统计学、应用数学、经济学或相关定量领域博士"
   },
   {
    "id": "Amazon:10536326",
@@ -78612,30 +77571,6 @@
    "degree": "运筹学、应用数学、计算机科学或相关领域博士（或同等经验）"
   },
   {
-   "id": "Amazon:10515050",
-   "org": "Amazon",
-   "title": "Applied Scientist, Special Projects",
-   "url": "https://www.amazon.jobs/en/jobs/10515050/applied-scientist-special-projects",
-   "location": "Boston, Massachusetts, USA; Seattle, Washington, USA",
-   "grade": "",
-   "unit": "Amazon.com Services LLC · Applied Science",
-   "posted": "2026-08-25",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$142,800–$193,200/年（西雅图相同）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "应用科学家，特别项目",
-   "yoe": "",
-   "summary": "在亚马逊特别项目团队中为生物学领域构建前沿机器学习模型。在类似创业公司的环境中与科学家、工程师和产品经理合作，推动产品上市。",
-   "no_jd": false,
-   "degree": "计算机科学、机器学习、工程或相关领域博士"
-  },
-  {
    "id": "Amazon:10515228",
    "org": "Amazon",
    "title": "Sr. Applied Scientist, International Emerging Stores Payments",
@@ -78658,54 +77593,6 @@
    "summary": "应用大语言模型技术改善国际新兴市场支付业务的客户体验，将模糊的业务机会转化为明确的科学问题。选择合适的机器学习算法、构建特征，与 IML 团队合作用生成式 AI 加速模型开发，并发表论文。",
    "no_jd": false,
    "degree": "博士，或硕士（需 6 年以上应用研究经验）"
-  },
-  {
-   "id": "Amazon:10569174",
-   "org": "Amazon",
-   "title": "Senior Applied Scientist, Strategic Sourcing Science",
-   "url": "https://www.amazon.jobs/en/jobs/10569174/senior-applied-scientist-strategic-sourcing-science",
-   "location": "Bellevue, Washington, USA",
-   "grade": "",
-   "unit": "Amazon.com Services LLC · Applied Science",
-   "posted": "2026-10-05",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$167,100–$226,100/年",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "高级应用科学家，战略采购科学",
-   "yoe": "至少 5 年应用研究经验；博士另需 5 年以上行业经验",
-   "summary": "运用优化、库存控制理论和强化学习，主导战略采购系统的科学方案设计与实现，评估零售采购和供应商入库策略。负责制定团队科学愿景和路线图，亲自编写关键代码并将新模型部署到生产环境，同时培养团队成员。",
-   "no_jd": false,
-   "degree": "运筹学、应用数学或理论计算机科学博士"
-  },
-  {
-   "id": "Amazon:10494784",
-   "org": "Amazon",
-   "title": "Principal Applied Scientist, Ads Optimization, Full Funnel Agentic Intelligence and Models",
-   "url": "https://www.amazon.jobs/en/jobs/10494784/principal-applied-scientist-ads-optimization-full-funnel-agentic-intelligence-and-models",
-   "location": "Seattle, Washington, USA; Palo Alto, California, USA",
-   "grade": "",
-   "unit": "Amazon.com Services LLC · Applied Science",
-   "posted": "2026-08-06",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$228,700–$309,400/年（西雅图不同）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "首席应用科学家，广告优化，全漏斗智能体智能与模型",
-   "yoe": "至少 5 年预测建模与分析实践经验；10 年以上行业或学术相关经验",
-   "summary": "负责制定全漏斗广告活动优化的科学愿景，发明跨赞助广告产品的联合预算分配、增量效果衡量和长期价值模型。主导大规模实验，与工程和产品团队合作将模型推向生产，同时指导科学家并提升团队技术水平。",
-   "no_jd": false,
-   "degree": "电子工程、计算机科学、数学或相关技术领域博士"
   },
   {
    "id": "Amazon:10490109",
@@ -79164,30 +78051,6 @@
    "degree": "博士，或硕士学位加 4 年以上 CS、CE、ML 或相关领域经验"
   },
   {
-   "id": "Amazon:10458849",
-   "org": "Amazon",
-   "title": "Senior Applied Scientist - Fault-Tolerant Quantum Computing, Amazon Braket",
-   "url": "https://www.amazon.jobs/en/jobs/10458849/senior-applied-scientist-fault-tolerant-quantum-computing-amazon-braket",
-   "location": "Seattle, Washington, USA; New York, New York, USA",
-   "grade": "",
-   "unit": "Amazon.com Services LLC · Applied Science",
-   "posted": "2026-06-25",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$183,800–$248,700/年（西雅图不同）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "高级应用科学家 - 容错量子计算，Amazon Braket",
-   "yoe": "至少 3 年量子纠错研究经验（学术界或工业界）",
-   "summary": "负责容错量子计算工作负载的科学设计决策，包括纠错码选择、逻辑门综合、量子比特映射及资源估算算法开发。与软件工程师合作将量子纠错研究转化为生产软件，并基于真实硬件噪声模型进行基准测试。",
-   "no_jd": false,
-   "degree": "物理、计算机科学、应用数学或相关领域博士，侧重量子信息科学（必需）"
-  },
-  {
    "id": "Amazon:10434789",
    "org": "Amazon",
    "title": "Applied Scientist - ML and Robotics",
@@ -79282,30 +78145,6 @@
    "summary": "主导学习型控制器和操作行为的开发，运用强化学习和行为克隆等技术，将策略从仿真训练部署到履约中心的生产机器人上。利用运营数据识别故障模式、改进策略，并指导初级科学家和工程师。",
    "no_jd": false,
    "degree": "博士，或硕士加 6 年以上应用研究经验（必需）"
-  },
-  {
-   "id": "Amazon:10422710",
-   "org": "Amazon",
-   "title": "Applied Scientist, Materials and Process Development, AWS Center for Quantum Computing",
-   "url": "https://www.amazon.jobs/en/jobs/10422710/applied-scientist-materials-and-process-development-aws-center-for-quantum-computing",
-   "location": "Pasadena, California, USA",
-   "grade": "",
-   "unit": "Amazon Development Center U.S., Inc. · Research Science",
-   "posted": "2026-05-18",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$142,800–$193,200/年",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "应用科学家，材料与工艺开发，AWS量子计算中心",
-   "yoe": "",
-   "summary": "为超导量子处理器开发和优化材料，重点是薄膜沉积工艺以及支持提升量子比特密度的集成方案。负责建立工艺-结构-性能关系、验证新工具与工艺模块，并与跨职能团队合作将材料成果转入生产。",
-   "no_jd": false,
-   "degree": "机械工程、电气工程、材料科学、物理或同等领域博士（必需）"
   },
   {
    "id": "Amazon:10427350",
@@ -79450,30 +78289,6 @@
    "summary": "设计、建模并测试超导量子器件的芯片间、芯片与封装间及信号传输接口，并在低温下表征集成组件对量子比特性能和良率的影响。制定测试标准与自动化流程，与制造和电路设计团队合作消除良率损失，推动集成与扩展技术从概念走向硬件验证。",
    "no_jd": false,
    "degree": "机械工程、电气工程、材料科学、物理或同等专业硕士（必需）；电气工程、计算机科学、数学或物理博士（优先）"
-  },
-  {
-   "id": "Amazon:10627329",
-   "org": "Amazon",
-   "title": "Applied Scientist- Simulation, Fauna",
-   "url": "https://www.amazon.jobs/en/jobs/10627329/applied-scientist-simulation-fauna",
-   "location": "New York, New York, USA",
-   "grade": "",
-   "unit": "Amazon.com Services LLC · Applied Science",
-   "posted": "2026-12-11",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$172,400–$223,400/年",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "应用科学家 - 仿真，Fauna",
-   "yoe": "",
-   "summary": "制定仿真驱动的机器人学习与评估研究路线，开发多样化虚拟场景生成、机器人能力评估及缩小 sim2real 差距的方法。主导大规模仿真实验并跨团队推动研究成果落地，同时指导科学家和工程师。",
-   "no_jd": false,
-   "degree": "相关领域博士（已获得或在读）（必需）"
   },
   {
    "id": "Amazon:10622629",
@@ -80122,30 +78937,6 @@
    "summary": "在资深科学家指导下设计并执行科研项目，运用数学建模、统计分析和实验解决业务问题。负责原型开发与验证，并与工程和产品团队合作将研究成果转化为可投产的方案。",
    "no_jd": false,
    "degree": "定量领域博士，或硕士加 1 年以上定量领域研究经验（必需）；运筹学、应用数学、理论计算机科学或同等专业博士（优先）"
-  },
-  {
-   "id": "Amazon:10632475",
-   "org": "Amazon",
-   "title": "Applied Scientist, Center for Quantum Computing",
-   "url": "https://www.amazon.jobs/en/jobs/10632475/applied-scientist-center-for-quantum-computing",
-   "location": "Pasadena, California, USA",
-   "grade": "",
-   "unit": "Amazon Development Center U.S., Inc. · Research Science",
-   "posted": "2026-12-17",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$136,000–$184,000/年",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "应用科学家，量子计算中心",
-   "yoe": "",
-   "summary": "负责超导量子处理器的材料集成与工艺开发，重点优化薄膜沉积工艺以支持提升量子比特密度。建立工艺-结构-性能关系、验证新设备与工艺模块，并与跨职能团队合作将材料进展导入生产。",
-   "no_jd": false,
-   "degree": "机械工程、电气工程、材料科学、物理或同等专业博士"
   },
   {
    "id": "Amazon:10632670",
@@ -87591,150 +86382,6 @@
    "degree": "学士或同等的教育、培训和/或经验组合（最低要求）；相关领域专业（可通过课程、培训或工作经验证明）"
   },
   {
-   "id": "Anthropic:5460521008",
-   "org": "Anthropic",
-   "title": "Regional Research Economist, Economic Research",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5460521008",
-   "location": "Tokyo, Japan",
-   "grade": "",
-   "unit": "Public Benefit",
-   "posted": "2026-10-22",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "data",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "区域研究经济学家，经济研究",
-   "yoe": "",
-   "summary": "与所在地区的政府、学术界、产业界和民间社会合作，衡量和研究 AI 对经济的影响并探索政策干预。参与扩展 Anthropic 经济指数的地区分析，并开发衡量 AI 使用、扩散和影响的新方法。",
-   "no_jd": false,
-   "degree": "经济学博士（必需）；最低学历另列为学士或同等的教育、培训和/或经验组合"
-  },
-  {
-   "id": "Anthropic:5231200008",
-   "org": "Anthropic",
-   "title": "Regional Research Economist, Economic Research",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5231200008",
-   "location": "London, UK",
-   "grade": "",
-   "unit": "Public Benefit",
-   "posted": "2026-06-01",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "data",
-   "kind": "",
-   "regions": [
-    "europe"
-   ],
-   "salary": "£195,000–£245,000/年",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "区域研究经济学家，经济研究",
-   "yoe": "",
-   "summary": "与所在地区的政府、学术界、产业界和民间社会合作，衡量和研究 AI 对经济的影响并探索政策干预。参与扩展 Anthropic 经济指数的地区分析，并开发衡量 AI 使用、扩散和影响的新方法。",
-   "no_jd": false,
-   "degree": "经济学博士（必需）；最低学历另列为学士或同等的教育、培训和/或经验组合"
-  },
-  {
-   "id": "Anthropic:5231205008",
-   "org": "Anthropic",
-   "title": "Regional Research Economist, Economic Research",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5231205008",
-   "location": "Singapore",
-   "grade": "",
-   "unit": "Public Benefit",
-   "posted": "2026-06-01",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "data",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "区域研究经济学家，经济研究",
-   "yoe": "",
-   "summary": "与所在地区的政府、学术界、产业界和民间社会合作，衡量和研究 AI 对经济的影响并探索政策干预。参与扩展 Anthropic 经济指数的地区分析，并开发衡量 AI 使用、扩散和影响的新方法。",
-   "no_jd": false,
-   "degree": "经济学博士（必需）；最低学历另列为学士或同等的教育、培训和/或经验组合"
-  },
-  {
-   "id": "Anthropic:5460515008",
-   "org": "Anthropic",
-   "title": "Regional Research Economist, Economic Research",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5460515008",
-   "location": "Sydney, Australia",
-   "grade": "",
-   "unit": "Public Benefit",
-   "posted": "2026-10-22",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "data",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "区域研究经济学家，经济研究",
-   "yoe": "",
-   "summary": "与所在地区的政府、学术界、产业界和民间社会合作，衡量和研究 AI 对经济的影响并探索政策干预。参与扩展 Anthropic 经济指数的地区分析，并开发衡量 AI 使用、扩散和影响的新方法。",
-   "no_jd": false,
-   "degree": "经济学博士（必需）；最低学历另列为学士或同等的教育、培训和/或经验组合"
-  },
-  {
-   "id": "Anthropic:5460519008",
-   "org": "Anthropic",
-   "title": "Regional Research Economist, Economic Research",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5460519008",
-   "location": "Seoul, South Korea",
-   "grade": "",
-   "unit": "Public Benefit",
-   "posted": "2026-10-22",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "data",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "区域研究经济学家，经济研究",
-   "yoe": "",
-   "summary": "与所在地区的政府、学术界、产业界和民间社会合作，衡量和研究 AI 对经济的影响并探索政策干预。参与扩展 Anthropic 经济指数的地区分析，并开发衡量 AI 使用、扩散和影响的新方法。",
-   "no_jd": false,
-   "degree": "经济学博士（必需）；最低学历另列为学士或同等的教育、培训和/或经验组合"
-  },
-  {
-   "id": "Anthropic:5460524008",
-   "org": "Anthropic",
-   "title": "Regional Research Economist, Economic Research",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5460524008",
-   "location": "Bangalore, India",
-   "grade": "",
-   "unit": "Public Benefit",
-   "posted": "2026-10-22",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "data",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "区域研究经济学家，经济研究",
-   "yoe": "",
-   "summary": "与所在地区的政府、学术界、产业界和民间社会合作，衡量和研究 AI 对经济的影响并探索政策干预。参与扩展 Anthropic 经济指数的地区分析，并开发衡量 AI 使用、扩散和影响的新方法。",
-   "no_jd": false,
-   "degree": "经济学博士（必需）；最低学历另列为学士或同等的教育、培训和/或经验组合"
-  },
-  {
    "id": "Anthropic:5468548008",
    "org": "Anthropic",
    "title": "Resale Operations Lead",
@@ -88767,30 +87414,6 @@
    "degree": "计算生物学、生物信息学、生物工程、计算机科学或相关定量领域博士，或同等行业经验（优先）；学士或同等的教育、培训和/或经验组合（最低要求）"
   },
   {
-   "id": "Anthropic:5387564008",
-   "org": "Anthropic",
-   "title": "Research Scientist, Life Sciences (Chemistry)",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5387564008",
-   "location": "San Francisco, CA",
-   "grade": "",
-   "unit": "AI Research & Engineering",
-   "posted": "2026-08-14",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$300,000–$320,000/年",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "研究科学家，生命科学（化学）",
-   "yoe": "博士毕业后在所属化学领域 5 年以上经验（优先，非必需）",
-   "summary": "作为实验化学专家，设计并执行合成、机理、动力学和表征等实验，在真实化学中检验 AI 设计的分子、合成路线和性质预测。协调外部 CRO 与学术伙伴，生成高质量实验和计算数据，并将结果反馈给 AI 研究团队用于模型训练与评估。",
-   "no_jd": false,
-   "degree": "化学博士（必需）；招聘信息“Logistics”部分另列最低学历为学士或同等的教育、培训和/或经验组合"
-  },
-  {
    "id": "Anthropic:5357739008",
    "org": "Anthropic",
    "title": "Research Scientist, Life Sciences (Computational)",
@@ -88815,30 +87438,6 @@
    "degree": "计算生物学、生物信息学、基因组学、生物物理、机器学习、计算机科学或相关定量/生物领域博士，或同等行业研究经验（必需）；学士或同等的教育、培训和/或经验组合（最低要求）"
   },
   {
-   "id": "Anthropic:5461863008",
-   "org": "Anthropic",
-   "title": "Research Scientist, Life Sciences (Computational Chemistry)",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5461863008",
-   "location": "San Francisco, CA",
-   "grade": "",
-   "unit": "AI Research & Engineering",
-   "posted": "2026-10-25",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$300,000–$320,000/年",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "研究科学家，生命科学（计算化学）",
-   "yoe": "",
-   "summary": "作为懂机器学习的计算化学家，端到端构建教会 Claude 化学的强化学习环境、数据集和评估，涵盖反应预测、合成规划、结构解析和化合物设计等任务。与湿实验化学家及 AI 研究团队合作开展训练实验，诊断模型在化学上的不足并确定后续建设重点。",
-   "no_jd": false,
-   "degree": "化学、计算化学或相关领域博士（必需）；招聘信息“Logistics”部分另列最低学历为学士或同等的教育、培训和/或经验组合"
-  },
-  {
    "id": "Anthropic:5512426008",
    "org": "Anthropic",
    "title": "Research Scientist, Life Sciences (Infectious Disease)",
@@ -88861,54 +87460,6 @@
    "summary": "作为传染病专家，参与制定 Claude 在传染病治疗与预防方面的科学方向，并与生物技术公司、学术实验室和资助机构合作，利用 Claude 选择靶点、比较候选药物和规划实验。找出 Claude 的不足并将其转化为评估和训练任务，同时与 Safeguards 团队共同管理两用研究风险。",
    "no_jd": false,
    "degree": "相关领域博士或医学博士（MD），或同等研究经验（优先）；学士或同等的教育、培训和/或经验组合（最低要求）"
-  },
-  {
-   "id": "Anthropic:5467092008",
-   "org": "Anthropic",
-   "title": "Research Scientist, Life Sciences (Large Molecules, Antibody Design)",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5467092008",
-   "location": "San Francisco, CA",
-   "grade": "",
-   "unit": "AI Research & Engineering",
-   "posted": "2026-10-29",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$300,000–$320,000/年",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "研究科学家，生命科学（大分子，抗体设计）",
-   "yoe": "博士毕业后 5 年以上治疗性抗体经验（优先，非必需）",
-   "summary": "端到端设计和改造治疗性抗体，涵盖靶点与表位选择、人源化、亲和力成熟、筛选流程以及迈向 IND 申报前研究的规划。评估 AI 设计的抗体并推动其完成实验读出，协调外部 CRO 与学术伙伴，并将结果反馈给 AI 研究团队。",
-   "no_jd": false,
-   "degree": "生物化学、蛋白质工程、免疫学、分子生物学或相关领域博士（必需）；招聘信息“Logistics”部分另列最低学历为学士或同等的教育、培训和/或经验组合"
-  },
-  {
-   "id": "Anthropic:5467099008",
-   "org": "Anthropic",
-   "title": "Research Scientist, Life Sciences (Large Molecules, Process Development)",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5467099008",
-   "location": "San Francisco, CA",
-   "grade": "",
-   "unit": "AI Research & Engineering",
-   "posted": "2026-10-29",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$300,000–$320,000/年",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "研究科学家，生命科学（大分子，工艺开发）",
-   "yoe": "博士毕业后 5 年以上生物药工艺开发经验（优先，非必需）",
-   "summary": "开发并运行抗体及重组蛋白的表达、纯化、表征和制剂工艺，并负责搭建可规模化的蛋白生产实验室。评估 AI 设计抗体的可开发性，规划迈向 IND 的 CMC 路径，协调与外部 CDMO 的技术转移和生产。",
-   "no_jd": false,
-   "degree": "生化工程、化学工程、生物化学或相关领域博士（必需）；招聘信息“Logistics”部分另列最低学历为学士或同等的教育、培训和/或经验组合"
   },
   {
    "id": "Anthropic:5475156008",
@@ -90853,30 +89404,6 @@
    "summary": "负责安全防护基础设施和评测平台的运营健康，主导运营评审、事故跟踪、事后复盘行动闭环及与合作团队制定SLO。同时推动平台迁移和评测平台改进等跨团队基础设施项目。",
    "no_jd": false,
    "degree": "学士学位或同等的教育、培训和/或经验组合（最低要求）"
-  },
-  {
-   "id": "Anthropic:5455454008",
-   "org": "Anthropic",
-   "title": "Technical Program Manager, Science Strategy & Communications",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5455454008",
-   "location": "San Francisco, CA | New York City, NY",
-   "grade": "",
-   "unit": "Technical Program Management",
-   "posted": "2026-10-16",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "product",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$365,000–$435,000/年",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "技术项目经理，科学战略与传播",
-   "yoe": "",
-   "summary": "作为Claude科学能力研究人员与外部科学界之间的桥梁，制定外部科学战略并主导Anthropic科学博客的方向。设计和运营资助及访问计划，收集科研群体反馈并转化为对研究和产品团队的建议。",
-   "no_jd": false,
-   "degree": "科学或数学领域博士学位并有原创研究成果（必需）；学士学位或同等的教育、培训和/或经验组合（最低要求）"
   },
   {
    "id": "Anthropic:4989788008",
@@ -93135,30 +91662,6 @@
    "degree": "计算机科学、电子工程或相关领域学士，或同等实践经验（必需）"
   },
   {
-   "id": "Apple:200686204",
-   "org": "Apple",
-   "title": "Staff Machine Learning Engineer - Ads Bidding & Pacing",
-   "url": "https://jobs.apple.com/en-us/details/200686204/staff-machine-learning-engineer-ads-bidding-pacing?team=SFTWR",
-   "location": "Cupertino",
-   "grade": "",
-   "unit": "Software and Services",
-   "posted": "2026-09-29",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "eng",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$184,700–$324,800/年",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "资深机器学习工程师 - 广告竞价与投放节奏",
-   "yoe": "至少 8 年",
-   "summary": "为 Apple Ads 设计并构建可扩展的预算与出价优化方案，帮助广告主达成投放目标，同时维护健康的广告市场。负责开发模型和生产系统，开展大规模实验，并与业务团队一起制定技术创新路线图。",
-   "no_jd": false,
-   "degree": "机器学习、统计、控制理论、预测、优化、强化学习或相关领域博士并有构建生产系统的经验，或具备同等的行业大型数据科学/机器学习项目经验（必需）"
-  },
-  {
    "id": "Apple:200685766",
    "org": "Apple",
    "title": "Senior Staff Machine Learning Engineer, ML Platform",
@@ -93397,30 +91900,6 @@
    "summary": "作为工程项目经理，推动高性能端侧机器学习框架和操作系统功能的交付。与 Apple 各团队合作，把需求转化为技术路线图，并协调跨职能团队交付大规模机器学习平台能力。",
    "no_jd": false,
    "degree": "电气工程/计算机科学/计算机工程或相关技术专业学士/硕士（必需）"
-  },
-  {
-   "id": "Apple:200683803",
-   "org": "Apple",
-   "title": "Senior Applied Researcher",
-   "url": "https://jobs.apple.com/en-us/details/200683803/senior-applied-researcher?team=SFTWR",
-   "location": "San Francisco",
-   "grade": "",
-   "unit": "Software and Services",
-   "posted": "2026-09-15",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$216,200–$394,000/年（职位描述中还列出 $205,400–$374,300/年）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "高级应用研究员",
-   "yoe": "至少 6 年应用研究或机器学习经验",
-   "summary": "为 Apple 服务生态系统架构、设计和部署由大语言模型驱动的系统，研究方向包括表示学习、RAG、微调与对齐等。负责多臂老虎机和强化学习框架的研发，以优化在线实验平台，并指导其他研究人员。",
-   "no_jd": false,
-   "degree": "计算机科学、机器学习、NLP、统计学或相关专业博士，或同等的生产 AI 系统交付行业经验（必需）"
   },
   {
    "id": "Apple:200667330",
@@ -97534,30 +96013,6 @@
    "degree": "学士或同等实践经验（必需）"
   },
   {
-   "id": "Google:87438393012560582",
-   "org": "Google",
-   "title": "Research Scientist, Multiplexing, Quantum AI",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/87438393012560582",
-   "location": "Goleta, CA, USA",
-   "grade": "Mid",
-   "unit": "",
-   "posted": "2026-12-16",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$147,000–$210,000/年（美国）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "研究科学家，复用技术，Quantum AI",
-   "yoe": "",
-   "summary": "设计并实验验证超导量子处理器的多路复用控制方案，重点是可调耦合器和量子比特的基带与微波复用。负责器件设计、多路复用门的仿真建模以及硬件上的测量、校准与基准测试，并与处理器设计、建模、测量和 AQFP 团队协作。",
-   "no_jd": false,
-   "degree": "物理、电子工程或相关领域博士，研究方向为超导量子计算（必需）"
-  },
-  {
    "id": "Google:139610822119695046",
    "org": "Google",
    "title": "Senior UX Designer, Agentic Seller Experiences",
@@ -98588,30 +97043,6 @@
    "summary": "作为首席开发者驻场客户环境，把智能体 AI 应用从原型推进到生产级工作流，并打通与客户系统的集成。搭建评估和可观测性框架，指导团队成员，并把一线经验转化为可复用模块或产品需求。",
    "no_jd": false,
    "degree": "工程、计算机科学或相关领域学士，或同等实践经验（必需）；AI、计算机科学或相关技术领域硕士或博士（优先）"
-  },
-  {
-   "id": "Google:75043041429070534",
-   "org": "Google",
-   "title": "Student Researcher, PhD, Winter-Summer 2027",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/75043041429070534",
-   "location": "Waterloo, ON, Canada; Toronto, ON, Canada",
-   "grade": "Intern & Apprentice",
-   "unit": "",
-   "posted": "2026-09-14",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "intern",
-   "regions": [
-    "other"
-   ],
-   "salary": "CAD $120,000（未注明周期）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "学生研究员，博士，2027 冬季至夏季",
-   "yoe": "",
-   "summary": "作为学生研究员参与 Google 各研究团队（如 DeepMind、Google Research、Google Cloud）的探索性研究项目。与团队协作，为现实中的大规模问题开发解决方案，推动科学进步。",
-   "no_jd": false,
-   "degree": "在读计算机科学、语言学、统计学、应用数学等相关技术领域博士（必需）；在读全日制学位且实习结束后返校（优先）"
   },
   {
    "id": "Google:114633370016588486",
@@ -101062,30 +99493,6 @@
    "degree": "学士或同等实践经验（必需）"
   },
   {
-   "id": "Google:134313315235963590",
-   "org": "Google",
-   "title": "Student Researcher, PhD, Winter-Summer 2027",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/134313315235963590",
-   "location": "Mountain View, CA, USA; Ann Arbor, MI, USA; Atlanta, GA, USA; Austin, TX, USA; Boulder, CO, USA; Cambridge, MA, USA; Chicago, IL, USA; Houston, TX, USA; Irvine, CA, USA; Kirkland, WA, USA; Los Angeles, CA, USA; Madison, WI, USA; New York, NY, USA; Palo Alto, CA, USA; Princeton, NJ, USA; Pittsburgh, PA, USA; Raleigh, NC, USA; Durham, NC, USA; Goleta, CA, USA; San Bruno, CA, USA; Seattle, WA, USA; San Francisco, CA, USA; San Jose, CA, USA; Sunnyvale, CA, USA; Washington D.C., DC, USA",
-   "grade": "Intern & Apprentice",
-   "unit": "",
-   "posted": "2026-09-14",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "intern",
-   "regions": [
-    "us"
-   ],
-   "salary": "$118,000–$157,000/年（美国）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "学生研究员，博士，2027 冬季至夏季",
-   "yoe": "",
-   "summary": "作为学生研究员参与 Google 各研究团队（如 DeepMind、Google Research、Google Cloud）的研究项目。致力于为现实中的大规模问题开发解决方案，推动科学进步。",
-   "no_jd": false,
-   "degree": "在读计算机科学、语言学、统计学、生物统计学、应用数学、运筹学、经济学、自然科学或相关技术领域博士（必需）；全日制在读且实习结束后返校、在美国就读（优先）"
-  },
-  {
    "id": "Google:118409480567169734",
    "org": "Google",
    "title": "Senior Staff Tech Lead, Ads Buying Agentic Optimization",
@@ -101756,30 +100163,6 @@
    "summary": "负责在巴西区域开拓中小企业新客户，推广 Gemini Enterprise/Google Workspace 等智能体办公转型方案。开展客户需求挖掘、维护 CRM 销售管道与预测，并与当地合作伙伴共同制定和执行外拓销售策略。",
    "no_jd": false,
    "degree": "学士或同等实践经验（必需）"
-  },
-  {
-   "id": "Google:141493043218784966",
-   "org": "Google",
-   "title": "Research Scientist, Materials and TLS, Quantum AI",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/141493043218784966",
-   "location": "Goleta, CA, USA",
-   "grade": "Mid",
-   "unit": "",
-   "posted": "2026-12-03",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$147,000–$210,000/年（美国）+ 15% 目标奖金 + 股权",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "研究科学家，材料与 TLS，Quantum AI",
-   "yoe": "至少 2 年量子器件或传感器制造或测量经验",
-   "summary": "开发制造工艺并设计实验，以表征和提升超导量子处理器的相干性，重点抑制约瑟夫森结电极表面和绝缘材料中的二能级系统（TLS）缺陷。负责设计定制器件、开展电磁仿真和损耗预算分析，并与制造团队密切协作改进工艺。",
-   "no_jd": false,
-   "degree": "物理、应用物理、化学、材料科学、电气工程、机械工程或纳米科学与技术博士（必需）"
   },
   {
    "id": "Google:131469972529390278",
@@ -103054,30 +101437,6 @@
    "degree": "学士或同等实践经验（必需）"
   },
   {
-   "id": "Google:116926126638408390",
-   "org": "Google",
-   "title": "Research Scientist PhD Intern, Summer 2027",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/116926126638408390",
-   "location": "Hyderabad, Telangana, India",
-   "grade": "Intern & Apprentice",
-   "unit": "",
-   "posted": "2026-12-18",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "intern",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "研究科学家博士实习生，2027 年夏季",
-   "yoe": "",
-   "summary": "在 Core PSS（隐私、安全与安保）团队参与研究，构思并开发 AI/ML 解决方案，深入研究 AI/ML 架构的局限与权衡。为研究成果转化到下一代产品指明后续步骤，并鼓励发表论文。",
-   "no_jd": false,
-   "degree": "在读计算机科学与工程、机器智能与数据科学、人工智能或相关技术领域博士（必需）；全日制在读且实习后返校（优先）"
-  },
-  {
    "id": "Google:129588321587208902",
    "org": "Google",
    "title": "Product Manager, Google One, AI Upgrades",
@@ -103100,30 +101459,6 @@
    "summary": "负责 Google One 的端到端产品策略，推动存储用户转向 AI 套餐、AI 用户升级到更高档位，并设计促销与优惠方案。负责 Web、Android 和 iOS 端的升级与交叉销售指标，持续优化升级流程和营销活动。",
    "no_jd": false,
    "degree": "学士或同等实践经验（必需）"
-  },
-  {
-   "id": "Google:141525012002546374",
-   "org": "Google",
-   "title": "Student Researcher, PhD, Winter-Summer 2027",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/141525012002546374",
-   "location": "Montreal, QC, Canada",
-   "grade": "Intern & Apprentice",
-   "unit": "",
-   "posted": "2026-09-14",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "intern",
-   "regions": [
-    "other"
-   ],
-   "salary": "CA$120,000/年（加拿大）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "学生研究员，博士，2027 冬季至夏季",
-   "yoe": "",
-   "summary": "作为学生研究员加入 Google 的研究项目，针对现实中的大规模问题开发解决方案。项目具有探索性，覆盖多个研究领域，时长与工作安排灵活。",
-   "no_jd": false,
-   "degree": "在读计算机、语言学、统计、生物统计、应用数学、运筹学、经济学、自然科学或相关技术领域博士（必需）；全日制在读且实习后返校、就读于加拿大院校（优先）"
   },
   {
    "id": "Google:126935577986507462",
@@ -104134,30 +102469,6 @@
    "degree": "学士（必需），或同等经验"
   },
   {
-   "id": "Microsoft:1970393557140508",
-   "org": "Microsoft",
-   "title": "Research Intern - AI Systems Architecture & Codesign",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557140508",
-   "location": "United States, California, Mountain View; United States, Washington, Redmond",
-   "grade": "",
-   "unit": "Research Sciences",
-   "posted": "2026-12-18",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "eng",
-   "kind": "intern",
-   "regions": [
-    "us"
-   ],
-   "salary": "$6,810–$13,480/月（旧金山湾区和纽约都会区不同）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "研究实习生 - AI 系统架构与协同设计",
-   "yoe": "",
-   "summary": "为期 12 周的研究实习，研究更快的大语言模型（LLM）推理方法，涉及模型计算图分析、推理服务栈、内存管理、负载性能建模和 AI 辅助硬件生成等。研究成果用于指导软硬件协同设计决策，取得好结果的可以发表论文。",
-   "no_jd": false,
-   "degree": "计算机科学、STEM 或相关专业在读博士（必需）"
-  },
-  {
    "id": "Microsoft:1970393557140424",
    "org": "Microsoft",
    "title": "Sales Excellence Lead, Cloud and AI Platform",
@@ -104638,30 +102949,6 @@
    "degree": "商科、文科、理科或相关专业学士（必需）或同等经验；商科、理科或相关专业硕士/高级学位（优先）"
   },
   {
-   "id": "Microsoft:1970393557139610",
-   "org": "Microsoft",
-   "title": "Cambridge Research Intern - Systems for efficient LLM inference",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557139610",
-   "location": "United Kingdom, Cambridgeshire, Cambridge",
-   "grade": "",
-   "unit": "Research Sciences",
-   "posted": "2026-12-17",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "intern",
-   "regions": [
-    "europe"
-   ],
-   "salary": "£4,853/月",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "剑桥研究实习生 - 高效 LLM 推理系统",
-   "yoe": "",
-   "summary": "作为博士研究实习生参与为期 12 周的高效大模型推理系统研究项目，涵盖分布式系统、网络、内存与存储及运行时。提出假设、开展实验并产出成果，以降低研究议程中关键方向的风险并展示研究发现。",
-   "no_jd": false,
-   "degree": "计算机科学或相关专业在读博士（必需）"
-  },
-  {
    "id": "Microsoft:1970393557113403",
    "org": "Microsoft",
    "title": "Digital Solution Specialist - Cloud & AI Platforms (Swiss Market)",
@@ -105070,54 +103357,6 @@
    "degree": "计算机科学、电气或计算机工程、统计等相关专业在读博士，或已发表论文的在读硕士（必需）"
   },
   {
-   "id": "Microsoft:1970393557139312",
-   "org": "Microsoft",
-   "title": "Research Intern - Efficient AI",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557139312",
-   "location": "United States, Washington, Redmond",
-   "grade": "",
-   "unit": "Research Sciences",
-   "posted": "2026-12-16",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "intern",
-   "regions": [
-    "us"
-   ],
-   "salary": "$6,810–$13,480/月（旧金山湾区和纽约都会区不同）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "研究实习生 - 高效 AI",
-   "yoe": "1 年以上研究经验（学术界或工业界，优先）",
-   "summary": "在为期 12 周的实习中，围绕 AI 全栈效率开展研究，涵盖 GPU 内核、推理服务系统和智能体工作流等方向。重点研究请求调度、批处理与路由、模型分片、GPU 通信优化以及 KV 缓存与上下文管理等问题。",
-   "no_jd": false,
-   "degree": "在读计算机科学、电气或计算机工程、运筹学或相关领域博士（必需）"
-  },
-  {
-   "id": "Microsoft:1970393557138809",
-   "org": "Microsoft",
-   "title": "Research Intern - AI Agents, LLM Efficiency & GPU Optimization",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557138809",
-   "location": "United Kingdom, Cambridgeshire, Cambridge",
-   "grade": "",
-   "unit": "Research Sciences",
-   "posted": "2026-12-16",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "intern",
-   "regions": [
-    "europe"
-   ],
-   "salary": "£4,853/月",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "研究实习生 - AI 智能体、LLM 效率与 GPU 优化",
-   "yoe": "至少 1 年研究经验（含同行评审论文和软件开发，必需）",
-   "summary": "在为期 12 周的实习中，研发具备记忆、工具调用、强化学习和多智能体协作能力的新一代 LLM 智能体。同时通过上下文工程、自适应推理和系统级优化提升 LLM 应用效率，或构建能自主优化 GPU 内核与推理引擎的 AI Scientist 智能体。",
-   "no_jd": false,
-   "degree": "在读计算机科学、数学或相关 STEM 领域博士（必需）"
-  },
-  {
    "id": "Microsoft:1970393557138755",
    "org": "Microsoft",
    "title": "Senior Product Designer(Copilot experiences)",
@@ -105430,30 +103669,6 @@
    "degree": "学士或同等经验（必需）"
   },
   {
-   "id": "Microsoft:1970393557138831",
-   "org": "Microsoft",
-   "title": "Research Intern - AI GPU Optimization for Inference",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557138831",
-   "location": "United States, Washington, Redmond",
-   "grade": "",
-   "unit": "Research Sciences",
-   "posted": "2026-12-15",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "intern",
-   "regions": [
-    "us"
-   ],
-   "salary": "$6,810–$13,480/月（旧金山湾区和纽约市地区不同）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "研究实习生 - AI 推理 GPU 优化",
-   "yoe": "",
-   "summary": "研究前沿 AI 模型及其内核与推理算法，开发和原型化提升 GPU 推理性能的新技术，涵盖 GPU 内核优化、多 GPU 并行策略或推理引擎。构建加速推理优化周期的工具，并通过可复现实验验证端到端性能提升。",
-   "no_jd": false,
-   "degree": "计算机科学、计算机工程、电气工程或相关专业在读博士（必需）"
-  },
-  {
    "id": "Microsoft:1970393557133727",
    "org": "Microsoft",
    "title": "AI Applications Solution Engineer (SE)",
@@ -105548,30 +103763,6 @@
    "summary": "研究并复现最先进的人体检测方法，设计新方法以提升遮挡、重叠和部分可见情况下的多人检测精度与鲁棒性。与研究和工程人员合作进行基准测试和失败案例分析，产出可复现原型及可投稿顶级会议的论文。",
    "no_jd": false,
    "degree": "计算机科学、电气或计算机工程、应用数学或相关专业在读博士或硕士（必需）"
-  },
-  {
-   "id": "Microsoft:1970393557138179",
-   "org": "Microsoft",
-   "title": "Applied Scientist Intern - Spoken-Language Text Generation",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557138179",
-   "location": "United Kingdom, Cambridgeshire, Cambridge",
-   "grade": "",
-   "unit": "Applied Sciences",
-   "posted": "2026-12-15",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "intern",
-   "regions": [
-    "europe"
-   ],
-   "salary": "£4,853/月",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "应用科学家实习生 - 口语文本生成",
-   "yoe": "",
-   "summary": "训练大语言模型生成贴近真实多人口语对话的文本，建模不流畅、附和语和共享语境等跨句对话效应，并结合监督微调与强化学习，扩展到第二种语言。在公开对话数据集上建立基准、分析失败模式，评估合成对话对下游任务的作用，并产出研究原型和论文稿。",
-   "no_jd": false,
-   "degree": "在读计算机科学、电气或计算机工程、应用数学或相关领域博士（必需）"
   },
   {
    "id": "Microsoft:1970393557132412",
@@ -106100,30 +104291,6 @@
    "summary": "负责 AI 基础设施领域的端到端数据科学项目，利用集群级遥测、实验与建模支持可靠性、效率和容量规划等决策。构建并部署预测与规范性模型，向高层利益相关者呈现洞察并推动落地。",
    "no_jd": false,
    "degree": "数据科学、数学、统计、计量经济学、经济学、运筹学、计算机或相关专业博士、硕士或学士（必需，或同等经验）"
-  },
-  {
-   "id": "Microsoft:1970393557132582",
-   "org": "Microsoft",
-   "title": "Research Intern - Compiler and Runtime Optimization of LLM Inference",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557132582",
-   "location": "United States, California, Mountain View; United States, Washington, Redmond",
-   "grade": "",
-   "unit": "Research Sciences",
-   "posted": "2026-12-10",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "intern",
-   "regions": [
-    "us"
-   ],
-   "salary": "$6,810–$13,480/月（旧金山湾区及纽约地区不同）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "研究实习生 - LLM 推理的编译器与运行时优化",
-   "yoe": "",
-   "summary": "研究并原型化用于 LLM 推理服务的编译器与运行时优化技术，以提升吞吐、降低延迟和成本。开展严谨的性能实验与评估，并将结论转化为框架和服务栈改进建议。",
-   "no_jd": false,
-   "degree": "计算机或相关专业在读博士（必需）"
   },
   {
    "id": "Microsoft:1970393557131492",
@@ -106774,30 +104941,6 @@
    "degree": ""
   },
   {
-   "id": "Microsoft:1970393557115280",
-   "org": "Microsoft",
-   "title": "Research Intern - AI System Architecture Modeling and Performance",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557115280",
-   "location": "United States, Washington, Redmond; United States, Oregon, Hillsboro",
-   "grade": "",
-   "unit": "Research Sciences",
-   "posted": "2026-12-04",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "eng",
-   "kind": "intern",
-   "regions": [
-    "us"
-   ],
-   "salary": "$6,810–$13,480/月（旧金山湾区和纽约都会区为 $8,920–$14,610/月）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "研究实习生 - AI 系统架构建模与性能",
-   "yoe": "至少 1 年性能分析工具、优化与建模经验（优先）",
-   "summary": "参与 AI 系统软硬件协同设计研究，评估 Maia 加速器生态中 CPU、GPU 与网络基础设施的协同优化机会。通过负载表征、建模和基准测试找出系统瓶颈，并提出和评估新的架构方案。",
-   "no_jd": false,
-   "degree": "计算机科学或相关 STEM 专业在读博士（必需）"
-  },
-  {
    "id": "Microsoft:1970393557079353",
    "org": "Microsoft",
    "title": "Principal Product Manager - Voice AI Growth",
@@ -107398,30 +105541,6 @@
    "degree": "计算机科学、信息技术或相关专业硕士或学士，或同等经验（必需）"
   },
   {
-   "id": "Microsoft:1970393557106762",
-   "org": "Microsoft",
-   "title": "Cambridge Research Intern - Distributed AI systems for agentic workflows",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557106762",
-   "location": "United Kingdom, Cambridgeshire, Cambridge",
-   "grade": "",
-   "unit": "Research Sciences",
-   "posted": "2026-11-27",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "intern",
-   "regions": [
-    "europe"
-   ],
-   "salary": "£4,853/月",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "剑桥研究实习生 - 面向智能体工作流的分布式 AI 系统",
-   "yoe": "",
-   "summary": "在剑桥研究院进行为期 12 周的实习，设计和开发面向云-边连续体的分布式智能体 AI 工作流系统。研究模型路由、上下文传递和分布式智能体工作流的高效执行，并构建和评估研究原型。",
-   "no_jd": false,
-   "degree": "在读计算机科学或密切相关领域博士（必需）"
-  },
-  {
    "id": "Microsoft:1970393557078461",
    "org": "Microsoft",
    "title": "Senior Security Researcher - Security Investigations (Microsoft Teams)",
@@ -107492,30 +105611,6 @@
    "summary": "作为关键任务支持团队的技术资源，为大型企业客户提供 Azure 数据与 SQL 相关的主动服务，如培训研讨、评估和定制化指导。同时负责排查性能问题、配合微软支持团队加快事件解决，并参与关键事件值班轮换。",
    "no_jd": false,
    "degree": ""
-  },
-  {
-   "id": "Microsoft:1970393557097217",
-   "org": "Microsoft",
-   "title": "Research Intern - Machine Learning for Biology and Healthcare",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557097217",
-   "location": "United States, Washington, Redmond",
-   "grade": "",
-   "unit": "Research Sciences",
-   "posted": "2026-11-25",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "intern",
-   "regions": [
-    "us"
-   ],
-   "salary": "$6,810–$13,480/月（旧金山湾区和纽约都会区不同）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "研究实习生 - 面向生物与医疗的机器学习",
-   "yoe": "",
-   "summary": "在 Quine 项目中参与为期 12 周的研究实习，研究构建生物学多模态世界模型及将其用于智能体框架的机器学习基础问题。职责包括与导师共同制定项目，设计、实现和评估新的机器学习方法与模型并展示研究成果。",
-   "no_jd": false,
-   "degree": "在读计算机科学、生物医学信息学、计算生物学或相关 STEM 领域博士（必需）"
   },
   {
    "id": "Microsoft:1970393557040982",
@@ -107830,54 +105925,6 @@
    "degree": "工商管理、人力资源、市场营销、传播、心理学、社会学等相关专业学士或同等经验（优先）"
   },
   {
-   "id": "Microsoft:1970393557077583",
-   "org": "Microsoft",
-   "title": "Research Intern - AI System Architecture Modeling and Performance",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557077583",
-   "location": "United States, Oregon, Hillsboro",
-   "grade": "",
-   "unit": "Research Sciences",
-   "posted": "2026-11-20",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "eng",
-   "kind": "intern",
-   "regions": [
-    "us"
-   ],
-   "salary": "$6,810–$13,480/月（旧金山湾区和纽约都会区为 $8,920–$14,610/月）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "研究实习生 - AI 系统架构建模与性能",
-   "yoe": "至少 1 年性能分析工具与方法、优化及建模相关经验或同等课程（优先）",
-   "summary": "围绕 Maia 加速器生态开展软硬件协同设计研究，评估 CPU、GPU 与网络基础设施的协同优化机会。通过负载特征分析、建模与基准测试识别系统瓶颈，并提出和验证新的架构方案。",
-   "no_jd": false,
-   "degree": "计算机科学或相关 STEM 专业在读博士（必需）"
-  },
-  {
-   "id": "Microsoft:1970393557076215",
-   "org": "Microsoft",
-   "title": "Research Intern - AI /Machine Learning Numerics & Efficiency",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557076215",
-   "location": "United States, California, Mountain View; United States, Washington, Redmond",
-   "grade": "",
-   "unit": "Research Sciences",
-   "posted": "2026-11-20",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "intern",
-   "regions": [
-    "us"
-   ],
-   "salary": "$6,810–$13,480/月（旧金山湾区和纽约都会区为 $8,920–$14,610/月）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "研究实习生 - AI/机器学习数值计算与效率",
-   "yoe": "",
-   "summary": "研究面向大规模 AI 负载的数值格式、低精度数据类型、量化策略与 ML 内核开发。对新兴模型架构和硬件能力进行原型验证、基准测试与分析，以提升训练和推理的性能与效率。",
-   "no_jd": false,
-   "degree": "计算机科学、电子工程或相关 STEM 专业在读博士（必需）"
-  },
-  {
    "id": "Microsoft:1970393557073138",
    "org": "Microsoft",
    "title": "Digital Solution Area Specialists - Copilot",
@@ -107926,30 +105973,6 @@
    "degree": "学士（必需），或同等经验"
   },
   {
-   "id": "Microsoft:1970393557076159",
-   "org": "Microsoft",
-   "title": "Research Intern - AI /Machine Learning Numerics & Efficiency",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557076159",
-   "location": "United States, Washington, Redmond; United States, California, Mountain View",
-   "grade": "",
-   "unit": "Research Sciences",
-   "posted": "2026-11-19",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "intern",
-   "regions": [
-    "us"
-   ],
-   "salary": "$6,810–$13,480/月（旧金山湾区和纽约都会区为 $8,920–$14,610/月）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "研究实习生 - AI/机器学习数值计算与效率",
-   "yoe": "",
-   "summary": "研究面向大规模 AI 负载的数值格式、低精度数据类型、量化策略与 ML 内核开发。对新算法和数值技术进行原型验证、基准测试与分析，以提升大模型训练和推理的性能、成本与效率。",
-   "no_jd": false,
-   "degree": "计算机科学、电子工程或相关 STEM 专业在读博士（必需）"
-  },
-  {
    "id": "Microsoft:1970393557055337",
    "org": "Microsoft",
    "title": "AI Pentester & Security Risk Researcher",
@@ -107972,54 +105995,6 @@
    "summary": "对 AI 系统、智能体和企业系统进行渗透测试，并通过关联遥测与数据主动发现隐藏风险。将重复出现的风险模式转化为自动化检测和测试用例，并作为风险顾问推动修复。",
    "no_jd": false,
    "degree": "计算机科学或相关技术专业学士（必需，或同等经验）；计算机科学或相关技术专业硕士（优先）"
-  },
-  {
-   "id": "Microsoft:1970393557076142",
-   "org": "Microsoft",
-   "title": "Research Intern - AI Safety, Alignment, and Post-Training",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557076142",
-   "location": "United States, Washington, Redmond; United States, California, Mountain View",
-   "grade": "",
-   "unit": "Research Sciences",
-   "posted": "2026-11-19",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "policy",
-   "kind": "intern",
-   "regions": [
-    "us"
-   ],
-   "salary": "$6,810–$13,480/月（旧金山湾区和纽约都会区为 $8,920–$14,610/月）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "研究实习生 - AI 安全、对齐与后训练",
-   "yoe": "",
-   "summary": "负责 AI 对齐、前沿评估、红队测试或安全后训练方向的研究项目，在前沿模型和智能体系统上设计并开展实验。构建新的评估与自动化红队方法以发现新兴安全风险，并开发改进模型行为的后训练技术。",
-   "no_jd": false,
-   "degree": "计算机科学、机器学习、人工智能或相关技术专业在读博士（必需）"
-  },
-  {
-   "id": "Microsoft:1970393557076095",
-   "org": "Microsoft",
-   "title": "Research Intern - Deep Learning Group",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557076095",
-   "location": "United States, Washington, Redmond",
-   "grade": "",
-   "unit": "Research Sciences",
-   "posted": "2026-11-19",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "intern",
-   "regions": [
-    "us"
-   ],
-   "salary": "$6,810–$13,480/月（旧金山湾区和纽约都会区为 $8,920–$14,610/月）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "研究实习生 - 深度学习组",
-   "yoe": "至少 1 年机器学习与深度学习研究经验（优先）",
-   "summary": "在深度学习组从事模型基础与高效推理、智能体与多模态 AI、人机协作或安全可靠性等方向的研究。鼓励攻克有挑战的研究问题、发表成果并发布公开研究产出。",
-   "no_jd": false,
-   "degree": "计算机科学、STEM 或相关专业在读博士（必需）"
   },
   {
    "id": "Microsoft:1970393556657600",
@@ -108188,30 +106163,6 @@
    "summary": "为 Microsoft 广告设计在线广告拍卖机制，开发广告排序与定价算法并推广到新市场。评估和改进现有算法，通过大规模 A/B 实验验证方案，并搭建数据管道和工具支持快速迭代。",
    "no_jd": false,
    "degree": "统计、计量经济学、计算机科学、电气或计算机工程等相关专业学士及以上，或同等经验（必需）；相关专业硕士或博士（优先）"
-  },
-  {
-   "id": "Microsoft:1970393557075136",
-   "org": "Microsoft",
-   "title": "Research Intern - Self-Improving & Secure AI Agents - Microsoft Research",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557075136",
-   "location": "United States, Washington, Redmond",
-   "grade": "",
-   "unit": "Research Sciences",
-   "posted": "2026-11-18",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "intern",
-   "regions": [
-    "us"
-   ],
-   "salary": "$6,810–$13,480/月（旧金山湾区和纽约地区不同）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "研究实习生 - 自我改进与安全的 AI 智能体 - 微软研究院",
-   "yoe": "",
-   "summary": "研究如何让长周期 AI 智能体更强大、更安全，可选择基于失败诊断的自我改进或智能体安全两个方向之一。具体包括通过合成训练数据闭环提升模型能力，或研究沙箱、权限控制及提示注入等攻击的防御方法，并争取在顶级会议发表成果。",
-   "no_jd": false,
-   "degree": "在读计算机科学、机器学习、人工智能、网络安全或相关专业博士（必需）"
   },
   {
    "id": "Microsoft:1970393557071140",
@@ -108550,30 +106501,6 @@
    "degree": "统计、计量经济学、计算机科学、电气或计算机工程或相关专业学士、硕士或博士，或同等经验（必需）；硕士或博士（优先）"
   },
   {
-   "id": "Microsoft:1970393557073416",
-   "org": "Microsoft",
-   "title": "Research Intern - AI Coding Agents",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557073416",
-   "location": "United States, Washington, Redmond",
-   "grade": "",
-   "unit": "Research Sciences",
-   "posted": "2026-11-13",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "intern",
-   "regions": [
-    "us"
-   ],
-   "salary": "$6,810–$13,480/月（旧金山湾区和纽约市不同）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "研究实习生 - AI 编程智能体",
-   "yoe": "",
-   "summary": "研究 AI 编码智能体相关问题，包括评估 AI 生成代码的正确性，以及分析真实编码负载下的 KV 缓存行为。在小规模测试环境和大规模生产环境中实现并评估原型系统，并为发表研究论文提供支持。",
-   "no_jd": false,
-   "degree": "计算机科学或相关专业在读博士（必需）"
-  },
-  {
    "id": "Microsoft:1970393557070457",
    "org": "Microsoft",
    "title": "Senior Data & Applied Scientist",
@@ -108838,30 +106765,6 @@
    "degree": "统计、计量经济学、计算机科学、电气或计算机工程等相关专业学士、硕士或博士，或同等经验（必需）；硕士加 6 年以上经验或博士加 3 年以上经验（优先）"
   },
   {
-   "id": "Microsoft:1970393557070079",
-   "org": "Microsoft",
-   "title": "Research Intern - Next-Generation AI Agents",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557070079",
-   "location": "United States, Washington, Redmond",
-   "grade": "",
-   "unit": "Research Sciences",
-   "posted": "2026-11-09",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "intern",
-   "regions": [
-    "us"
-   ],
-   "salary": "$6,810–$13,480/月（旧金山湾区和纽约市为 $8,920–$14,610/月）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "研究实习生 - 下一代 AI 智能体",
-   "yoe": "至少 1 年研究和发表同行评审论文的经验（优先）",
-   "summary": "在 M365 Research 与导师合作，研究下一代 AI 智能体，包括智能体记忆与技能、可靠的自我改进以及长周期规划和多智能体协作。在 12 周实习中开展研究、展示成果，并推动研究成果进入微软产品或发表论文。",
-   "no_jd": false,
-   "degree": "在读计算机科学、软件工程、电气工程或相关 STEM 领域博士（必需）"
-  },
-  {
    "id": "Microsoft:1970393557040464",
    "org": "Microsoft",
    "title": "Principal Machine Learning Engineer - RAI",
@@ -108908,30 +106811,6 @@
    "summary": "设计并构建用于机器学习训练、评估、推理和运行的生产系统，从设计到上线独立负责复杂工程项目。与应用科学家合作，把模型成果集成到生产环境，解决性能、可扩展性和可靠性问题，并在系统中落实负责任 AI 原则。",
    "no_jd": false,
    "degree": "计算机科学或相关技术专业学士，或同等经验（必需）；机器学习等方向的计算机科学或相关专业硕士或博士（优先）"
-  },
-  {
-   "id": "Microsoft:1970393557056017",
-   "org": "Microsoft",
-   "title": "Research Intern - AI & Human Systems",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557056017",
-   "location": "United States, New York, New York; United States, Massachusetts, Cambridge",
-   "grade": "",
-   "unit": "Research Sciences",
-   "posted": "2026-11-06",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "intern",
-   "regions": [
-    "us"
-   ],
-   "salary": "$6,810–$13,480/月（旧金山湾区和纽约市为 $8,920–$14,610/月）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "研究实习生 - AI 与人类系统",
-   "yoe": "",
-   "summary": "在 AI & Human Systems 组与导师合作，从跨学科视角研究 AI 系统及其对个人、组织、市场和社会的影响。研究方向包括 AI 测量与评估、人机交互，以及智能体系统、市场和制度的设计。",
-   "no_jd": false,
-   "degree": "在读相关领域博士（必需）；也欢迎 JD 在读学生"
   },
   {
    "id": "Microsoft:1970393557047461",
@@ -109342,30 +107221,6 @@
    "degree": "计算机科学、信息技术、工商管理、信息安全或相关专业学士（必需）；或同等经验；MBA 等相关硕士（优先）"
   },
   {
-   "id": "Microsoft:1970393557049981",
-   "org": "Microsoft",
-   "title": "Research Intern - Machine Learning and Optimization - Redmond",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557049981",
-   "location": "United States, Washington, Redmond",
-   "grade": "",
-   "unit": "Research Sciences",
-   "posted": "2026-10-28",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "intern",
-   "regions": [
-    "us"
-   ],
-   "salary": "$6,810–$13,480/月（旧金山湾区和纽约地区不同）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "研究实习生 - 机器学习与优化 - 雷德蒙德",
-   "yoe": "无硬性要求；优先：3 年以上 C#/C++/Python 等编程经验",
-   "summary": "在机器学习与优化组进行为期 12 周的研究实习，方向是结合机器学习与优化来提升决策效率，例如用大模型做算法设计。负责设计并实现算法或模型原型、开展实验、分析结果，并在成果合适时参与撰写论文。",
-   "no_jd": false,
-   "degree": "计算机科学、运筹学或相关 STEM 专业在读博士（必需）"
-  },
-  {
    "id": "Microsoft:1970393557043769",
    "org": "Microsoft",
    "title": "Senior Researcher - AI Systems and Infrastructure - Microsoft Research",
@@ -109388,30 +107243,6 @@
    "summary": "研究用 AI 驱动的方法提升 AI 系统与基础设施的性能、效率、可扩展性和可靠性。设计并评估优化算法和框架，与跨职能团队合作落地，并在顶级会议和期刊上发表成果。",
    "no_jd": false,
    "degree": "相关专业博士，或硕士/学士加相应研究经验（必需）；或同等经验；博士加 3 年经验（优先）"
-  },
-  {
-   "id": "Microsoft:1970393557044951",
-   "org": "Microsoft",
-   "title": "Senior Researcher(Physical AI and Robotics)",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557044951",
-   "location": "Japan, Tokyo-to, Tokyo",
-   "grade": "",
-   "unit": "Research Sciences",
-   "posted": "2026-10-26",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "高级研究员（物理 AI 与机器人）",
-   "yoe": "",
-   "summary": "在微软亚洲研究院东京站点开展物理 AI 与机器人研究，重点是机器人学习和操作中的运动规划。负责制定研究议程、产出新算法和原型，与产品团队合作，并以第一作者身份发表高水平论文。",
-   "no_jd": false,
-   "degree": "相关专业博士（必需）"
   },
   {
    "id": "Microsoft:1970393557042154",
@@ -109750,78 +107581,6 @@
    "degree": "学士或同等经验（必需）"
   },
   {
-   "id": "Microsoft:1970393557040344",
-   "org": "Microsoft",
-   "title": "Research Intern - Agentic Data Memory",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557040344",
-   "location": "United States, Washington, Redmond",
-   "grade": "",
-   "unit": "Research Sciences",
-   "posted": "2026-10-16",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "intern",
-   "regions": [
-    "us"
-   ],
-   "salary": "$6,810–$13,480/月（旧金山湾区和纽约都会区不同）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "研究实习生 - 智能体数据记忆",
-   "yoe": "",
-   "summary": "在 Catalyst Lab 的 Agentic Data Memory 团队开展为期 12 周的研究实习，研究基于图的方法、智能体记忆与数据、工作流及评估。在导师指导下完成研究项目，进行成果汇报并争取发表同行评审论文。",
-   "no_jd": false,
-   "degree": "计算机科学或相关 STEM 领域在读博士（必需）"
-  },
-  {
-   "id": "Microsoft:1970393557042145",
-   "org": "Microsoft",
-   "title": "Research Intern - Machine Learning at MSR NYC",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557042145",
-   "location": "United States, New York, New York; United States, Massachusetts, Cambridge",
-   "grade": "",
-   "unit": "Research Sciences",
-   "posted": "2026-10-16",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "intern",
-   "regions": [
-    "us"
-   ],
-   "salary": "$6,810–$13,480/月（旧金山湾区和纽约都会区不同）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "研究实习生 - 机器学习（MSR 纽约）",
-   "yoe": "",
-   "summary": "在微软纽约研究院开展机器学习与人工智能方向的研究实习，重点包括语言模型强化学习、后训练、可解释性、推理和测试时扩展等。在导师指导下与研究人员合作，并汇报研究成果。",
-   "no_jd": false,
-   "degree": "计算机科学或相关 STEM 领域在读博士（必需）"
-  },
-  {
-   "id": "Microsoft:1970393557042156",
-   "org": "Microsoft",
-   "title": "Research Intern - MSR AI Interaction and Learning",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557042156",
-   "location": "United States, Washington, Redmond; United States, New York, New York",
-   "grade": "",
-   "unit": "Research Sciences",
-   "posted": "2026-10-16",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "intern",
-   "regions": [
-    "us"
-   ],
-   "salary": "$6,810–$13,480/月（旧金山湾区和纽约都会区不同）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "研究实习生 - MSR AI 交互与学习",
-   "yoe": "",
-   "summary": "在 AI Interaction and Learning 团队开展研究实习，方向包括智能体评估与环境、强化学习与后训练、用户建模、记忆与个性化以及人机协作。在导师指导下推进研究项目，并与研究人员合作汇报成果。",
-   "no_jd": false,
-   "degree": "计算机科学、电子工程或相关 STEM 领域在读博士（必需）"
-  },
-  {
    "id": "Microsoft:1970393557040866",
    "org": "Microsoft",
    "title": "AI Business Solutions Specialist Manager - M365 Copilot / Agents / Dynamics 365 / Power Platform",
@@ -109894,30 +107653,6 @@
    "degree": "统计、计算机科学、电气或计算机工程等相关专业学士及以上（必需）；硕士或博士（优先）；或同等经验"
   },
   {
-   "id": "Microsoft:1970393557040927",
-   "org": "Microsoft",
-   "title": "Stagiaire en recherche - apprentissage automatique; Research Intern - Machine Learning",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557040927",
-   "location": "Canada, Québec, Montreal",
-   "grade": "",
-   "unit": "Research Sciences",
-   "posted": "2026-10-14",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "intern",
-   "regions": [
-    "other"
-   ],
-   "salary": "CAD $9,150–$10,170/月",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "研究实习生 - 机器学习",
-   "yoe": "",
-   "summary": "在微软蒙特利尔研究院开展智能体编程方向的研究实习，研究推理与验证、交互与记忆以及合成环境和数据生成。开发和改进高效的 AI 编程模型，并与纽约、新英格兰和雷德蒙德实验室合作。",
-   "no_jd": false,
-   "degree": "计算机科学或相关 STEM 领域在读博士（必需）"
-  },
-  {
    "id": "Microsoft:1970393557039441",
    "org": "Microsoft",
    "title": "Sr Sales Specialist AI Workforce",
@@ -109940,78 +107675,6 @@
    "summary": "与客户的业务和技术高管合作，找出用 Microsoft 365、Copilot 和智能体改造岗位、工作流和业务流程的机会。负责建立并推进销售管线和客户机会，协调内部团队与合作伙伴推动客户采用 AI。",
    "no_jd": false,
    "degree": "计算机科学、信息技术、工商管理、信息安全或相关专业学士，或同等经验（必需）"
-  },
-  {
-   "id": "Microsoft:1970393557040502",
-   "org": "Microsoft",
-   "title": "Research Intern - Machine Learning and Statistics",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557040502",
-   "location": "United States, Massachusetts, Cambridge; United States, Washington, Redmond",
-   "grade": "",
-   "unit": "Research Sciences",
-   "posted": "2026-10-13",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "intern",
-   "regions": [
-    "us"
-   ],
-   "salary": "$6,810–$13,480/月（旧金山湾区和纽约都会区不同）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "研究实习生 - 机器学习与统计",
-   "yoe": "",
-   "summary": "在微软新英格兰研究院机器学习与统计组开展研究实习，从事生成模型、因果推断、强化学习、科学 AI 等应用和理论研究。在导师指导下与研究人员合作，并汇报研究成果。",
-   "no_jd": false,
-   "degree": "计算机科学或相关 STEM 领域在读博士（必需）"
-  },
-  {
-   "id": "Microsoft:1970393557040333",
-   "org": "Microsoft",
-   "title": "Research Intern - Machine Learning for Biology and Healthcare",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557040333",
-   "location": "United States, Massachusetts, Cambridge",
-   "grade": "",
-   "unit": "Research Sciences",
-   "posted": "2026-10-13",
-   "deadline": "2026-12-15",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "intern",
-   "regions": [
-    "us"
-   ],
-   "salary": "$6,810–$13,480/月（旧金山湾区和纽约都会区为 $8,920–$14,610/月）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "研究实习生 - 面向生物与医疗的机器学习",
-   "yoe": "",
-   "summary": "在生物医学机器学习组导师指导下开展为期12周的研究实习，方向涵盖医疗健康中的机器学习、基因组/分子/蛋白质生成模型及统计遗传学。与其他研究人员合作推进研究并展示成果。",
-   "no_jd": false,
-   "degree": "计算机科学、生物医学信息学、生物医学工程/生物工程、化学工程、计算生物学或其他相关STEM领域在读博士（必需）"
-  },
-  {
-   "id": "Microsoft:1970393557039243",
-   "org": "Microsoft",
-   "title": "Research Intern - Agentic Graph Learning",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557039243",
-   "location": "United States, Washington, Redmond",
-   "grade": "",
-   "unit": "Research Sciences",
-   "posted": "2026-10-12",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "intern",
-   "regions": [
-    "us"
-   ],
-   "salary": "$6,810–$13,480/月（旧金山湾区和纽约都会区为 $8,920–$14,610/月）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "研究实习生 - 智能体图学习",
-   "yoe": "",
-   "summary": "在GraphRAG团队进行为期12周的研究实习，研究大语言模型、智能体工作流与图机器学习的交叉问题。与导师和研究人员合作，在RAG、图和LLM领域提出并验证新想法。",
-   "no_jd": false,
-   "degree": "机器学习、统计学、计算机科学或相关领域在读博士（必需）"
   },
   {
    "id": "Microsoft:1970393557025048",
@@ -110636,30 +108299,6 @@
    "summary": "在 Microsoft Turing 团队为 Microsoft 365 Copilot 设计和构建后端平台能力与核心场景，负责项目从设计、实验到上线的全过程。研发基于文本、图像和视频的先进机器学习与深度学习算法，推动下一代 AI 体验的应用研究。",
    "no_jd": false,
    "degree": "统计、计量经济学、计算机科学、电气或计算机工程等相关领域学士、硕士或博士，或同等经验（必需）；计算机科学、电气工程或数学、物理等相关技术领域学士/硕士/博士（优先）"
-  },
-  {
-   "id": "Microsoft:1970393556972332",
-   "org": "Microsoft",
-   "title": "Post Doc Researcher",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393556972332",
-   "location": "India, Karnataka, Bangalore",
-   "grade": "",
-   "unit": "Research Sciences",
-   "posted": "2026-08-20",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "博士后研究员",
-   "yoe": "",
-   "summary": "在 CoreAI FoSSE 团队从事程序语言、软件工程与 AI 交叉领域的应用研究，例如代码迁移、代码翻译和静态分析。负责在真实的大型代码库上进行实验并构建工具。",
-   "no_jd": false,
-   "degree": "计算机科学或相关学科博士（必需）"
   },
   {
    "id": "Microsoft:1970393556927554",

@@ -53,6 +53,8 @@ or "£95,000–£130,000/年"; if it gives ranges for several locations, the fir
 "（美国其他地区不同）" or similar in Chinese. "" if the posting states no pay.
 - degree: the education requirement in Simplified Chinese, exactly as the posting states it, \
 saying which degree is required and which is preferred, e.g. "博士（优先）；学士或同等经验（必需）", \
+"博士，或硕士加 4 年以上相关经验（必需）" — keep any alternative the posting accepts instead of a \
+doctorate (a Master's, a Bachelor's, equivalent experience) in the same clause as the doctorate, \
 "计算机、数学或物理等专业硕士及以上（必需）". If the posting states no education requirement, \
 return "" — do not infer it from the title or general knowledge.
 

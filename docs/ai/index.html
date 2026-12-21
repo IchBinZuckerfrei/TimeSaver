@@ -47,6 +47,7 @@
       <button class="stat" type="button" data-v="all" aria-pressed="true" title="显示全部在招岗位"><b>–</b><span>在招岗位</span></button>
       <button class="stat" type="button" data-v="new" aria-pressed="false" title="只看上次访问之后新出现的岗位"><b>–</b><span>新增</span></button>
       <button class="stat recent" type="button" data-v="recent" aria-pressed="false" title="只看 7 天内发布的岗位"><b>–</b><span>7 天内发布</span></button>
+      <button class="stat soon" type="button" data-v="soon" aria-pressed="false" title="只看 7 天内截止的岗位（大多数科技公司不写截止日期）"><b>–</b><span>7 天内截止</span></button>
       <div class="stat static"><b id="stat-orgs">–</b><span>家公司</span></div>
     </div>
   </div>
@@ -61,6 +62,7 @@
         <select id="sort">
           <option value="new">最新发现</option>
           <option value="posted">最新发布</option>
+          <option value="deadline">截止时间最近</option>
           <option value="org">按公司</option>
         </select></label>
       <label class="select" title="地区"><svg class="i"><use href="#i-pin"/></svg>
