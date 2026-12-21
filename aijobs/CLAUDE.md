@@ -1,0 +1,44 @@
+# AI tab (aijobs/ → docs/ai/)
+
+AI roles at big tech companies and AI labs, **without software engineering**, shown as the
+「AI 岗位」 tab of the site (`docs/ai/`, data in `docs/ai/data/`). Same pipeline as `scraper/`
+(international organizations): `aijobs/{run,details,translate,pending,daily}.py` are adapted copies;
+`scraper.common`, `scraper.boards` and `scraper.llm` are imported, not copied (`aijobs/boards.py`
+only adds Ashby pay ranges).
+
+Sources: one module per company in `aijobs/sources/` (OpenAI, Anthropic, Google DeepMind, Google,
+Microsoft, Amazon, Apple); `python3 -m aijobs.run openai apple` tests modules without writing files.
+Google and DeepMind share one read of Google Careers (`aijobs/google_careers.py`).
+Not covered: Meta (metacareers.com answers 400 to non-browser requests) and NVIDIA (Workday 429).
+No bot-protection workarounds.
+
+## What counts as an AI job (`aijobs/roles.py`)
+
+`roles.select()` keeps AI roles (every AI-lab posting; elsewhere AI named in the title or team),
+drops software engineering (titles saying Software / SDE / SWE / Developer, and other engineering
+except ML / research / applied-AI engineering and customer-facing solutions roles), corporate
+support functions and hardware. Each job gets `track` (research, eng, solutions, product, policy,
+data, business, other), `kind` ("intern" or "") and `regions` (us, europe, china, apac, other) for
+the site's filters. After changing rules, re-run `python3 -m aijobs.run` (Claude extras are cached
+by job id, so only new postings cost calls).
+
+## Claude extras
+
+`aijobs/details.py` writes `yoe`, two-sentence Chinese `summary`, `degree` (Chinese, required vs.
+preferred), and `location` / `deadline` / `salary` from the JD (only where the board left them
+empty); `aijobs/translate.py` writes Chinese titles. yoe and degree **only as stated in the text**,
+"" otherwise. At most 400 postings per run.
+
+## Scheduled run
+
+`scraper/daily.py` calls `aijobs.daily.update()` after its own commit and before the push:
+scrape (child process, killed after 45 min) → Claude extras → health alerts → commit only
+`docs/ai/data/{jobs,details,zh}.json`. `python3 -m aijobs.daily` does the same by hand under the
+shared `.cache/daily.lock` (never pushes).
+
+## 「处理 AI 新岗位」 (manual fallback)
+
+`python3 -m aijobs.pending export` → write `.cache/pending-ai/out_NN.json`
+(`{id: {yoe, summary, location, deadline, salary, degree}}`, rules as in `aijobs/details.PROMPT`)
+and `zh_00.json` (`{title: "中文"}`, keep product names, levels and acronyms) →
+`python3 -m aijobs.pending apply` → commit the three `docs/ai/data` files and ask the user to push.

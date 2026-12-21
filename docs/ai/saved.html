@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>已申请与归档 · AI 岗位</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-view="saved">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+  <symbol id="i-sort" viewBox="0 0 24 24"><path d="M7 4v16M3 16l4 4 4-4M17 20V4M13 8l4-4 4 4"/></symbol>
+  <symbol id="i-top" viewBox="0 0 24 24"><path d="m6 15 6-6 6 6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-archive" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="4.5" rx="1"/><path d="M5 8.5V19a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8.5M10 12.5h4"/></symbol>
+  <symbol id="i-undo" viewBox="0 0 24 24"><path d="M9 7 4.5 11.5 9 16"/><path d="M4.5 11.5H15a4.5 4.5 0 0 1 0 9h-2"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 15.5V4.5M7 9l5-5 5 5M5 20h14"/></symbol>
+  <symbol id="i-cap" viewBox="0 0 24 24"><path d="M2.5 9.5 12 5l9.5 4.5L12 14z"/><path d="M6.5 11.5V16c1.5 1.5 3.5 2.2 5.5 2.2s4-.7 5.5-2.2v-4.5M21.5 9.5V15"/></symbol>
+  <symbol id="i-pay" viewBox="0 0 24 24"><rect x="2.5" y="6" width="19" height="12" rx="2"/><circle cx="12" cy="12" r="2.6"/><path d="M6 9.5v5M18 9.5v5"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></symbol>
+  <symbol id="i-brief" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8.5 7V5.5a1.5 1.5 0 0 1 1.5-1.5h4a1.5 1.5 0 0 1 1.5 1.5V7M3 12.5h18"/></symbol>
+</svg>
+
+<header class="band">
+  <svg class="globe" viewBox="0 0 200 200" aria-hidden="true">
+    <path d="M40 60 100 30 160 60M40 60 100 100 160 60M40 60 40 140M160 60 160 140M40 140 100 100 160 140M40 140 100 170 160 140M100 30 100 100 100 170M40 100h120"/>
+    <circle cx="100" cy="30" r="7"/><circle cx="40" cy="60" r="7"/><circle cx="160" cy="60" r="7"/><circle cx="100" cy="100" r="9"/>
+    <circle cx="40" cy="140" r="7"/><circle cx="160" cy="140" r="7"/><circle cx="100" cy="170" r="7"/><circle cx="40" cy="100" r="5"/><circle cx="160" cy="100" r="5"/>
+  </svg>
+  <div class="wrap">
+    <nav class="sites" aria-label="岗位类别"><a href="../">国际组织</a><a href="./">AI 岗位</a></nav>
+    <a class="back" href="./"><svg class="i"><use href="#i-back"/></svg>返回全部 AI 岗位</a>
+    <h1>已申请与归档</h1>
+    <p class="status">这里的岗位不会出现在主页。标记只保存在当前浏览器里，换设备时请用「导出 / 导入」。</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="panel">
+    <div class="bar">
+      <div class="seg tabs" id="tabs" role="group" aria-label="分类">
+        <button type="button" data-v="applied" aria-pressed="true"><svg class="i"><use href="#i-check"/></svg>已申请 <span class="n"></span></button>
+        <button type="button" data-v="archived" aria-pressed="false"><svg class="i"><use href="#i-archive"/></svg>已归档 <span class="n"></span></button>
+      </div>
+      <label class="search"><svg class="i"><use href="#i-search"/></svg>
+        <input type="search" id="q" placeholder="搜索职位、团队、地点、薪资，中英文均可" autocomplete="off"></label>
+      <label class="select" title="排序"><svg class="i"><use href="#i-sort"/></svg>
+        <select id="sort">
+          <option value="marked">最近标记</option>
+          <option value="posted">最新发布</option>
+          <option value="org">按公司</option>
+        </select></label>
+    </div>
+    <div class="bar2">
+      <button class="link-btn" id="export" type="button"><svg class="i"><use href="#i-down"/></svg>导出记录</button>
+      <label class="link-btn"><svg class="i"><use href="#i-up"/></svg>导入记录<input type="file" id="import" accept="application/json,.json" hidden></label>
+    </div>
+  </div>
+  <div class="count"><span><span id="count"></span> <button class="link-btn" id="clear" type="button" hidden>清除搜索</button></span><span id="tzinfo"></span></div>
+  <div class="list" id="list"><div class="empty">正在加载…</div></div>
+  <button class="more" id="more" type="button" hidden>再显示</button>
+</main>
+
+<button class="to-top" id="to-top" type="button" title="回到顶部" aria-label="回到顶部"><svg class="i"><use href="#i-top"/></svg></button>
+
+<script src="app.js"></script>
+</body>
+</html>

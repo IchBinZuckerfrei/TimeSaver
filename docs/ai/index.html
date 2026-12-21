@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>AI 岗位追踪</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-view="main">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+  <symbol id="i-sort" viewBox="0 0 24 24"><path d="M7 4v16M3 16l4 4 4-4M17 20V4M13 8l4-4 4 4"/></symbol>
+  <symbol id="i-building" viewBox="0 0 24 24"><path d="M4 21V5.5L12 3l8 2.5V21M4 21h16M9 21v-4h6v4M8 8.5h.01M12 8.5h.01M16 8.5h.01M8 12.5h.01M12 12.5h.01M16 12.5h.01"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-top" viewBox="0 0 24 24"><path d="m6 15 6-6 6 6"/></symbol>
+  <symbol id="i-warn" viewBox="0 0 24 24"><path d="M12 4 2.5 20h19z"/><path d="M12 10v4M12 17h.01"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-archive" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="4.5" rx="1"/><path d="M5 8.5V19a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8.5M10 12.5h4"/></symbol>
+  <symbol id="i-undo" viewBox="0 0 24 24"><path d="M9 7 4.5 11.5 9 16"/><path d="M4.5 11.5H15a4.5 4.5 0 0 1 0 9h-2"/></symbol>
+  <symbol id="i-cap" viewBox="0 0 24 24"><path d="M2.5 9.5 12 5l9.5 4.5L12 14z"/><path d="M6.5 11.5V16c1.5 1.5 3.5 2.2 5.5 2.2s4-.7 5.5-2.2v-4.5M21.5 9.5V15"/></symbol>
+  <symbol id="i-pay" viewBox="0 0 24 24"><rect x="2.5" y="6" width="19" height="12" rx="2"/><circle cx="12" cy="12" r="2.6"/><path d="M6 9.5v5M18 9.5v5"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></symbol>
+  <symbol id="i-brief" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8.5 7V5.5a1.5 1.5 0 0 1 1.5-1.5h4a1.5 1.5 0 0 1 1.5 1.5V7M3 12.5h18"/></symbol>
+</svg>
+
+<header class="band">
+  <svg class="globe" viewBox="0 0 200 200" aria-hidden="true">
+    <path d="M40 60 100 30 160 60M40 60 100 100 160 60M40 60 40 140M160 60 160 140M40 140 100 100 160 140M40 140 100 170 160 140M100 30 100 100 100 170M40 100h120"/>
+    <circle cx="100" cy="30" r="7"/><circle cx="40" cy="60" r="7"/><circle cx="160" cy="60" r="7"/><circle cx="100" cy="100" r="9"/>
+    <circle cx="40" cy="140" r="7"/><circle cx="160" cy="140" r="7"/><circle cx="100" cy="170" r="7"/><circle cx="40" cy="100" r="5"/><circle cx="160" cy="100" r="5"/>
+  </svg>
+  <div class="wrap">
+    <nav class="sites" aria-label="岗位类别"><a href="../">国际组织</a><a href="./" aria-current="page">AI 岗位</a></nav>
+    <div class="top">
+      <div>
+        <h1>AI 岗位追踪</h1>
+        <div class="status" id="status">
+          <span class="dot"></span><span id="refreshed">加载中…</span><span id="ago"></span><span id="alert"></span>
+        </div>
+      </div>
+      <div class="head-actions">
+        <a class="hbtn" id="saved-link" href="saved.html" title="查看已申请和已归档的岗位"></a>
+      </div>
+    </div>
+    <div class="stats" id="stats">
+      <button class="stat" type="button" data-v="all" aria-pressed="true" title="显示全部在招岗位"><b>–</b><span>在招岗位</span></button>
+      <button class="stat" type="button" data-v="new" aria-pressed="false" title="只看上次访问之后新出现的岗位"><b>–</b><span>新增</span></button>
+      <button class="stat recent" type="button" data-v="recent" aria-pressed="false" title="只看 7 天内发布的岗位"><b>–</b><span>7 天内发布</span></button>
+      <div class="stat static"><b id="stat-orgs">–</b><span>家公司</span></div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="panel">
+    <div class="bar">
+      <label class="search"><svg class="i"><use href="#i-search"/></svg>
+        <input type="search" id="q" placeholder="搜索职位、团队、地点、薪资，中英文均可" autocomplete="off"></label>
+      <label class="select" title="排序"><svg class="i"><use href="#i-sort"/></svg>
+        <select id="sort">
+          <option value="new">最新发现</option>
+          <option value="posted">最新发布</option>
+          <option value="org">按公司</option>
+        </select></label>
+      <label class="select" title="地区"><svg class="i"><use href="#i-pin"/></svg>
+        <select id="region">
+          <option value="all">全部地区</option>
+          <option value="us">美国</option>
+          <option value="europe">欧洲</option>
+          <option value="china">中国（含港台）</option>
+          <option value="apac">亚太其他</option>
+          <option value="other">其他地区</option>
+        </select></label>
+      <input type="checkbox" id="open" checked hidden>
+    </div>
+    <div class="bar2 tracks">
+      <div class="seg" id="track" role="group" aria-label="方向">
+        <button type="button" data-v="all" aria-pressed="true">全部方向</button>
+        <button type="button" data-v="research" aria-pressed="false" title="Research / Applied Scientist、Researcher">研究</button>
+        <button type="button" data-v="eng" aria-pressed="false" title="Machine Learning / Research / AI Engineer（标题写 Software Engineer 的已排除）">ML·研究工程</button>
+        <button type="button" data-v="solutions" aria-pressed="false" title="Solutions Architect、Forward Deployed Engineer 等面向客户的技术岗">解决方案</button>
+        <button type="button" data-v="product" aria-pressed="false" title="产品经理、项目/技术项目经理、设计">产品·项目</button>
+        <button type="button" data-v="policy" aria-pressed="false" title="政策、治理、安全、信任与安全、法务">政策·安全</button>
+        <button type="button" data-v="data" aria-pressed="false" title="数据科学、分析、经济学家">数据</button>
+        <button type="button" data-v="business" aria-pressed="false" title="销售、市场、战略、运营、咨询">商务·运营</button>
+      </div>
+    </div>
+    <div class="bar2">
+      <div class="seg" id="kind" role="group" aria-label="岗位类型">
+        <button type="button" data-v="all" aria-pressed="true">全部</button>
+        <button type="button" data-v="full" aria-pressed="false">全职</button>
+        <button type="button" data-v="intern" aria-pressed="false">实习·驻留·Fellowship</button>
+      </div>
+      <button class="orgs-btn" id="orgs-toggle" type="button" aria-expanded="false" aria-controls="orgs-body">
+        <svg class="i"><use href="#i-building"/></svg>公司<b id="orgs-sel">全部</b><svg class="i chev"><use href="#i-chev"/></svg>
+      </button>
+    </div>
+    <div class="orgs-body" id="orgs-body" hidden>
+      <div class="orgs-top"><span>可多选；橙色圆点表示最近一次抓取失败</span>
+        <button class="link-btn" id="orgs-clear" type="button">清除选择</button></div>
+      <div id="groups"></div>
+    </div>
+  </div>
+
+  <div class="notice" id="todo" hidden>
+    <svg class="i"><use href="#i-brief"/></svg>
+    <span><b id="todo-n"></b> 个岗位还没有经验要求和中文概述。在 Claude Code 里打开 <code>job-tracker</code> 文件夹，输入</span>
+    <button class="cmd" id="todo-cmd" type="button" title="点击复制">处理 AI 新岗位</button>
+  </div>
+  <div class="count"><span><span id="count"></span> <button class="link-btn" id="clear" type="button" hidden>清除筛选</button></span><span id="tzinfo"></span></div>
+  <div class="list" id="list"><div class="empty">正在加载岗位…</div></div>
+  <button class="more" id="more" type="button" hidden>再显示</button>
+</main>
+
+<button class="to-top" id="to-top" type="button" title="回到顶部" aria-label="回到顶部"><svg class="i"><use href="#i-top"/></svg></button>
+
+
+<script src="app.js"></script>
+</body>
+</html>
