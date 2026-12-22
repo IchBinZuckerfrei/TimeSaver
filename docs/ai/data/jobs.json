@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-22T05:47:07Z",
+ "updated": "2026-12-22T12:18:32Z",
  "sources": {
   "Aaru": {
    "ok": true,
    "error": null,
    "count": 26,
    "fetched": 38,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Adaption Labs": {
@@ -15,8 +15,8 @@
    "error": null,
    "count": 6,
    "fetched": 10,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "AGI Inc": {
@@ -24,8 +24,8 @@
    "error": null,
    "count": 3,
    "fetched": 5,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "AI21 Labs": {
@@ -33,8 +33,8 @@
    "error": null,
    "count": 3,
    "fetched": 3,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Aire": {
@@ -42,17 +42,17 @@
    "error": null,
    "count": 0,
    "fetched": 1,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Amazon": {
    "ok": true,
    "error": null,
-   "count": 875,
-   "fetched": 6709,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "count": 873,
+   "fetched": 6698,
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 49
   },
   "AMI Labs": {
@@ -60,26 +60,26 @@
    "error": null,
    "count": 5,
    "fetched": 9,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Anduril": {
    "ok": true,
    "error": null,
    "count": 35,
-   "fetched": 2646,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "fetched": 2647,
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 4
   },
   "Anthropic": {
    "ok": true,
    "error": null,
-   "count": 452,
-   "fetched": 730,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "count": 451,
+   "fetched": 729,
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 11
   },
   "Apple": {
@@ -87,8 +87,8 @@
    "error": null,
    "count": 131,
    "fetched": 254,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 2
   },
   "Applied Compute": {
@@ -96,8 +96,8 @@
    "error": null,
    "count": 22,
    "fetched": 29,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Applied Intuition": {
@@ -105,8 +105,8 @@
    "error": null,
    "count": 20,
    "fetched": 242,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 1
   },
   "Arcee AI": {
@@ -114,8 +114,8 @@
    "error": null,
    "count": 0,
    "fetched": 0,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Axiom Math": {
@@ -123,8 +123,8 @@
    "error": null,
    "count": 0,
    "fetched": 3,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Baba": {
@@ -132,8 +132,8 @@
    "error": null,
    "count": 0,
    "fetched": 15,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Basecamp Research": {
@@ -141,8 +141,8 @@
    "error": null,
    "count": 6,
    "fetched": 10,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Baseten": {
@@ -150,8 +150,8 @@
    "error": null,
    "count": 63,
    "fetched": 115,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Bolt": {
@@ -159,17 +159,17 @@
    "error": null,
    "count": 2,
    "fetched": 2,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "ByteDance": {
    "ok": true,
    "error": null,
-   "count": 2300,
-   "fetched": 10658,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "count": 2306,
+   "fetched": 10661,
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 77
   },
   "Canva": {
@@ -177,8 +177,8 @@
    "error": null,
    "count": 0,
    "fetched": 39,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Cartesia": {
@@ -186,8 +186,8 @@
    "error": null,
    "count": 16,
    "fetched": 22,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 1
   },
   "Chai Discovery": {
@@ -195,8 +195,8 @@
    "error": null,
    "count": 17,
    "fetched": 24,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "ClickHouse": {
@@ -204,8 +204,8 @@
    "error": null,
    "count": 10,
    "fetched": 221,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Cognition": {
@@ -213,8 +213,8 @@
    "error": null,
    "count": 145,
    "fetched": 180,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Cohere": {
@@ -222,8 +222,8 @@
    "error": null,
    "count": 103,
    "fetched": 139,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Crusoe": {
@@ -231,8 +231,8 @@
    "error": null,
    "count": 7,
    "fetched": 237,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "CuspAI": {
@@ -240,35 +240,35 @@
    "error": null,
    "count": 19,
    "fetched": 25,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 1
   },
   "Databricks": {
    "ok": true,
    "error": null,
    "count": 47,
-   "fetched": 729,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "fetched": 726,
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Deel": {
    "ok": true,
    "error": null,
    "count": 9,
-   "fetched": 220,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "fetched": 221,
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Google DeepMind": {
    "ok": true,
    "error": null,
-   "count": 104,
-   "fetched": 128,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "count": 102,
+   "fetched": 126,
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Discord": {
@@ -276,8 +276,8 @@
    "error": null,
    "count": 1,
    "fetched": 24,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "DiscoveryLoop": {
@@ -285,8 +285,8 @@
    "error": null,
    "count": 0,
    "fetched": 1,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "doubleAI": {
@@ -294,8 +294,8 @@
    "error": null,
    "count": 2,
    "fetched": 4,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Dream Labs": {
@@ -303,8 +303,8 @@
    "error": null,
    "count": 5,
    "fetched": 9,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Edison Scientific": {
@@ -312,8 +312,8 @@
    "error": null,
    "count": 14,
    "fetched": 28,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 1
   },
   "Eka Robotics": {
@@ -321,8 +321,8 @@
    "error": null,
    "count": 7,
    "fetched": 14,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 1
   },
   "ElevenLabs": {
@@ -330,8 +330,8 @@
    "error": null,
    "count": 47,
    "fetched": 79,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Elorian": {
@@ -339,8 +339,8 @@
    "error": null,
    "count": 6,
    "fetched": 10,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 1
   },
   "Embo": {
@@ -348,8 +348,8 @@
    "error": null,
    "count": 4,
    "fetched": 8,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Emulate": {
@@ -357,8 +357,8 @@
    "error": null,
    "count": 0,
    "fetched": 0,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Engram": {
@@ -366,8 +366,8 @@
    "error": null,
    "count": 2,
    "fetched": 6,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Erebor": {
@@ -375,8 +375,8 @@
    "error": null,
    "count": 0,
    "fetched": 0,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "EvolutionaryScale": {
@@ -384,8 +384,8 @@
    "error": null,
    "count": 6,
    "fetched": 7,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "fal": {
@@ -393,8 +393,8 @@
    "error": null,
    "count": 37,
    "fetched": 54,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Fireworks AI": {
@@ -402,8 +402,8 @@
    "error": null,
    "count": 62,
    "fetched": 99,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 1
   },
   "Forus": {
@@ -411,8 +411,8 @@
    "error": null,
    "count": 36,
    "fetched": 53,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 1
   },
   "Fundamental": {
@@ -420,8 +420,8 @@
    "error": null,
    "count": 13,
    "fetched": 18,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Fundamental Research Labs": {
@@ -429,8 +429,8 @@
    "error": null,
    "count": 6,
    "fetched": 6,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "General Intuition": {
@@ -438,8 +438,8 @@
    "error": null,
    "count": 1,
    "fetched": 6,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Generalist AI": {
@@ -447,8 +447,8 @@
    "error": null,
    "count": 16,
    "fetched": 35,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 2
   },
   "Genesis AI": {
@@ -456,8 +456,8 @@
    "error": null,
    "count": 28,
    "fetched": 66,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Goodfire": {
@@ -465,17 +465,17 @@
    "error": null,
    "count": 10,
    "fetched": 16,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Google": {
    "ok": true,
    "error": null,
-   "count": 269,
-   "fetched": 2405,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "count": 271,
+   "fetched": 2425,
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 2
   },
   "Gradium": {
@@ -483,8 +483,8 @@
    "error": null,
    "count": 4,
    "fetched": 6,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Gray Swan AI": {
@@ -492,8 +492,8 @@
    "error": null,
    "count": 11,
    "fetched": 18,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "H Company": {
@@ -501,8 +501,8 @@
    "error": null,
    "count": 20,
    "fetched": 25,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Hark": {
@@ -510,8 +510,8 @@
    "error": null,
    "count": 32,
    "fetched": 76,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Harmonic": {
@@ -519,17 +519,17 @@
    "error": null,
    "count": 5,
    "fetched": 13,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Harvey": {
    "ok": true,
    "error": null,
-   "count": 158,
-   "fetched": 318,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "count": 162,
+   "fetched": 322,
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 1
   },
   "Higgsfield": {
@@ -537,8 +537,8 @@
    "error": null,
    "count": 69,
    "fetched": 99,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Humans&": {
@@ -546,8 +546,8 @@
    "error": null,
    "count": 0,
    "fetched": 2,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Imbue": {
@@ -555,8 +555,8 @@
    "error": null,
    "count": 2,
    "fetched": 3,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Inception Labs": {
@@ -564,8 +564,8 @@
    "error": null,
    "count": 6,
    "fetched": 8,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Ineffable Intelligence": {
@@ -573,8 +573,8 @@
    "error": null,
    "count": 1,
    "fetched": 4,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Inflection AI": {
@@ -582,8 +582,8 @@
    "error": null,
    "count": 2,
    "fetched": 4,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Inherent": {
@@ -591,8 +591,8 @@
    "error": null,
    "count": 0,
    "fetched": 0,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Isara": {
@@ -600,8 +600,8 @@
    "error": null,
    "count": 0,
    "fetched": 0,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Isomorphic Labs": {
@@ -609,8 +609,8 @@
    "error": null,
    "count": 28,
    "fetched": 38,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Kyutai": {
@@ -618,8 +618,8 @@
    "error": null,
    "count": 1,
    "fetched": 1,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "LatchBio": {
@@ -627,17 +627,17 @@
    "error": null,
    "count": 17,
    "fetched": 53,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Legora": {
    "ok": true,
    "error": null,
-   "count": 177,
-   "fetched": 317,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "count": 174,
+   "fetched": 314,
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Lila Sciences": {
@@ -645,8 +645,8 @@
    "error": null,
    "count": 55,
    "fetched": 92,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 1
   },
   "Liquid AI": {
@@ -654,8 +654,8 @@
    "error": null,
    "count": 16,
    "fetched": 22,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Longrun": {
@@ -663,8 +663,8 @@
    "error": null,
    "count": 4,
    "fetched": 6,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Luma AI": {
@@ -672,8 +672,8 @@
    "error": null,
    "count": 9,
    "fetched": 11,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Mercor": {
@@ -681,8 +681,8 @@
    "error": null,
    "count": 44,
    "fetched": 93,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Merge Labs": {
@@ -690,17 +690,17 @@
    "error": null,
    "count": 3,
    "fetched": 31,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Microsoft": {
    "ok": true,
    "error": null,
-   "count": 238,
-   "fetched": 1984,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "count": 242,
+   "fetched": 2015,
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Midjourney": {
@@ -708,8 +708,8 @@
    "error": null,
    "count": 6,
    "fetched": 10,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Mind Robotics": {
@@ -717,8 +717,8 @@
    "error": null,
    "count": 12,
    "fetched": 34,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Mirendil": {
@@ -726,8 +726,8 @@
    "error": null,
    "count": 7,
    "fetched": 18,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Mistral AI": {
@@ -735,8 +735,8 @@
    "error": null,
    "count": 214,
    "fetched": 291,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Modal": {
@@ -744,8 +744,8 @@
    "error": null,
    "count": 40,
    "fetched": 71,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Modular": {
@@ -753,8 +753,8 @@
    "error": null,
    "count": 8,
    "fetched": 19,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Ndea": {
@@ -762,8 +762,8 @@
    "error": null,
    "count": 1,
    "fetched": 2,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "NewLimit": {
@@ -771,8 +771,8 @@
    "error": null,
    "count": 0,
    "fetched": 13,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Notion": {
@@ -780,8 +780,8 @@
    "error": null,
    "count": 3,
    "fetched": 176,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Nous Research": {
@@ -789,8 +789,8 @@
    "error": null,
    "count": 6,
    "fetched": 12,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Odyssey": {
@@ -798,26 +798,26 @@
    "error": null,
    "count": 17,
    "fetched": 26,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "OpenAI": {
    "ok": true,
    "error": null,
-   "count": 536,
-   "fetched": 892,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "count": 537,
+   "fetched": 893,
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "OpenArt": {
    "ok": true,
    "error": null,
-   "count": 22,
-   "fetched": 31,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "count": 23,
+   "fetched": 32,
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Outset": {
@@ -825,8 +825,8 @@
    "error": null,
    "count": 26,
    "fetched": 32,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Panthalassa": {
@@ -834,8 +834,8 @@
    "error": null,
    "count": 0,
    "fetched": 55,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Peec AI": {
@@ -843,8 +843,8 @@
    "error": null,
    "count": 21,
    "fetched": 36,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Periodic Labs": {
@@ -852,8 +852,8 @@
    "error": null,
    "count": 12,
    "fetched": 27,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Perplexity": {
@@ -861,8 +861,8 @@
    "error": null,
    "count": 71,
    "fetched": 151,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Physical Intelligence": {
@@ -870,8 +870,8 @@
    "error": null,
    "count": 15,
    "fetched": 40,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Physical Superintelligence": {
@@ -879,8 +879,8 @@
    "error": null,
    "count": 3,
    "fetched": 6,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Pika": {
@@ -888,8 +888,8 @@
    "error": null,
    "count": 6,
    "fetched": 12,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Poetiq": {
@@ -897,8 +897,8 @@
    "error": null,
    "count": 1,
    "fetched": 2,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Poolside": {
@@ -906,8 +906,8 @@
    "error": null,
    "count": 1,
    "fetched": 3,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Prime Intellect": {
@@ -915,8 +915,8 @@
    "error": null,
    "count": 22,
    "fetched": 33,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Radical Numerics": {
@@ -924,8 +924,8 @@
    "error": null,
    "count": 10,
    "fetched": 18,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Ramp": {
@@ -933,8 +933,8 @@
    "error": null,
    "count": 4,
    "fetched": 181,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Recursive Superintelligence": {
@@ -942,8 +942,8 @@
    "error": null,
    "count": 4,
    "fetched": 7,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Reflection AI": {
@@ -951,8 +951,8 @@
    "error": null,
    "count": 23,
    "fetched": 40,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Reka": {
@@ -960,8 +960,8 @@
    "error": null,
    "count": 3,
    "fetched": 3,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Rhoda AI": {
@@ -969,8 +969,8 @@
    "error": null,
    "count": 20,
    "fetched": 44,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Ripple": {
@@ -978,8 +978,8 @@
    "error": null,
    "count": 0,
    "fetched": 94,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Rippling": {
@@ -987,7 +987,7 @@
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/api/v2/board/rippling/jobs?page=0&pageSize=100",
    "count": 0,
    "fetched": 0,
-   "checked": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
    "last_ok": null,
    "phd": 0
   },
@@ -996,8 +996,8 @@
    "error": null,
    "count": 9,
    "fetched": 22,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Rogo": {
@@ -1005,8 +1005,8 @@
    "error": null,
    "count": 74,
    "fetched": 98,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Runway": {
@@ -1014,8 +1014,8 @@
    "error": null,
    "count": 20,
    "fetched": 25,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Sakana AI": {
@@ -1023,8 +1023,8 @@
    "error": null,
    "count": 49,
    "fetched": 72,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Sarvam AI": {
@@ -1032,8 +1032,8 @@
    "error": null,
    "count": 27,
    "fetched": 46,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Scale AI": {
@@ -1041,8 +1041,8 @@
    "error": null,
    "count": 90,
    "fetched": 150,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Scaled Cognition": {
@@ -1050,8 +1050,8 @@
    "error": null,
    "count": 3,
    "fetched": 5,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Serval": {
@@ -1059,8 +1059,8 @@
    "error": null,
    "count": 47,
    "fetched": 73,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Sierra": {
@@ -1068,8 +1068,8 @@
    "error": null,
    "count": 119,
    "fetched": 191,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Simile": {
@@ -1077,8 +1077,8 @@
    "error": null,
    "count": 12,
    "fetched": 18,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Skild AI": {
@@ -1086,8 +1086,8 @@
    "error": null,
    "count": 25,
    "fetched": 56,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "SSI": {
@@ -1095,8 +1095,8 @@
    "error": null,
    "count": 0,
    "fetched": 0,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Stability AI": {
@@ -1104,17 +1104,17 @@
    "error": null,
    "count": 1,
    "fetched": 5,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Stripe": {
    "ok": true,
    "error": null,
    "count": 25,
-   "fetched": 731,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "fetched": 732,
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Subquadratic": {
@@ -1122,8 +1122,8 @@
    "error": null,
    "count": 2,
    "fetched": 4,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Suno": {
@@ -1131,17 +1131,17 @@
    "error": null,
    "count": 19,
    "fetched": 44,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Superhuman": {
    "ok": true,
    "error": null,
-   "count": 3,
-   "fetched": 70,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "count": 2,
+   "fetched": 69,
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Surge AI": {
@@ -1149,8 +1149,8 @@
    "error": null,
    "count": 22,
    "fetched": 35,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Taste Labs": {
@@ -1158,17 +1158,17 @@
    "error": null,
    "count": 3,
    "fetched": 5,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Tencent": {
    "ok": true,
    "error": null,
    "count": 402,
-   "fetched": 1937,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "fetched": 1934,
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "TensorWave": {
@@ -1176,8 +1176,8 @@
    "error": null,
    "count": 3,
    "fetched": 47,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Tessera Labs": {
@@ -1185,8 +1185,8 @@
    "error": null,
    "count": 19,
    "fetched": 32,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Thinking Machines Lab": {
@@ -1194,17 +1194,17 @@
    "error": null,
    "count": 26,
    "fetched": 53,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "TikTok": {
    "ok": true,
    "error": null,
-   "count": 464,
-   "fetched": 3497,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "count": 463,
+   "fetched": 3508,
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Together AI": {
@@ -1212,8 +1212,8 @@
    "error": null,
    "count": 43,
    "fetched": 81,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Tripo AI": {
@@ -1221,8 +1221,8 @@
    "error": null,
    "count": 14,
    "fetched": 20,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Typesafe": {
@@ -1230,8 +1230,8 @@
    "error": null,
    "count": 13,
    "fetched": 19,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Unconventional AI": {
@@ -1239,8 +1239,8 @@
    "error": null,
    "count": 5,
    "fetched": 29,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Veeda AI": {
@@ -1248,17 +1248,17 @@
    "error": null,
    "count": 9,
    "fetched": 15,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Verda": {
    "ok": true,
    "error": null,
    "count": 0,
-   "fetched": 33,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "fetched": 35,
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Warp Sciences": {
@@ -1266,8 +1266,8 @@
    "error": null,
    "count": 8,
    "fetched": 15,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Waymo": {
@@ -1275,8 +1275,8 @@
    "error": null,
    "count": 46,
    "fetched": 311,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Wispr Flow": {
@@ -1284,8 +1284,8 @@
    "error": null,
    "count": 10,
    "fetched": 30,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "World Labs": {
@@ -1293,8 +1293,8 @@
    "error": null,
    "count": 0,
    "fetched": 0,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Xaira Therapeutics": {
@@ -1302,8 +1302,8 @@
    "error": null,
    "count": 7,
    "fetched": 7,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   },
   "Zyphra": {
@@ -1311,12 +1311,828 @@
    "error": null,
    "count": 10,
    "fetched": 16,
-   "checked": "2026-12-22T05:47:07Z",
-   "last_ok": "2026-12-22T05:47:07Z",
+   "checked": "2026-12-22T12:18:32Z",
+   "last_ok": "2026-12-22T12:18:32Z",
    "phd": 0
   }
  },
  "jobs": [
+  {
+   "id": "Amazon:10635078",
+   "org": "Amazon",
+   "title": "Applied Scientist I, Prime Video Experiences Technology",
+   "url": "https://www.amazon.jobs/en/jobs/10635078/applied-scientist-i-prime-video-experiences-technology",
+   "location": "Bengaluru, Karnataka, IND",
+   "grade": "",
+   "unit": "ADCI - Karnataka · Applied Science",
+   "posted": "2026-12-22",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "research",
+   "kind": "",
+   "regions": [
+    "apac"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-22T12:18:32Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Amazon:10635076",
+   "org": "Amazon",
+   "title": "Applied Scientist II, Prime Video X-Ray",
+   "url": "https://www.amazon.jobs/en/jobs/10635076/applied-scientist-ii-prime-video-x-ray",
+   "location": "Bengaluru, Karnataka, IND",
+   "grade": "",
+   "unit": "ADCI - Karnataka · Applied Science",
+   "posted": "2026-12-22",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "research",
+   "kind": "",
+   "regions": [
+    "apac"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-22T12:18:32Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Amazon:10634992",
+   "org": "Amazon",
+   "title": "AI Benchmarking Spec. -Spanish",
+   "url": "https://www.amazon.jobs/en/jobs/10634992/ai-benchmarking-spec-spanish",
+   "location": "Bengaluru, Karnataka, IND",
+   "grade": "",
+   "unit": "ADCI - Karnataka · Marketing & PR",
+   "posted": "2026-12-22",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "other",
+   "kind": "",
+   "regions": [
+    "apac"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-22T12:18:32Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "ByteDance:7721696092350335285",
+   "org": "ByteDance",
+   "title": "Algorithm Engineer Graduate (AML) - 2027 Start",
+   "url": "https://jobs.bytedance.com/en/position/7721696092350335285/detail",
+   "location": "Singapore",
+   "grade": "Regular",
+   "unit": "R&D · Algorithm",
+   "posted": "2026-12-21",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "eng",
+   "kind": "",
+   "regions": [
+    "apac"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-22T12:18:32Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "ByteDance:7722070645173717301",
+   "org": "ByteDance",
+   "title": "AI大模型销售经理（咨询公司方向） - 创造力服务平台",
+   "url": "https://jobs.bytedance.com/experienced/position/7722070645173717301/detail",
+   "location": "北京; 上海",
+   "grade": "正式",
+   "unit": "销售 · 销售",
+   "posted": "2026-12-22",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "eng",
+   "kind": "",
+   "regions": [
+    "china"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-22T12:18:32Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "ByteDance:7722031373812549941",
+   "org": "ByteDance",
+   "title": "大模型创作安全策略-大模型安全群组",
+   "url": "https://jobs.bytedance.com/experienced/position/7722031373812549941/detail",
+   "location": "北京",
+   "grade": "正式",
+   "unit": "运营",
+   "posted": "2026-12-22",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "eng",
+   "kind": "",
+   "regions": [
+    "china"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-22T12:18:32Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "ByteDance:7722009885412116789",
+   "org": "ByteDance",
+   "title": "AIGC产品经理 - 创造力服务平台",
+   "url": "https://jobs.bytedance.com/experienced/position/7722009885412116789/detail",
+   "location": "北京",
+   "grade": "正式",
+   "unit": "产品",
+   "posted": "2026-12-22",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "product",
+   "kind": "",
+   "regions": [
+    "china"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-22T12:18:32Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "ByteDance:7721736527594047749",
+   "org": "ByteDance",
+   "title": "豆包AI大模型安全项目管理 - Seed MaaS",
+   "url": "https://jobs.bytedance.com/experienced/position/7721736527594047749/detail",
+   "location": "上海; 北京; 杭州",
+   "grade": "正式",
+   "unit": "运营 · 产品运营",
+   "posted": "2026-12-21",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "product",
+   "kind": "",
+   "regions": [
+    "china"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-22T12:18:32Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "ByteDance:7588040898329495813",
+   "org": "ByteDance",
+   "title": "模型评测（热点治理网暴方向） - 抖音内容运营",
+   "url": "https://jobs.bytedance.com/experienced/position/7588040898329495813/detail",
+   "location": "北京",
+   "grade": "正式",
+   "unit": "运营",
+   "posted": "2025-12-26",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "business",
+   "kind": "",
+   "regions": [
+    "china"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-22T12:18:32Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "ByteDance:7588041344797329669",
+   "org": "ByteDance",
+   "title": "模型评测（热点治理虚假不实方向） - 抖音内容运营",
+   "url": "https://jobs.bytedance.com/experienced/position/7588041344797329669/detail",
+   "location": "北京",
+   "grade": "正式",
+   "unit": "运营",
+   "posted": "2025-12-26",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "business",
+   "kind": "",
+   "regions": [
+    "china"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-22T12:18:32Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "ByteDance:7473055585177454856",
+   "org": "ByteDance",
+   "title": "AI生态解决方案架构师-火山引擎",
+   "url": "https://jobs.bytedance.com/experienced/position/7473055585177454856/detail",
+   "location": "北京",
+   "grade": "正式",
+   "unit": "产品",
+   "posted": "2025-02-19",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "solutions",
+   "kind": "",
+   "regions": [
+    "china"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-22T12:18:32Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Google DeepMind:73204287278064326",
+   "org": "Google DeepMind",
+   "title": "Senior Research Scientist | Professional Intelligence, Antigravity, DeepMind",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/73204287278064326",
+   "location": "Mountain View, CA, USA",
+   "grade": "",
+   "unit": "",
+   "posted": "2026-12-22",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "research",
+   "kind": "",
+   "regions": [
+    "us"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-22T12:18:32Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Google:104012603088347846",
+   "org": "Google",
+   "title": "AI Sales Specialist, Google Cloud",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/104012603088347846",
+   "location": "Auckland, New Zealand; New Zealand",
+   "grade": "Advanced",
+   "unit": "",
+   "posted": "2026-12-22",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "business",
+   "kind": "",
+   "regions": [
+    "apac"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-22T12:18:32Z",
+   "title_zh": "AI 销售专家，Google Cloud",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Google:74246624301195974",
+   "org": "Google",
+   "title": "Product Manager, Agentic, Customer Engagement",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/74246624301195974",
+   "location": "Hyderabad, Telangana, India",
+   "grade": "Mid",
+   "unit": "",
+   "posted": "2026-12-22",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "product",
+   "kind": "",
+   "regions": [
+    "apac"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-22T12:18:32Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Google:120069870900388550",
+   "org": "Google",
+   "title": "Marketing Technologist (Technical Solutions Consultant), AI Automation, Marketing, LATAM",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/120069870900388550",
+   "location": "São Paulo, Brazil",
+   "grade": "Mid",
+   "unit": "",
+   "posted": "2026-12-22",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "business",
+   "kind": "",
+   "regions": [
+    "other"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-22T12:18:32Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Google:77637518161257158",
+   "org": "Google",
+   "title": "Technical Program Manager III, ML Capacity and Allocation Planning, AI and Infrastructure",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/77637518161257158",
+   "location": "Sunnyvale, CA, USA; Kirkland, WA, USA; Mountain View, CA, USA",
+   "grade": "Mid",
+   "unit": "",
+   "posted": "2026-12-22",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "product",
+   "kind": "",
+   "regions": [
+    "us"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-22T12:18:32Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Google:94200561322074822",
+   "org": "Google",
+   "title": "AI Technical Manager, Startups, Google Cloud, APAC (English, Mandarin)",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/94200561322074822",
+   "location": "Singapore",
+   "grade": "Advanced",
+   "unit": "",
+   "posted": "2026-12-22",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "business",
+   "kind": "",
+   "regions": [
+    "apac"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-22T12:18:32Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Harvey:77d6a3d7-8704-4cd6-8d00-cdb269575c34",
+   "org": "Harvey",
+   "title": "Account Executive, Mid Market",
+   "url": "https://jobs.ashbyhq.com/harvey/77d6a3d7-8704-4cd6-8d00-cdb269575c34",
+   "location": "Milan (remote)",
+   "grade": "Full-time",
+   "unit": "Go to Market · Go-to-Market",
+   "posted": "2026-12-22",
+   "deadline": "",
+   "deadline_at": "",
+   "salary": "€96.6K - €150K",
+   "track": "business",
+   "kind": "",
+   "regions": [
+    "europe"
+   ],
+   "first_seen": "2026-12-22T12:18:32Z",
+   "title_zh": "客户经理，中型市场",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Harvey:d2e38589-72f0-46b4-8258-539683eb7fbc",
+   "org": "Harvey",
+   "title": "Sales Manager, Mid-Market",
+   "url": "https://jobs.ashbyhq.com/harvey/d2e38589-72f0-46b4-8258-539683eb7fbc",
+   "location": "London (remote)",
+   "grade": "Full-time",
+   "unit": "Go to Market · Go-to-Market",
+   "posted": "2026-12-22",
+   "deadline": "",
+   "deadline_at": "",
+   "salary": "",
+   "track": "business",
+   "kind": "",
+   "regions": [
+    "europe"
+   ],
+   "first_seen": "2026-12-22T12:18:32Z",
+   "title_zh": "销售经理，中型市场",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Harvey:5527941b-9956-4654-a590-c0c592392943",
+   "org": "Harvey",
+   "title": "Law School Manager, International, APAC",
+   "url": "https://jobs.ashbyhq.com/harvey/5527941b-9956-4654-a590-c0c592392943",
+   "location": "Sydney; Tokyo (remote)",
+   "grade": "Full-time",
+   "unit": "Legal",
+   "posted": "2026-12-22",
+   "deadline": "",
+   "deadline_at": "",
+   "salary": "",
+   "track": "business",
+   "kind": "",
+   "regions": [
+    "apac"
+   ],
+   "first_seen": "2026-12-22T12:18:32Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Harvey:57a50100-0035-45eb-95a7-81b472ee302d",
+   "org": "Harvey",
+   "title": "Law School Manager, International, APAC",
+   "url": "https://jobs.ashbyhq.com/harvey/57a50100-0035-45eb-95a7-81b472ee302d",
+   "location": "Tokyo; Sydney (remote)",
+   "grade": "Full-time",
+   "unit": "Legal",
+   "posted": "2026-12-22",
+   "deadline": "",
+   "deadline_at": "",
+   "salary": "",
+   "track": "business",
+   "kind": "",
+   "regions": [
+    "apac"
+   ],
+   "first_seen": "2026-12-22T12:18:32Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Microsoft:1970393557045191",
+   "org": "Microsoft",
+   "title": "Applied Scientist II - Machine Learning",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557045191",
+   "location": "India, Telangana, Hyderabad",
+   "grade": "",
+   "unit": "Applied Sciences",
+   "posted": "2026-12-22",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "research",
+   "kind": "",
+   "regions": [
+    "apac"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-22T12:18:32Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Microsoft:1970393557140207",
+   "org": "Microsoft",
+   "title": "Researcher(STCA Research team)",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557140207",
+   "location": "China, Beijing, Beijing",
+   "grade": "",
+   "unit": "Research Sciences",
+   "posted": "2026-12-22",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "research",
+   "kind": "",
+   "regions": [
+    "china"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-22T12:18:32Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Microsoft:1970393557139554",
+   "org": "Microsoft",
+   "title": "Principal Machine Learning Engineer",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557139554",
+   "location": "United States, Washington, Redmond; United States, California, Mountain View; United States, New York, New York",
+   "grade": "",
+   "unit": "Applied Sciences",
+   "posted": "2026-12-18",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "eng",
+   "kind": "",
+   "regions": [
+    "us"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-22T12:18:32Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Microsoft:1970393557052557",
+   "org": "Microsoft",
+   "title": "Senior Product Manager - Excel AI",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557052557",
+   "location": "Israel, Multiple Locations, Multiple Locations",
+   "grade": "",
+   "unit": "Product Management",
+   "posted": "2026-12-17",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "product",
+   "kind": "",
+   "regions": [
+    "other"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-22T12:18:32Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Microsoft:1970393557079282",
+   "org": "Microsoft",
+   "title": "Senior Security Researcher",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557079282",
+   "location": "Australia, Multiple Locations, Multiple Locations",
+   "grade": "",
+   "unit": "Security Research",
+   "posted": "2026-12-03",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "research",
+   "kind": "",
+   "regions": [
+    "apac"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-22T12:18:32Z",
+   "title_zh": "高级安全研究员",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Microsoft:1970393557072677",
+   "org": "Microsoft",
+   "title": "Sales Excellence Lead EMEA - AI Business Solutions",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557072677",
+   "location": "United Kingdom, London, London; Netherlands, Noord-Holland, Amsterdam; Denmark, Multiple Locations, Multiple Locations",
+   "grade": "",
+   "unit": "Sales Excellence",
+   "posted": "2026-11-17",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "business",
+   "kind": "",
+   "regions": [
+    "europe"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-22T12:18:32Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Microsoft:1970393557053366",
+   "org": "Microsoft",
+   "title": "Member of Technical Staff, Data Scientist - ES AI (Engineering System AI) Team",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557053366",
+   "location": "United States, Washington, Redmond",
+   "grade": "",
+   "unit": "Data Science",
+   "posted": "2026-11-13",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "data",
+   "kind": "",
+   "regions": [
+    "us"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-22T12:18:32Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Microsoft:1970393557040458",
+   "org": "Microsoft",
+   "title": "Senior Machine Learning Engineer - RAI",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557040458",
+   "location": "United States, Washington, Redmond",
+   "grade": "",
+   "unit": "Software Engineering",
+   "posted": "2026-11-09",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "eng",
+   "kind": "",
+   "regions": [
+    "us"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-22T12:18:32Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Mistral AI:8e50f176-b9b3-4b5d-83eb-c7dc5df1b837",
+   "org": "Mistral AI",
+   "title": "Labour Legal Counsel",
+   "url": "https://jobs.ashbyhq.com/mistral.ai/8e50f176-b9b3-4b5d-83eb-c7dc5df1b837",
+   "location": "Paris (remote)",
+   "grade": "Full-time",
+   "unit": "Legal · Corporate Legal",
+   "posted": "2026-12-22",
+   "deadline": "",
+   "deadline_at": "",
+   "salary": "",
+   "track": "policy",
+   "kind": "",
+   "regions": [
+    "europe"
+   ],
+   "first_seen": "2026-12-22T12:18:32Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Mistral AI:107b42a9-97b5-4f17-ae4b-36f154a8d49c",
+   "org": "Mistral AI",
+   "title": "EMEA Labour Legal Counsel",
+   "url": "https://jobs.ashbyhq.com/mistral.ai/107b42a9-97b5-4f17-ae4b-36f154a8d49c",
+   "location": "Paris; London (remote)",
+   "grade": "Full-time",
+   "unit": "Legal · Corporate Legal",
+   "posted": "2026-12-22",
+   "deadline": "",
+   "deadline_at": "",
+   "salary": "",
+   "track": "policy",
+   "kind": "",
+   "regions": [
+    "europe"
+   ],
+   "first_seen": "2026-12-22T12:18:32Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "OpenAI:8c528169-a243-4145-9611-b1455fa269ac",
+   "org": "OpenAI",
+   "title": "Sales Manager, Mid-Market",
+   "url": "https://jobs.ashbyhq.com/openai/8c528169-a243-4145-9611-b1455fa269ac",
+   "location": "San Francisco (remote)",
+   "grade": "Full-time",
+   "unit": "Go To Market · Sales",
+   "posted": "2026-12-22",
+   "deadline": "",
+   "deadline_at": "",
+   "salary": "$400K",
+   "track": "business",
+   "kind": "",
+   "regions": [
+    "us"
+   ],
+   "first_seen": "2026-12-22T12:18:32Z",
+   "title_zh": "销售经理，中型市场",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "OpenAI:e168a834-152f-4e02-a028-7d153685e782",
+   "org": "OpenAI",
+   "title": "Growth Lead, Korea",
+   "url": "https://jobs.ashbyhq.com/openai/e168a834-152f-4e02-a028-7d153685e782",
+   "location": "Seoul, South Korea (remote)",
+   "grade": "Full-time",
+   "unit": "Go To Market · Growth",
+   "posted": "2026-12-22",
+   "deadline": "",
+   "deadline_at": "",
+   "salary": "",
+   "track": "business",
+   "kind": "",
+   "regions": [
+    "apac"
+   ],
+   "first_seen": "2026-12-22T12:18:32Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "OpenArt:c8626728-b797-4575-ba4d-ee225541da8b",
+   "org": "OpenArt",
+   "title": "B2B Partnerships Manager, Korea",
+   "url": "https://jobs.ashbyhq.com/openart/c8626728-b797-4575-ba4d-ee225541da8b",
+   "location": "Seoul, Korea",
+   "grade": "Full-time",
+   "unit": "Strategy",
+   "posted": "2026-12-22",
+   "deadline": "",
+   "deadline_at": "",
+   "salary": "",
+   "track": "business",
+   "kind": "",
+   "regions": [
+    "apac"
+   ],
+   "first_seen": "2026-12-22T12:18:32Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
   {
    "id": "AI21 Labs:CD.671",
    "org": "AI21 Labs",
@@ -10579,54 +11395,6 @@
    "degree": ""
   },
   {
-   "id": "Mistral AI:fc7c3170-7e5c-4c6a-bceb-b3dacb025f84",
-   "org": "Mistral AI",
-   "title": "AI Deployment Strategist, Industrial Engineering / Physics, Neurips APAC",
-   "url": "https://jobs.ashbyhq.com/mistral.ai/fc7c3170-7e5c-4c6a-bceb-b3dacb025f84",
-   "location": "Singapore; Melbourne; Sydney",
-   "grade": "Full-time",
-   "unit": "Solutions · Deployment Strategy",
-   "posted": "2026-12-02",
-   "deadline": "",
-   "deadline_at": "",
-   "salary": "",
-   "track": "solutions",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "first_seen": "2026-12-22T05:47:07Z",
-   "title_zh": "AI 部署策略师，工业工程/物理，NeurIPS APAC",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "Mistral AI:e0061bf9-af3b-4fc4-b39c-5b9928abd184",
-   "org": "Mistral AI",
-   "title": "Applied AI Engineer, Proof of Values, Neurips APAC",
-   "url": "https://jobs.ashbyhq.com/mistral.ai/e0061bf9-af3b-4fc4-b39c-5b9928abd184",
-   "location": "Sydney; Melbourne; Mumbai; Singapore; New Delhi (remote)",
-   "grade": "Full-time",
-   "unit": "Solutions · Applied Use Case",
-   "posted": "2026-12-01",
-   "deadline": "",
-   "deadline_at": "",
-   "salary": "",
-   "track": "eng",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "first_seen": "2026-12-22T05:47:07Z",
-   "title_zh": "应用 AI 工程师，价值验证，NeurIPS APAC",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
    "id": "Mistral AI:a140193b-ae27-43a2-9210-cba8845617f4",
    "org": "Mistral AI",
    "title": "Account Executive, Canada Public Sector",
@@ -14440,30 +15208,6 @@
    "degree": ""
   },
   {
-   "id": "Superhuman:3f302551-87a1-4087-ac81-8841c99ce317",
-   "org": "Superhuman",
-   "title": "Senior Design Technologist, AI Tooling",
-   "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/3f302551-87a1-4087-ac81-8841c99ce317",
-   "location": "Hub - San Francisco (remote)",
-   "grade": "Full-time",
-   "unit": "Engineering, Product, Design, and Marketing · Design",
-   "posted": "2026-06-22",
-   "deadline": "",
-   "deadline_at": "",
-   "salary": "$210K - $300K",
-   "track": "other",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "first_seen": "2026-12-22T05:47:07Z",
-   "title_zh": "高级设计技术专家，AI 工具",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
    "id": "Superhuman:fdc2d301-8f93-408f-93c2-3a599943558a",
    "org": "Superhuman",
    "title": "AI Engineer",
@@ -15572,30 +16316,6 @@
    "degree": ""
   },
   {
-   "id": "ByteDance:7381443478787754290",
-   "org": "ByteDance",
-   "title": "AIGC产品经理 - 火山引擎",
-   "url": "https://jobs.bytedance.com/experienced/position/7381443478787754290/detail",
-   "location": "北京",
-   "grade": "正式",
-   "unit": "产品",
-   "posted": "2024-06-17",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "product",
-   "kind": "",
-   "regions": [
-    "china"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-21T12:13:06Z",
-   "title_zh": "",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
    "id": "ByteDance:7721698959832336693",
    "org": "ByteDance",
    "title": "集成规划运营专家 - AI算力基础设施",
@@ -15646,7 +16366,7 @@
   {
    "id": "ByteDance:7721591454041852165",
    "org": "ByteDance",
-   "title": "豆包搜索数据运营 - AI数据与安全",
+   "title": "AI数据运营（豆包搜索） - AI数据与安全",
    "url": "https://jobs.bytedance.com/experienced/position/7721591454041852165/detail",
    "location": "北京; 成都",
    "grade": "正式",
@@ -15864,7 +16584,7 @@
    "org": "Google",
    "title": "Technical Program Manager, AI2 Modular Datacenters",
    "url": "https://www.google.com/about/careers/applications/jobs/results/81702824966005446",
-   "location": "Sunnyvale, CA, USA",
+   "location": "Sunnyvale, CA, USA; New York, NY, USA",
    "grade": "Advanced",
    "unit": "",
    "posted": "2026-12-21",
@@ -19894,7 +20614,7 @@
   {
    "id": "ByteDance:7537282349077268744",
    "org": "ByteDance",
-   "title": "GenAI Solutions Architect, Byteplus",
+   "title": "GenAI Solutions Architect - Byteplus",
    "url": "https://jobs.bytedance.com/en/position/7537282349077268744/detail",
    "location": "Dubai",
    "grade": "Regular",
@@ -19909,7 +20629,7 @@
    ],
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
-   "title_zh": "GenAI解决方案架构师，BytePlus",
+   "title_zh": "",
    "yoe": "5 年相关工作经验（同类或相关领域）",
    "summary": "与区域销售团队合作，识别客户痛点并制定技术解决方案，负责企业客户从售前方案、演示、RFP 到项目实施的全流程。同时作为内部顾问与产品团队协作推动路线图，并负责售后支持及向上销售和交叉销售。",
    "no_jd": false,
@@ -21018,30 +21738,6 @@
    "summary": "负责设计、实现并优化大模型训练的核心算子（如 Attention、GEMM、MoE）的前向与反向计算内核，并通过性能分析定位计算、内存与通信瓶颈。同时实现低精度计算路径并保证数值正确性，协助在新硬件上移植并集成训练内核。",
    "no_jd": false,
    "degree": "计算机科学、电气工程或相关领域学士及以上（必需）"
-  },
-  {
-   "id": "ByteDance:7612538034627037493",
-   "org": "ByteDance",
-   "title": "Machine Learning Engineer - Search Ranking",
-   "url": "https://jobs.bytedance.com/en/position/7612538034627037493/detail",
-   "location": "Singapore",
-   "grade": "Regular",
-   "unit": "R&D · Machine learning",
-   "posted": "2026-03-02",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "eng",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-21T03:16:23Z",
-   "title_zh": "机器学习工程师 - 搜索排序",
-   "yoe": "",
-   "summary": "负责搜索与推荐核心排序算法的设计与优化，覆盖索引、召回、粗排、精排、重排等全链路。同时探索由大模型驱动的下一代排序模型，包括短视频多模态、生成式模型、Scaling Law 与强化学习等前沿方向。",
-   "no_jd": false,
-   "degree": "计算机或相关技术专业学士或以上（必需）"
   },
   {
    "id": "ByteDance:7611471613670885685",
@@ -26110,7 +26806,7 @@
   {
    "id": "ByteDance:7714610387656132917",
    "org": "ByteDance",
-   "title": "威胁情报AI数据工程师 - 安全与风控",
+   "title": "威胁情报AI数据工程师/专家 - 安全与风控",
    "url": "https://jobs.bytedance.com/experienced/position/7714610387656132917/detail",
    "location": "北京",
    "grade": "正式",
@@ -39334,7 +40030,7 @@
   {
    "id": "ByteDance:7665257172896860469",
    "org": "ByteDance",
-   "title": "战略分析专家（AI Infra方向） - TikTok研发",
+   "title": "战略分析专家（AI提效前沿方向） - TikTok研发",
    "url": "https://jobs.bytedance.com/experienced/position/7665257172896860469/detail",
    "location": "上海",
    "grade": "正式",
@@ -55344,7 +56040,7 @@
    "org": "ByteDance",
    "title": "豆包AI大模型安全策略专家 - Seed MaaS",
    "url": "https://jobs.bytedance.com/experienced/position/7674965299117082933/detail",
-   "location": "上海; 北京",
+   "location": "上海; 北京; 杭州",
    "grade": "正式",
    "unit": "运营",
    "posted": "2026-08-17",
@@ -62974,7 +63670,7 @@
   {
    "id": "ByteDance:7539852792517888263",
    "org": "ByteDance",
-   "title": "联网大模型数据科学交付专家 - AI数据与安全",
+   "title": "联网数据交付专家 - AI数据与安全",
    "url": "https://jobs.bytedance.com/experienced/position/7539852792517888263/detail",
    "location": "北京",
    "grade": "正式",
@@ -62982,7 +63678,7 @@
    "posted": "2025-08-18",
    "deadline": "",
    "deadline_at": "",
-   "track": "data",
+   "track": "solutions",
    "kind": "",
    "regions": [
     "china"
@@ -75332,6 +76028,30 @@
    "degree": ""
   },
   {
+   "id": "Tencent:2070404306368118784",
+   "org": "Tencent",
+   "title": "微信安全-大模型安全工程师",
+   "url": "https://careers.tencent.com/jobdesc.html?postId=2070404306368118784",
+   "location": "广州, 中国",
+   "grade": "",
+   "unit": "WXG · WXG公共",
+   "posted": "2026-11-25",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "eng",
+   "kind": "",
+   "regions": [
+    "china"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-21T03:16:23Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
    "id": "Tencent:2070404304531013632",
    "org": "Tencent",
    "title": "微信安全-大模型安全工程师",
@@ -75361,30 +76081,6 @@
    "title": "微信安全-大模型安全高级工程师",
    "url": "https://careers.tencent.com/jobdesc.html?postId=2070404302299643904",
    "location": "深圳, 中国",
-   "grade": "",
-   "unit": "WXG · WXG公共",
-   "posted": "2026-11-25",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "eng",
-   "kind": "",
-   "regions": [
-    "china"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-21T03:16:23Z",
-   "title_zh": "",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "Tencent:2070404306368118784",
-   "org": "Tencent",
-   "title": "微信安全-大模型安全工程师",
-   "url": "https://careers.tencent.com/jobdesc.html?postId=2070404306368118784",
-   "location": "广州, 中国",
    "grade": "",
    "unit": "WXG · WXG公共",
    "posted": "2026-11-25",
@@ -75980,13 +76676,13 @@
    "degree": ""
   },
   {
-   "id": "Tencent:2080545048625332224",
+   "id": "Tencent:2080544639538081792",
    "org": "Tencent",
-   "title": "AI搜索引擎研发专家/工程师（上海/深圳/北京）",
-   "url": "https://careers.tencent.com/jobdesc.html?postId=2080545048625332224",
-   "location": "上海, 中国",
+   "title": "AI大模型架构师",
+   "url": "https://careers.tencent.com/jobdesc.html?postId=2080544639538081792",
+   "location": "深圳, 中国",
    "grade": "",
-   "unit": "TEG · 技术 · 云架构平台",
+   "unit": "TEG · 技术 · AI",
    "posted": "2026-11-23",
    "deadline": "",
    "deadline_at": "",
@@ -76004,13 +76700,13 @@
    "degree": ""
   },
   {
-   "id": "Tencent:2080544639538081792",
+   "id": "Tencent:2080545048625332224",
    "org": "Tencent",
-   "title": "AI大模型架构师",
-   "url": "https://careers.tencent.com/jobdesc.html?postId=2080544639538081792",
-   "location": "深圳, 中国",
+   "title": "AI搜索引擎研发专家/工程师（上海/深圳/北京）",
+   "url": "https://careers.tencent.com/jobdesc.html?postId=2080545048625332224",
+   "location": "上海, 中国",
    "grade": "",
-   "unit": "TEG · 技术 · AI",
+   "unit": "TEG · 技术 · 云架构平台",
    "posted": "2026-11-23",
    "deadline": "",
    "deadline_at": "",
@@ -83198,30 +83894,6 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "机器学习工程师（应届生）（全球电商，推荐）- 2027 入职",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "TikTok:7519526712318757127",
-   "org": "TikTok",
-   "title": "Machine Learning Engineer (Ranking), TikTok Search",
-   "url": "https://lifeattiktok.com/search/7519526712318757127",
-   "location": "Singapore",
-   "grade": "Regular",
-   "unit": "R&D · Machine learning",
-   "posted": "2025-06-24",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "eng",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-21T03:16:23Z",
-   "title_zh": "机器学习工程师（排序），TikTok 搜索",
    "yoe": "",
    "summary": "",
    "no_jd": false,
@@ -91236,10 +91908,10 @@
    "degree": "硕士或博士，专业为航空航天、机械或电气工程、计算机科学、数据科学或机器学习（必需）"
   },
   {
-   "id": "Anduril:5016334007",
+   "id": "Anduril:5016001007",
    "org": "Anduril",
    "title": "Computer Vision Engineer, Space",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5016334007?gh_jid=5016334007",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5016001007?gh_jid=5016001007",
    "location": "Costa Mesa, California, United States",
    "grade": "",
    "unit": "AFS : Space Engineering : GNC & Simulation Engineering",
@@ -91260,10 +91932,10 @@
    "degree": "机器学习、机器人学、计算机科学或侧重计算机视觉的图像科学硕士或博士（必需）；或计算机科学、机器学习、电气工程或相关领域学士（必需）"
   },
   {
-   "id": "Anduril:5016001007",
+   "id": "Anduril:5016334007",
    "org": "Anduril",
    "title": "Computer Vision Engineer, Space",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5016001007?gh_jid=5016001007",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5016334007?gh_jid=5016334007",
    "location": "Costa Mesa, California, United States",
    "grade": "",
    "unit": "AFS : Space Engineering : GNC & Simulation Engineering",
@@ -91332,30 +92004,6 @@
    "degree": "学士（机器人学、机电一体化、计算机科学、工程或相关领域）或同等经验（必需）"
   },
   {
-   "id": "Anduril:5209006007",
-   "org": "Anduril",
-   "title": "Machine Learning Tracking Engineer",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5209006007?gh_jid=5209006007",
-   "location": "Waltham, Massachusetts, United States",
-   "grade": "Full-time",
-   "unit": "Mission Systems : Battlespace Awareness Engineering : Battlespace Awareness C2 Systems",
-   "posted": "2026-12-09",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "eng",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$191,000–$254,000 USD/年",
-   "first_seen": "2026-12-21T02:48:54Z",
-   "title_zh": "机器学习追踪工程师",
-   "yoe": "未硬性要求；优先：2–3 年以上专业机器学习经验（或硕士、博士学位）",
-   "summary": "该软件工程师负责 Battlespace Awareness 团队核心工具的软件开发与支持，包括低延迟实时软件、测试与 CI/CD 流程。有机器学习背景的候选人还需搭建新的 ML 基础设施，用于优化系统参数并检测 CI 中的性能回归。",
-   "no_jd": false,
-   "degree": "硕士、博士或 2–3 年以上专业机器学习经验（优先）"
-  },
-  {
    "id": "Anduril:5322215007",
    "org": "Anduril",
    "title": "Machine Learning Tracking Engineer",
@@ -91372,6 +92020,30 @@
     "us"
    ],
    "salary": "$165,000–$219,000 USD/年",
+   "first_seen": "2026-12-21T02:48:54Z",
+   "title_zh": "机器学习追踪工程师",
+   "yoe": "未硬性要求；优先：2–3 年以上专业机器学习经验（或硕士、博士学位）",
+   "summary": "该软件工程师负责 Battlespace Awareness 团队核心工具的软件开发与支持，包括低延迟实时软件、测试与 CI/CD 流程。有机器学习背景的候选人还需搭建新的 ML 基础设施，用于优化系统参数并检测 CI 中的性能回归。",
+   "no_jd": false,
+   "degree": "硕士、博士或 2–3 年以上专业机器学习经验（优先）"
+  },
+  {
+   "id": "Anduril:5209006007",
+   "org": "Anduril",
+   "title": "Machine Learning Tracking Engineer",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5209006007?gh_jid=5209006007",
+   "location": "Waltham, Massachusetts, United States",
+   "grade": "Full-time",
+   "unit": "Mission Systems : Battlespace Awareness Engineering : Battlespace Awareness C2 Systems",
+   "posted": "2026-12-09",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "eng",
+   "kind": "",
+   "regions": [
+    "us"
+   ],
+   "salary": "$191,000–$254,000 USD/年",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "机器学习追踪工程师",
    "yoe": "未硬性要求；优先：2–3 年以上专业机器学习经验（或硕士、博士学位）",
@@ -91452,30 +92124,6 @@
    "degree": "应用数学、物理、电气工程、计算机科学、航空航天工程、统计学或相关领域学士，或同等实践经验（必需）；硕士或博士（优先）"
   },
   {
-   "id": "Anduril:5275447007",
-   "org": "Anduril",
-   "title": "Research Scientist",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5275447007?gh_jid=5275447007",
-   "location": "Fort Collins, Colorado, United States",
-   "grade": "",
-   "unit": "Mission Systems : Battlespace Awareness Engineering",
-   "posted": "2026-10-26",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$126,000–$167,000 USD/年（美国基本工资）",
-   "first_seen": "2026-12-21T02:48:54Z",
-   "title_zh": "研究科学家",
-   "yoe": "",
-   "summary": "与小型创新团队合作，开发前沿算法与软件以解决具有实际应用的科学问题。负责原型化算法、实现高性能软件，并利用仿真与分析工具量化技术收益。",
-   "no_jd": false,
-   "degree": "应用或计算数学、电气工程、计算机科学、控制与动力系统、航空航天工程、统计与概率或相关领域的硕士或博士（必需）"
-  },
-  {
    "id": "Anduril:5240170007",
    "org": "Anduril",
    "title": "Research Scientist",
@@ -91492,6 +92140,30 @@
     "us"
    ],
    "salary": "$165,000–$218,000 USD/年（美国基本工资）",
+   "first_seen": "2026-12-21T02:48:54Z",
+   "title_zh": "研究科学家",
+   "yoe": "",
+   "summary": "与小型创新团队合作，开发前沿算法与软件以解决具有实际应用的科学问题。负责原型化算法、实现高性能软件，并利用仿真与分析工具量化技术收益。",
+   "no_jd": false,
+   "degree": "应用或计算数学、电气工程、计算机科学、控制与动力系统、航空航天工程、统计与概率或相关领域的硕士或博士（必需）"
+  },
+  {
+   "id": "Anduril:5275447007",
+   "org": "Anduril",
+   "title": "Research Scientist",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5275447007?gh_jid=5275447007",
+   "location": "Fort Collins, Colorado, United States",
+   "grade": "",
+   "unit": "Mission Systems : Battlespace Awareness Engineering",
+   "posted": "2026-10-26",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "research",
+   "kind": "",
+   "regions": [
+    "us"
+   ],
+   "salary": "$126,000–$167,000 USD/年（美国基本工资）",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究科学家",
    "yoe": "",
@@ -91548,30 +92220,6 @@
    "degree": "应用或计算数学、电气工程、计算机科学、控制与动力系统、航空航天工程、统计与概率或相关领域的硕士或博士（必需）"
   },
   {
-   "id": "Anduril:5323757007",
-   "org": "Anduril",
-   "title": "Research Scientist, Path Planning",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5323757007?gh_jid=5323757007",
-   "location": "Waltham, Massachusetts, United States",
-   "grade": "Full-time",
-   "unit": "Mission Systems : Battlespace Awareness Engineering : Battlespace Awareness C2 Systems",
-   "posted": "2026-12-10",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$167,000–$222,000 USD/年（美国基本工资）",
-   "first_seen": "2026-12-21T02:48:54Z",
-   "title_zh": "研究科学家，路径规划",
-   "yoe": "",
-   "summary": "设计并开发自主平台在复杂、动态及对抗环境中的路径与运动规划算法。将原型算法落地为高性能、可用于生产的软件，并与客户合作确保任务成功。",
-   "no_jd": false,
-   "degree": "应用或计算数学、电气工程、计算机科学、机器人学、控制与动力系统、航空航天工程、统计与概率或相关领域的硕士或博士（必需）"
-  },
-  {
    "id": "Anduril:5326542007",
    "org": "Anduril",
    "title": "Research Scientist, Path Planning",
@@ -91596,28 +92244,28 @@
    "degree": "应用或计算数学、电气工程、计算机科学、机器人学、控制与动力系统、航空航天工程、统计与概率或相关领域的硕士或博士（必需）"
   },
   {
-   "id": "Anduril:5016340007",
+   "id": "Anduril:5323757007",
    "org": "Anduril",
-   "title": "Senior Computer Vision Engineer, Space",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5016340007?gh_jid=5016340007",
-   "location": "Costa Mesa, California, United States",
-   "grade": "",
-   "unit": "AFS : Space Engineering : GNC & Simulation Engineering",
-   "posted": "2026-01-06",
+   "title": "Research Scientist, Path Planning",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5323757007?gh_jid=5323757007",
+   "location": "Waltham, Massachusetts, United States",
+   "grade": "Full-time",
+   "unit": "Mission Systems : Battlespace Awareness Engineering : Battlespace Awareness C2 Systems",
+   "posted": "2026-12-10",
    "deadline": "",
    "deadline_at": "",
-   "track": "eng",
+   "track": "research",
    "kind": "",
    "regions": [
     "us"
    ],
-   "salary": "$191,000–$254,000 USD/年（美国基本工资）",
+   "salary": "$167,000–$222,000 USD/年（美国基本工资）",
    "first_seen": "2026-12-21T02:48:54Z",
-   "title_zh": "高级计算机视觉工程师，太空方向",
+   "title_zh": "研究科学家，路径规划",
    "yoe": "",
-   "summary": "负责空间飞行器感知子系统的算法设计、飞行软件实现与仿真分析，涵盖从硬件传感器到处理平台的整体设计。同时主导计算机视觉系统的测试、集成与在轨运行支持。",
+   "summary": "设计并开发自主平台在复杂、动态及对抗环境中的路径与运动规划算法。将原型算法落地为高性能、可用于生产的软件，并与客户合作确保任务成功。",
    "no_jd": false,
-   "degree": "机器学习、机器人学、计算机科学或以计算机视觉为重点的图像科学硕士或博士（必需）；或计算机科学、机器学习、电气工程或相关领域学士（必需）"
+   "degree": "应用或计算数学、电气工程、计算机科学、机器人学、控制与动力系统、航空航天工程、统计与概率或相关领域的硕士或博士（必需）"
   },
   {
    "id": "Anduril:5016343007",
@@ -91642,6 +92290,30 @@
    "summary": "负责空间飞行器的计算机视觉感知子系统，包括算法设计、原型开发、仿真建模，以及与其他团队协作完成软硬件集成。同时制定测试方案，在地面检测、在轨调试和运行阶段验证视觉系统，并支持自主航天器操作工具的开发。",
    "no_jd": false,
    "degree": "机器学习、机器人或计算机科学（侧重计算机视觉）硕士或博士（必需）；计算机科学、机器学习、电子工程或相关领域学士（必需）"
+  },
+  {
+   "id": "Anduril:5016340007",
+   "org": "Anduril",
+   "title": "Senior Computer Vision Engineer, Space",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5016340007?gh_jid=5016340007",
+   "location": "Costa Mesa, California, United States",
+   "grade": "",
+   "unit": "AFS : Space Engineering : GNC & Simulation Engineering",
+   "posted": "2026-01-06",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "eng",
+   "kind": "",
+   "regions": [
+    "us"
+   ],
+   "salary": "$191,000–$254,000 USD/年（美国基本工资）",
+   "first_seen": "2026-12-21T02:48:54Z",
+   "title_zh": "高级计算机视觉工程师，太空方向",
+   "yoe": "",
+   "summary": "负责空间飞行器感知子系统的算法设计、飞行软件实现与仿真分析，涵盖从硬件传感器到处理平台的整体设计。同时主导计算机视觉系统的测试、集成与在轨运行支持。",
+   "no_jd": false,
+   "degree": "机器学习、机器人学、计算机科学或以计算机视觉为重点的图像科学硕士或博士（必需）；或计算机科学、机器学习、电气工程或相关领域学士（必需）"
   },
   {
    "id": "Anduril:5016403007",
@@ -91860,30 +92532,6 @@
    "degree": "应用或计算数学、电气工程、计算机科学、控制与动力系统、航空航天工程、统计与概率或相关领域的硕士或博士（必需）"
   },
   {
-   "id": "Anduril:5326552007",
-   "org": "Anduril",
-   "title": "Senior Research Scientist, Path Planning",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5326552007?gh_jid=5326552007",
-   "location": "Broomfield, Colorado, United States",
-   "grade": "Full-time",
-   "unit": "Mission Systems : Battlespace Awareness Engineering : Battlespace Awareness C2 Systems",
-   "posted": "2026-12-14",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$165,000–$219,000 USD（仅基本工资，未注明周期）",
-   "first_seen": "2026-12-21T02:48:54Z",
-   "title_zh": "高级研究科学家，路径规划",
-   "yoe": "",
-   "summary": "负责为复杂、动态且对抗性的环境设计和开发自主平台的路径与运动规划算法。同时将原型算法推进为高性能、可部署的生产级软件，并与客户和同事协作保障任务关键系统的落地。",
-   "no_jd": false,
-   "degree": "应用或计算数学、电气工程、计算机科学、机器人、控制与动力系统、航空航天工程、统计与概率或相关领域的硕士或博士（必需）"
-  },
-  {
    "id": "Anduril:5323758007",
    "org": "Anduril",
    "title": "Senior Research Scientist, Path Planning",
@@ -91900,6 +92548,30 @@
     "us"
    ],
    "salary": "$191,000–$254,000 USD（仅基本工资，未注明周期）",
+   "first_seen": "2026-12-21T02:48:54Z",
+   "title_zh": "高级研究科学家，路径规划",
+   "yoe": "",
+   "summary": "负责为复杂、动态且对抗性的环境设计和开发自主平台的路径与运动规划算法。同时将原型算法推进为高性能、可部署的生产级软件，并与客户和同事协作保障任务关键系统的落地。",
+   "no_jd": false,
+   "degree": "应用或计算数学、电气工程、计算机科学、机器人、控制与动力系统、航空航天工程、统计与概率或相关领域的硕士或博士（必需）"
+  },
+  {
+   "id": "Anduril:5326552007",
+   "org": "Anduril",
+   "title": "Senior Research Scientist, Path Planning",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5326552007?gh_jid=5326552007",
+   "location": "Broomfield, Colorado, United States",
+   "grade": "Full-time",
+   "unit": "Mission Systems : Battlespace Awareness Engineering : Battlespace Awareness C2 Systems",
+   "posted": "2026-12-14",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "research",
+   "kind": "",
+   "regions": [
+    "us"
+   ],
+   "salary": "$165,000–$219,000 USD（仅基本工资，未注明周期）",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "高级研究科学家，路径规划",
    "yoe": "",
@@ -101669,30 +102341,6 @@
    "degree": ""
   },
   {
-   "id": "Databricks:8892970002",
-   "org": "Databricks",
-   "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892970002",
-   "location": "Remote - France",
-   "grade": "",
-   "unit": "Field Engineering - Other",
-   "posted": "2026-10-15",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "solutions",
-   "kind": "",
-   "regions": [
-    "europe"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-21T02:48:54Z",
-   "title_zh": "首席解决方案架构师 - 生成式 AI（EMEA 新兴 DNB）",
-   "yoe": "",
-   "summary": "主要担任 EMEA 新兴数字原生企业业务单元的生成式 AI 与 LLM 技术权威，协助客户团队设计并验证 RAG、智能体、微调与评估等方案，并落地到 Databricks 平台的生产级参考实现。同时负责指导内部 SA/SE 团队、向产品与工程团队反馈客户需求，并对外进行技术布道。",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
    "id": "Databricks:8892965002",
    "org": "Databricks",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
@@ -101722,6 +102370,30 @@
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892968002",
    "location": "Remote - Sweden",
+   "grade": "",
+   "unit": "Field Engineering - Other",
+   "posted": "2026-10-15",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "solutions",
+   "kind": "",
+   "regions": [
+    "europe"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-21T02:48:54Z",
+   "title_zh": "首席解决方案架构师 - 生成式 AI（EMEA 新兴 DNB）",
+   "yoe": "",
+   "summary": "主要担任 EMEA 新兴数字原生企业业务单元的生成式 AI 与 LLM 技术权威，协助客户团队设计并验证 RAG、智能体、微调与评估等方案，并落地到 Databricks 平台的生产级参考实现。同时负责指导内部 SA/SE 团队、向产品与工程团队反馈客户需求，并对外进行技术布道。",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Databricks:8892970002",
+   "org": "Databricks",
+   "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892970002",
+   "location": "Remote - France",
    "grade": "",
    "unit": "Field Engineering - Other",
    "posted": "2026-10-15",
@@ -101885,11 +102557,11 @@
    "degree": "计算机、工程或相关专业学士或硕士（或同等经验）；专业认证为加分项"
   },
   {
-   "id": "Databricks:8585164002",
+   "id": "Databricks:8593505002",
    "org": "Databricks",
    "title": "Specialist Solutions Architect - AI/ML",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8585164002",
-   "location": "Bengaluru, India",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8593505002",
+   "location": "Mumbai, India",
    "grade": "",
    "unit": "Field Engineering - Other",
    "posted": "2026-06-16",
@@ -101909,11 +102581,11 @@
    "degree": "计算机、工程、统计、运筹学等定量学科研究生学位，或同等实践经验（必需）"
   },
   {
-   "id": "Databricks:8593505002",
+   "id": "Databricks:8585164002",
    "org": "Databricks",
    "title": "Specialist Solutions Architect - AI/ML",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8593505002",
-   "location": "Mumbai, India",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8585164002",
+   "location": "Bengaluru, India",
    "grade": "",
    "unit": "Field Engineering - Other",
    "posted": "2026-06-16",
@@ -102053,30 +102725,6 @@
    "degree": ""
   },
   {
-   "id": "Databricks:8136204002",
-   "org": "Databricks",
-   "title": "Sr. Product Manager, Databricks AI",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8136204002",
-   "location": "Seattle, Washington",
-   "grade": "",
-   "unit": "University Recruiting - Product",
-   "posted": "2025-08-25",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "product",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$148,800–$204,525 USD（Zone 2）",
-   "first_seen": "2026-12-21T02:48:54Z",
-   "title_zh": "高级产品经理，Databricks AI",
-   "yoe": "产品管理或同等经验 5 年以上",
-   "summary": "负责定义 Databricks AI 的产品愿景与路线图，推动生成式 AI、智能体和模型相关能力从概念到上线。同时与工程和研究团队紧密合作，直接接触数据与 AI 负责人，挖掘新用例并设计可复用的产品。",
-   "no_jd": false,
-   "degree": "计算机科学、AI/ML 或相关工程领域的技术背景（学历或职业经历均可）"
-  },
-  {
    "id": "Databricks:8136071002",
    "org": "Databricks",
    "title": "Sr. Product Manager, Databricks AI",
@@ -102099,6 +102747,30 @@
    "summary": "负责定义 Databricks AI 的产品愿景与路线图，与工程和研究团队合作，将生成式 AI 与智能体等前沿技术转化为面向企业客户的实用产品。负责从概念到发布的全过程推进，并深入与客户及数据和 AI 负责人沟通以发掘新用例。",
    "no_jd": false,
    "degree": "计算机科学、AI/ML 或相关工程领域的强技术背景（学历或工作经验均可）"
+  },
+  {
+   "id": "Databricks:8136204002",
+   "org": "Databricks",
+   "title": "Sr. Product Manager, Databricks AI",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8136204002",
+   "location": "Seattle, Washington",
+   "grade": "",
+   "unit": "University Recruiting - Product",
+   "posted": "2025-08-25",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "product",
+   "kind": "",
+   "regions": [
+    "us"
+   ],
+   "salary": "$148,800–$204,525 USD（Zone 2）",
+   "first_seen": "2026-12-21T02:48:54Z",
+   "title_zh": "高级产品经理，Databricks AI",
+   "yoe": "产品管理或同等经验 5 年以上",
+   "summary": "负责定义 Databricks AI 的产品愿景与路线图，推动生成式 AI、智能体和模型相关能力从概念到上线。同时与工程和研究团队紧密合作，直接接触数据与 AI 负责人，挖掘新用例并设计可复用的产品。",
+   "no_jd": false,
+   "degree": "计算机科学、AI/ML 或相关工程领域的技术背景（学历或职业经历均可）"
   },
   {
    "id": "Databricks:8493857002",
@@ -118320,30 +118992,6 @@
    "degree": ""
   },
   {
-   "id": "Legora:5f009ea4-e3d0-4907-bea4-89b9a52b971e",
-   "org": "Legora",
-   "title": "Engagement Associate - Chicago",
-   "url": "https://jobs.ashbyhq.com/legora/5f009ea4-e3d0-4907-bea4-89b9a52b971e",
-   "location": "Chicago",
-   "grade": "Full-time",
-   "unit": "Engagement",
-   "posted": "2026-09-03",
-   "deadline": "",
-   "deadline_at": "",
-   "salary": "$87K - $117K",
-   "track": "other",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "first_seen": "2026-12-21T02:48:54Z",
-   "title_zh": "Engagement 专员 - 芝加哥",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
    "id": "Legora:42f62bc1-edef-4406-ab82-2dc8a09de327",
    "org": "Legora",
    "title": "GTM Manager - Japan",
@@ -118578,30 +119226,6 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "Field Enablement Manager - Sales 销售赋能经理",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "Legora:9a66506b-d584-4d7a-a64d-c284a3dc1b64",
-   "org": "Legora",
-   "title": "GTM Sales Consultant",
-   "url": "https://jobs.ashbyhq.com/legora/9a66506b-d584-4d7a-a64d-c284a3dc1b64",
-   "location": "Sydney",
-   "grade": "Full-time",
-   "unit": "Go To Market (GTM)",
-   "posted": "2026-11-16",
-   "deadline": "",
-   "deadline_at": "",
-   "salary": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "first_seen": "2026-12-21T02:48:54Z",
-   "title_zh": "GTM 销售顾问",
    "yoe": "",
    "summary": "",
    "no_jd": false,
@@ -120234,30 +120858,6 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "高级法务顾问 - 知识产权",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "Legora:429011d1-ae17-46a4-8b6a-dff2e2eb383f",
-   "org": "Legora",
-   "title": "Senior Business Operations Manager",
-   "url": "https://jobs.ashbyhq.com/legora/429011d1-ae17-46a4-8b6a-dff2e2eb383f",
-   "location": "New York City",
-   "grade": "Full-time",
-   "unit": "Operations",
-   "posted": "2026-12-14",
-   "deadline": "",
-   "deadline_at": "",
-   "salary": "$216,750 - $255,000",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "first_seen": "2026-12-21T02:48:54Z",
-   "title_zh": "高级业务运营经理",
    "yoe": "",
    "summary": "",
    "no_jd": false,
@@ -123010,30 +123610,6 @@
    "degree": ""
   },
   {
-   "id": "Microsoft:1970393557047013",
-   "org": "Microsoft",
-   "title": "AI Workforce Sales Specialist",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557047013",
-   "location": "Australia, New South Wales, Sydney; Australia, Multiple Locations, Multiple Locations",
-   "grade": "",
-   "unit": "Digital Solution Area Specialists",
-   "posted": "2026-12-20",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-21T02:48:54Z",
-   "title_zh": "AI 员工销售专员",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
    "id": "Microsoft:1970393557132014",
    "org": "Microsoft",
    "title": "Customer Experience Engineer 2 - AI Specialist",
@@ -123052,6 +123628,30 @@
    "salary": "",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "客户体验工程师2（AI专家）",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Microsoft:1970393557047013",
+   "org": "Microsoft",
+   "title": "AI Workforce Sales Specialist",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557047013",
+   "location": "Australia, New South Wales, Sydney; Australia, Multiple Locations, Multiple Locations",
+   "grade": "",
+   "unit": "Digital Solution Area Specialists",
+   "posted": "2026-12-20",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "business",
+   "kind": "",
+   "regions": [
+    "apac"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-21T02:48:54Z",
+   "title_zh": "AI 员工销售专员",
    "yoe": "",
    "summary": "",
    "no_jd": false,
@@ -148800,30 +149400,6 @@
    "degree": "计算机科学学士或同等学历"
   },
   {
-   "id": "Amazon:10618216",
-   "org": "Amazon",
-   "title": "Applied Scientist I, Print On Demand Science",
-   "url": "https://www.amazon.jobs/en/jobs/10618216/applied-scientist-i-print-on-demand-science",
-   "location": "Bengaluru, Karnataka, IND",
-   "grade": "",
-   "unit": "ADCI - Karnataka · Applied Science",
-   "posted": "2026-12-01",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "应用科学家 I，按需印刷科学",
-   "yoe": "",
-   "summary": "将业务目标转化为科学问题，设计并分析实验，开发算法和模型，以优化按需印刷业务的生产、履约与质量流程。编写可上线的生产代码，并与资深科学家和工程团队合作，将方案集成到产品系统中。",
-   "no_jd": false,
-   "degree": "高级学位"
-  },
-  {
    "id": "Amazon:10618215",
    "org": "Amazon",
    "title": "Applied Scientist, Print On Demand Science",
@@ -149830,30 +150406,6 @@
    "summary": "领导电池数据与机器学习团队，制定多年技术方向，将电池健康与寿命预测模型从原型推向生产部署与监控。同时负责支撑团队的数据平台，并结合物理模型与数据驱动方法提升预测可靠性。",
    "no_jd": false,
    "degree": "计算机科学（机器学习、AI、统计或同等）硕士（必需）；计算机科学（机器学习、AI、统计或同等）博士（优先）"
-  },
-  {
-   "id": "Amazon:10621324",
-   "org": "Amazon",
-   "title": "Assoc. Delivery Consultant - AI/ML, ProServe",
-   "url": "https://www.amazon.jobs/en/jobs/10621324/assoc-delivery-consultant-ai-ml-proserve",
-   "location": "Bangkok, THA",
-   "grade": "",
-   "unit": "Amazon Web Services (Thailand) Limited · Data Science",
-   "posted": "2026-12-07",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "助理交付顾问 - AI/ML，ProServe",
-   "yoe": "",
-   "summary": "与客户合作设计和实施可扩展、安全的AWS AI/ML及云解决方案，并在项目交付中提供技术指导与故障排查。同时收集需求、提出迁移策略，并编写高质量代码、沉淀可复用成果。",
-   "no_jd": false,
-   "degree": "计算机科学、工程、数学或相关专业学士"
   },
   {
    "id": "Amazon:10624882",
@@ -151128,30 +151680,6 @@
    "degree": ""
   },
   {
-   "id": "Amazon:10598398",
-   "org": "Amazon",
-   "title": "Data Engineer II, Alexa AI - ML Engineering",
-   "url": "https://www.amazon.jobs/en/jobs/10598398/data-engineer-ii-alexa-ai-ml-engineering",
-   "location": "Bengaluru, Karnataka, IND",
-   "grade": "",
-   "unit": "ADCI - Karnataka · Business Intelligence",
-   "posted": "2026-11-06",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "eng",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "数据工程师 II，Alexa AI - ML 工程",
-   "yoe": "至少 3 年数据工程经验；至少 4 年 SQL 经验",
-   "summary": "设计、构建并负责每日处理数十亿条记录的大规模 ETL/ELT 数据管道，为 Alexa 个性化和主动式智能体模型提供上下文和特征。与 SDE 和应用科学家共同制定数据战略与架构，并负责数据迁移、模式更新和管道故障处理等运维工作。",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
    "id": "Amazon:10600500",
    "org": "Amazon",
    "title": "Senior Applied Scientist, Selling Partner Selection Success",
@@ -152158,30 +152686,6 @@
    "summary": "为亚马逊搜索赞助商品广告召回设计并运行大规模离线流水线和低延迟在线服务系统，每天处理数十亿次请求。同时构建生成式 AI 与多智能体工作流，与应用科学家合作将模型投入生产，并指导初级工程师。",
    "no_jd": false,
    "degree": "计算机科学学士学位或同等学历"
-  },
-  {
-   "id": "Amazon:10597866",
-   "org": "Amazon",
-   "title": "Applied Scientist - GenAI, Trust and Store Integrity Science",
-   "url": "https://www.amazon.jobs/en/jobs/10597866/applied-scientist-genai-trust-and-store-integrity-science",
-   "location": "Seattle, Washington, USA",
-   "grade": "",
-   "unit": "Amazon.com Services LLC · Applied Science",
-   "posted": "2026-11-05",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$142,800–$193,200/年",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "应用科学家 - 生成式 AI，信任与商店诚信科学",
-   "yoe": "硕士需至少 4 年计算机、计算机工程、机器学习或相关领域经验；博士未规定年限",
-   "summary": "利用最新的 GenAI/LLM/VLM 技术构建高度自动化的风险评估与运营方案，防范电商欺诈。在亚马逊生产环境中设计、开发和部署端到端机器学习解决方案，并持续探索前沿技术。",
-   "no_jd": false,
-   "degree": "计算机、计算机工程、机器学习或相关领域博士，或硕士"
   },
   {
    "id": "Amazon:10589092",
@@ -156310,30 +156814,6 @@
    "summary": "设计并构建基于大语言模型的安全应用与工具，用于开源软件的智能代码扫描、漏洞分析与自动修复，将人工流程转变为高吞吐的自动化流水线。负责所建服务的技术设计与运维（含值班），开展机器学习研究、训练并评估生产级模型，并发表成果、指导初级科学家。",
    "no_jd": false,
    "degree": "博士，或硕士并具 4 年以上计算机、计算机工程、机器学习或相关领域经验（必需）"
-  },
-  {
-   "id": "Amazon:10552558",
-   "org": "Amazon",
-   "title": "Sr. Delivery Consultant - AI/ML, WWPS ProServe",
-   "url": "https://www.amazon.jobs/en/jobs/10552558/sr-delivery-consultant-ai-ml-wwps-proserve",
-   "location": "Jersey City, New Jersey, USA; Austin, Texas, USA; Arlington, Virginia, USA; Seattle, Washington, USA; New York, New York, USA; Atlanta, Georgia, USA; Herndon, Virginia, USA; San Francisco, California, USA; Dallas, Texas, USA",
-   "grade": "",
-   "unit": "Amazon Web Services, Inc. · Data Science",
-   "posted": "2026-09-17",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$176,600–$239,000/年（美国其他地区不同）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "高级交付顾问 - AI/ML，WWPS ProServe",
-   "yoe": "云架构与解决方案实施至少 3 年；机器学习、统计建模、数据挖掘与分析至少 5 年",
-   "summary": "直接与客户合作，在 AWS 上设计、实施并扩展 AI/ML 与生成式 AI 解决方案，包括选择、训练和微调模型。负责识别高价值用例、开发概念验证、提供技术指导，并通过指导与可复用资产在团队内分享知识。",
-   "no_jd": false,
-   "degree": ""
   },
   {
    "id": "Amazon:10552311",
@@ -165504,30 +165984,6 @@
    "degree": "相关专业学士或同等经验（必需）"
   },
   {
-   "id": "Anthropic:5400138008",
-   "org": "Anthropic",
-   "title": "Account Executive, Startups",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5400138008",
-   "location": "San Francisco, CA | New York City, NY",
-   "grade": "",
-   "unit": "Sales",
-   "posted": "2026-08-24",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$222,800–$290,000/年（OTE，含佣金）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "初创企业客户经理",
-   "yoe": "至少 4 年",
-   "summary": "面向全球快速成长的初创公司开拓新业务，负责从首次外联到上线的完整销售周期并完成收入目标。制定销售策略、开拓新客户群，并将客户反馈传达给产品团队，持续完善销售方法。",
-   "no_jd": false,
-   "degree": "学士或同等的教育、培训和/或经验组合（最低要求）"
-  },
-  {
    "id": "Anthropic:5391313008",
    "org": "Anthropic",
    "title": "Account Executive, Startups",
@@ -165548,6 +166004,30 @@
    "title_zh": "初创企业客户经理",
    "yoe": "至少 5 年技术销售经验",
    "summary": "作为 EMEA 首批初创企业客户经理之一，向该地区快速成长的科技公司推广 Anthropic 的产品，负责完整销售周期并完成收入目标。参与制定区域市场进入和销售方法，并将客户反馈传达给产品团队。",
+   "no_jd": false,
+   "degree": "学士或同等的教育、培训和/或经验组合（最低要求）"
+  },
+  {
+   "id": "Anthropic:5400138008",
+   "org": "Anthropic",
+   "title": "Account Executive, Startups",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5400138008",
+   "location": "San Francisco, CA | New York City, NY",
+   "grade": "",
+   "unit": "Sales",
+   "posted": "2026-08-24",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "business",
+   "kind": "",
+   "regions": [
+    "us"
+   ],
+   "salary": "$222,800–$290,000/年（OTE，含佣金）",
+   "first_seen": "2026-12-20T21:51:36Z",
+   "title_zh": "初创企业客户经理",
+   "yoe": "至少 4 年",
+   "summary": "面向全球快速成长的初创公司开拓新业务，负责从首次外联到上线的完整销售周期并完成收入目标。制定销售策略、开拓新客户群，并将客户反馈传达给产品团队，持续完善销售方法。",
    "no_jd": false,
    "degree": "学士或同等的教育、培训和/或经验组合（最低要求）"
   },
@@ -165843,54 +166323,6 @@
    "degree": "学士或同等的教育、培训和/或经验组合（必需）"
   },
   {
-   "id": "Anthropic:5509643008",
-   "org": "Anthropic",
-   "title": "Applied AI Architect",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509643008",
-   "location": "Tokyo, Japan",
-   "grade": "",
-   "unit": "Applied AI",
-   "posted": "2026-12-14",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "solutions",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "应用AI架构师",
-   "yoe": "5 年以上相关经验（优先）",
-   "summary": "作为售前架构师，担任日本企业客户的首要技术顾问，从需求挖掘、评估到部署全程指导客户采用 Claude。主要负责设计技术架构、协助客户建立评估框架，并将常见集成模式反馈给产品和工程团队。",
-   "no_jd": false,
-   "degree": "学士或同等的教育、培训和/或经验组合（必需）"
-  },
-  {
-   "id": "Anthropic:5450798008",
-   "org": "Anthropic",
-   "title": "Applied AI Architect",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5450798008",
-   "location": "Sydney, Australia",
-   "grade": "",
-   "unit": "Applied AI",
-   "posted": "2026-11-02",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "solutions",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "应用AI架构师",
-   "yoe": "10 年以上（技术类客户面向岗位）",
-   "summary": "作为售前架构师，担任澳大利亚及亚太地区大型企业客户的技术顾问，帮助其将 Claude 集成并部署到现有技术栈中。主要负责设计可扩展的 LLM 解决方案架构、协助客户建立评估框架，并将集成经验反馈给产品和工程团队。",
-   "no_jd": false,
-   "degree": "学士或同等的教育、培训和/或经验组合（必需）"
-  },
-  {
    "id": "Anthropic:5424310008",
    "org": "Anthropic",
    "title": "Applied AI Architect",
@@ -165939,14 +166371,14 @@
    "degree": "学士或同等的教育、培训和/或经验组合（必需）"
   },
   {
-   "id": "Anthropic:5486776008",
+   "id": "Anthropic:5509643008",
    "org": "Anthropic",
-   "title": "Applied AI Architect, Beneficial Deployment",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5486776008",
-   "location": "Bangalore, India",
+   "title": "Applied AI Architect",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509643008",
+   "location": "Tokyo, Japan",
    "grade": "",
    "unit": "Applied AI",
-   "posted": "2026-11-19",
+   "posted": "2026-12-14",
    "deadline": "",
    "deadline_at": "",
    "track": "solutions",
@@ -165956,9 +166388,33 @@
    ],
    "salary": "",
    "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "应用AI架构师，公益部署",
-   "yoe": "7–10 年（技术类客户面向岗位）",
-   "summary": "作为技术负责人，服务印度教育、卫生和经济流动性领域的非营利组织、研究机构和公共机构，从需求挖掘到部署全程提供技术支持。主要负责设计和演示 Claude 解决方案、主持 AI 能力培训，并构建可复用的参考设计和模板。",
+   "title_zh": "应用AI架构师",
+   "yoe": "5 年以上相关经验（优先）",
+   "summary": "作为售前架构师，担任日本企业客户的首要技术顾问，从需求挖掘、评估到部署全程指导客户采用 Claude。主要负责设计技术架构、协助客户建立评估框架，并将常见集成模式反馈给产品和工程团队。",
+   "no_jd": false,
+   "degree": "学士或同等的教育、培训和/或经验组合（必需）"
+  },
+  {
+   "id": "Anthropic:5450798008",
+   "org": "Anthropic",
+   "title": "Applied AI Architect",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5450798008",
+   "location": "Sydney, Australia",
+   "grade": "",
+   "unit": "Applied AI",
+   "posted": "2026-11-02",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "solutions",
+   "kind": "",
+   "regions": [
+    "apac"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-20T21:51:36Z",
+   "title_zh": "应用AI架构师",
+   "yoe": "10 年以上（技术类客户面向岗位）",
+   "summary": "作为售前架构师，担任澳大利亚及亚太地区大型企业客户的技术顾问，帮助其将 Claude 集成并部署到现有技术栈中。主要负责设计可扩展的 LLM 解决方案架构、协助客户建立评估框架，并将集成经验反馈给产品和工程团队。",
    "no_jd": false,
    "degree": "学士或同等的教育、培训和/或经验组合（必需）"
   },
@@ -165983,6 +166439,30 @@
    "title_zh": "应用AI架构师，公益部署",
    "yoe": "7–10 年（技术类客户面向岗位）",
    "summary": "作为技术负责人，帮助亚太地区的非营利组织和研究机构从需求挖掘到部署有效使用 Claude。主要负责设计和演示解决方案、帮助研究人员评估 Claude、主持培训，并构建可复用资产。",
+   "no_jd": false,
+   "degree": "学士或同等的教育、培训和/或经验组合（必需）"
+  },
+  {
+   "id": "Anthropic:5486776008",
+   "org": "Anthropic",
+   "title": "Applied AI Architect, Beneficial Deployment",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5486776008",
+   "location": "Bangalore, India",
+   "grade": "",
+   "unit": "Applied AI",
+   "posted": "2026-11-19",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "solutions",
+   "kind": "",
+   "regions": [
+    "apac"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-20T21:51:36Z",
+   "title_zh": "应用AI架构师，公益部署",
+   "yoe": "7–10 年（技术类客户面向岗位）",
+   "summary": "作为技术负责人，服务印度教育、卫生和经济流动性领域的非营利组织、研究机构和公共机构，从需求挖掘到部署全程提供技术支持。主要负责设计和演示 Claude 解决方案、主持 AI 能力培训，并构建可复用的参考设计和模板。",
    "no_jd": false,
    "degree": "学士或同等的教育、培训和/或经验组合（必需）"
   },
@@ -166083,30 +166563,6 @@
    "degree": "学士学位或同等的教育、培训和/或经验组合（最低要求）；专业需与岗位相关"
   },
   {
-   "id": "Anthropic:5507447008",
-   "org": "Anthropic",
-   "title": "Applied AI Architect, Cyber",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507447008",
-   "location": "Tokyo, Japan",
-   "grade": "",
-   "unit": "Applied AI",
-   "posted": "2026-12-10",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "solutions",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "应用AI架构师，网络安全",
-   "yoe": "至少 5 年（安全领域岗位）",
-   "summary": "作为网络安全领域专家，配合客户团队服务日本战略企业客户，帮助其将 Claude 用于应用安全、持续渗透测试、告警分诊和威胁情报等持续性安全工作负载。负责构建参考实现与评估方法，用日语开展工作坊，赋能合作伙伴并将客户洞察反馈给产品团队。",
-   "no_jd": false,
-   "degree": "学士学位或同等的教育、培训和/或经验组合（最低要求）；专业需与岗位相关"
-  },
-  {
    "id": "Anthropic:5507449008",
    "org": "Anthropic",
    "title": "Applied AI Architect, Cyber",
@@ -166127,6 +166583,30 @@
    "title_zh": "应用AI架构师，网络安全",
    "yoe": "至少 5 年（安全领域岗位）",
    "summary": "作为网络安全领域专家，配合客户团队服务韩国战略企业客户，帮助其将 Claude 用于应用安全、持续渗透测试、告警分诊和威胁情报等持续性安全工作负载。负责构建参考实现与评估方法，用韩语开展工作坊，赋能合作伙伴并将客户洞察反馈给产品团队。",
+   "no_jd": false,
+   "degree": "学士学位或同等的教育、培训和/或经验组合（最低要求）；专业需与岗位相关"
+  },
+  {
+   "id": "Anthropic:5507447008",
+   "org": "Anthropic",
+   "title": "Applied AI Architect, Cyber",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507447008",
+   "location": "Tokyo, Japan",
+   "grade": "",
+   "unit": "Applied AI",
+   "posted": "2026-12-10",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "solutions",
+   "kind": "",
+   "regions": [
+    "apac"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-20T21:51:36Z",
+   "title_zh": "应用AI架构师，网络安全",
+   "yoe": "至少 5 年（安全领域岗位）",
+   "summary": "作为网络安全领域专家，配合客户团队服务日本战略企业客户，帮助其将 Claude 用于应用安全、持续渗透测试、告警分诊和威胁情报等持续性安全工作负载。负责构建参考实现与评估方法，用日语开展工作坊，赋能合作伙伴并将客户洞察反馈给产品团队。",
    "no_jd": false,
    "degree": "学士学位或同等的教育、培训和/或经验组合（最低要求）；专业需与岗位相关"
   },
@@ -166155,30 +166635,6 @@
    "degree": "学士学位或同等的教育、培训和/或经验组合（最低要求）；网络安全或相关领域教育背景，或 CISSP、OSCP、GIAC 等认可的安全认证（最低要求）"
   },
   {
-   "id": "Anthropic:5507943008",
-   "org": "Anthropic",
-   "title": "Applied AI Architect,Cybersecurity",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507943008",
-   "location": "Singapore",
-   "grade": "",
-   "unit": "Applied AI",
-   "posted": "2026-12-11",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "solutions",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "应用AI架构师，网络安全",
-   "yoe": "至少 8 年（安全领域岗位）",
-   "summary": "作为网络安全专家，与新加坡及东盟地区的客户团队合作，帮助大型企业将 Claude 用于应用安全、持续渗透测试、告警分诊和威胁情报等生产级安全工作负载。负责构建适配本地监管要求的参考实现与评估方法、开展工作坊，并赋能区域安全合作伙伴。",
-   "no_jd": false,
-   "degree": "学士学位或同等的教育、培训和/或经验组合（最低要求）；专业需与岗位相关"
-  },
-  {
    "id": "Anthropic:5507949008",
    "org": "Anthropic",
    "title": "Applied AI Architect,Cybersecurity",
@@ -166199,6 +166655,30 @@
    "title_zh": "应用AI架构师，网络安全",
    "yoe": "至少 8 年（安全领域岗位）",
    "summary": "作为网络安全专家，与澳大利亚和新西兰的客户团队合作，帮助大型企业将 Claude 用于应用安全、持续渗透测试、告警分诊和威胁情报等生产级安全工作负载。负责构建参考实现和评估方法、开展工作坊、赋能安全合作伙伴，并向 CISO 和高管阐释安全工作的价值。",
+   "no_jd": false,
+   "degree": "学士学位或同等的教育、培训和/或经验组合（最低要求）；专业需与岗位相关"
+  },
+  {
+   "id": "Anthropic:5507943008",
+   "org": "Anthropic",
+   "title": "Applied AI Architect,Cybersecurity",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507943008",
+   "location": "Singapore",
+   "grade": "",
+   "unit": "Applied AI",
+   "posted": "2026-12-11",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "solutions",
+   "kind": "",
+   "regions": [
+    "apac"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-20T21:51:36Z",
+   "title_zh": "应用AI架构师，网络安全",
+   "yoe": "至少 8 年（安全领域岗位）",
+   "summary": "作为网络安全专家，与新加坡及东盟地区的客户团队合作，帮助大型企业将 Claude 用于应用安全、持续渗透测试、告警分诊和威胁情报等生产级安全工作负载。负责构建适配本地监管要求的参考实现与评估方法、开展工作坊，并赋能区域安全合作伙伴。",
    "no_jd": false,
    "degree": "学士学位或同等的教育、培训和/或经验组合（最低要求）；专业需与岗位相关"
   },
@@ -166347,6 +166827,30 @@
    "degree": "学士学位，或同等的教育、培训和/或经验组合（必需）"
   },
   {
+   "id": "Anthropic:5502013008",
+   "org": "Anthropic",
+   "title": "Applied AI Architect, Industries",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502013008",
+   "location": "London, UK",
+   "grade": "",
+   "unit": "Applied AI",
+   "posted": "2026-12-04",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "solutions",
+   "kind": "",
+   "regions": [
+    "europe"
+   ],
+   "salary": "£165,000–£190,000/年（OTE，含销售提成）",
+   "first_seen": "2026-12-20T21:51:36Z",
+   "title_zh": "应用AI架构师，行业",
+   "yoe": "至少 5 年",
+   "summary": "作为售前架构师，与销售、产品和工程团队协作，引导企业客户完成从技术评估到部署的 Claude 采用过程。负责指导架构与集成、帮助客户开发评估方案，并面向工程团队和高管开展技术宣讲。",
+   "no_jd": false,
+   "degree": "学士学位，或同等的教育、培训和/或经验组合（必需）"
+  },
+  {
    "id": "Anthropic:4461444008",
    "org": "Anthropic",
    "title": "Applied AI Architect, Industries",
@@ -166395,54 +166899,6 @@
    "degree": "学士学位，或同等的教育、培训和/或经验组合（必需）"
   },
   {
-   "id": "Anthropic:5466640008",
-   "org": "Anthropic",
-   "title": "Applied AI Architect, Industries",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5466640008",
-   "location": "Zürich, CH",
-   "grade": "",
-   "unit": "Applied AI",
-   "posted": "2026-11-24",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "solutions",
-   "kind": "",
-   "regions": [
-    "europe"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "应用AI架构师，行业",
-   "yoe": "至少 5 年",
-   "summary": "作为售前架构师，帮助大型企业理解 Claude 的价值，并设计将其集成到现有技术栈中的 LLM 解决方案。负责从技术探索到部署全程支持客户、搭建评估框架，并向产品和工程团队反馈集成经验。",
-   "no_jd": false,
-   "degree": "学士学位，或同等的教育、培训和/或经验组合（必需）"
-  },
-  {
-   "id": "Anthropic:5502013008",
-   "org": "Anthropic",
-   "title": "Applied AI Architect, Industries",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502013008",
-   "location": "London, UK",
-   "grade": "",
-   "unit": "Applied AI",
-   "posted": "2026-12-04",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "solutions",
-   "kind": "",
-   "regions": [
-    "europe"
-   ],
-   "salary": "£165,000–£190,000/年（OTE，含销售提成）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "应用AI架构师，行业",
-   "yoe": "至少 5 年",
-   "summary": "作为售前架构师，与销售、产品和工程团队协作，引导企业客户完成从技术评估到部署的 Claude 采用过程。负责指导架构与集成、帮助客户开发评估方案，并面向工程团队和高管开展技术宣讲。",
-   "no_jd": false,
-   "degree": "学士学位，或同等的教育、培训和/或经验组合（必需）"
-  },
-  {
    "id": "Anthropic:5482967008",
    "org": "Anthropic",
    "title": "Applied AI Architect, Industries",
@@ -166467,14 +166923,14 @@
    "degree": "学士学位，或同等的教育、培训和/或经验组合（必需）"
   },
   {
-   "id": "Anthropic:5390770008",
+   "id": "Anthropic:5466640008",
    "org": "Anthropic",
    "title": "Applied AI Architect, Industries",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5390770008",
-   "location": "Milan, Italy",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5466640008",
+   "location": "Zürich, CH",
    "grade": "",
    "unit": "Applied AI",
-   "posted": "2026-08-26",
+   "posted": "2026-11-24",
    "deadline": "",
    "deadline_at": "",
    "track": "solutions",
@@ -166486,7 +166942,7 @@
    "first_seen": "2026-12-20T21:51:36Z",
    "title_zh": "应用AI架构师，行业",
    "yoe": "至少 5 年",
-   "summary": "作为意大利语区售前架构师，帮助大型企业理解 Claude 的价值，并规划其集成与部署方案。负责将客户需求转化为技术方案、指导架构与评估工作，并用意大利语和英语面向工程团队和高管开展技术交流。",
+   "summary": "作为售前架构师，帮助大型企业理解 Claude 的价值，并设计将其集成到现有技术栈中的 LLM 解决方案。负责从技术探索到部署全程支持客户、搭建评估框架，并向产品和工程团队反馈集成经验。",
    "no_jd": false,
    "degree": "学士学位，或同等的教育、培训和/或经验组合（必需）"
   },
@@ -166515,6 +166971,30 @@
    "degree": "学士学位，或同等的教育、培训和/或经验组合（必需）"
   },
   {
+   "id": "Anthropic:5390770008",
+   "org": "Anthropic",
+   "title": "Applied AI Architect, Industries",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5390770008",
+   "location": "Milan, Italy",
+   "grade": "",
+   "unit": "Applied AI",
+   "posted": "2026-08-26",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "solutions",
+   "kind": "",
+   "regions": [
+    "europe"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-20T21:51:36Z",
+   "title_zh": "应用AI架构师，行业",
+   "yoe": "至少 5 年",
+   "summary": "作为意大利语区售前架构师，帮助大型企业理解 Claude 的价值，并规划其集成与部署方案。负责将客户需求转化为技术方案、指导架构与评估工作，并用意大利语和英语面向工程团队和高管开展技术交流。",
+   "no_jd": false,
+   "degree": "学士学位，或同等的教育、培训和/或经验组合（必需）"
+  },
+  {
    "id": "Anthropic:5426933008",
    "org": "Anthropic",
    "title": "Applied AI Architect, Partnerships",
@@ -166539,14 +167019,14 @@
    "degree": "学士学位或同等的教育、培训和/或经验组合（最低要求）"
   },
   {
-   "id": "Anthropic:5472677008",
+   "id": "Anthropic:5447368008",
    "org": "Anthropic",
    "title": "Applied AI Architect, Partnerships",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5472677008",
-   "location": "Sydney, Australia",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5447368008",
+   "location": "Bangalore, India",
    "grade": "",
    "unit": "Applied AI",
-   "posted": "2026-11-04",
+   "posted": "2026-10-08",
    "deadline": "",
    "deadline_at": "",
    "track": "solutions",
@@ -166587,14 +167067,14 @@
    "degree": "学士学位或同等的教育、培训和/或经验组合（最低要求）"
   },
   {
-   "id": "Anthropic:5447368008",
+   "id": "Anthropic:5472677008",
    "org": "Anthropic",
    "title": "Applied AI Architect, Partnerships",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5447368008",
-   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5472677008",
+   "location": "Sydney, Australia",
    "grade": "",
    "unit": "Applied AI",
-   "posted": "2026-10-08",
+   "posted": "2026-11-04",
    "deadline": "",
    "deadline_at": "",
    "track": "solutions",
@@ -166779,30 +167259,6 @@
    "degree": "学士学位，或同等的教育、培训和/或经验组合（最低要求）"
   },
   {
-   "id": "Anthropic:5432573008",
-   "org": "Anthropic",
-   "title": "Applied AI Architect, Startups",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5432573008",
-   "location": "London, UK",
-   "grade": "",
-   "unit": "Applied AI",
-   "posted": "2026-09-23",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "solutions",
-   "kind": "",
-   "regions": [
-    "europe"
-   ],
-   "salary": "£165,000–£190,000/年（OTE）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "应用AI架构师，初创企业",
-   "yoe": "5 年以上",
-   "summary": "作为初创企业团队的解决方案架构师，与客户经理合作，帮助创业公司在 Claude 开发者平台上设计 LLM 方案并赢得技术评估。指导架构决策和评估框架搭建，收集初创企业的使用模式并反馈给产品和工程团队。",
-   "no_jd": false,
-   "degree": "学士学位，或同等的教育、培训和/或经验组合（最低要求）"
-  },
-  {
    "id": "Anthropic:5406982008",
    "org": "Anthropic",
    "title": "Applied AI Architect, Startups",
@@ -166823,6 +167279,30 @@
    "title_zh": "应用AI架构师，初创企业",
    "yoe": "3 年以上",
    "summary": "作为初创企业团队的应用 AI 架构师，帮助创业公司从早期产品到规模化阶段一直顺利基于 Claude 开发，并赢得技术评估。担任创始人和工程团队的技术顾问，指导架构和评估设计，并把新兴用例反馈给产品和工程团队。",
+   "no_jd": false,
+   "degree": "学士学位，或同等的教育、培训和/或经验组合（最低要求）"
+  },
+  {
+   "id": "Anthropic:5432573008",
+   "org": "Anthropic",
+   "title": "Applied AI Architect, Startups",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5432573008",
+   "location": "London, UK",
+   "grade": "",
+   "unit": "Applied AI",
+   "posted": "2026-09-23",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "solutions",
+   "kind": "",
+   "regions": [
+    "europe"
+   ],
+   "salary": "£165,000–£190,000/年（OTE）",
+   "first_seen": "2026-12-20T21:51:36Z",
+   "title_zh": "应用AI架构师，初创企业",
+   "yoe": "5 年以上",
+   "summary": "作为初创企业团队的解决方案架构师，与客户经理合作，帮助创业公司在 Claude 开发者平台上设计 LLM 方案并赢得技术评估。指导架构决策和评估框架搭建，收集初创企业的使用模式并反馈给产品和工程团队。",
    "no_jd": false,
    "degree": "学士学位，或同等的教育、培训和/或经验组合（最低要求）"
   },
@@ -167379,30 +167859,6 @@
    "degree": "学士或同等的教育、培训和/或经验组合（最低要求）"
   },
   {
-   "id": "Anthropic:5441387008",
-   "org": "Anthropic",
-   "title": "Channel Partner Manager, Public Sector",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5441387008",
-   "location": "Washington, DC",
-   "grade": "",
-   "unit": "Sales",
-   "posted": "2026-10-01",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$215,000–$300,000/年（OTE，含销售提成）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "渠道合作伙伴经理，公共部门",
-   "yoe": "至少 7 年企业软件或云领域渠道、合作伙伴或联盟经验，其中至少 3 年专注于美国公共部门",
-   "summary": "负责面向美国联邦、州及地方政府的经销商与分销商关系，制定联合业务计划并与公共部门销售团队协同推进交易。同时从零搭建渠道运营流程，包括合作伙伴入驻、交易注册、返利管理和报价订单处理。",
-   "no_jd": false,
-   "degree": "学士或同等的教育、培训和/或经验组合（最低要求）"
-  },
-  {
    "id": "Anthropic:5504163008",
    "org": "Anthropic",
    "title": "Channel Partner Manager, Public Sector",
@@ -167423,6 +167879,30 @@
    "title_zh": "渠道合作伙伴经理，公共部门",
    "yoe": "至少 7 年企业软件或云领域渠道、合作伙伴或联盟经验，其中至少 3 年专注于英国或欧洲公共部门",
    "summary": "负责面向英国及 EMEA 政府、医疗和教育买家的经销商与分销商关系，筛选优先合作伙伴并推动其完成首笔交易。与各合作伙伴制定联合业务计划、构建合格管道，并协调直销与渠道动作及云市场交易。",
+   "no_jd": false,
+   "degree": "学士或同等的教育、培训和/或经验组合（最低要求）"
+  },
+  {
+   "id": "Anthropic:5441387008",
+   "org": "Anthropic",
+   "title": "Channel Partner Manager, Public Sector",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5441387008",
+   "location": "Washington, DC",
+   "grade": "",
+   "unit": "Sales",
+   "posted": "2026-10-01",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "business",
+   "kind": "",
+   "regions": [
+    "us"
+   ],
+   "salary": "$215,000–$300,000/年（OTE，含销售提成）",
+   "first_seen": "2026-12-20T21:51:36Z",
+   "title_zh": "渠道合作伙伴经理，公共部门",
+   "yoe": "至少 7 年企业软件或云领域渠道、合作伙伴或联盟经验，其中至少 3 年专注于美国公共部门",
+   "summary": "负责面向美国联邦、州及地方政府的经销商与分销商关系，制定联合业务计划并与公共部门销售团队协同推进交易。同时从零搭建渠道运营流程，包括合作伙伴入驻、交易注册、返利管理和报价订单处理。",
    "no_jd": false,
    "degree": "学士或同等的教育、培训和/或经验组合（最低要求）"
   },
@@ -168291,30 +168771,6 @@
    "degree": "学士学位或同等的教育、培训及/或经验组合（最低要求）"
   },
   {
-   "id": "Anthropic:5391112008",
-   "org": "Anthropic",
-   "title": "Customer Success Manager",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391112008",
-   "location": "Seoul, South Korea",
-   "grade": "",
-   "unit": "Sales",
-   "posted": "2026-08-18",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "客户成功经理",
-   "yoe": "6 年以上（优先）",
-   "summary": "作为韩国首位客户成功经理，担任当地复杂客户的战略顾问，推动 Claude 各产品的采用、用量规划与用例扩展。负责客户全生命周期管理和变革管理，并建立适合韩国商业文化的流程与最佳实践。",
-   "no_jd": false,
-   "degree": "学士学位或同等的教育、培训及/或经验组合（最低要求）"
-  },
-  {
    "id": "Anthropic:5456491008",
    "org": "Anthropic",
    "title": "Customer Success Manager",
@@ -168335,6 +168791,30 @@
    "title_zh": "客户成功经理",
    "yoe": "6 年以上（优先）",
    "summary": "作为日本客户成功团队创始成员，担任日本复杂客户的战略顾问，推动 API、Claude for Enterprise 和 Claude Code 的采用与扩展。负责用量监控、变革管理、季度业务回顾及价值量化，并建立日本本地化的流程与最佳实践。",
+   "no_jd": false,
+   "degree": "学士学位或同等的教育、培训及/或经验组合（最低要求）"
+  },
+  {
+   "id": "Anthropic:5391112008",
+   "org": "Anthropic",
+   "title": "Customer Success Manager",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391112008",
+   "location": "Seoul, South Korea",
+   "grade": "",
+   "unit": "Sales",
+   "posted": "2026-08-18",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "business",
+   "kind": "",
+   "regions": [
+    "apac"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-20T21:51:36Z",
+   "title_zh": "客户成功经理",
+   "yoe": "6 年以上（优先）",
+   "summary": "作为韩国首位客户成功经理，担任当地复杂客户的战略顾问，推动 Claude 各产品的采用、用量规划与用例扩展。负责客户全生命周期管理和变革管理，并建立适合韩国商业文化的流程与最佳实践。",
    "no_jd": false,
    "degree": "学士学位或同等的教育、培训及/或经验组合（最低要求）"
   },
@@ -168459,11 +168939,11 @@
    "degree": "学士学位，或同等的教育、培训和/或经验组合（最低要求）"
   },
   {
-   "id": "Anthropic:5509434008",
+   "id": "Anthropic:5509432008",
    "org": "Anthropic",
    "title": "Cybersecurity Sales Specialist",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509434008",
-   "location": "Seoul, South Korea",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509432008",
+   "location": "Tokyo, Japan",
    "grade": "",
    "unit": "Sales",
    "posted": "2026-12-13",
@@ -168483,11 +168963,11 @@
    "degree": "学士学位，或同等的教育、培训和/或经验组合（最低要求）"
   },
   {
-   "id": "Anthropic:5509432008",
+   "id": "Anthropic:5509434008",
    "org": "Anthropic",
    "title": "Cybersecurity Sales Specialist",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509432008",
-   "location": "Tokyo, Japan",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509434008",
+   "location": "Seoul, South Korea",
    "grade": "",
    "unit": "Sales",
    "posted": "2026-12-13",
@@ -169371,26 +169851,26 @@
    "degree": "学士学位或同等的教育、培训和/或经验组合（必需）"
   },
   {
-   "id": "Anthropic:5391021008",
+   "id": "Anthropic:5302966008",
    "org": "Anthropic",
    "title": "Forward Deployed Engineer",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391021008",
-   "location": "Paris, France",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5302966008",
+   "location": "New York City, NY; San Francisco, CA; Seattle, WA",
    "grade": "",
    "unit": "Applied AI",
-   "posted": "2026-08-17",
+   "posted": "2026-08-12",
    "deadline": "",
    "deadline_at": "",
    "track": "solutions",
    "kind": "",
    "regions": [
-    "europe"
+    "us"
    ],
-   "salary": "",
+   "salary": "$280,000–$320,000/年",
    "first_seen": "2026-12-20T21:51:36Z",
    "title_zh": "前线部署工程师",
-   "yoe": "8 年以上技术类、面向客户岗位经验",
-   "summary": "作为前线部署工程师深入战略客户内部，基于 Claude 模型构建生产级 AI 应用，并交付 MCP 服务器、子智能体等技术产出。同时为企业环境提供部署支持，总结可复用模式反馈给产品与工程团队。",
+   "yoe": "4 年以上技术类、面向客户岗位经验",
+   "summary": "作为前线部署工程师深入战略客户内部，基于 Claude 模型构建生产级 AI 应用，并交付 MCP 服务器、子智能体等技术产出。同时为企业提供部署支持，总结可复用部署模式反馈给产品与工程团队。",
    "no_jd": false,
    "degree": "学士学位或同等教育、培训及/或经验组合（最低要求）"
   },
@@ -169419,26 +169899,26 @@
    "degree": "学士学位或同等教育、培训及/或经验组合（最低要求）"
   },
   {
-   "id": "Anthropic:5302966008",
+   "id": "Anthropic:5391021008",
    "org": "Anthropic",
    "title": "Forward Deployed Engineer",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5302966008",
-   "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391021008",
+   "location": "Paris, France",
    "grade": "",
    "unit": "Applied AI",
-   "posted": "2026-08-12",
+   "posted": "2026-08-17",
    "deadline": "",
    "deadline_at": "",
    "track": "solutions",
    "kind": "",
    "regions": [
-    "us"
+    "europe"
    ],
-   "salary": "$280,000–$320,000/年",
+   "salary": "",
    "first_seen": "2026-12-20T21:51:36Z",
    "title_zh": "前线部署工程师",
-   "yoe": "4 年以上技术类、面向客户岗位经验",
-   "summary": "作为前线部署工程师深入战略客户内部，基于 Claude 模型构建生产级 AI 应用，并交付 MCP 服务器、子智能体等技术产出。同时为企业提供部署支持，总结可复用部署模式反馈给产品与工程团队。",
+   "yoe": "8 年以上技术类、面向客户岗位经验",
+   "summary": "作为前线部署工程师深入战略客户内部，基于 Claude 模型构建生产级 AI 应用，并交付 MCP 服务器、子智能体等技术产出。同时为企业环境提供部署支持，总结可复用模式反馈给产品与工程团队。",
    "no_jd": false,
    "degree": "学士学位或同等教育、培训及/或经验组合（最低要求）"
   },
@@ -170883,30 +171363,6 @@
    "degree": "学士学位或同等的教育、培训和/或经验组合（最低要求）"
   },
   {
-   "id": "Anthropic:5473344008",
-   "org": "Anthropic",
-   "title": "Manager, Enterprise Sales - Industries, ANZ",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5473344008",
-   "location": "Sydney, Australia",
-   "grade": "",
-   "unit": "Sales",
-   "posted": "2026-11-14",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "企业销售经理 - 行业客户，澳新地区",
-   "yoe": "至少 15 年销售经验，其中至少 5 年领导企业销售团队",
-   "summary": "组建并带领澳大利亚和新西兰的行业企业销售团队，制定并执行该区域的市场进入策略。负责战略客户的营收，与客户高管和云合作伙伴建立关系，并向本地及全球领导层反映区域重点。",
-   "no_jd": false,
-   "degree": "学士学位或同等的教育、培训和/或经验组合（最低要求）"
-  },
-  {
    "id": "Anthropic:5138289008",
    "org": "Anthropic",
    "title": "Manager, Enterprise Sales - MedTech",
@@ -170979,30 +171435,6 @@
    "degree": ""
   },
   {
-   "id": "Anthropic:5442048008",
-   "org": "Anthropic",
-   "title": "Manager, Forward Deployed Engineering",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5442048008",
-   "location": "Munich, Germany",
-   "grade": "",
-   "unit": "Applied AI",
-   "posted": "2026-11-03",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "solutions",
-   "kind": "",
-   "regions": [
-    "europe"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "前线部署工程经理",
-   "yoe": "至少 10 年软件工程、解决方案架构或技术型客户岗位经验；至少 2 年人员管理经验",
-   "summary": "作为 DACH 地区首位前线部署工程（FDE）经理，招聘并培养 FDE 团队，带领他们进驻战略客户交付生产级 AI 应用。评审团队的技术架构和代码，建立可复用的打法手册，并把一线洞察反馈给产品团队。",
-   "no_jd": false,
-   "degree": "学士学位或同等的教育、培训和/或经验组合（最低要求）"
-  },
-  {
    "id": "Anthropic:5099753008",
    "org": "Anthropic",
    "title": "Manager, Forward Deployed Engineering",
@@ -171023,6 +171455,30 @@
    "title_zh": "前线部署工程经理",
    "yoe": "至少 10 年软件工程、解决方案架构或技术型客户岗位经验；至少 2 年人员管理经验",
    "summary": "作为首位前线部署工程（FDE）经理，招聘并培养 FDE 团队，带领他们进驻战略客户交付生产级 AI 应用。评审团队的技术架构和代码，安排客户项目人员，并建立可复用的打法手册和知识库。",
+   "no_jd": false,
+   "degree": "学士学位或同等的教育、培训和/或经验组合（最低要求）"
+  },
+  {
+   "id": "Anthropic:5442048008",
+   "org": "Anthropic",
+   "title": "Manager, Forward Deployed Engineering",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5442048008",
+   "location": "Munich, Germany",
+   "grade": "",
+   "unit": "Applied AI",
+   "posted": "2026-11-03",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "solutions",
+   "kind": "",
+   "regions": [
+    "europe"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-20T21:51:36Z",
+   "title_zh": "前线部署工程经理",
+   "yoe": "至少 10 年软件工程、解决方案架构或技术型客户岗位经验；至少 2 年人员管理经验",
+   "summary": "作为 DACH 地区首位前线部署工程（FDE）经理，招聘并培养 FDE 团队，带领他们进驻战略客户交付生产级 AI 应用。评审团队的技术架构和代码，建立可复用的打法手册，并把一线洞察反馈给产品团队。",
    "no_jd": false,
    "degree": "学士学位或同等的教育、培训和/或经验组合（最低要求）"
   },
@@ -171103,7 +171559,7 @@
    "org": "Anthropic",
    "title": "Manager, Strategic Account Executive, Energy & Resources",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501829008",
-   "location": "San Francisco, CA | New York City, NY",
+   "location": "Austin, TX; Chicago, IL; New York City, NY; San Francisco, CA; Seattle, WA",
    "grade": "",
    "unit": "Sales",
    "posted": "2026-12-04",
@@ -171127,7 +171583,7 @@
    "org": "Anthropic",
    "title": "Manager, Strategic Account Executive, Industrials",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501804008",
-   "location": "San Francisco, CA | New York City, NY",
+   "location": "Austin, TX; Chicago, IL; New York City, NY; San Francisco, CA; Seattle, WA",
    "grade": "",
    "unit": "Sales",
    "posted": "2026-12-04",
@@ -171151,7 +171607,7 @@
    "org": "Anthropic",
    "title": "Manager, Strategic Account Executive, Semiconductors & High Tech",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501827008",
-   "location": "San Francisco, CA | New York City, NY",
+   "location": "Austin, TX; Chicago, IL; New York City, NY; San Francisco, CA; Seattle, WA",
    "grade": "",
    "unit": "Sales",
    "posted": "2026-12-04",
@@ -172971,30 +173427,6 @@
    "degree": "学士学位或同等的教育、培训及/或经验组合（最低要求）"
   },
   {
-   "id": "Anthropic:4613592008",
-   "org": "Anthropic",
-   "title": "Research Engineer, Production Model Post-Training",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/4613592008",
-   "location": "San Francisco, CA | New York City, NY | Seattle, WA",
-   "grade": "",
-   "unit": "AI Research & Engineering",
-   "posted": "2025-04-01",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "eng",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$350,000–$500,000/年",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "研究工程师，生产模型后训练",
-   "yoe": "",
-   "summary": "负责把基础模型完整地走完后训练流程，产出用户使用的生产版 Claude 模型，并大规模实现和优化 Constitutional AI、RLHF 等后训练技术。同时搭建微调与评估流水线，排查训练和模型行为中的复杂问题，必要时需短时间内响应事故（包括周末）。",
-   "no_jd": false,
-   "degree": "学士或同等的教育、培训和/或经验组合（最低要求）；需具备与岗位相关的专业背景（可通过课程、培训或工作经验证明）"
-  },
-  {
    "id": "Anthropic:5112018008",
    "org": "Anthropic",
    "title": "Research Engineer, Production Model Post-Training",
@@ -173011,6 +173443,30 @@
     "europe"
    ],
    "salary": "",
+   "first_seen": "2026-12-20T21:51:36Z",
+   "title_zh": "研究工程师，生产模型后训练",
+   "yoe": "",
+   "summary": "负责把基础模型完整地走完后训练流程，产出用户使用的生产版 Claude 模型，并大规模实现和优化 Constitutional AI、RLHF 等后训练技术。同时搭建微调与评估流水线，排查训练和模型行为中的复杂问题，必要时需短时间内响应事故（包括周末）。",
+   "no_jd": false,
+   "degree": "学士或同等的教育、培训和/或经验组合（最低要求）；需具备与岗位相关的专业背景（可通过课程、培训或工作经验证明）"
+  },
+  {
+   "id": "Anthropic:4613592008",
+   "org": "Anthropic",
+   "title": "Research Engineer, Production Model Post-Training",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/4613592008",
+   "location": "San Francisco, CA | New York City, NY | Seattle, WA",
+   "grade": "",
+   "unit": "AI Research & Engineering",
+   "posted": "2025-04-01",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "eng",
+   "kind": "",
+   "regions": [
+    "us"
+   ],
+   "salary": "$350,000–$500,000/年",
    "first_seen": "2026-12-20T21:51:36Z",
    "title_zh": "研究工程师，生产模型后训练",
    "yoe": "",
@@ -174603,14 +175059,14 @@
    "degree": "学士学位或同等的教育、培训和/或经验组合（最低要求）"
   },
   {
-   "id": "Anthropic:5138549008",
+   "id": "Anthropic:5126008008",
    "org": "Anthropic",
    "title": "Strategic Account Executive, Tech",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5138549008",
-   "location": "San Francisco, CA",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5126008008",
+   "location": "Seattle, WA",
    "grade": "",
    "unit": "Sales",
-   "posted": "2026-11-19",
+   "posted": "2026-08-28",
    "deadline": "",
    "deadline_at": "",
    "track": "business",
@@ -174627,14 +175083,14 @@
    "degree": "学士学位或同等的教育、培训和/或经验组合（最低要求）"
   },
   {
-   "id": "Anthropic:5126008008",
+   "id": "Anthropic:5138549008",
    "org": "Anthropic",
    "title": "Strategic Account Executive, Tech",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5126008008",
-   "location": "Seattle, WA",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5138549008",
+   "location": "San Francisco, CA",
    "grade": "",
    "unit": "Sales",
-   "posted": "2026-08-28",
+   "posted": "2026-11-19",
    "deadline": "",
    "deadline_at": "",
    "track": "business",
@@ -178971,30 +179427,6 @@
    "degree": "计算机科学、人工智能、机器人、数学、物理、计算生物学或相关 STEM 专业博士，或同等研究实践经验（必需）"
   },
   {
-   "id": "Google DeepMind:91337772345762502",
-   "org": "Google DeepMind",
-   "title": "Forward Deployed Engineer, Kaggle, DeepMind (Fixed-Term Contract)",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/91337772345762502",
-   "location": "Mountain View, CA, USA; New York, NY, USA",
-   "grade": "",
-   "unit": "",
-   "posted": "2026-11-30",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "solutions",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$175,000–$252,000/年（美国）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "前线部署工程师，Kaggle，DeepMind（固定期限合同）",
-   "yoe": "至少 5 年软件开发经验；3 年软件产品测试、维护或发布经验；1 年软件设计与架构经验",
-   "summary": "负责将外部关键基准测试端到端接入 Kaggle 平台，并与战略合作伙伴联合构建和运行系统化评测，为建模团队提供高质量的性能信号。同时撰写案例研究、开发者博客和参考实现，并开发用于汇总开发者反馈的工具。",
-   "no_jd": false,
-   "degree": "学士或同等实践经验（必需）"
-  },
-  {
    "id": "Google DeepMind:119529470599013062",
    "org": "Google DeepMind",
    "title": "Scientist Developer Relations, DeepMind",
@@ -179017,6 +179449,30 @@
    "summary": "与学术界、国家实验室和产业研发团队合作，推动 Antigravity 在科学研究中的使用，并通过论坛、黑客松和会议演讲发展 AI for Science 社区。同时编写教程、示例代码和文档，运行研究者反馈项目，把用户需求转化为产品和工程路线图。",
    "no_jd": false,
    "degree": "定量或实验科学学科博士或同等实践经验（必需）"
+  },
+  {
+   "id": "Google DeepMind:91337772345762502",
+   "org": "Google DeepMind",
+   "title": "Forward Deployed Engineer, Kaggle, DeepMind (Fixed-Term Contract)",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/91337772345762502",
+   "location": "Mountain View, CA, USA; New York, NY, USA",
+   "grade": "",
+   "unit": "",
+   "posted": "2026-11-30",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "solutions",
+   "kind": "",
+   "regions": [
+    "us"
+   ],
+   "salary": "$175,000–$252,000/年（美国）",
+   "first_seen": "2026-12-20T21:51:36Z",
+   "title_zh": "前线部署工程师，Kaggle，DeepMind（固定期限合同）",
+   "yoe": "至少 5 年软件开发经验；3 年软件产品测试、维护或发布经验；1 年软件设计与架构经验",
+   "summary": "负责将外部关键基准测试端到端接入 Kaggle 平台，并与战略合作伙伴联合构建和运行系统化评测，为建模团队提供高质量的性能信号。同时撰写案例研究、开发者博客和参考实现，并开发用于汇总开发者反馈的工具。",
+   "no_jd": false,
+   "degree": "学士或同等实践经验（必需）"
   },
   {
    "id": "Google DeepMind:127647795233333958",
@@ -179574,30 +180030,6 @@
    "degree": "技术领域学士，或同等实践经验（必需）"
   },
   {
-   "id": "Google DeepMind:102411294325252806",
-   "org": "Google DeepMind",
-   "title": "Gemini Security Technical Program Manager, DeepMind",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/102411294325252806",
-   "location": "Mountain View, CA, USA; San Francisco, CA, USA",
-   "grade": "",
-   "unit": "",
-   "posted": "2026-11-25",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "product",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$192,000–$278,000/年（美国）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "Gemini 安全技术项目经理，DeepMind",
-   "yoe": "至少 8 年项目或项目群管理经验",
-   "summary": "与技术负责人和产品管理合作，基于对 GDM 模型、产品和系统的深入理解推动 Gemini 安全相关项目落地。影响总监、VP 及外部合作方以对齐安全目标，并参与制定组织战略和推动变革管理。",
-   "no_jd": false,
-   "degree": "技术领域学士，或同等实践经验（必需）"
-  },
-  {
    "id": "Google DeepMind:124093064477057734",
    "org": "Google DeepMind",
    "title": "Legal Transformer, Compliance, Professional Intelligence, DeepMind",
@@ -179620,30 +180052,6 @@
    "summary": "将合规法律专业知识应用于构建面向法律领域的可扩展生成式 AI 工具，分析合规全流程并设计安全、可复用的 GenAI 功能。与工程、产品和 UX 团队合作，确保平台具备可验证的来源引用和可审计性，并开展严格的模型评估。",
    "no_jd": false,
    "degree": "JD、LL.B. 或同等学位，或同等实践经验（必需）"
-  },
-  {
-   "id": "Google DeepMind:122917022974517958",
-   "org": "Google DeepMind",
-   "title": "Technical Program Manager, Frontier Security and Privacy, DeepMind",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/122917022974517958",
-   "location": "Mountain View, CA, USA; San Francisco, CA, USA; New York, NY, USA",
-   "grade": "",
-   "unit": "",
-   "posted": "2026-11-16",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "product",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$192,000–$278,000/年（美国）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "技术项目经理，前沿安全与隐私，DeepMind",
-   "yoe": "至少 8 年技术/工程项目管理经验",
-   "summary": "与工程和产品负责人合作，将模糊需求转化为结构化路线图，端到端推动前沿安全与隐私项目的执行。与 VP、总监级领导及跨 Google 合作方达成共识，帮助制定并引导组织的安全与隐私战略。",
-   "no_jd": false,
-   "degree": "技术领域学士，或同等实践经验（必需）"
   },
   {
    "id": "Google DeepMind:121698014619148998",
@@ -179690,30 +180098,6 @@
    "title_zh": "技术项目经理，Gemma，DeepMind",
    "yoe": "至少 8 年软件或 AI 环境下的技术项目/项目管理经验",
    "summary": "支持 Gemma 预训练和后训练运行的执行，制定项目计划与技术路线图，识别风险并为研究和工程团队扫清障碍。管理算力资源的预测与调配，协调跨团队沟通并向利益相关方汇报进展。",
-   "no_jd": false,
-   "degree": "学士或同等实践经验（必需）"
-  },
-  {
-   "id": "Google DeepMind:105842675768271558",
-   "org": "Google DeepMind",
-   "title": "Group Product Manager, Gemini API, DeepMind",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/105842675768271558",
-   "location": "Mountain View, CA, USA; San Francisco, CA, USA",
-   "grade": "",
-   "unit": "",
-   "posted": "2026-12-09",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "product",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$240,000–$333,000/年（美国）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "集团产品经理，Gemini API，DeepMind",
-   "yoe": "至少 10 年产品管理或相关技术岗位经验；至少 5 年将技术产品从构思推向发布的经验；7 年跨职能协作经验及 5 年软件开发经验优先",
-   "summary": "制定 Gemini API 核心平台的产品战略，负责缓存、延迟、批处理、工具、计费与可靠性等开发者原语和平台经济。主导 API 设计治理与 SDK 一致性，指导同级产品经理，并与 DeepMind 研究团队合作提升面向开发者和 AI 编程智能体的体验。",
    "no_jd": false,
    "degree": "学士或同等实践经验（必需）"
   },
@@ -181666,30 +182050,6 @@
    "degree": "技术领域学士或同等实践经验（必需）"
   },
   {
-   "id": "Google:93722363958305478",
-   "org": "Google",
-   "title": "Financial Analyst, Identity and Personalized AI, Core Tech Finance",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/93722363958305478",
-   "location": "San Jose, CA, USA; New York, NY, USA",
-   "grade": "Mid",
-   "unit": "",
-   "posted": "2026-12-15",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "data",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$116,000–$166,000/年（美国）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "财务分析师，身份与个性化AI，核心技术财务",
-   "yoe": "至少 4 年财务规划与分析（FP&A）、咨询或相关职能经验",
-   "summary": "为支撑 Google AI 产品的核心技术基础设施做财务规划、预算和预测，并通过数据分析提供业务洞察。评估个性化 AI 功能的经济价值，并建立模型跟踪登录用户的长期收入和生命周期价值。",
-   "no_jd": false,
-   "degree": "商科、金融、经济、统计或其他量化领域学士或同等实践经验（必需）"
-  },
-  {
    "id": "Google:99663750897771206",
    "org": "Google",
    "title": "Senior Staff Research Scientist, Google Cloud AI Research",
@@ -181712,6 +182072,30 @@
    "summary": "在 Google Cloud AI 研究中制定长期研究战略，定义数据结构、框架、设计与评估指标并交付完整研究项目。撰写论文、参与学术社区活动，并发现现有技术中的未定义问题，推动相关方加以解决。",
    "no_jd": false,
    "degree": "计算机科学或相关领域博士，或同等实践经验（必需）"
+  },
+  {
+   "id": "Google:93722363958305478",
+   "org": "Google",
+   "title": "Financial Analyst, Identity and Personalized AI, Core Tech Finance",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/93722363958305478",
+   "location": "San Jose, CA, USA; New York, NY, USA",
+   "grade": "Mid",
+   "unit": "",
+   "posted": "2026-12-15",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "data",
+   "kind": "",
+   "regions": [
+    "us"
+   ],
+   "salary": "$116,000–$166,000/年（美国）",
+   "first_seen": "2026-12-20T21:51:36Z",
+   "title_zh": "财务分析师，身份与个性化AI，核心技术财务",
+   "yoe": "至少 4 年财务规划与分析（FP&A）、咨询或相关职能经验",
+   "summary": "为支撑 Google AI 产品的核心技术基础设施做财务规划、预算和预测，并通过数据分析提供业务洞察。评估个性化 AI 功能的经济价值，并建立模型跟踪登录用户的长期收入和生命周期价值。",
+   "no_jd": false,
+   "degree": "商科、金融、经济、统计或其他量化领域学士或同等实践经验（必需）"
   },
   {
    "id": "Google:109934284952740550",
@@ -182218,30 +182602,6 @@
    "degree": "学士或同等实践经验（必需）；技术或商业相关专业硕士（优先）"
   },
   {
-   "id": "Google:141247654557295302",
-   "org": "Google",
-   "title": "Forward Deployed Engineer Manager, Applied AI, Google Cloud",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/141247654557295302",
-   "location": "Sunnyvale, CA, USA; Atlanta, GA, USA; Austin, TX, USA; Boulder, CO, USA; Chicago, IL, USA; Addison, TX, USA; Houston, TX, USA; New York, NY, USA; Pittsburgh, PA, USA; San Francisco, CA, USA; Seattle, WA, USA; Washington D.C., DC, USA; Reston, VA, USA",
-   "grade": "Advanced",
-   "unit": "",
-   "posted": "2026-12-15",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "solutions",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$262,000–$364,000/年",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "前线部署工程师经理，应用 AI，Google Cloud",
-   "yoe": "至少 8 年云计算或面向客户的技术岗位经验",
-   "summary": "管理应用 AI 前线部署工程师团队，在客户环境中编写代码、调试并部署定制化智能体解决方案。负责制定工程标准、技术招聘，并与销售、产品和工程团队协作解决落地障碍。",
-   "no_jd": false,
-   "degree": "工程、计算机科学或相关领域学士，或同等实践经验（必需）；人工智能、计算机科学或相关技术领域硕士或博士（优先）"
-  },
-  {
    "id": "Google:108651843151635142",
    "org": "Google",
    "title": "Senior Tech Lead Manager, Search Discover Sequence Modeling and Generative Retrieval",
@@ -182264,6 +182624,30 @@
    "summary": "负责带领 Discover 序列建模团队开发下一代推荐模型，主导长期用户模型、超长序列建模和 Semantic-ID 生成式检索。制定多年技术战略，与 DeepMind 和基础设施团队合作将研究成果大规模上线。",
    "no_jd": false,
    "degree": "学士或同等实践经验（必需）；工程、计算机科学或相关技术领域硕士或博士（优先）"
+  },
+  {
+   "id": "Google:141247654557295302",
+   "org": "Google",
+   "title": "Forward Deployed Engineer Manager, Applied AI, Google Cloud",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/141247654557295302",
+   "location": "Sunnyvale, CA, USA; Atlanta, GA, USA; Austin, TX, USA; Boulder, CO, USA; Chicago, IL, USA; Addison, TX, USA; Houston, TX, USA; New York, NY, USA; Pittsburgh, PA, USA; San Francisco, CA, USA; Seattle, WA, USA; Washington D.C., DC, USA; Reston, VA, USA",
+   "grade": "Advanced",
+   "unit": "",
+   "posted": "2026-12-15",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "solutions",
+   "kind": "",
+   "regions": [
+    "us"
+   ],
+   "salary": "$262,000–$364,000/年",
+   "first_seen": "2026-12-20T21:51:36Z",
+   "title_zh": "前线部署工程师经理，应用 AI，Google Cloud",
+   "yoe": "至少 8 年云计算或面向客户的技术岗位经验",
+   "summary": "管理应用 AI 前线部署工程师团队，在客户环境中编写代码、调试并部署定制化智能体解决方案。负责制定工程标准、技术招聘，并与销售、产品和工程团队协作解决落地障碍。",
+   "no_jd": false,
+   "degree": "工程、计算机科学或相关领域学士，或同等实践经验（必需）；人工智能、计算机科学或相关技术领域硕士或博士（优先）"
   },
   {
    "id": "Google:83143356728648390",
@@ -183106,30 +183490,6 @@
    "degree": "技术领域学士或同等实践经验（必需）"
   },
   {
-   "id": "Google:115689266251473606",
-   "org": "Google",
-   "title": "AI Infrastructure Global Sales Technologist",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/115689266251473606",
-   "location": "Austin, TX, USA; Chicago, IL, USA; Addison, TX, USA; Sunnyvale, CA, USA; Houston, TX, USA",
-   "grade": "Advanced",
-   "unit": "",
-   "posted": "2026-12-11",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$192,000–$267,000/年（美国）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "AI 基础设施全球销售技术专家",
-   "yoe": "至少 10 年技术售前、系统工程或技术咨询经验（侧重 HPC、AI 网络或 GPU/加速器应用性能）",
-   "summary": "作为现场技术负责人，主导面向客户的 AI 基础设施技术合作，帮助客户完成工作负载规模评估、TPU/GPU 混合部署等系统架构设计。与核心基础设施工程、专业销售和产品管理团队合作，解决重点客户的技术障碍，并把客户需求反馈给产品和硬件路线图。",
-   "no_jd": false,
-   "degree": "学士或同等实践经验（必需）；计算机科学、计算机工程或相关领域硕士或博士（优先）"
-  },
-  {
    "id": "Google:139947272677794502",
    "org": "Google",
    "title": "Tech Lead Manager, Merchant Shopping, AI/ML Insights and Growth",
@@ -183152,6 +183512,30 @@
    "summary": "带领团队构建面向商家的定价洞察和决策模拟引擎，负责高性能分布式内存流水线的架构设计与优化，以及价格弹性、转化价值和利润模型的演进。对接 Google Ads 竞价与推理系统，制定设计标准并指导工程师，推动项目从早期阶段走向规模化。",
    "no_jd": false,
    "degree": "学士或同等实践经验（必需）"
+  },
+  {
+   "id": "Google:115689266251473606",
+   "org": "Google",
+   "title": "AI Infrastructure Global Sales Technologist",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/115689266251473606",
+   "location": "Austin, TX, USA; Chicago, IL, USA; Addison, TX, USA; Sunnyvale, CA, USA; Houston, TX, USA",
+   "grade": "Advanced",
+   "unit": "",
+   "posted": "2026-12-11",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "business",
+   "kind": "",
+   "regions": [
+    "us"
+   ],
+   "salary": "$192,000–$267,000/年（美国）",
+   "first_seen": "2026-12-20T21:51:36Z",
+   "title_zh": "AI 基础设施全球销售技术专家",
+   "yoe": "至少 10 年技术售前、系统工程或技术咨询经验（侧重 HPC、AI 网络或 GPU/加速器应用性能）",
+   "summary": "作为现场技术负责人，主导面向客户的 AI 基础设施技术合作，帮助客户完成工作负载规模评估、TPU/GPU 混合部署等系统架构设计。与核心基础设施工程、专业销售和产品管理团队合作，解决重点客户的技术障碍，并把客户需求反馈给产品和硬件路线图。",
+   "no_jd": false,
+   "degree": "学士或同等实践经验（必需）；计算机科学、计算机工程或相关领域硕士或博士（优先）"
   },
   {
    "id": "Google:89418392531804870",
@@ -183442,30 +183826,6 @@
    "degree": "技术领域学士或同等实践经验（必需）"
   },
   {
-   "id": "Google:105099298533712582",
-   "org": "Google",
-   "title": "Data and AI Regional Execution Lead, Global Partner Practices",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/105099298533712582",
-   "location": "Austin, TX, USA; Atlanta, GA, USA; Chicago, IL, USA; Addison, TX, USA; New York, NY, USA; Seattle, WA, USA; San Francisco, CA, USA; Sunnyvale, CA, USA",
-   "grade": "Advanced",
-   "unit": "",
-   "posted": "2026-12-16",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$224,000–$311,000/年（美国）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "数据与 AI 区域执行负责人，全球合作伙伴业务",
-   "yoe": "至少 15 年合作伙伴管理、业务拓展、销售或渠道开发经验；至少 12 年企业云销售、合作伙伴联合销售、解决方案咨询或市场推广执行经验",
-   "summary": "负责招募系统集成商和 AI 咨询公司等合作伙伴，推动他们采用 Google Cloud 数据与 AI 解决方案，并建立企业销售管道。工作包括协调联合销售、管理 POC 预算和共同投资项目，并通过区域评审和合作伙伴记分卡跟踪业绩。",
-   "no_jd": false,
-   "degree": "学士或同等实践经验（必需）"
-  },
-  {
    "id": "Google:93905211721949894",
    "org": "Google",
    "title": "AI Outcome Engineer, Forward Deployed Engineering",
@@ -183486,6 +183846,30 @@
    "title_zh": "AI 成果工程师，前线部署工程",
    "yoe": "至少 5 年",
    "summary": "在技术评估阶段与客户团队合作，评估 AI 项目的可行性，并设计能落地、能长期使用的方案，覆盖连接器、身份认证和数据驻留等方面的集成。需要深入代码排查客户实施中的问题，并担任产品与工程团队的对接人，把一线反馈转化为功能需求。",
+   "no_jd": false,
+   "degree": "学士或同等实践经验（必需）"
+  },
+  {
+   "id": "Google:105099298533712582",
+   "org": "Google",
+   "title": "Data and AI Regional Execution Lead, Global Partner Practices",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/105099298533712582",
+   "location": "Austin, TX, USA; Atlanta, GA, USA; Chicago, IL, USA; Addison, TX, USA; New York, NY, USA; Seattle, WA, USA; San Francisco, CA, USA; Sunnyvale, CA, USA",
+   "grade": "Advanced",
+   "unit": "",
+   "posted": "2026-12-16",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "business",
+   "kind": "",
+   "regions": [
+    "us"
+   ],
+   "salary": "$224,000–$311,000/年（美国）",
+   "first_seen": "2026-12-20T21:51:36Z",
+   "title_zh": "数据与 AI 区域执行负责人，全球合作伙伴业务",
+   "yoe": "至少 15 年合作伙伴管理、业务拓展、销售或渠道开发经验；至少 12 年企业云销售、合作伙伴联合销售、解决方案咨询或市场推广执行经验",
+   "summary": "负责招募系统集成商和 AI 咨询公司等合作伙伴，推动他们采用 Google Cloud 数据与 AI 解决方案，并建立企业销售管道。工作包括协调联合销售、管理 POC 预算和共同投资项目，并通过区域评审和合作伙伴记分卡跟踪业绩。",
    "no_jd": false,
    "degree": "学士或同等实践经验（必需）"
   },
@@ -184064,30 +184448,6 @@
    "summary": "围绕 Google Cloud 在各行业的 AI 应用开展研究，设计实验、开发原型，并定义评估指标。撰写并发表论文，发掘新的研究方向，并与产品团队合作把研究成果落地。",
    "no_jd": false,
    "degree": "计算机科学或相关领域博士，或同等实践经验（必需）"
-  },
-  {
-   "id": "Google:117606273632871110",
-   "org": "Google",
-   "title": "Forward Deployed Engineer, GenAI (Mandarin, English)",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/117606273632871110",
-   "location": "Singapore",
-   "grade": "Mid",
-   "unit": "",
-   "posted": "2026-09-15",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "solutions",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "前线部署工程师，生成式 AI（普通话、英语）",
-   "yoe": "至少 2 年使用 Python 或类似语言的软件开发经验",
-   "summary": "作为嵌入客户环境的工程师，编写、调试并交付定制化的智能体 AI 解决方案，把原型推进到生产级系统。负责打通 Google AI 产品与客户基础设施的集成，搭建评估管道，并向中文客户和高管讲解技术方案。",
-   "no_jd": false,
-   "degree": "工程、计算机科学或相关专业学士学位，或同等实践经验（必需）；AI、计算机科学或相关技术专业硕士或博士（优先）"
   },
   {
    "id": "Google:98506270331282118",
@@ -184882,30 +185242,6 @@
    "degree": "工程、计算机科学或相关专业学士，或同等实践经验（必需）；AI、计算机科学或相关技术领域硕士或博士（优先）"
   },
   {
-   "id": "Google:79935463103570630",
-   "org": "Google",
-   "title": "Senior UX Researcher, Retail Ads",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/79935463103570630",
-   "location": "New York, NY, USA; Mountain View, CA, USA",
-   "grade": "Mid",
-   "unit": "",
-   "posted": "2026-12-17",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$159,000–$230,000/年（美国）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "高级 UX 研究员，零售广告",
-   "yoe": "至少 6 年应用研究环境（如产品或学术）或类似经验",
-   "summary": "为零售广告产品规划并执行用户研究路线图，通过访谈、日记研究、民族志、问卷和概念测试等方法挖掘购物旅程中的用户洞察。与定量研究员及产品、设计、工程团队合作，将研究结论转化为可执行的产品策略并向领导层汇报。",
-   "no_jd": false,
-   "degree": "学士或同等实践经验（必需）；人机交互、认知科学、统计学、心理学、人类学或相关技术领域硕士或博士（优先）"
-  },
-  {
    "id": "Google:115561671363044038",
    "org": "Google",
    "title": "Regional Product Lead, Performance AI Solutions, Google Customer Solutions",
@@ -185290,6 +185626,30 @@
    "degree": "学士或同等实践经验（必需）"
   },
   {
+   "id": "Google:76513014118785734",
+   "org": "Google",
+   "title": "AI Tech Manager, Startups, Google Cloud",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/76513014118785734",
+   "location": "Singapore",
+   "grade": "Advanced",
+   "unit": "",
+   "posted": "2026-12-14",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "business",
+   "kind": "",
+   "regions": [
+    "apac"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-20T21:51:36Z",
+   "title_zh": "AI 技术经理，初创企业，Google Cloud",
+   "yoe": "至少 10 年云计算或技术类客户岗位经验；至少 3 年管理软件工程、FDE 或类似技术客户团队的经验",
+   "summary": "带领 AI/ML 工程师团队，在初创客户环境中编写、调试并联合部署定制化智能体解决方案，解决数据就绪、系统集成和状态管理等落地难题。同时负责制定代码与架构标准、招聘前沿部署工程师，并与产品、工程及销售团队协同推进技术路线。",
+   "no_jd": false,
+   "degree": "工程、计算机科学或相关专业学士或同等实践经验（必需）；AI、计算机科学或相关技术领域硕士或博士（优先）"
+  },
+  {
    "id": "Google:98551419027497670",
    "org": "Google",
    "title": "Research Scientist, Neutral Atoms, Quantum AI",
@@ -185336,30 +185696,6 @@
    "summary": "负责 YouTube 搜索建议（Suggest）的路线图，用 AI 支持以图、声音、视频搜索以及智能体式流程。主导排序和质量改进，并在 Shorts 和长视频的建议入口上开展实验。",
    "no_jd": false,
    "degree": "学士或同等实践经验（必需）；技术或商业相关领域硕士（优先）"
-  },
-  {
-   "id": "Google:76513014118785734",
-   "org": "Google",
-   "title": "AI Tech Manager, Startups, Google Cloud",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/76513014118785734",
-   "location": "Singapore",
-   "grade": "Advanced",
-   "unit": "",
-   "posted": "2026-12-14",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "AI 技术经理，初创企业，Google Cloud",
-   "yoe": "至少 10 年云计算或技术类客户岗位经验；至少 3 年管理软件工程、FDE 或类似技术客户团队的经验",
-   "summary": "带领 AI/ML 工程师团队，在初创客户环境中编写、调试并联合部署定制化智能体解决方案，解决数据就绪、系统集成和状态管理等落地难题。同时负责制定代码与架构标准、招聘前沿部署工程师，并与产品、工程及销售团队协同推进技术路线。",
-   "no_jd": false,
-   "degree": "工程、计算机科学或相关专业学士或同等实践经验（必需）；AI、计算机科学或相关技术领域硕士或博士（优先）"
   },
   {
    "id": "Google:92425404093997766",
@@ -186922,30 +187258,6 @@
    "degree": "技术领域学士或同等实践经验（必需）"
   },
   {
-   "id": "Google:142310658963055302",
-   "org": "Google",
-   "title": "Executive Researcher, Google Cloud",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/142310658963055302",
-   "location": "London, UK; Dublin, Ireland",
-   "grade": "Mid",
-   "unit": "",
-   "posted": "2026-12-07",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "europe"
-   ],
-   "salary": "€110,000–€112,000/年",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "高管研究员，Google Cloud",
-   "yoe": "至少 5 年（在猎头公司或专门的内部招聘团队从事寻访、高管调研或前端招聘）",
-   "summary": "为 Google Cloud 的高管招聘做人才调研，借助各类研究工具绘制全球人才地图，找出总监、VP 等高级候选人。为候选人定制个性化联络内容，并提供人才市场与薪酬方面的数据洞察。",
-   "no_jd": false,
-   "degree": "学士或同等实践经验（必需）"
-  },
-  {
    "id": "Google:108541306799563462",
    "org": "Google",
    "title": "Senior Research Scientist, QEC Physics Design, Quantum AI",
@@ -187522,30 +187834,6 @@
    "degree": ""
   },
   {
-   "id": "Microsoft:1970393557097040",
-   "org": "Microsoft",
-   "title": "Cloud Solution Architect - AI Business Process",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557097040",
-   "location": "United States, Multiple Locations, Multiple Locations",
-   "grade": "",
-   "unit": "Cloud Solution Architecture",
-   "posted": "2026-12-18",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "solutions",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$86,100–$169,800/年（IC3 美国一般地区；旧金山湾区和纽约地区以及 IC4 职级范围不同）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "云解决方案架构师 - AI 业务流程",
-   "yoe": "至少 2 年（学士）或同等经验；优先：8 年以上（学士）或 6 年以上（硕士）",
-   "summary": "作为面向客户的架构师，专注 Dynamics 365、Power Platform 和 Copilot Studio 等 AI 业务流程应用，提供架构设计、实施和运营健康方面的指导。主要负责主导架构设计会议和概念验证，清除阻碍项目上线的技术问题，并推动产品使用和消耗增长。",
-   "no_jd": false,
-   "degree": "计算机科学、信息技术、工程、商科、文科或相关专业学士，或同等经验（必需）；上述专业学士或硕士，或同等经验（优先）"
-  },
-  {
    "id": "Microsoft:1970393557096761",
    "org": "Microsoft",
    "title": "Cloud Solution Architect - Cloud & AI Applications",
@@ -187568,6 +187856,30 @@
    "summary": "作为面向客户的架构师，帮助客户把基于 Azure AI、App Service、容器和 GitHub 的 AI 应用投入生产规模运行。主要负责主导架构设计、概念验证（POC）/最小可行产品（MVP）和应用现代化迁移，并保障关键工作负载的健康、安全和性能。",
    "no_jd": false,
    "degree": "计算机科学、信息技术、工程、商科或相关专业学士，或同等经验（必需）；计算机科学、信息技术、工程、商科、文科或相关专业学士或硕士，或同等经验（优先）"
+  },
+  {
+   "id": "Microsoft:1970393557097040",
+   "org": "Microsoft",
+   "title": "Cloud Solution Architect - AI Business Process",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557097040",
+   "location": "United States, Multiple Locations, Multiple Locations",
+   "grade": "",
+   "unit": "Cloud Solution Architecture",
+   "posted": "2026-12-18",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "solutions",
+   "kind": "",
+   "regions": [
+    "us"
+   ],
+   "salary": "$86,100–$169,800/年（IC3 美国一般地区；旧金山湾区和纽约地区以及 IC4 职级范围不同）",
+   "first_seen": "2026-12-20T21:51:36Z",
+   "title_zh": "云解决方案架构师 - AI 业务流程",
+   "yoe": "至少 2 年（学士）或同等经验；优先：8 年以上（学士）或 6 年以上（硕士）",
+   "summary": "作为面向客户的架构师，专注 Dynamics 365、Power Platform 和 Copilot Studio 等 AI 业务流程应用，提供架构设计、实施和运营健康方面的指导。主要负责主导架构设计会议和概念验证，清除阻碍项目上线的技术问题，并推动产品使用和消耗增长。",
+   "no_jd": false,
+   "degree": "计算机科学、信息技术、工程、商科、文科或相关专业学士，或同等经验（必需）；上述专业学士或硕士，或同等经验（优先）"
   },
   {
    "id": "Microsoft:1970393557097324",
@@ -188146,30 +188458,6 @@
    "degree": "计算机科学、信息技术或相关专业学士或硕士（可减少经验年限要求），或同等经验"
   },
   {
-   "id": "Microsoft:1970393557138952",
-   "org": "Microsoft",
-   "title": "Azure AI Platform- Embedded Product Engineer",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557138952",
-   "location": "India, Telangana, Hyderabad",
-   "grade": "",
-   "unit": "Technical Support Engineering",
-   "posted": "2026-12-16",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "eng",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "Azure AI 平台 - 嵌入式产品工程师",
-   "yoe": "学士需 3 年以上技术支持、技术咨询或 IT 经验；或 5 年以上相关经验；或同等经验",
-   "summary": "作为高级技术支持工程师，负责排查并解决 Azure AI 平台相关的复杂客户技术问题，担任客户顾问。同时通过培训和辅导分享知识，并与工程团队合作调查产品缺陷、开发诊断工具以推动产品改进。",
-   "no_jd": false,
-   "degree": "计算机科学、信息技术或相关专业学士（必需），或以经验/同等经验替代"
-  },
-  {
    "id": "Microsoft:1970393557138973",
    "org": "Microsoft",
    "title": "Solution Sales Advisor - Copilot, Global Black Belt",
@@ -188240,30 +188528,6 @@
    "summary": "为能源、医疗和生命科学等行业客户的复杂问题构建、后训练和评估模型，并与工程团队合作将其投入生产。负责数据准备、机器学习管线设计、模型开发与评估，并将前沿研究转化为实际业务方案。",
    "no_jd": false,
    "degree": "统计、计量经济学、计算机科学、电气或计算机工程或相关专业学士、硕士或博士（必需），或同等经验"
-  },
-  {
-   "id": "Microsoft:1970393557132469",
-   "org": "Microsoft",
-   "title": "Digital Cloud Solutions Architect - Cloud and AI",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557132469",
-   "location": "Ireland, Multiple Locations, Multiple Locations",
-   "grade": "",
-   "unit": "Digital Cloud Solution Architecture",
-   "posted": "2026-12-15",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "solutions",
-   "kind": "",
-   "regions": [
-    "europe"
-   ],
-   "salary": "€60,300–€102,600/年",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "数字化云解决方案架构师 - 云与 AI",
-   "yoe": "",
-   "summary": "作为客户的核心技术联系人，分析客户 Azure 使用情况与需求，推动云服务消费增长并达成营收目标。负责制定现代化技术路线图、主持架构设计会议，并协同微软生态确保 Azure 解决方案成功部署。",
-   "no_jd": false,
-   "degree": "计算机科学、信息技术、工程或相关专业学士（可选途径之一，非必需；亦可凭相关经验或微软/平台认证满足要求）"
   },
   {
    "id": "Microsoft:1970393557132544",
@@ -190018,30 +190282,6 @@
    "degree": "统计、数学、计算机科学、计算机安全或相关专业博士、硕士或学士（必需，或同等经验）；计算机科学或计算机工程学士及以上（优先）"
   },
   {
-   "id": "Microsoft:1970393557074545",
-   "org": "Microsoft",
-   "title": "Security Researcher II",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557074545",
-   "location": "India, Karnataka, Bangalore",
-   "grade": "",
-   "unit": "Security Research",
-   "posted": "2026-11-23",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "安全研究员 II",
-   "yoe": "硕士需 5 年；学士需 6 年；或同等实践经验",
-   "summary": "复现并评估外部报告的微软在线服务（Azure、Microsoft 365、Fabric 及 AI 功能）漏洞，确认可利用性、根因和严重性，并调查变体。提出并验证缓解措施，与工程团队协作推动修复，同时参与值班并构建 AI 辅助的漏洞分诊与复现自动化流程。",
-   "no_jd": false,
-   "degree": "统计、数学、计算机科学、计算机安全或相关专业硕士或学士（或同等实践经验）"
-  },
-  {
    "id": "Microsoft:1970393557075673",
    "org": "Microsoft",
    "title": "AIBP Regional Sales Director, Asia",
@@ -190546,54 +190786,6 @@
    "degree": "计算机、信息技术、工程、商科、文科等相关专业学士（必需）或同等经验；计算机、信息技术、工程、商科等相关专业硕士（优先）"
   },
   {
-   "id": "Microsoft:1970393557073343",
-   "org": "Microsoft",
-   "title": "Solution Engineer - Cloud & AI Infrastructure",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557073343",
-   "location": "United States, Multiple Locations, Multiple Locations",
-   "grade": "",
-   "unit": "Solution Engineering",
-   "posted": "2026-11-14",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "solutions",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$86,100–$169,800/年（IC3 美国通用范围；旧金山湾区、纽约及 IC4 级别不同）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "解决方案工程师 - 云与 AI 基础设施",
-   "yoe": "至少 3 年；学士需 2 年；硕士需 1 年；或同等经验",
-   "summary": "以技术售前身份，通过演示、概念验证和架构研讨会推动客户采用 Azure 基础设施。帮助客户迁移和现代化 Windows、SQL、Linux、PostgreSQL 等工作负载，并与工程团队协作解决技术障碍。",
-   "no_jd": false,
-   "degree": "计算机、信息技术或相关专业学士或硕士可缩短经验要求（非必需）；或同等经验"
-  },
-  {
-   "id": "Microsoft:1970393557073388",
-   "org": "Microsoft",
-   "title": "Solution Engineer - Cloud & AI Infrastructure",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557073388",
-   "location": "United States, Multiple Locations, Multiple Locations",
-   "grade": "",
-   "unit": "Solution Engineering",
-   "posted": "2026-11-14",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "solutions",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$106,400–$203,600/年（IC4 美国通用范围；旧金山湾区、纽约及 IC5 级别不同）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "解决方案工程师 - 云与 AI 基础设施",
-   "yoe": "至少 5 年；学士需 4 年；硕士需 3 年；或同等经验",
-   "summary": "面向客户技术决策者主导技术销售与概念验证，按云采用框架（CAF）共同设计安全、弹性的生产级架构。应对竞争和技术异议，并持续深耕云迁移、SAP/Oracle 及 Azure VMware 解决方案。",
-   "no_jd": false,
-   "degree": "计算机、信息技术或相关专业学士或硕士可缩短经验要求（非必需）；或同等经验"
-  },
-  {
    "id": "Microsoft:1970393557073315",
    "org": "Microsoft",
    "title": "Cloud Solution Architect - Cloud & AI Infrastructure",
@@ -190640,6 +190832,54 @@
    "summary": "帮助客户在 Azure 上迁移、现代化并加固基础设施、应用和数据，主导基于 CAF/WAF 的架构设计。推进概念验证和上线里程碑，解决技术障碍，并通过可复用 IP 加速交付和业务增长。",
    "no_jd": false,
    "degree": "计算机、信息技术、工程、商科等相关专业学士（必需）或同等经验；相关专业硕士（优先）"
+  },
+  {
+   "id": "Microsoft:1970393557073343",
+   "org": "Microsoft",
+   "title": "Solution Engineer - Cloud & AI Infrastructure",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557073343",
+   "location": "United States, Multiple Locations, Multiple Locations",
+   "grade": "",
+   "unit": "Solution Engineering",
+   "posted": "2026-11-14",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "solutions",
+   "kind": "",
+   "regions": [
+    "us"
+   ],
+   "salary": "$86,100–$169,800/年（IC3 美国通用范围；旧金山湾区、纽约及 IC4 级别不同）",
+   "first_seen": "2026-12-20T21:51:36Z",
+   "title_zh": "解决方案工程师 - 云与 AI 基础设施",
+   "yoe": "至少 3 年；学士需 2 年；硕士需 1 年；或同等经验",
+   "summary": "以技术售前身份，通过演示、概念验证和架构研讨会推动客户采用 Azure 基础设施。帮助客户迁移和现代化 Windows、SQL、Linux、PostgreSQL 等工作负载，并与工程团队协作解决技术障碍。",
+   "no_jd": false,
+   "degree": "计算机、信息技术或相关专业学士或硕士可缩短经验要求（非必需）；或同等经验"
+  },
+  {
+   "id": "Microsoft:1970393557073388",
+   "org": "Microsoft",
+   "title": "Solution Engineer - Cloud & AI Infrastructure",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557073388",
+   "location": "United States, Multiple Locations, Multiple Locations",
+   "grade": "",
+   "unit": "Solution Engineering",
+   "posted": "2026-11-14",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "solutions",
+   "kind": "",
+   "regions": [
+    "us"
+   ],
+   "salary": "$106,400–$203,600/年（IC4 美国通用范围；旧金山湾区、纽约及 IC5 级别不同）",
+   "first_seen": "2026-12-20T21:51:36Z",
+   "title_zh": "解决方案工程师 - 云与 AI 基础设施",
+   "yoe": "至少 5 年；学士需 4 年；硕士需 3 年；或同等经验",
+   "summary": "面向客户技术决策者主导技术销售与概念验证，按云采用框架（CAF）共同设计安全、弹性的生产级架构。应对竞争和技术异议，并持续深耕云迁移、SAP/Oracle 及 Azure VMware 解决方案。",
+   "no_jd": false,
+   "degree": "计算机、信息技术或相关专业学士或硕士可缩短经验要求（非必需）；或同等经验"
   },
   {
    "id": "Microsoft:1970393557072863",
@@ -191242,30 +191482,6 @@
    "degree": "计算机科学、工程、信息技术、商科或相关专业学士，或同等经验（必需）"
   },
   {
-   "id": "Microsoft:1970393557050489",
-   "org": "Microsoft",
-   "title": "Senior Applied Scientist",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557050489",
-   "location": "United States, Washington, Redmond; United States, California, Mountain View; United States, New York, New York",
-   "grade": "",
-   "unit": "Applied Sciences",
-   "posted": "2026-11-03",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$119,800–$234,700/年（美国一般地区；旧金山湾区和纽约市不同）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "高级应用科学家",
-   "yoe": "至少 4 年（学士）；硕士需 3 年；博士需 1 年；或同等经验",
-   "summary": "端到端负责 Microsoft 365 Copilot 等产品的搜索与 grounding 问题，涵盖查询理解、检索和证据充分性判断。使用监督微调和强化学习训练语言模型，设计隐私保护的数据与离线/在线评估指标，并推动成果上线。",
-   "no_jd": false,
-   "degree": "统计、计量经济学、计算机科学、电气或计算机工程或相关专业学士、硕士或博士，或同等经验（必需）；相关专业硕士（6 年以上经验）或博士（3 年以上经验）（优先）"
-  },
-  {
    "id": "Microsoft:1970393557050958",
    "org": "Microsoft",
    "title": "Technology Consultant - Data & AI",
@@ -191288,6 +191504,30 @@
    "summary": "为企业客户架构、构建并落地数据、生成式 AI 与智能体 AI 解决方案，涵盖数据平台、RAG、多智能体工作流与编排。负责从原型到生产的技术领导，主持客户研讨与共同开发，并沉淀可复用的架构与工程模式。",
    "no_jd": false,
    "degree": "计算机科学、工程、数据科学、信息技术、商科或相关专业学士（必需）；或同等经验"
+  },
+  {
+   "id": "Microsoft:1970393557050489",
+   "org": "Microsoft",
+   "title": "Senior Applied Scientist",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557050489",
+   "location": "United States, Washington, Redmond; United States, California, Mountain View; United States, New York, New York",
+   "grade": "",
+   "unit": "Applied Sciences",
+   "posted": "2026-11-03",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "research",
+   "kind": "",
+   "regions": [
+    "us"
+   ],
+   "salary": "$119,800–$234,700/年（美国一般地区；旧金山湾区和纽约市不同）",
+   "first_seen": "2026-12-20T21:51:36Z",
+   "title_zh": "高级应用科学家",
+   "yoe": "至少 4 年（学士）；硕士需 3 年；博士需 1 年；或同等经验",
+   "summary": "端到端负责 Microsoft 365 Copilot 等产品的搜索与 grounding 问题，涵盖查询理解、检索和证据充分性判断。使用监督微调和强化学习训练语言模型，设计隐私保护的数据与离线/在线评估指标，并推动成果上线。",
+   "no_jd": false,
+   "degree": "统计、计量经济学、计算机科学、电气或计算机工程或相关专业学士、硕士或博士，或同等经验（必需）；相关专业硕士（6 年以上经验）或博士（3 年以上经验）（优先）"
   },
   {
    "id": "Microsoft:1970393557041198",
@@ -191550,30 +191790,6 @@
    "title_zh": "高级应用科学家 - CoreAI（语音与翻译）",
    "yoe": "至少 4 年（学士）；硕士需 3 年；博士需 1 年；或同等经验",
    "summary": "研发新型语音算法，推动语音技术进步，重点是将语音与大模型结合进行多模态建模。将模型应用到实际产品中，通过线上实验进行迭代，并持续监控算法表现。",
-   "no_jd": false,
-   "degree": "统计学、计量经济学、计算机科学、电气或计算机工程等相关专业学士、硕士或博士（必需，或同等经验）；硕士或博士（优先）"
-  },
-  {
-   "id": "Microsoft:1970393557002069",
-   "org": "Microsoft",
-   "title": "Principal Applied Scientist",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557002069",
-   "location": "United States, Washington, Redmond; United States, California, Mountain View",
-   "grade": "",
-   "unit": "Applied Sciences",
-   "posted": "2026-10-20",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$142,800–$274,800/年（旧金山湾区和纽约都市区不同）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "首席应用科学家",
-   "yoe": "至少 6 年（学士）；硕士需 4 年；博士需 3 年；或同等经验",
-   "summary": "研究网页和广告变现系统可能被操纵的方式，亲自编写代码，构建安全的对抗实验和调查系统。结合大规模遥测数据确定滥用的机制、普遍程度和影响，产出候选信号和评估数据集，供合作的防御团队使用。",
    "no_jd": false,
    "degree": "统计学、计量经济学、计算机科学、电气或计算机工程等相关专业学士、硕士或博士（必需，或同等经验）；硕士或博士（优先）"
   },
@@ -198778,30 +198994,6 @@
    "degree": "计算机科学、计算机工程或其他相关技术专业学士学位，或同等实践经验"
   },
   {
-   "id": "OpenAI:135ab387-481d-4b63-8c7f-146945fe525a",
-   "org": "OpenAI",
-   "title": "Growth Lead, Japan",
-   "url": "https://jobs.ashbyhq.com/openai/135ab387-481d-4b63-8c7f-146945fe525a",
-   "location": "Tokyo, Japan (remote)",
-   "grade": "Full-time",
-   "unit": "Go To Market · Growth",
-   "posted": "2026-09-30",
-   "deadline": "",
-   "deadline_at": "",
-   "salary": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "增长负责人，日本",
-   "yoe": "10 年以上",
-   "summary": "与日本区总经理合作制定 ChatGPT 在日本的增长计划，覆盖获客、激活、留存与变现全漏斗，并推动产品改进与效果营销测试。负责设计和运行严谨的实验、管理国家增长记分卡，并搭建可跨市场复制的增长能力。",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
    "id": "OpenAI:0db002fa-9475-4222-9741-b4186914e370",
    "org": "OpenAI",
    "title": "Enablement Lead - Tokyo",
@@ -201134,7 +201326,7 @@
    "org": "OpenAI",
    "title": "Client Partner, Ads Solutions - Technology",
    "url": "https://jobs.ashbyhq.com/openai/c8f41c4f-427b-4dee-a89f-6599126d0bad",
-   "location": "San Francisco; New York City",
+   "location": "San Francisco",
    "grade": "Full-time",
    "unit": "Go To Market · Ads Solutions",
    "posted": "2026-11-12",
