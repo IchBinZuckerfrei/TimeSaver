@@ -41,10 +41,13 @@ support functions and hardware. Chinese titles (ByteDance China, Tencent) have t
 patterns, applied to the role part of the title without the team names around it (`roles.role()`:
 "微信搜索-AI Infra 工程师-大模型推理方向" → "AI Infra 工程师"); ByteDance's own job categories
 (研发 · 后端/前端/客户端/测试/运维) count as software engineering (`SWE_UNIT`). Each job gets
-`track` (research, eng, solutions, product, policy, data, business, other), `kind` ("intern" or
-"") and `regions` (us, europe, china, apac, other) for the site's filters. After changing rules,
+`track` (research, eng, solutions, product, policy, data, business, other), `kind` ("program"
+for fellowships, residencies and rotational programs, or "") and `regions` (us, europe, china, apac, other) for the site's filters. After changing rules,
 re-run `python3 -m aijobs.run` (Claude extras are cached by job id, so only new postings cost
 calls).
+
+**Internships** (intern, internship, student researcher, co-op, apprentice, 实习) are left out
+(user's rule, `roles.INTERN`); fellowships, residencies and rotational programs stay.
 
 Postings whose JD **requires a PhD** (or being a PhD student) with no alternative are left out
 (user's rule): `roles.phd_required()` reads the Chinese `degree` text from the Claude extras

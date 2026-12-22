@@ -198,7 +198,7 @@ h1 { margin: 0; font-size: clamp(25px, 3.4vw, 34px); line-height: 1.12; font-wei
 .yoe svg.i, .deg svg.i, .pay svg.i { width: 14px; height: 14px; }
 .trk { flex: none; padding: 1px 7px; border-radius: 6px; border: 1px solid var(--line-2); color: var(--text-2);
   font-size: 12px; }
-.trk.intern { border-color: #f5dcb2; background: var(--amber-soft); color: var(--amber); }
+.trk.program { border-color: #f5dcb2; background: var(--amber-soft); color: var(--amber); }
 .summary { max-width: 72ch; margin: 7px 0 0; font-size: 14px; line-height: 1.65; color: var(--text-2); }
 
 .side { grid-area: side; display: flex; flex-direction: column; align-items: flex-end; gap: 4px; min-width: 150px; text-align: right; }

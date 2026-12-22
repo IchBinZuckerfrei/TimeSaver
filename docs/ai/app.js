@@ -44,8 +44,8 @@ const GROUPS = [
 const TRACK_ZH = { research: "研究", eng: "ML·研究工程", solutions: "解决方案", product: "产品·项目",
   policy: "政策·安全", data: "数据", business: "商务·运营", other: "其他" };
 const STATUS_ZH = { applied: "已申请", archived: "已归档" };
-const KINDS = ["all", "full", "intern"];
-const kindOf = j => j.kind === "intern" ? "intern" : "full";
+const KINDS = ["all", "full", "program"];  // internships are not in the data (aijobs/roles.py)
+const kindOf = j => j.kind === "program" ? "program" : "full";
 // localStorage is shared by every page on the same github.io origin (e.g. the job-tracker site), so keys are prefixed
 const NS = "ai:";
 const PAGE = 150;
@@ -235,7 +235,7 @@ function cardHtml(j) {
   const posted = postedText(j.posted);
   return `<article class="job" data-id="${esc(j.id)}">
       <div class="main">
-        <div class="eyebrow"><span class="org" style="--h:${hue(j.org)}" title="${esc(ORG_ZH[j.org] || j.org)}">${esc(j.org)}</span>${j.track ? `<span class="trk">${TRACK_ZH[j.track] || ""}</span>` : ""}${j.kind === "intern" ? '<span class="trk intern">实习/项目</span>' : ""}${fresh ? '<span class="new" title="上次访问之后新出现">新</span>' : ""}${marked}${gone}<span class="meta" title="${esc(metaParts.join(" · "))}">${meta}</span></div>
+        <div class="eyebrow"><span class="org" style="--h:${hue(j.org)}" title="${esc(ORG_ZH[j.org] || j.org)}">${esc(j.org)}</span>${j.track ? `<span class="trk">${TRACK_ZH[j.track] || ""}</span>` : ""}${j.kind === "program" ? '<span class="trk program">项目制</span>' : ""}${fresh ? '<span class="new" title="上次访问之后新出现">新</span>' : ""}${marked}${gone}<span class="meta" title="${esc(metaParts.join(" · "))}">${meta}</span></div>
         <h3 class="title"><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a></h3>
         ${zh}
         ${factsHtml(j)}

@@ -7,8 +7,10 @@ aijobs/run.py calls select(org, jobs) on every source's fetch() result. A postin
     Programmer, or another engineering role, except ML / AI / research engineering (ML_ENG) and
     customer-facing technical roles (SOLUTIONS_ENG), which get their own tracks, and
   - it is not a corporate support function (SUPPORT: finance, HR, recruiting, facilities,
-    data-center build-out, IT ...), which AI labs post in large numbers, nor hardware (HARDWARE).
-Each kept posting gets track (see TRACKS), kind ("intern" or "") and regions (see REGIONS).
+    data-center build-out, IT ...), which AI labs post in large numbers, nor hardware (HARDWARE),
+  - and it is not an internship (INTERN).
+Each kept posting gets track (see TRACKS), kind ("program" for fellowships, residencies and
+rotational programs, or "") and regions (see REGIONS).
 Chinese titles (ByteDance China, Tencent) have their own patterns (ZH_*), applied to the role
 named in the title without the team names around it (role()).
 """
@@ -156,8 +158,10 @@ TRACKS = [(name, rx if not isinstance(rx, str) else re.compile(r"(?i)\b(" + rx +
            re.compile((rx.pattern if not isinstance(rx, str) else r"(?i:\b(" + rx + r"))") + "|" + zh))
           for name, rx, zh in TRACKS]
 
-INTERN = re.compile(r"(?i)\b(interns?|internship|student|co-?op|apprentice\w*|residen(t|cy)|"
-                    r"fellows?(hip)?|rotational|trainee)\b|Intern & Apprentice|实习|管培")
+# Internships are left out (user's rule); fixed-term programs (fellowships, residencies,
+# rotational and trainee programs) stay, as kind "program".
+INTERN = re.compile(r"(?i)\b(interns?|internships?|student|co-?op|apprentice\w*)\b|实习")
+PROGRAM = re.compile(r"(?i)\b(residen(t|cy)|fellows?(hip)?|rotational|trainee)\b|管培")
 
 US_STATES = ("AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV "
              "NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY").split()
@@ -296,10 +300,12 @@ def regions(location: str) -> list:
 def select(org: str, jobs: list) -> list:
     out = []
     for j in jobs:
-        if not is_ai(org, j) or is_swe(j["title"], j.get("unit") or "") or is_support(j):
+        kind = j["title"] + " " + j.get("grade", "")
+        if not is_ai(org, j) or is_swe(j["title"], j.get("unit") or "") or is_support(j) \
+                or INTERN.search(kind):
             continue
         j["track"] = track(j["title"])
-        j["kind"] = "intern" if INTERN.search(j["title"] + " " + j.get("grade", "")) else ""
+        j["kind"] = "program" if PROGRAM.search(kind) else ""
         j["regions"] = regions(j.get("location", ""))
         j.setdefault("salary", "")  # scraper.common.job() has no pay field; see aijobs/boards.py
         out.append(j)
