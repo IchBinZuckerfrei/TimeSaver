@@ -1,7 +1,8 @@
 # AI tab (aijobs/ → docs/ai/)
 
-AI roles at big tech companies and AI labs, **without software engineering**, shown as the
-「AI 岗位」 tab of the site (`docs/ai/`, data in `docs/ai/data/`). Same pipeline as `scraper/`
+AI roles at big tech companies and all roles at AI labs and the other watch-list companies,
+**without software engineering**, shown as the 「Private Sector」 tab of the site (named 「AI 岗位」
+until 2026-12-23; `docs/ai/`, data in `docs/ai/data/`). Same pipeline as `scraper/`
 (international organizations): `aijobs/{run,details,translate,pending,daily}.py` are adapted copies;
 `scraper.common`, `scraper.boards` and `scraper.llm` are imported, not copied (`aijobs/boards.py`
 adds Ashby pay ranges, SmartRecruiters, Gem, Rippling's ATS, Homerun, Comeet, Deel's ATS and

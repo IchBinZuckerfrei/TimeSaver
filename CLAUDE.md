@@ -6,7 +6,7 @@ Sources: one module per organization in `scraper/sources/` (`ORG` + `fetch()`, o
 `describe(job)`; shared adapters in `scraper/common.py`); `python3 -m scraper.run who unicef` tests a
 few modules without writing files.
 
-The site's second tab, 「AI 岗位」 (AI roles at big tech, all roles at AI labs and the other
+The site's second tab, 「Private Sector」 (AI roles at big tech, all roles at AI labs and the other
 watch-list companies; no software engineering), is `aijobs/` → `docs/ai/`; see `aijobs/CLAUDE.md`
 (also for 「处理 AI 新岗位」). `scraper/daily.py` runs it via `aijobs.daily.update()` after its own
 commit.
