@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-23T06:01:26Z",
+ "updated": "2026-12-23T06:08:50Z",
  "sources": {
   "Aaru": {
    "ok": true,
    "error": null,
    "count": 26,
    "fetched": 38,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Adaption Labs": {
@@ -15,8 +15,8 @@
    "error": null,
    "count": 6,
    "fetched": 10,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "AfterQuery": {
@@ -24,8 +24,8 @@
    "error": null,
    "count": 26,
    "fetched": 41,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 2
   },
   "AGI Inc": {
@@ -33,8 +33,8 @@
    "error": null,
    "count": 3,
    "fetched": 5,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "AI21 Labs": {
@@ -42,8 +42,8 @@
    "error": null,
    "count": 3,
    "fetched": 3,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Aire": {
@@ -51,8 +51,8 @@
    "error": null,
    "count": 0,
    "fetched": 1,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Amazon": {
@@ -60,8 +60,8 @@
    "error": null,
    "count": 736,
    "fetched": 6703,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 48
   },
   "AMI Labs": {
@@ -69,8 +69,8 @@
    "error": null,
    "count": 5,
    "fetched": 9,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Anduril": {
@@ -78,8 +78,8 @@
    "error": null,
    "count": 715,
    "fetched": 2651,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 7
   },
   "Anthropic": {
@@ -87,8 +87,8 @@
    "error": null,
    "count": 449,
    "fetched": 735,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 10
   },
   "Apple": {
@@ -96,8 +96,8 @@
    "error": null,
    "count": 67,
    "fetched": 255,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 1
   },
   "Applied Compute": {
@@ -105,8 +105,8 @@
    "error": null,
    "count": 22,
    "fetched": 29,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Applied Intuition": {
@@ -114,8 +114,8 @@
    "error": null,
    "count": 83,
    "fetched": 240,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 2
   },
   "Arcee AI": {
@@ -123,8 +123,8 @@
    "error": null,
    "count": 0,
    "fetched": 0,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Axiom Math": {
@@ -132,8 +132,8 @@
    "error": null,
    "count": 0,
    "fetched": 3,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Baba": {
@@ -141,8 +141,8 @@
    "error": null,
    "count": 11,
    "fetched": 15,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Basecamp Research": {
@@ -150,8 +150,8 @@
    "error": null,
    "count": 6,
    "fetched": 10,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Baseten": {
@@ -159,8 +159,8 @@
    "error": null,
    "count": 62,
    "fetched": 115,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Bolt": {
@@ -168,26 +168,26 @@
    "error": null,
    "count": 2,
    "fetched": 2,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "ByteDance": {
    "ok": true,
    "error": null,
    "count": 1565,
-   "fetched": 10665,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
-   "phd": 72
+   "fetched": 10667,
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
+   "phd": 74
   },
   "Canva": {
    "ok": true,
    "error": null,
    "count": 32,
    "fetched": 36,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Cartesia": {
@@ -195,8 +195,8 @@
    "error": null,
    "count": 14,
    "fetched": 22,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 1
   },
   "Chai Discovery": {
@@ -204,8 +204,8 @@
    "error": null,
    "count": 16,
    "fetched": 24,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "ClickHouse": {
@@ -213,8 +213,8 @@
    "error": null,
    "count": 102,
    "fetched": 229,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Cognition": {
@@ -222,8 +222,8 @@
    "error": null,
    "count": 142,
    "fetched": 187,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 1
   },
   "Cohere": {
@@ -231,8 +231,8 @@
    "error": null,
    "count": 102,
    "fetched": 137,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Crusoe": {
@@ -240,8 +240,8 @@
    "error": null,
    "count": 79,
    "fetched": 241,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "CuspAI": {
@@ -249,8 +249,8 @@
    "error": null,
    "count": 19,
    "fetched": 25,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 1
   },
   "Databricks": {
@@ -258,8 +258,8 @@
    "error": null,
    "count": 496,
    "fetched": 727,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 3
   },
   "Deel": {
@@ -267,8 +267,8 @@
    "error": null,
    "count": 148,
    "fetched": 220,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 2
   },
   "Google DeepMind": {
@@ -276,8 +276,8 @@
    "error": null,
    "count": 102,
    "fetched": 127,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Discord": {
@@ -285,8 +285,8 @@
    "error": null,
    "count": 14,
    "fetched": 27,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "DiscoveryLoop": {
@@ -294,8 +294,8 @@
    "error": null,
    "count": 0,
    "fetched": 1,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "doubleAI": {
@@ -303,8 +303,8 @@
    "error": null,
    "count": 2,
    "fetched": 4,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Dream Labs": {
@@ -312,8 +312,8 @@
    "error": null,
    "count": 4,
    "fetched": 9,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Edison Scientific": {
@@ -321,8 +321,8 @@
    "error": null,
    "count": 13,
    "fetched": 28,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 1
   },
   "Eka Robotics": {
@@ -330,8 +330,8 @@
    "error": null,
    "count": 4,
    "fetched": 14,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "ElevenLabs": {
@@ -339,8 +339,8 @@
    "error": null,
    "count": 41,
    "fetched": 74,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Elorian": {
@@ -348,8 +348,8 @@
    "error": null,
    "count": 5,
    "fetched": 10,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 1
   },
   "Embo": {
@@ -357,8 +357,8 @@
    "error": null,
    "count": 4,
    "fetched": 8,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Emulate": {
@@ -366,8 +366,8 @@
    "error": null,
    "count": 0,
    "fetched": 0,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Engram": {
@@ -375,8 +375,8 @@
    "error": null,
    "count": 1,
    "fetched": 6,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Erebor": {
@@ -384,8 +384,8 @@
    "error": null,
    "count": 0,
    "fetched": 0,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "EvolutionaryScale": {
@@ -393,8 +393,8 @@
    "error": null,
    "count": 4,
    "fetched": 7,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "fal": {
@@ -402,8 +402,8 @@
    "error": null,
    "count": 34,
    "fetched": 55,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 1
   },
   "Fireworks AI": {
@@ -411,8 +411,8 @@
    "error": null,
    "count": 59,
    "fetched": 100,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 1
   },
   "Fluidstack": {
@@ -420,8 +420,8 @@
    "error": null,
    "count": 71,
    "fetched": 219,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Forus": {
@@ -429,8 +429,8 @@
    "error": null,
    "count": 34,
    "fetched": 53,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 1
   },
   "Fundamental": {
@@ -438,8 +438,8 @@
    "error": null,
    "count": 13,
    "fetched": 18,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Fundamental Research Labs": {
@@ -447,8 +447,8 @@
    "error": null,
    "count": 6,
    "fetched": 6,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "General Intuition": {
@@ -456,8 +456,8 @@
    "error": null,
    "count": 1,
    "fetched": 6,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Generalist AI": {
@@ -465,8 +465,8 @@
    "error": null,
    "count": 16,
    "fetched": 35,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 2
   },
   "Genesis AI": {
@@ -474,8 +474,8 @@
    "error": null,
    "count": 23,
    "fetched": 66,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Genspark": {
@@ -483,8 +483,8 @@
    "error": null,
    "count": 8,
    "fetched": 9,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Goodfire": {
@@ -492,8 +492,8 @@
    "error": null,
    "count": 10,
    "fetched": 16,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Google": {
@@ -501,8 +501,8 @@
    "error": null,
    "count": 260,
    "fetched": 2403,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 2
   },
   "Gradium": {
@@ -510,8 +510,8 @@
    "error": null,
    "count": 4,
    "fetched": 6,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Gray Swan AI": {
@@ -519,8 +519,8 @@
    "error": null,
    "count": 9,
    "fetched": 17,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "H Company": {
@@ -528,8 +528,8 @@
    "error": null,
    "count": 20,
    "fetched": 25,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Hark": {
@@ -537,8 +537,8 @@
    "error": null,
    "count": 32,
    "fetched": 76,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Harmonic": {
@@ -546,8 +546,8 @@
    "error": null,
    "count": 5,
    "fetched": 13,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Harvey": {
@@ -555,8 +555,8 @@
    "error": null,
    "count": 167,
    "fetched": 322,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 1
   },
   "Higgsfield": {
@@ -564,8 +564,8 @@
    "error": null,
    "count": 63,
    "fetched": 100,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Humans&": {
@@ -573,8 +573,8 @@
    "error": null,
    "count": 0,
    "fetched": 2,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Imbue": {
@@ -582,8 +582,8 @@
    "error": null,
    "count": 2,
    "fetched": 3,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Inception Labs": {
@@ -591,8 +591,8 @@
    "error": null,
    "count": 5,
    "fetched": 8,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Ineffable Intelligence": {
@@ -600,8 +600,8 @@
    "error": null,
    "count": 1,
    "fetched": 4,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Inflection AI": {
@@ -609,8 +609,8 @@
    "error": null,
    "count": 2,
    "fetched": 4,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Inherent": {
@@ -618,8 +618,8 @@
    "error": null,
    "count": 0,
    "fetched": 0,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Isara": {
@@ -627,8 +627,8 @@
    "error": null,
    "count": 0,
    "fetched": 0,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Isomorphic Labs": {
@@ -636,8 +636,8 @@
    "error": null,
    "count": 27,
    "fetched": 37,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Kyutai": {
@@ -645,8 +645,8 @@
    "error": null,
    "count": 1,
    "fetched": 1,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "LatchBio": {
@@ -654,8 +654,8 @@
    "error": null,
    "count": 24,
    "fetched": 53,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Legora": {
@@ -663,8 +663,8 @@
    "error": null,
    "count": 175,
    "fetched": 315,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Lila Sciences": {
@@ -672,8 +672,8 @@
    "error": null,
    "count": 54,
    "fetched": 94,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 1
   },
   "Liquid AI": {
@@ -681,8 +681,8 @@
    "error": null,
    "count": 14,
    "fetched": 21,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Longrun": {
@@ -690,8 +690,8 @@
    "error": null,
    "count": 4,
    "fetched": 6,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Luma AI": {
@@ -699,8 +699,8 @@
    "error": null,
    "count": 9,
    "fetched": 11,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Mercor": {
@@ -708,8 +708,8 @@
    "error": null,
    "count": 43,
    "fetched": 96,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Merge Labs": {
@@ -717,26 +717,26 @@
    "error": null,
    "count": 22,
    "fetched": 31,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 2
   },
   "Microsoft": {
    "ok": true,
    "error": null,
-   "count": 216,
-   "fetched": 1995,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
-   "phd": 0
+   "count": 213,
+   "fetched": 1934,
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
+   "phd": 1
   },
   "Midjourney": {
    "ok": true,
    "error": null,
    "count": 4,
    "fetched": 10,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Mind Robotics": {
@@ -744,8 +744,8 @@
    "error": null,
    "count": 12,
    "fetched": 34,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Mirendil": {
@@ -753,8 +753,8 @@
    "error": null,
    "count": 8,
    "fetched": 19,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Mistral AI": {
@@ -762,8 +762,8 @@
    "error": null,
    "count": 199,
    "fetched": 288,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 3
   },
   "Modal": {
@@ -771,8 +771,8 @@
    "error": null,
    "count": 38,
    "fetched": 71,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 1
   },
   "Modular": {
@@ -780,8 +780,8 @@
    "error": null,
    "count": 8,
    "fetched": 19,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Ndea": {
@@ -789,8 +789,8 @@
    "error": null,
    "count": 1,
    "fetched": 2,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "NewLimit": {
@@ -798,8 +798,8 @@
    "error": null,
    "count": 12,
    "fetched": 13,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Notion": {
@@ -807,8 +807,8 @@
    "error": null,
    "count": 105,
    "fetched": 174,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Nous Research": {
@@ -816,8 +816,8 @@
    "error": null,
    "count": 5,
    "fetched": 12,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Nscale": {
@@ -825,8 +825,8 @@
    "error": null,
    "count": 93,
    "fetched": 177,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 2
   },
   "Odyssey": {
@@ -834,8 +834,8 @@
    "error": null,
    "count": 13,
    "fetched": 26,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "OpenAI": {
@@ -843,8 +843,8 @@
    "error": null,
    "count": 522,
    "fetched": 892,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "OpenArt": {
@@ -852,8 +852,8 @@
    "error": null,
    "count": 23,
    "fetched": 33,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "OpenEvidence": {
@@ -861,8 +861,8 @@
    "error": null,
    "count": 0,
    "fetched": 0,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Outset": {
@@ -870,8 +870,8 @@
    "error": null,
    "count": 25,
    "fetched": 31,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Panthalassa": {
@@ -879,8 +879,8 @@
    "error": null,
    "count": 13,
    "fetched": 55,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 1
   },
   "Peec AI": {
@@ -888,8 +888,8 @@
    "error": null,
    "count": 20,
    "fetched": 35,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Periodic Labs": {
@@ -897,8 +897,8 @@
    "error": null,
    "count": 11,
    "fetched": 27,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Perplexity": {
@@ -906,8 +906,8 @@
    "error": null,
    "count": 67,
    "fetched": 148,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Physical Intelligence": {
@@ -915,8 +915,8 @@
    "error": null,
    "count": 11,
    "fetched": 40,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Physical Superintelligence": {
@@ -924,8 +924,8 @@
    "error": null,
    "count": 5,
    "fetched": 8,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Pika": {
@@ -933,8 +933,8 @@
    "error": null,
    "count": 5,
    "fetched": 12,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Poetiq": {
@@ -942,8 +942,8 @@
    "error": null,
    "count": 1,
    "fetched": 2,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Poolside": {
@@ -951,8 +951,8 @@
    "error": null,
    "count": 1,
    "fetched": 3,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Prime Intellect": {
@@ -960,8 +960,8 @@
    "error": null,
    "count": 21,
    "fetched": 33,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Radical Numerics": {
@@ -969,8 +969,8 @@
    "error": null,
    "count": 8,
    "fetched": 18,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Ramp": {
@@ -978,8 +978,8 @@
    "error": null,
    "count": 124,
    "fetched": 180,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Recursive Superintelligence": {
@@ -987,8 +987,8 @@
    "error": null,
    "count": 4,
    "fetched": 7,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Reflection AI": {
@@ -996,8 +996,8 @@
    "error": null,
    "count": 23,
    "fetched": 40,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Reka": {
@@ -1005,8 +1005,8 @@
    "error": null,
    "count": 3,
    "fetched": 3,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Retell AI": {
@@ -1014,8 +1014,8 @@
    "error": null,
    "count": 3,
    "fetched": 5,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Rhoda AI": {
@@ -1023,8 +1023,8 @@
    "error": null,
    "count": 18,
    "fetched": 44,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Ripple": {
@@ -1032,8 +1032,8 @@
    "error": null,
    "count": 40,
    "fetched": 95,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Rippling": {
@@ -1041,8 +1041,8 @@
    "error": null,
    "count": 195,
    "fetched": 429,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "River AI": {
@@ -1050,8 +1050,8 @@
    "error": null,
    "count": 8,
    "fetched": 22,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Rogo": {
@@ -1059,8 +1059,8 @@
    "error": null,
    "count": 73,
    "fetched": 97,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Runway": {
@@ -1068,8 +1068,8 @@
    "error": null,
    "count": 19,
    "fetched": 23,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Rystad Energy": {
@@ -1077,8 +1077,8 @@
    "error": null,
    "count": 4,
    "fetched": 6,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Sakana AI": {
@@ -1086,8 +1086,8 @@
    "error": null,
    "count": 49,
    "fetched": 72,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Sarvam AI": {
@@ -1095,8 +1095,8 @@
    "error": null,
    "count": 1,
    "fetched": 47,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Scale AI": {
@@ -1104,8 +1104,8 @@
    "error": null,
    "count": 85,
    "fetched": 151,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Scaled Cognition": {
@@ -1113,8 +1113,8 @@
    "error": null,
    "count": 3,
    "fetched": 5,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Serval": {
@@ -1122,8 +1122,8 @@
    "error": null,
    "count": 51,
    "fetched": 78,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Sierra": {
@@ -1131,8 +1131,8 @@
    "error": null,
    "count": 122,
    "fetched": 194,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Simile": {
@@ -1140,8 +1140,8 @@
    "error": null,
    "count": 11,
    "fetched": 18,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Skild AI": {
@@ -1149,8 +1149,8 @@
    "error": null,
    "count": 14,
    "fetched": 56,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "SSI": {
@@ -1158,8 +1158,8 @@
    "error": null,
    "count": 0,
    "fetched": 0,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Stability AI": {
@@ -1167,8 +1167,8 @@
    "error": null,
    "count": 1,
    "fetched": 5,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Stripe": {
@@ -1176,8 +1176,8 @@
    "error": null,
    "count": 484,
    "fetched": 727,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Subquadratic": {
@@ -1185,8 +1185,8 @@
    "error": null,
    "count": 2,
    "fetched": 4,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Suno": {
@@ -1194,8 +1194,8 @@
    "error": null,
    "count": 18,
    "fetched": 44,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Superhuman": {
@@ -1203,8 +1203,8 @@
    "error": null,
    "count": 34,
    "fetched": 69,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 2
   },
   "Surge AI": {
@@ -1212,8 +1212,8 @@
    "error": null,
    "count": 22,
    "fetched": 35,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Taste Labs": {
@@ -1221,8 +1221,8 @@
    "error": null,
    "count": 3,
    "fetched": 5,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Tencent": {
@@ -1230,17 +1230,17 @@
    "error": null,
    "count": 323,
    "fetched": 1924,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
-   "phd": 0
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
+   "phd": 4
   },
   "TensorWave": {
    "ok": true,
    "error": null,
    "count": 12,
    "fetched": 47,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Tessera Labs": {
@@ -1248,8 +1248,8 @@
    "error": null,
    "count": 16,
    "fetched": 31,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Thinking Machines Lab": {
@@ -1257,8 +1257,8 @@
    "error": null,
    "count": 27,
    "fetched": 54,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "TikTok": {
@@ -1266,8 +1266,8 @@
    "error": null,
    "count": 251,
    "fetched": 3522,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Together AI": {
@@ -1275,8 +1275,8 @@
    "error": null,
    "count": 38,
    "fetched": 81,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Tripo AI": {
@@ -1284,8 +1284,8 @@
    "error": null,
    "count": 14,
    "fetched": 20,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Typesafe": {
@@ -1293,8 +1293,8 @@
    "error": null,
    "count": 13,
    "fetched": 19,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Unconventional AI": {
@@ -1302,8 +1302,8 @@
    "error": null,
    "count": 6,
    "fetched": 32,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "VAST Data": {
@@ -1311,8 +1311,8 @@
    "error": null,
    "count": 150,
    "fetched": 270,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Veeda AI": {
@@ -1320,8 +1320,8 @@
    "error": null,
    "count": 5,
    "fetched": 15,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Verda": {
@@ -1329,8 +1329,8 @@
    "error": null,
    "count": 17,
    "fetched": 37,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Warp Sciences": {
@@ -1338,8 +1338,8 @@
    "error": null,
    "count": 8,
    "fetched": 15,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Waymo": {
@@ -1347,8 +1347,8 @@
    "error": null,
    "count": 120,
    "fetched": 309,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 2
   },
   "Wispr Flow": {
@@ -1356,8 +1356,8 @@
    "error": null,
    "count": 9,
    "fetched": 32,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "World Labs": {
@@ -1365,8 +1365,8 @@
    "error": null,
    "count": 0,
    "fetched": 0,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Xaira Therapeutics": {
@@ -1374,8 +1374,8 @@
    "error": null,
    "count": 7,
    "fetched": 7,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   },
   "Zyphra": {
@@ -1383,12 +1383,36 @@
    "error": null,
    "count": 10,
    "fetched": 16,
-   "checked": "2026-12-23T06:01:26Z",
-   "last_ok": "2026-12-23T06:01:26Z",
+   "checked": "2026-12-23T06:08:50Z",
+   "last_ok": "2026-12-23T06:08:50Z",
    "phd": 0
   }
  },
  "jobs": [
+  {
+   "id": "Microsoft:1970393557025048",
+   "org": "Microsoft",
+   "title": "Principal Applied Scientist- M365 Copilot",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557025048",
+   "location": "United States, Washington, Redmond; United States, California, Mountain View; United States, New York, New York",
+   "grade": "",
+   "unit": "Applied Sciences",
+   "posted": "2026-10-12",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "research",
+   "kind": "",
+   "regions": [
+    "us"
+   ],
+   "salary": "$165,600–$296,400/年（美国其他地区）；旧金山湾区及纽约市大都会区为 $220,800–$331,200/年",
+   "first_seen": "2026-12-23T06:08:50Z",
+   "title_zh": "首席应用科学家 - M365 Copilot",
+   "yoe": "学士 8 年以上相关经验；硕士 6 年以上相关经验；博士 5 年以上相关经验；或同等经验",
+   "summary": "负责设计和开发大语言模型及其子系统，为 M365 Copilot 的各类产品场景定制模型与架构，尤其是生成式 AI 的定制方案。同时与研究和工程团队协作，推动从利益相关方对齐、模型构建到方案落地的全过程，并指导团队进行设计评审与代码质量把控。",
+   "no_jd": false,
+   "degree": "学士（计算机、统计、计量经济学、电气或计算机工程等相关领域）需 8 年以上相关经验；硕士需 6 年以上；博士需 5 年以上；或同等经验（必需）"
+  },
   {
    "id": "OpenAI:a419f833-613c-4530-9c34-bcd578cd27c3",
    "org": "OpenAI",
@@ -79164,7 +79188,7 @@
    "title_zh": "机器人学习研究员",
    "yoe": "",
    "summary": "",
-   "no_jd": false,
+   "no_jd": true,
    "degree": ""
   },
   {
@@ -79188,7 +79212,7 @@
    "title_zh": "研究工程师（数据与基础设施）",
    "yoe": "",
    "summary": "",
-   "no_jd": false,
+   "no_jd": true,
    "degree": ""
   },
   {
@@ -79212,7 +79236,7 @@
    "title_zh": "机器人运营（合同制）",
    "yoe": "",
    "summary": "",
-   "no_jd": false,
+   "no_jd": true,
    "degree": ""
   },
   {
@@ -79236,7 +79260,7 @@
    "title_zh": "产品",
    "yoe": "",
    "summary": "",
-   "no_jd": false,
+   "no_jd": true,
    "degree": ""
   },
   {
@@ -81512,13 +81536,13 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$142,800–$274,800/年（IC5，美国其他地区）；$165,600–$296,400/年（IC6，美国其他地区）；旧金山湾区及纽约市大都会区另有较高区间（IC5 $188,000–$304,200；IC6 $220,800–$331,200）",
    "first_seen": "2026-12-22T05:47:07Z",
    "title_zh": "技术成员 - 负责任 AI（CoreAI）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "学士（计算机或相关技术专业）+ 6 年以上技术工程经验；或同等经验（必需）",
+   "summary": "负责原型开发与迭代负责任 AI 工具和能力，帮助开发者安全、负责任地大规模构建和部署 AI。同时跨产品协调功能、发布计划与交付，并推动服务的可用性、可靠性与可观测性提升。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士（计算机或相关技术专业）且 6 年以上技术工程经验，或同等经验（必需）"
   },
   {
    "id": "Mirendil:8cc02441-3d2e-451c-b39e-3b95ef8b20f3",
@@ -88548,8 +88572,8 @@
    "salary": "",
    "first_seen": "2026-12-22T05:47:07Z",
    "title_zh": "UI/UX 设计师（国防）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "Web／业务应用 UI/UX 设计实务经验约 5 年以上（目安）（必需）",
+   "summary": "负责防卫与情报领域 AI 解决方案的用户体验，从现场调研、业务流程梳理到界面与交互设计、原型验证和实现，并让人类能够理解、监督并介入 AI 的建议。同时在离线、低带宽及多种终端环境下，与 SWE、FDE 等协作完成规格制定、实现评审与上线后改进。",
    "no_jd": false,
    "degree": ""
   },
@@ -88572,8 +88596,8 @@
    "salary": "",
    "first_seen": "2026-12-22T05:47:07Z",
    "title_zh": "UI/UX 设计师（企业）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "Web 或业务应用的 UI 设计与 UX 设计实务经验 5 年以上（预估）（必需）",
+   "summary": "负责企业客户解决方案的用户体验，涵盖 UX 研究、UI 设计、原型制作及设计系统的运营，将用户洞察转化为可用的界面。同时与工程师、研究人员及客户协作，推动产品从立项到成长阶段的持续改进，并兼顾业务价值。",
    "no_jd": false,
    "degree": ""
   },
@@ -88588,7 +88612,7 @@
    "posted": "2026-03-18",
    "deadline": "",
    "deadline_at": "",
-   "salary": "",
+   "salary": "$200,000–$400,000 USD（未注明周期）",
    "track": "eng",
    "kind": "",
    "regions": [
@@ -88597,9 +88621,9 @@
    "first_seen": "2026-12-22T05:47:07Z",
    "title_zh": "研究－技术人员",
    "yoe": "",
-   "summary": "",
+   "summary": "负责训练、评估、部署和监控模拟人类行为的模型，在 GPU 上设计严谨的实验并验证结果，使模拟结果在统计上可信。同时复现和改进前沿论文，并负责从研究假设到生产可用模型的全流程。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学术背景（计算机、数学、统计、深度学习、计算社会科学或相关领域）（优先）"
   },
   {
    "id": "Skild AI:5434806008",
@@ -88617,11 +88641,11 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$100,000–$300,000 USD（未注明周期）",
    "first_seen": "2026-12-22T05:47:07Z",
    "title_zh": "商务拓展负责人，企业仓储机器人",
-   "yoe": "",
-   "summary": "",
+   "yoe": "B2B 外呼开发（SDR、BDR 或商务拓展）经验 3 年以上，面向企业客户（优先）",
+   "summary": "负责搭建面向 AMR 机器人车队（RaaS）的主动外呼获客体系，主动联系 3PL、零售商、电商和零部件分销商等企业客户并建立销售线索。同时研究目标客户、进行首次探索性沟通与资格判断，并将合格线索交接给客户经理，跟踪线索和管线指标。",
    "no_jd": false,
    "degree": ""
   },
@@ -88641,13 +88665,13 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$100,000–$300,000 USD（未注明周期）",
    "first_seen": "2026-12-22T05:47:07Z",
    "title_zh": "深度学习操作工程师",
    "yoe": "",
-   "summary": "",
+   "summary": "负责设计、实现和优化用于机器人操作的深度学习模型，使机器人能够智能交互并适应环境。同时对操作过程进行建模，支持仿真、规划和控制，并与推理、部署团队协作，将模型集成到机器人平台上。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、机器人、机械工程或相关领域的学士、硕士或更高学位，或同等实践经验（优先）"
   },
   {
    "id": "Skild AI:5435633008",
@@ -88665,11 +88689,11 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$150,000 USD（基本薪资，未注明周期）；另含 OTE 及不封顶的浮动奖金",
    "first_seen": "2026-12-22T05:47:07Z",
    "title_zh": "企业客户经理 - 仓储机器人（北美）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "企业级配额销售经验 5 年以上，且业绩持续达到或超过目标（优先）",
+   "summary": "负责北美地区大型履约与配送企业的新业务拓展，销售 AMR 机器人车队的 RaaS 订阅方案。同时独立建立销售管线，主导多方利益相关者评估、订阅协议结构设计与谈判，直至签约。",
    "no_jd": false,
    "degree": ""
   },
@@ -88689,13 +88713,13 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$100,000–$300,000 USD（未注明周期）",
    "first_seen": "2026-12-22T05:47:07Z",
    "title_zh": "资深工业设计师",
-   "yoe": "",
-   "summary": "",
+   "yoe": "工业设计相关经验 7 年以上，并有机器人、自动化或硬件方向作品集（优先）",
+   "summary": "负责机器人系统从概念到量产的工业设计策略，通过草图、CAD 模型和原型推进设计，并确保可制造性。同时定义材料、表面处理与人机工学，开展用户研究与可用性测试，并向管理层汇报设计方案。",
    "no_jd": false,
-   "degree": ""
+   "degree": "工业设计、产品设计或相关专业的学士或硕士（优先）"
   },
   {
    "id": "Skild AI:5435617008",
@@ -88713,11 +88737,11 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$150,000–$200,000 USD（未注明周期）",
    "first_seen": "2026-12-22T05:47:07Z",
    "title_zh": "营销负责人 – 企业仓储机器人",
-   "yoe": "",
-   "summary": "",
+   "yoe": "B2B 企业营销经验 5 年以上，且直接对管线目标负责（优先）",
+   "summary": "负责北美和欧洲、中东及非洲（EMEA）企业销售的营销体系，包括需求开发、ABM 项目、定位与信息传递。同时制作销售资料、竞品材料和展会活动，并与销售团队协作，以合格商机和成交收入衡量成效。",
    "no_jd": false,
    "degree": ""
   },
@@ -88737,13 +88761,13 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$100,000–$300,000 USD（未注明周期）",
    "first_seen": "2026-12-22T05:47:07Z",
    "title_zh": "首席销售工程师－仓储机器人系统",
-   "yoe": "",
-   "summary": "",
+   "yoe": "7 年以上（优先）；Preferred 中要求销售工程、解决方案工程或仓储自动化、物料搬运、供应链技术等系统工程经验",
+   "summary": "负责为每笔企业交易建立并维护仓储机器人系统的量化建模与系统设计，包括吞吐量仿真、人力替代分析和 ROI 模型，并给出有据可依的方案建议。同时担任市场团队与工程、产品团队之间的核心反馈渠道，主导客户技术发现与设计评审，并与客户executive方沟通。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士（工业工程、机械工程、供应链或相关技术专业）（优先）；硕士或 MBA 为加分项"
   },
   {
    "id": "Skild AI:4407015008",
@@ -88761,13 +88785,13 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$100,000–$300,000 USD（未注明周期）",
    "first_seen": "2026-12-22T05:47:07Z",
    "title_zh": "研究工程师",
    "yoe": "",
-   "summary": "",
+   "summary": "开发并实现用于训练和优化通用机器人基础模型的新算法，并设计可扩展系统，将研究原型推进为可部署的方案。同时开展感知、机器人、强化/模仿学习等跨学科前沿研究，与多学科团队协作，把研究成果优化到真实机器人系统中。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、机器人、工程或相关领域的学士、硕士或博士，或同等实践经验（优先）"
   },
   {
    "id": "Skild AI:4091494008",
@@ -88785,13 +88809,13 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$100,000–$300,000 USD（未注明周期）",
    "first_seen": "2026-12-22T05:47:07Z",
    "title_zh": "研究工程师，后训练与部署",
    "yoe": "",
-   "summary": "",
+   "summary": "对 Skild 基础模型进行后训练和评估，并开发框架持续改进机器人在真实环境中的行为。同时与客户和产品团队合作，负责现场部署的场景搭建、数据采集以及全栈软硬件部署，并构建测试与评估流程。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、机器人、工程或相关领域的学士、硕士或博士，或同等实践经验（优先）"
   },
   {
    "id": "Skild AI:4133795008",
@@ -88809,13 +88833,13 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$100,000–$300,000 USD（未注明周期）",
    "first_seen": "2026-12-22T05:47:07Z",
    "title_zh": "研究科学家",
    "yoe": "",
-   "summary": "",
+   "summary": "开发训练通用机器人基础模型的新算法与方法，并开展感知、机器人、强化/模仿学习等跨学科前沿研究。同时负责大规模系统与大规模模型训练工作，推动研究成果转化为实际应用。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、机器人、工程或相关领域的博士，或同等实践经验（优先）"
   },
   {
    "id": "Skild AI:4782103008",
@@ -88833,11 +88857,11 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$25–$30 USD（未注明周期）",
    "first_seen": "2026-12-22T05:47:07Z",
    "title_zh": "机器人操作员",
    "yoe": "",
-   "summary": "",
+   "summary": "操作机器人系统执行指定任务（如打包、插装、装配等），并按既定流程进行遥操作和数据采集。同时保持操作的效率、安全与指令准确性，并与主管和团队负责人协作优化工作流程。",
    "no_jd": false,
    "degree": ""
   },
@@ -88857,11 +88881,11 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$18–$20 USD（未注明周期）",
    "first_seen": "2026-12-22T05:47:07Z",
    "title_zh": "机器人操作员，匹兹堡",
    "yoe": "",
-   "summary": "",
+   "summary": "在机器人上执行指定任务（如打包、插装、装配等），并按既定流程进行遥操作和数据采集，保持操作的效率、安全与指令准确性。同时与主管和团队负责人协作优化工作流程，并遵守公司行为与绩效标准。",
    "no_jd": false,
    "degree": ""
   },
@@ -88881,11 +88905,11 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$100,000–$300,000 USD（未注明周期）",
    "first_seen": "2026-12-22T05:47:07Z",
    "title_zh": "高级机器人动画师",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上专业动画经验（影视/VFX、游戏或机器人领域），或同等资深经验（优先）",
+   "summary": "使用 Maya 或 Blender，通过关键帧、程序化和动作捕捉技术制作机器人动作，负责绑定、动画和多机器人序列等表演编排。同时与机器人工程师合作，把动作从数字内容制作流程落地到真实硬件，并构建支持仿真与机器学习的动作库和重定向工具。",
    "no_jd": false,
    "degree": ""
   },
@@ -88905,13 +88929,13 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$70,000–$150,000 USD（未注明周期）",
    "first_seen": "2026-12-22T05:47:07Z",
    "title_zh": "支持工程师",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上原型、开发或失效分析实验室经验（与机电一体化、电气或机械工程等学位搭配，优先）",
+   "summary": "负责机器人与自动驾驶平台的车队运行维护，排查并修复机电故障，运行从入库到返修的维修/RMA 流程，并通过日志和遥测数据区分硬件与软件故障、撰写根因报告。同时参与新硬件从概念到验证的原型开发，包括 CAD 设计、夹具与线束制作、调试和测试。",
    "no_jd": false,
-   "degree": ""
+   "degree": "机电一体化、电气或机械工程或相关领域的学士或硕士（优先）"
   },
   {
    "id": "Skild AI:5458886008",
@@ -88929,13 +88953,13 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$100,000–$300,000 USD（未注明周期）",
    "first_seen": "2026-12-22T05:47:07Z",
    "title_zh": "技术项目经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上硬件和/或软件产品技术项目管理经验（优先）",
+   "summary": "负责把机器人部署到新客户现场、新应用和新机器人类型的项目交付，统筹产品发布、硬件制造和客户部署等并行项目的计划、跟踪和里程碑。同时协调工程、产品和运营之间的依赖关系，尽早暴露进度与技术风险，向领导层呈现权衡方案，并维护 Linear、Notion 等项目管理工具和仪表板。",
    "no_jd": false,
-   "degree": ""
+   "degree": "工程、计算机或相关技术领域学士，或同等实践经验（优先）"
   },
   {
    "id": "Subquadratic:b58ac8ec-890e-4fa7-a306-07176774cc91",
@@ -88957,7 +88981,7 @@
    "first_seen": "2026-12-22T05:47:07Z",
    "title_zh": "办公体验协调员",
    "yoe": "",
-   "summary": "",
+   "summary": "负责旧金山办公室的日常运营，包括开门维护、接待访客、处理包裹邮件、对接楼宇管理和工程维修请求，以及订购办公用品和组织团队活动。同时协助搬迁至旧金山的员工安顿生活，包括代为看房、分享本地信息，并担任新人的首要联络人。",
    "no_jd": false,
    "degree": ""
   },
@@ -88980,8 +89004,8 @@
    ],
    "first_seen": "2026-12-22T05:47:07Z",
    "title_zh": "开发者关系",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5+ 年（开发者关系、内容创作或产品/工程相关经验）",
+   "summary": "作为公司首位开发者关系人员，通过社交媒体、线上线下活动以及大量技术内容（演示、教程、快速入门指南、示例应用等）帮助开发者发现、接入并用好 SubQ 产品，并搭建开发者社区。 同时负责管理创作者合作计划、与其他公司的 DevRel 团队协作，并将开发者反馈转化为产品与信息传递方面的洞察。",
    "no_jd": false,
    "degree": ""
   },
@@ -89005,7 +89029,7 @@
    "first_seen": "2026-12-22T05:47:07Z",
    "title_zh": "AI工程师",
    "yoe": "",
-   "summary": "",
+   "summary": "主导 AI/ML 项目从问题定义到交付的全过程，并影响技术方向与路线图，与产品、工程和设计团队合作交付高影响力的模型。 实际动手改进 LLM（包括后训练、推理优化、评测体系、训练流程与模型服务），并指导团队成员提升整体水平。",
    "no_jd": false,
    "degree": ""
   },
@@ -89029,7 +89053,7 @@
    "first_seen": "2026-12-22T05:47:07Z",
    "title_zh": "RL环境架构师",
    "yoe": "",
-   "summary": "",
+   "summary": "设计、搭建并管理智能体学习所用的模拟环境，包括模块化框架、API、课程结构，以及可配置的奖励与终止机制。 制定数据质量与可复现性标准（如覆盖率指标、不变性检查、轨迹审计），监控并缓解奖励黑客、模式坍塌等问题，并与研究人员合作把真实任务转化为可训练的仿真环境。",
    "no_jd": false,
    "degree": ""
   },
@@ -89052,10 +89076,10 @@
    "salary": "",
    "first_seen": "2026-12-22T05:47:07Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 5 年云计算或 AI 服务销售经验（此项为必备要求）；工作经验：五年以上工作经验",
+   "summary": "在东南亚市场挖掘线索、开拓客户，识别大模型及云业务的战略销售机会，维护与企业关键决策人的高价值关系并主导合同谈判。 负责制定战略客户计划、销售预测与报告，并与解决方案架构团队协作，为客户定制腾讯云大模型（Token/MaaS）及云产品方案。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机科学或相关专业本科及以上学历"
   },
   {
    "id": "Tencent:2135168482092961792",
@@ -89073,13 +89097,13 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$110,000–$207,200/年",
    "first_seen": "2026-12-22T05:47:07Z",
    "title_zh": "LLM推理平台工程师",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上后端开发、云原生工程、SRE 或 AI 基础设施经验，其中至少 1 年为在线 LLM 推理服务的生产部署、调优或运维经验",
+   "summary": "负责将文本及多模态模型集成到 vLLM、SGLang 等推理引擎上，管理容器化部署、灰度发布、扩缩容与回滚，并优化 CI/CD 发布流程。 开展端到端性能分析与优化（如 TTFT、吞吐量、AI 芯片利用率），搭建监控、容量与成本治理体系，并主导故障定位、事故复盘与容灾演练。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机科学、人工智能、电子信息或相关专业本科及以上学历"
   },
   {
    "id": "TikTok:7704852116641188149",
@@ -89100,10 +89124,10 @@
    "salary": "",
    "first_seen": "2026-12-22T05:47:07Z",
    "title_zh": "Applied 科学家 - 隐私创新实验室",
-   "yoe": "",
-   "summary": "",
+   "yoe": "硕士需 2 年以上工业界应用研究经验（博士未注明年限）",
+   "summary": "负责多模态理解研究（图像、视频、音频与文本），从提出问题、构建数据、训练与评测模型，到将模型交付上线的全流程。 重点方向包括 AIGC 检测与可解释性、合成数据生成、智能体安全与隐私保护，以及对生成式与智能体系统的红队测试。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机科学、电子工程或相关领域博士；或硕士加 2 年以上工业界应用研究经验（最低要求）"
   },
   {
    "id": "Tripo AI:7714178152759216394",
@@ -89124,8 +89148,8 @@
    "salary": "",
    "first_seen": "2026-12-22T05:47:07Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "建议具备 5–8 年或更长时间的教育科技、SaaS、生态合作或国际业务经验（年限仅作参考）",
+   "summary": "建设教育内容产品与内容中台，运营 Masterclass、Train the Trainer、Certification 等项目，负责课程开发、考试上线与销售包装。 同时维护 EDU 落地页与内容运营，建立院校全生命周期管理体系，并推动教育业务收入增长。",
    "no_jd": false,
    "degree": ""
   },
@@ -89148,8 +89172,8 @@
    "salary": "",
    "first_seen": "2026-12-22T05:47:07Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上国内 B端 企业级服务或 SaaS 产品销售经验",
+   "summary": "负责游戏、影视动画、桌面制造、潮玩设计及 XR 等国内核心行业的主动获客，并承接入站线索，推动从技术对接、商务谈判到合同签署及首年回款的全周期闭环。 作为独立的技术顾问式销售进行产品演示与方案宣讲，并在关键节点将客户平稳交接给客户成功（CSM）团队。",
    "no_jd": false,
    "degree": ""
   },
@@ -89172,8 +89196,8 @@
    "salary": "",
    "first_seen": "2026-12-22T05:47:07Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上海外 B端 企业级服务或 SaaS 产品销售经验",
+   "summary": "负责游戏、影视动画、桌面制造、潮玩设计及 XR 等核心行业的全球市场开拓，通过主动出击获客并承接入站线索，推动从技术对接、商务谈判到合同签署及首年回款的全周期闭环。 作为独立的技术顾问式销售进行产品演示与方案宣讲，并在关键节点将客户平稳交接给客户成功（CSM）团队。",
    "no_jd": false,
    "degree": ""
   },
@@ -89197,9 +89221,9 @@
    "first_seen": "2026-12-22T05:47:07Z",
    "title_zh": "区域社区与增长经理",
    "yoe": "",
-   "summary": "",
+   "summary": "在 Discord、Reddit 等平台及本地社交渠道搭建并发展本地创作者社区，推动用户获取、留存与口碑传播。 负责招募并维护创作者、工作室、版主与社区领袖，组织线下活动与内容合作，并将本地社区与市场反馈传递给产品和增长团队。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，并具备社区管理、创作者运营、增长营销、合作或区域运营经验（必需）"
   },
   {
    "id": "Tripo AI:7661904003224340779",
@@ -89220,8 +89244,8 @@
    "salary": "",
    "first_seen": "2026-12-22T05:47:07Z",
    "title_zh": "高级联盟与合作伙伴经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "8 年以上联盟营销或商务拓展经验，其中至少 5 年专注欧洲市场",
+   "summary": "负责管理欧洲联盟营销生态，挑选适合各市场与合作伙伴层级的平台和合作模式，并招募、激活和维护媒体、比价网站、3D 与游戏等领域的优质联盟伙伴。同时负责联盟营销策略的执行与效果追踪，设计激励方案并推动本地推广活动。",
    "no_jd": false,
    "degree": ""
   },
@@ -89245,7 +89269,7 @@
    "first_seen": "2026-12-22T05:47:07Z",
    "title_zh": "区域自然增长与创作者营销负责人",
    "yoe": "",
-   "summary": "",
+   "summary": "负责搭建 Tripo 在本地的创作者生态，通过创作者营销、社区运营、社交媒体与 KOL 合作推动自然增长。同时执行本地化的市场推广活动，并借助线下活动与市场洞察提升品牌在创作者圈层的影响力。",
    "no_jd": false,
    "degree": ""
   },
@@ -89268,8 +89292,8 @@
    "salary": "",
    "first_seen": "2026-12-22T05:47:07Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上云计算、大型 ICT 或知名 SaaS/PaaS 企业的渠道销售与生态合作伙伴拓展经验",
+   "summary": "负责与全球云厂商（如 AWS Marketplace、阿里云、GCP、Azure）开展生态共建与联合销售，并搭建 C 端设计流量与传统渠道矩阵。同时与硬件及软件厂商共同定义软硬件一体化方案，设计分润机制并主导商业谈判。",
    "no_jd": false,
    "degree": ""
   },
@@ -89293,9 +89317,9 @@
    "first_seen": "2026-12-22T05:47:07Z",
    "title_zh": "区域运营经理",
    "yoe": "",
-   "summary": "",
+   "summary": "负责通过 Discord、Reddit 等平台建设本地创作者社区，推动用户获取、活跃与留存。同时招募并维护创作者、工作室等合作伙伴，代表公司参与线下活动，执行本地化营销并收集市场反馈。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士或以上，并具备社区管理、创作者运营、增长营销、合作伙伴或区域运营相关经验（必需）"
   },
   {
    "id": "Tripo AI:7644837556366969124",
@@ -89317,9 +89341,9 @@
    "first_seen": "2026-12-22T05:47:07Z",
    "title_zh": "研究工程师－推理加速",
    "yoe": "",
-   "summary": "",
+   "summary": "研究生成式模型、3D 模型及大规模世界模型推理的加速与部署优化技术，设计并实现高效的推理加速方案以支持工业级部署。同时总结加速技术与工程方法，推动知识产权产出及内外部技术交流。",
    "no_jd": false,
-   "degree": ""
+   "degree": "硕士或以上（必需）；相关工业或科研实践经验优先"
   },
   {
    "id": "Tripo AI:7644836973392021779",
@@ -89341,9 +89365,9 @@
    "first_seen": "2026-12-22T05:47:07Z",
    "title_zh": "高级研究科学家，3D 视觉与图形学",
    "yoe": "",
-   "summary": "",
+   "summary": "负责下一代 3D 视觉与神经图形学的前瞻性研究，确定高保真渲染、AI 原生 3D 表示及大规模复杂场景智能生成等核心技术方向。同时主导高性能研究系统的开发，并牵头高水平学术研究与国际学术合作。",
    "no_jd": false,
-   "degree": ""
+   "degree": "硕士或以上（必需）；在顶级学术会议的杰出发表记录极为有利"
   },
   {
    "id": "Tripo AI:7644836583556434195",
@@ -89365,9 +89389,9 @@
    "first_seen": "2026-12-22T05:47:07Z",
    "title_zh": "研究科学家，3D 生成",
    "yoe": "",
-   "summary": "",
+   "summary": "开展 3D 生成技术的基础与应用研究，聚焦工业级 3D 资产生成、大规模场景合成与高保真 3D 内容创作。同时开发高标准的 3D 生成原型，推动交互式 3D 内容生产流程的落地，并在顶级会议与期刊发表论文。",
    "no_jd": false,
-   "degree": ""
+   "degree": "硕士或以上（必需）；在顶级计算机视觉与图形学会议的发表记录强烈优先"
   },
   {
    "id": "Tripo AI:7644835146454518079",
@@ -89389,9 +89413,9 @@
    "first_seen": "2026-12-22T05:47:07Z",
    "title_zh": "研究科学家，世界模型",
    "yoe": "",
-   "summary": "",
+   "summary": "开展生成式世界模型的基础与应用研究，重点关注视频驱动与智能体驱动的交互式世界模拟、长时序一致性建模及时空因果推理。同时开发稳健的世界模型研究原型，并与国际顶尖研究机构保持长期学术合作。",
    "no_jd": false,
-   "degree": ""
+   "degree": "硕士或以上（必需）；在相关领域拥有高质量同行评审论文发表记录者极为优先"
   },
   {
    "id": "Tripo AI:7610282924281989419",
@@ -89413,7 +89437,7 @@
    "first_seen": "2026-12-22T05:47:07Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责构建全球 GPU 算力集群与任务调度平台，解决显存隔离、冷启动与排队策略等推理难题，并设计跨区域高可用与容灾架构。同时推进推理成本优化，并搭建 CI/CD、模型训练与评测等 AI 研发效能平台。",
    "no_jd": false,
    "degree": ""
   },
@@ -89436,8 +89460,8 @@
    "salary": "",
    "first_seen": "2026-12-22T05:47:07Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上工作经验及行业背景（游戏、影视动画、桌面制造设备、潮玩设计等）",
+   "summary": "作为连接市场与研发的技术桥梁，为游戏、影视、桌面制造等行业客户提供从 API 接入、联调测试到上线的端到端交付指导，并设计高并发、高可用的集成架构。同时沉淀行业解决方案白皮书与标准化交付 SKU，并将客户需求转化为产品与算法迭代计划。",
    "no_jd": false,
    "degree": ""
   },
@@ -89461,9 +89485,9 @@
    "first_seen": "2026-12-22T05:47:07Z",
    "title_zh": "AI 系统，语言与推理模型",
    "yoe": "",
-   "summary": "",
+   "summary": "该岗位负责设计、训练和扩展适配非常规计算硬件的语言与推理基础模型，如 Transformer、状态空间模型和扩散/流模型。工作重点是重新思考序列建模，使其贴合硅器件的连续时间动力学，并与硬件设计师共同优化模型架构。",
    "no_jd": false,
-   "degree": ""
+   "degree": "硕士或博士，或同等研究/项目经验（必需，限定量化相关领域）"
   },
   {
    "id": "Unconventional AI:4272105009",
@@ -89485,9 +89509,9 @@
    "first_seen": "2026-12-22T05:47:07Z",
    "title_zh": "AI 系统，模型优化",
    "yoe": "",
-   "summary": "",
+   "summary": "该岗位负责打通从模型架构到物理芯片的路径，包括面向非常规硬件的训练技术、量化/稀疏化/蒸馏等优化策略以及性能与能耗建模。同时需要编写与优化 GPU 内核（CUDA、Triton 等），并在模型架构师与硬件、基础设施团队之间充当翻译。",
    "no_jd": false,
-   "degree": ""
+   "degree": "硕士或博士，或同等研究/项目经验（必需，限定量化相关领域）"
   },
   {
    "id": "Unconventional AI:4077183009",
@@ -89509,9 +89533,9 @@
    "first_seen": "2026-12-22T05:47:07Z",
    "title_zh": "AI 理论",
    "yoe": "",
-   "summary": "",
+   "summary": "该岗位以第一性原理开展前沿研发，包括非线性动力系统的理论建模、仿真、算法开发以及软硬件协同设计与实验验证。工作还包括分析系统稳定性与噪声鲁棒性，并构建实用工具支持研究。",
    "no_jd": false,
-   "degree": ""
+   "degree": "量化相关领域（物理、计算机、电气工程、应用数学等）的卓越技术能力（必需）；硕士或博士，或同等研究/项目经验（强烈优先）"
   },
   {
    "id": "Unconventional AI:4327049009",
@@ -89533,9 +89557,9 @@
    "first_seen": "2026-12-22T05:47:07Z",
    "title_zh": "AI 理论与系统，算法与模型",
    "yoe": "",
-   "summary": "",
+   "summary": "该岗位负责设计并扩展结合新型计算原语与传统神经网络组件的模型架构，覆盖图像生成、语言推理、视频和世界模型。主要工作包括研究扩散、流模型、神经 ODE 等，建立适配新型硬件的缩放规律，并将模型需求转化为系统与硬件的规格。",
    "no_jd": false,
-   "degree": ""
+   "degree": "硕士或博士，或同等研究/项目经验（必需，限定量化相关领域）"
   },
   {
    "id": "Unconventional AI:4471125009",
@@ -89556,10 +89580,10 @@
    "salary": "",
    "first_seen": "2026-12-22T05:47:07Z",
    "title_zh": "技术项目经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "10+ 年技术项目管理经验（硅片、系统或机器学习基础设施领域）",
+   "summary": "该岗位负责推动测试芯片项目从架构探索到流片、调试和表征的全流程，并管理约每四个月一次的流片节奏。同时协调硅片、架构、系统与软件团队的协同开发进度与依赖关系，搭建支持快速迭代的项目基础设施。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士或硕士，计算机科学、电气工程或相关领域（必需）"
   },
   {
    "id": "Veeda AI:9c6dea15-79bf-475c-9629-037f5e9eb4c8",
@@ -89582,9 +89606,9 @@
    "first_seen": "2026-12-22T05:47:07Z",
    "title_zh": "技术成员 - 世界模型",
    "yoe": "",
-   "summary": "",
+   "summary": "该岗位负责设计、训练并扩展面向视觉与空间模态的生成式和预测式世界模型。工作还包括提升时序建模的一致性与泛化能力、探索后训练与效率优化，并开发严格的评估方法以指导建模和数据决策。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、工程或相关技术领域博士学位，或同等经验（必需）"
   },
   {
    "id": "Veeda AI:5c06295f-f013-4e36-bac2-b89b505fe14d",
@@ -89597,7 +89621,7 @@
    "posted": "2026-12-22",
    "deadline": "",
    "deadline_at": "",
-   "salary": "",
+   "salary": "CAD $80,000–$110,000/年",
    "track": "other",
    "kind": "",
    "regions": [
@@ -89606,7 +89630,7 @@
    "first_seen": "2026-12-22T05:47:07Z",
    "title_zh": "IT管理员",
    "yoe": "",
-   "summary": "",
+   "summary": "该岗位负责日常 IT 运维，包括管理编程智能体许可证和内部软件订阅、处理 IT 工单与用户支持。同时负责安全补丁与维护、办公网络和工作站配置，以及通过 MDM 管理设备的生命周期。",
    "no_jd": false,
    "degree": ""
   },
@@ -89630,7 +89654,7 @@
    "first_seen": "2026-12-22T05:47:07Z",
    "title_zh": "技术成员 - AI 智能体系统",
    "yoe": "",
-   "summary": "",
+   "summary": "该岗位负责构建和运营可承担大量软件工程任务的智能体及其运行框架，并搭建多智能体协作基础设施（任务分解、共享上下文、工具访问与交接）。同时将智能体工作流接入代码仓库、CI、仿真与部署系统，并评估智能体通信与协调策略是否真正改善结果。",
    "no_jd": false,
    "degree": ""
   },
@@ -89654,7 +89678,7 @@
    "first_seen": "2026-12-22T05:47:07Z",
    "title_zh": "技术成员 - 后训练",
    "yoe": "",
-   "summary": "",
+   "summary": "该岗位负责后训练闭环，从识别能力缺口、构建评估、开发数据、强化学习训练到上线反馈全程负责。主要目标是提升机器人与基础模型系统的能力、可靠性和性能，并搭建快速、可复现的实验体系。",
    "no_jd": false,
    "degree": ""
   },
@@ -89678,7 +89702,7 @@
    "first_seen": "2026-12-22T05:47:07Z",
    "title_zh": "技术成员 - AI 训练数据",
    "yoe": "",
-   "summary": "",
+   "summary": "该岗位负责制定模型训练数据策略，统筹开放数据、合成数据、强化学习轨迹、专家反馈和实验室执行数据的获取与生成。同时搭建数据流水线、标注与质检工作流，并以数据带来的实际能力提升来衡量成效。",
    "no_jd": false,
    "degree": ""
   },
@@ -89698,11 +89722,11 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$251,000–$310,000 USD（基本薪资，美国地区；未注明周期）",
    "first_seen": "2026-12-22T05:47:07Z",
    "title_zh": "Staff 技术负责人，ML推理可扩展性",
-   "yoe": "",
-   "summary": "",
+   "yoe": "6 年以上专业软件工程经验",
+   "summary": "该岗位负责构建并主导 Waymo 的 ML 数据基础设施与推理平台，支撑全平台的 ML 数据飞轮，包括统一特征存储以及 Gemini 等模型的推理服务。负责带领并指导工程师团队，与建模团队协作，将基础模型接入数据与推理体系。",
    "no_jd": false,
    "degree": ""
   },
@@ -89725,10 +89749,10 @@
    "salary": "",
    "first_seen": "2026-12-21T12:13:06Z",
    "title_zh": "Applied 科学家 - 基于模仿与强化学习的灵巧操作，RIVR，RIVR",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上（硕士）；博士学位无年限要求",
+   "summary": "该岗位主要研究基于模仿学习和强化学习的灵巧操作策略，用于包裹抓取放置和门把手开启等任务。同时评估从平行夹爪到多指手的末端执行器方案，搭建示教数据管线，并在真机上验证策略、缩小仿真与现实的差距。",
    "no_jd": false,
-   "degree": ""
+   "degree": "机器人学、机器学习、计算机科学或相关领域博士；或硕士加 3 年以上行业或研究经验"
   },
   {
    "id": "Amazon:10634151",
@@ -89749,10 +89773,10 @@
    "salary": "",
    "first_seen": "2026-12-21T12:13:06Z",
    "title_zh": "Applied 科学家 - 移动式足轮/移动操作强化学习，RIVR，RIVR",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上（硕士）；博士学位无年限要求",
+   "summary": "该岗位主要用强化学习训练轮腿机器人的全身协同控制策略，使其在移动中同时完成开门、取放包裹并保持平衡。工作还包括搭建仿真环境与基准任务，并通过域随机化等方法实现从仿真到真机的迁移。",
    "no_jd": false,
-   "degree": ""
+   "degree": "机器人学、机器学习、计算机科学或相关领域博士；或硕士加 3 年以上行业或研究经验"
   },
   {
    "id": "Amazon:10634147",
@@ -89773,10 +89797,10 @@
    "salary": "",
    "first_seen": "2026-12-21T12:13:06Z",
    "title_zh": "高级应用科学家，机器人运动学习（集群规模），RIVR",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上相关研究或行业经验（博士）；10 年以上相关研究或行业经验（硕士）",
+   "summary": "该岗位负责领导机器人运动控制的长期研究方向，识别从少量机器人扩展到大规模车队时面临的挑战并制定优先级路线图。同时指导应用科学家，并与部署、硬件和自主性团队协调，使路线图对齐产品需求。",
    "no_jd": false,
-   "degree": ""
+   "degree": "机器人学、机器学习、计算机科学或相关领域博士并具 5 年以上相关经验；或硕士并具 10 年以上相关经验"
   },
   {
    "id": "Amazon:10634142",
@@ -89797,10 +89821,10 @@
    "salary": "",
    "first_seen": "2026-12-21T12:13:06Z",
    "title_zh": "Applied 科学家 - 轮腿式运动强化学习，RIVR，RIVR",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上（硕士）；博士学位无年限要求",
+   "summary": "该岗位主要训练轮腿机器人的强化学习运动控制策略，并将其从仿真迁移到真实配送路线上的机器人。工作还包括分析实地故障，开发融合激光雷达、深度和本体感知的感知式落足等运动方法。",
    "no_jd": false,
-   "degree": ""
+   "degree": "机器人学、机器学习、计算机科学或相关领域博士；或硕士加 3 年以上行业或研究经验"
   },
   {
    "id": "Anduril:5332900007",
@@ -89818,13 +89842,13 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$183,000–$243,000 USD（仅基本薪资，美国地区；未注明周期）",
    "first_seen": "2026-12-21T12:13:06Z",
    "title_zh": "工厂运营中心负责人 - AI决策支持",
-   "yoe": "",
-   "summary": "",
+   "yoe": "8 年以上，其中包括在打击小组、火力小组、空中作战中心或目标委员会等决策室任职或配置经验",
+   "summary": "该岗位负责组建并运营工厂运营中心，建立每日目标工作组和每周生产目标委员会等运行节奏。负责确定仿真提名目标的优先级与负责人，将拒绝结果和评估反馈给技术团队，并向工厂领导汇报效果。",
    "no_jd": false,
-   "degree": ""
+   "degree": "无学历要求（以能力录用，军事经历、技术背景或自学分析均可）"
   },
   {
    "id": "ByteDance:7669656306744346933",
@@ -89846,7 +89870,7 @@
    "first_seen": "2026-12-21T12:13:06Z",
    "title_zh": "CapCut PH AI 创作者运营专员",
    "yoe": "",
-   "summary": "",
+   "summary": "该岗位负责在菲律宾招募熟悉 AI 图像和视频工具的创作者加入 CapCut 创作者合作计划，并通过比赛和工作坊进行管理。同时负责开拓 AI 合作伙伴关系、管理模板创作者与机构，并分析模板内容表现数据以优化执行方案。",
    "no_jd": false,
    "degree": ""
   },
@@ -89869,10 +89893,10 @@
    "salary": "",
    "first_seen": "2026-12-21T12:13:06Z",
    "title_zh": "战略客户经理 - 创新技术销售（AI）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "B2B 销售经验 5 年以上，其中云计算、视频云或 AI/ML 领域 3 年以上",
+   "summary": "该岗位负责在欧洲拓展 BytePlus 的 AI 与 MaaS 解决方案业务，建立销售管线并开拓新客户。同时负责端到端销售流程、客户上线与深度使用推进，以及销售报告和业绩预测。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士（最低要求）；计算机或工程背景优先；MBA 为加分项"
   },
   {
    "id": "ByteDance:7721574182828755253",
@@ -89893,10 +89917,10 @@
    "salary": "",
    "first_seen": "2026-12-21T12:13:06Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上技术项目管理、技术产品或研发交付经验（本科及以上学历）",
+   "summary": "该岗位负责制定豆包大模型的发布策略与版本优先级，并在关键节点决定按期发布、限定场景灰度、缩小范围或暂缓上线。同时统筹从模型定版、评测、引擎适配、容量压测到计费就绪和灰度放量的端到端交付，并根据上线结果调整后续投入。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上（必需）"
   },
   {
    "id": "ByteDance:7721591454041852165",
@@ -89918,9 +89942,9 @@
    "first_seen": "2026-12-21T12:13:06Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "该岗位负责主导豆包搜索（大模型内置搜索引擎）的评测项目，制定方案、撰写数据规则并跟踪交付进度。同时设计并持续调优评估集的自动化生产线，并通过数据分析为后续模型训练方向提供洞察。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，理工科背景（必需）；计算机相关专业优先"
   },
   {
    "id": "ByteDance:7626268301959022901",
@@ -89942,9 +89966,9 @@
    "first_seen": "2026-12-21T12:13:06Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责根据预算制定广告投放方案，搭建投放计划并优化账户结构，监控代理投放数据、分析问题并调优策略。同时管理代理账户、分配预算并输出投放分析与优化报告。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "ByteDance:7646635622562449669",
@@ -89965,10 +89989,10 @@
    "salary": "",
    "first_seen": "2026-12-21T12:13:06Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3-5年以上策略产品经理岗位工作经验",
+   "summary": "负责抖音电商商家、商品、内容及达人治理的产品工作，通过策略产品机制和算法模型保障生态健康。结合业务反馈完善治理解决方案（含通用模型建设），并协同运营、算法与研发团队推进落地。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科或以上学历；计算机、软件工程、数据、人工智能等相关专业优先"
   },
   {
    "id": "ByteDance:7573633109883635973",
@@ -89990,9 +90014,9 @@
    "first_seen": "2026-12-21T12:13:06Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "长期研究电力及IDC行业政策并提供行业政策洞察，制定IDC布局的长短期策略。同时建设数据分析体系以支持决策，剖析行业趋势并推动业务诉求的有效表达。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科学历以上"
   },
   {
    "id": "ByteDance:7721698959832336693",
@@ -90014,9 +90038,9 @@
    "first_seen": "2026-12-21T12:13:06Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "结合供应形势设计数据中心基础设施规划与交付方案，提升排布和齐套效率。横向推动方案落地与后续运营，协调系统建设和流程发布，确保上下游链路可执行。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机、信息管理、工业工程、供应链管理等相关专业"
   },
   {
    "id": "ByteDance:7721659505919133957",
@@ -90037,8 +90061,8 @@
    "salary": "",
    "first_seen": "2026-12-21T12:13:06Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3年以上AI/大模型产品经验",
+   "summary": "负责面向客户的AI助手产品定义与迭代，规划交互、主动服务、长期记忆等能力的路线与分阶段产品路径图。同时围绕家庭陪护、儿童伴学等场景打磨体验，并对接家电厂商推动标杆案例落地。",
    "no_jd": false,
    "degree": ""
   },
@@ -90061,10 +90085,10 @@
    "salary": "",
    "first_seen": "2026-12-21T12:13:06Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3年及以上算力资源管理、云资源运营、容量管理、技术运营或相关工作经验",
+   "summary": "负责Seed MaaS算力资源全生命周期管理，统筹需求收集、容量规划、资源分配与回收复用，保障算力高效交付。同时负责大模型推理资源运营与效率治理，监控容量风险并推动资源调配与成本优化。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "ByteDance:7566481146093308165",
@@ -90086,7 +90110,7 @@
    "first_seen": "2026-12-21T12:13:06Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责建设豆包AI搜，搭建完整RAG功能的LLM搜索引擎，并设计在离线个性化AI搜能力。针对联网检索、大模型推理等环节进行优化，持续完善架构以支撑业务快速发展。",
    "no_jd": false,
    "degree": ""
   },
@@ -90110,7 +90134,7 @@
    "first_seen": "2026-12-21T12:13:06Z",
    "title_zh": "前线部署工程师，Agentic Platform 日本",
    "yoe": "",
-   "summary": "",
+   "summary": "与企业客户紧密合作，将业务问题转化为可评估的智能体方案，负责设计、构建并上线基于LLM的智能体工作流。同时参与North平台功能开发，指导工程师并统一交付标准。",
    "no_jd": false,
    "degree": ""
   },
@@ -90130,13 +90154,13 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$174,000–$252,000（美国；另加 15% 奖金目标及股权和福利）",
    "first_seen": "2026-12-21T12:13:06Z",
    "title_zh": "高级研究科学家，生成式 AI，DeepMind",
-   "yoe": "",
-   "summary": "",
+   "yoe": "1 年（独立开展研究议程或领导协作学术项目经验）",
+   "summary": "设计、构建并扩展新型后训练方法、强化学习环境和评估框架，将前沿基础模型打造为可靠的知识工作智能体。研究上下文管理、记忆与智能体搜索方法，并与建模及产品团队合作将成果落地到Gemini。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机科学、机器学习或相关领域博士，或同等实践经验"
   },
   {
    "id": "Google DeepMind:92680349057721030",
@@ -90154,13 +90178,13 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$174,000–$252,000（美国；另加 15% 奖金目标及股权和福利）",
    "first_seen": "2026-12-21T12:13:06Z",
    "title_zh": "AI 与电子设计自动化研究工程师，DeepMind",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年产业经验（学士或硕士学位者，属优先项，可替代博士）",
+   "summary": "探索用机器学习改进芯片设计，尤其是物理设计，开发原型工具与流程并交付给设计团队。通过ML、LLM及智能体方法提升设计速度与PPA，并与研究、软件和硬件团队合作将前沿AI技术融入芯片生产流程。",
    "no_jd": false,
-   "degree": ""
+   "degree": "电气工程、计算机科学、计算机工程或相关定量领域博士，或学士/硕士加 5 年行业经验（优先）"
   },
   {
    "id": "Google:113003721985532614",
@@ -90181,10 +90205,10 @@
    "salary": "",
    "first_seen": "2026-12-21T12:13:06Z",
    "title_zh": "区域产品负责人，AI性能解决方案、LeadGen MMS、PSA（韩语）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "4 年（产品管理、营销、管理咨询或技术项目管理经验）",
+   "summary": "负责制定并执行 Search Ads 与 PMax 在韩国的采用计划，并与韩国 GCS 销售负责人协同推进落地。同时开展培训、开发销售赋能工具，并参与塑造 APAC 市场策略。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士或同等实践经验（必需）"
   },
   {
    "id": "Google:124315497612092102",
@@ -90202,13 +90226,13 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$138,000–$200,000（USD，美国）+ 100% 奖金目标 + 股权 + 福利",
    "first_seen": "2026-12-21T12:13:06Z",
    "title_zh": "GTM 负责人，AI 基础设施，TPU/GPU，Google Cloud",
-   "yoe": "",
-   "summary": "",
+   "yoe": "10 年（企业技术或云销售、合作伙伴管理、业务拓展与战略经验）",
+   "summary": "推动 TPU/GPU AI 基础设施业务在 GCP 各细分市场的增长，制定区域或行业 GTM 策略。负责与客户 C 级高管建立信任关系，并代表 Google Cloud 参与行业及合作伙伴活动。",
    "no_jd": false,
-   "degree": ""
+   "degree": "MBA（优先）；学士或同等实践经验（必需）"
   },
   {
    "id": "Google:81702824966005446",
@@ -90226,13 +90250,13 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$192,000–$278,000（USD，美国）+ 20% 奖金目标 + 股权 + 福利",
    "first_seen": "2026-12-21T12:13:06Z",
    "title_zh": "技术项目经理，AI2 模块化数据中心",
-   "yoe": "",
-   "summary": "",
+   "yoe": "8 年（项目管理经验）",
+   "summary": "负责多年期 AI 与基础设施项目，统筹模块化数据中心从建设、硬件集成到软件落地和用户采用的全流程交付。协调技术负责人与跨职能团队，制定执行计划并跟踪风险与依赖，推动 ML 基础设施容量与效率提升。",
    "no_jd": false,
-   "degree": ""
+   "degree": "技术领域学士，或同等实践经验（必需）"
   },
   {
    "id": "Google:97082793615336134",
@@ -90250,13 +90274,13 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$159,000–$230,000（USD，美国）+ 15% 奖金目标 + 股权 + 福利",
    "first_seen": "2026-12-21T12:13:06Z",
    "title_zh": "高级 UX 设计师，应用 AI",
-   "yoe": "",
-   "summary": "",
+   "yoe": "6 年（交互设计经验，产品设计或 UX 设计）",
+   "summary": "为合作伙伴关系平台定义 AI 优先的交互模式与 UX 设计方向，并构建交互原型以验证可行性。负责与产品、工程和研究团队对齐需求，推动从概念到上线的端到端交付。",
    "no_jd": false,
-   "degree": ""
+   "degree": "硕士（优先，设计、人机交互、计算机科学或相关领域）；学士或同等实践经验（必需）"
   },
   {
    "id": "Google:136207815378117318",
@@ -90274,13 +90298,13 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$252,000–$351,000（USD，美国）+ 25% 奖金目标 + 股权 + 福利",
    "first_seen": "2026-12-21T12:13:06Z",
    "title_zh": "AI 安全事件法律顾问",
-   "yoe": "",
-   "summary": "",
+   "yoe": "7 年（律师级别经验，政府、企业内部法务或律所）；另需 7 年法律、监管、事件响应或诉讼相关经验",
+   "summary": "作为全球 AI 安全事件的首席法律顾问，主导保密、特权调查、危机应对和风险缓解工作。同时牵头应对 AI 模型与产品相关的监管调查、诉讼和执法行动，并参与建立事件响应流程。",
    "no_jd": false,
-   "degree": ""
+   "degree": "JD、LL.B.、同等学位或同等实践经验（必需）"
   },
   {
    "id": "Google:97535792405979846",
@@ -90298,13 +90322,13 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$147,000–$210,000（USD，美国）+ 15% 奖金目标 + 股权 + 福利",
    "first_seen": "2026-12-21T12:13:06Z",
    "title_zh": "研究科学家，量子读出与复位建模",
    "yoe": "",
-   "summary": "",
+   "summary": "建立超导量子比特读出与复位过程的数值模型，分析导致误差的物理机制，并用实验数据验证和优化。同时与硬件团队合作、开发并维护软件，并提出性能更优的新读出与复位方案。",
    "no_jd": false,
-   "degree": ""
+   "degree": "物理或电气工程博士，或同等实践经验（必需）"
   },
   {
    "id": "Google:134483781145764550",
@@ -90322,13 +90346,13 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$174,000–$252,000（USD，美国）+ 20% 奖金目标 + 股权 + 福利",
    "first_seen": "2026-12-21T12:13:06Z",
    "title_zh": "AI 实践架构师，Gemini Agent，Google Cloud",
-   "yoe": "",
-   "summary": "",
+   "yoe": "10 年（企业技术销售、GTM 战略或业务拓展，侧重云或 SaaS 生态）",
+   "summary": "负责 Gemini Agent 业务的 GTM 端到端执行，协调产品与工程团队推进早期访问项目和首批企业客户协议。同时通过数据分析监控项目指标，并将现场反馈转化为产品路线图建议。",
    "no_jd": false,
-   "degree": ""
+   "degree": "硕士或 MBA（优先）；学士或同等实践经验（必需）"
   },
   {
    "id": "Google:116486974822326982",
@@ -90346,13 +90370,13 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$156,000–$226,000（USD，美国）+ 15% 奖金目标 + 股权 + 福利",
    "first_seen": "2026-12-21T12:13:06Z",
    "title_zh": "AI 数据工程师，专业服务，Google Cloud",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年（数据处理软件及算法经验，如 Spark、Beam）",
+   "summary": "作为客户的技术顾问，指导其在 GCP 上进行数据摄取、处理、分析与可视化，并主导数据迁移与数据管道建设。同时交付最佳实践建议和技术演示，并为生产环境中的 LLM/GenAI 系统提供咨询。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机科学或相关领域学士，或同等实践经验（必需）"
   },
   {
    "id": "Google:128379292588352198",
@@ -90373,10 +90397,10 @@
    "salary": "",
    "first_seen": "2026-12-21T12:13:06Z",
    "title_zh": "智能体 AI 安全工程经理，站点可靠性工程",
-   "yoe": "",
-   "summary": "",
+   "yoe": "8 年（软件开发）；3 年（分布式系统设计与排障）；3 年（团队或人员管理）",
+   "summary": "领导 Agentic 安全团队，负责产品策略与团队建设，并在高级领导层会议中代表 Agentic 安全与安全性方向。同时与 Core、企业安全、Google DeepMind 和 SRE AI Ops 等团队协同，统一技术方案。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机科学或相关领域学士，或同等实践经验（必需）；计算机科学或工程硕士（优先）"
   },
   {
    "id": "Harvey:0218421f-4d30-452b-becc-3323663bebd1",
@@ -90397,8 +90421,8 @@
    ],
    "first_seen": "2026-12-21T12:13:06Z",
    "title_zh": "CX 专员",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 年（SaaS 科技公司客户支持专业经验）",
+   "summary": "作为一线支持人员，处理大量非技术类客户支持工单，确保及时、准确且富有同理心的回复。同时管理工单队列与 SLA、规范工单分类，并协助完善 FAQ 与知识库文档。",
    "no_jd": false,
    "degree": ""
   },
@@ -90421,8 +90445,8 @@
    ],
    "first_seen": "2026-12-21T12:13:06Z",
    "title_zh": "CX 专员",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 年（在 SaaS 科技公司从事客户支持的专业经验）",
+   "summary": "担任内部团队和外部客户的一线支持，处理大量非技术类工单，给出及时、准确、有同理心的回复。负责工单分流与升级判断、按 SLA 管理队列、规范工单标签，并维护 FAQ 与知识库内容。",
    "no_jd": false,
    "degree": ""
   },
@@ -90445,8 +90469,8 @@
    ],
    "first_seen": "2026-12-21T12:13:06Z",
    "title_zh": "CX 专员",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 年（在 SaaS 科技公司从事客户支持的专业经验）",
+   "summary": "担任内部团队和外部客户的一线支持，处理大量非技术类工单，给出及时、准确、有同理心的回复。负责工单分流与升级判断、按 SLA 管理队列、规范工单标签，并维护 FAQ 与知识库内容。",
    "no_jd": false,
    "degree": ""
   },
@@ -90469,10 +90493,10 @@
    "salary": "",
    "first_seen": "2026-12-21T12:13:06Z",
    "title_zh": "首席AI建模与架构专家（应用科学）｜微软安全CTO办公室",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 8 年（含研究生阶段工作）的 ML/AI 产品构建与部署实践经验；另需至少 5 年在两个及以上领域开发新架构的经验",
+   "summary": "负责设计和评估面向网络安全场景的新型模型架构与基础模型，涵盖预训练、微调和强化学习等全流程训练。同时主导数据集与评测体系建设，推动研究成果产品化并指导科学家和工程师。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机科学、信息系统、电气或计算机工程、数据科学等专业的硕士或博士（必需）；博士（强烈优先）；相关领域的硕士或博士若有经证实的行业经验或发表记录亦可"
   },
   {
    "id": "OpenAI:efd1ae4b-baf8-4956-8e1b-3d4157371b98",
@@ -90493,8 +90517,8 @@
    ],
    "first_seen": "2026-12-21T12:13:06Z",
    "title_zh": "支持交付负责人",
-   "yoe": "",
-   "summary": "",
+   "yoe": "10 年以上技术支持工程或软件工程经验；5 年以上领导技术支持或软件工程团队经验",
+   "summary": "组建并领导负责处理高难度升级问题的全球技术支持团队，作为核心工程团队前的最后一道防线。同时负责 24 小时全球值班覆盖、流程与工具的自动化优化，并向产品和工程团队反馈支持洞察。",
    "no_jd": false,
    "degree": ""
   },
@@ -90517,8 +90541,8 @@
    ],
    "first_seen": "2026-12-21T12:13:06Z",
    "title_zh": "支持交付负责人，日本",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上领导技术支持或软件工程团队经验；10 年以上技术支持工程或软件工程经验",
+   "summary": "组建并领导负责处理高难度升级问题的全球技术支持团队，作为核心工程团队前的最后一道防线。同时负责 24 小时全球值班覆盖、流程与工具的自动化优化，并向产品和工程团队反馈支持洞察。",
    "no_jd": false,
    "degree": ""
   },
@@ -90541,10 +90565,10 @@
    "salary": "",
    "first_seen": "2026-12-21T12:13:06Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上互联网产品经验，其中 1 年以上 AI 或 Agent 相关产品经验（另注明工作经验三年以上）",
+   "summary": "负责桌面端微信 AI 的产品规划与功能设计，并推进 Agent 核心运行机制框架及通用执行能力的产品化与在微信内场景的落地。同时参与评测体系建设，制定评测标准并持续提升任务完成率和输出质量。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "Tencent:2130201142343417856",
@@ -90565,10 +90589,10 @@
    "salary": "",
    "first_seen": "2026-12-21T12:13:06Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "1 年以上数据科学相关岗位的工作经验（另注明工作经验一年以上）",
+   "summary": "围绕微信小微等 AI 业务开展数据科学研究，设计埋点、做好指标监控与异动归因，为业务迭代提供数据支持。运用 A/B 实验、因果推断等方法产出业务洞察，并搭建 AI 评测指标体系以优化 AI 回复内容。",
    "no_jd": false,
-   "degree": ""
+   "degree": "数据科学、统计学、应用数学、机器学习、计算机科学等领域本科或以上学位"
   },
   {
    "id": "Tencent:2134896517205643264",
@@ -90589,8 +90613,8 @@
    "salary": "",
    "first_seen": "2026-12-21T12:13:06Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年及以上移动端产品经验，独立负责过 App 或其核心模块并有完整上线案例（另注明工作经验三年以上）",
+   "summary": "负责 WorkBuddy 海外版移动端的产品定义与核心体验，从 0 到 1 规划版本路线并推动需求、原型、上线与迭代。将长任务、异步执行和多端协同等 AI Agent 能力设计为小屏上清晰可控的交互，并通过用户访谈与数据持续优化。",
    "no_jd": false,
    "degree": ""
   },
@@ -90613,10 +90637,10 @@
    "salary": "",
    "first_seen": "2026-12-21T12:13:06Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年及以上海外效果广告或增长策略经验，主导过从 0 到 1 的投放项目（另注明工作经验三年以上）",
+   "summary": "负责 WorkBuddy 海外版的区域投放策略、渠道组合与预算分配，并搭建跨 PC Web 到 App 的投放归因体系。同时建立投放内容规划与测试机制，以及渠道质量与预算评估机制，推动有效策略落地。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，英文可作为工作语言（必需）"
   },
   {
    "id": "Tencent:2134896378244157440",
@@ -90637,10 +90661,10 @@
    "salary": "",
    "first_seen": "2026-12-21T12:13:06Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年及以上数据分析经验（另注明工作经验三年以上）",
+   "summary": "为 WorkBuddy 等 AI 智能体业务的用户增长、产品功能、转化链路和成本管理提供数据洞见，并定期输出经营分析报告。同时构建预测与敏感性分析模型以支持业务决策，并与产品、运营、研发协同推进策略落地与复盘。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "Tencent:2134896380244840448",
@@ -90661,10 +90685,10 @@
    "salary": "",
    "first_seen": "2026-12-21T12:13:06Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上",
+   "summary": "负责 WorkBuddy 数据体系搭建，包括埋点方案、ETL 流程、数据仓库模型、指标体系、可视化看板和数据质量监控。同时开展用户增长、产品迭代等深度数据分析，主导 A/B 实验与因果推断，为业务决策提供支撑。",
    "no_jd": false,
-   "degree": ""
+   "degree": "统招本科及以上学历，统计学、数学、计算机科学、经济学或运筹学相关专业背景"
   },
   {
    "id": "Tencent:2134896369398374400",
@@ -90685,10 +90709,10 @@
    "salary": "",
    "first_seen": "2026-12-21T12:13:06Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年及以上（SaaS、会员订阅或 AI 大模型行业的商业化产品经验）",
+   "summary": "负责 WorkBuddy 国内外商业化产品，主导计费规则、交易链路、支付与订阅体系的设计迭代，并设计定价与付费模型。同时对付费率、ARPU、续费率等指标负责，推动支付落地和商业化增长闭环。",
    "no_jd": false,
-   "degree": ""
+   "degree": "科及以上学历（原文疑缺字）"
   },
   {
    "id": "Tencent:2134896521970372608",
@@ -90709,8 +90733,8 @@
    "salary": "",
    "first_seen": "2026-12-21T12:13:06Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上（产品运营、行业运营或内容策略经验）",
+   "summary": "负责产品在东南亚市场的本地化 GTM，将功能转化为当地用户语言并设计宣推活动与推广材料。同时围绕电商、内容创作等行业制定增长策略，搭建模板与用例库，联动 KOL、UGC 等资源开展场景内容营销。",
    "no_jd": false,
    "degree": ""
   },
@@ -90733,8 +90757,8 @@
    "salary": "",
    "first_seen": "2026-12-21T12:13:06Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验（任职要求中年限数字原文缺失，写作“年以上”）",
+   "summary": "负责产品在东南亚市场的效果广告投放，制定投放策略、管理预算与出价，并对 CPI、CAC、ROI 等指标负责。同时结合当地用户生态做本地化 GTM 与内容策略，联动 KOL、UGC 等资源完成场景内容营销。",
    "no_jd": false,
    "degree": ""
   },
@@ -90757,8 +90781,8 @@
    "salary": "",
    "first_seen": "2026-12-21T12:13:06Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年及以上（增长产品或 Web 产品经验）",
+   "summary": "负责 WorkBuddy 海外官网与 Web 端的体验和转化链路，对自然流量规模与注册、订阅转化结果负责。同时搭建海外 SEO 增长体系并布局 GEO，提升产品在 AI 搜索中的可见度与引用率。",
    "no_jd": false,
    "degree": ""
   },
@@ -90781,8 +90805,8 @@
    "salary": "",
    "first_seen": "2026-12-21T12:13:06Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "五年以上工作经验；2 年以上 AIGC / 多模态生成方向产品主导经验",
+   "summary": "负责 WorkBuddy 生图、生视频能力的产品规划与落地，定义文生图、图生图及文/图生视频的完整产品链路。同时建立生成质量评价体系，探索 Agent 原生的多模态交互，并负责移动端生成体验与订阅模式设计。",
    "no_jd": false,
    "degree": ""
   },
@@ -90805,8 +90829,8 @@
    "salary": "",
    "first_seen": "2026-12-21T12:13:06Z",
    "title_zh": "AI 内容运营-泰国",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上（产品运营或行业运营经验）",
+   "summary": "负责 WorkBuddy 泰国市场的本地化 GTM 内容，策划功能宣传活动与推广素材。同时围绕电商、内容创作、金融等行业分析用户使用场景，搭建模板与用例库，联动 KOL、PGC、UGC 等资源完成场景内容营销。",
    "no_jd": false,
    "degree": ""
   },
@@ -90829,8 +90853,8 @@
    "salary": "",
    "first_seen": "2026-12-21T12:13:06Z",
    "title_zh": "用户运营（AI社区）- 泰国",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 年以上（用户运营、增长或社区运营经验）",
+   "summary": "负责 WorkBuddy AI 社区运营，对创作者生态的规模与质量、标杆创作者培养及社区文化负责。同时搭建创作者分层体系，通过 1:1 管理、活动与案例支持创作者成长，并沉淀专业创作者运营方法论。",
    "no_jd": false,
    "degree": ""
   },
@@ -90854,9 +90878,9 @@
    "first_seen": "2026-12-21T12:13:06Z",
    "title_zh": "AI 模型强化学习西班牙语毕业生（平台职责）-2027 入职",
    "yoe": "",
-   "summary": "",
+   "summary": "参与大模型训练与评估数据的质量标准制定与迭代，对数据输出进行审核并闭环纠错。同时处理复杂与边缘案例、沉淀判断规则，追踪质量表现并推动生产流程改进。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士学位（必需）；法律、哲学、经济学、新闻、语言、社会科学等相关专业优先"
   },
   {
    "id": "Tencent:2131387426915135488",
@@ -94909,10 +94933,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "4 年以上互联网产品经验；2 年以上内容分发/搜索策略产品经验者优先",
+   "summary": "围绕大语言模型与内容结合的场景设计产品，包括大模型内容插件、垂直行业智能体和 AI 搜索等方向。同时打造 B 端企业移动端内容能力，如内容引入、审核、分发规则与运营工具，并梳理标准流程以提升协作效率。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，理工科背景者优先"
   },
   {
    "id": "ByteDance:7719453643162290485",
@@ -101294,9 +101318,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "该岗位负责制定并迭代场景化机审策略，监控数据指标，围绕大模型应用提效与数字人落地开展模型运营。同时从业务角度梳理需求，推动模型训练、实验和测试，持续优化模型性能和效果。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机科学与技术、信息与计算科学、数据科学、理工学科等相关专业优先"
   },
   {
    "id": "ByteDance:7623984287901567285",
@@ -101966,7 +101990,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责AI产品从设计体验策略到UX/UI关键方案的全链路体验设计。同时推动整体产品的体验与视觉迭代优化，从用户出发提出并落地创新设计方案。",
    "no_jd": false,
    "degree": ""
   },
@@ -102523,30 +102547,6 @@
    "degree": "本科及以上学历（必需）；互联网安全策略经验优先"
   },
   {
-   "id": "ByteDance:7369487256169793829",
-   "org": "ByteDance",
-   "title": "量子化学与机器学习研究员-Seed",
-   "url": "https://jobs.bytedance.com/experienced/position/7369487256169793829/detail",
-   "location": "北京",
-   "grade": "正式",
-   "unit": "研发 · 算法",
-   "posted": "2024-05-16",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "china"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-21T03:16:23Z",
-   "title_zh": "",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
    "id": "ByteDance:7713944776295647541",
    "org": "ByteDance",
    "title": "AI模型优化标注专员 - 抖音社区治理",
@@ -102661,8 +102661,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 年以上（内容质量、风控、安全相关行业经验）",
+   "summary": "负责内容治理质量策略的编制与迭代，并通过算法模型和工具等自动化手段优化相关产品。同时根据行业大模型需求设计和构建模型，开展实验测试并持续优化性能。",
    "no_jd": false,
    "degree": ""
   },
@@ -103621,10 +103621,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上 C端用户产品经验",
+   "summary": "深度参与豆包硬件某一领域的长期产品规划，与算法团队合作将前沿AI进展快速产品化。同时定义需求价值的指标、实验与评测，并与算法、工程、评测团队协作推动落地。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "ByteDance:7645248070441666821",
@@ -104149,10 +104149,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "4 年以上产品运营、商业化运营工作经验",
+   "summary": "负责中国区商业化广告创意产品的策略运营，协同策略团队推进功能迭代与上线推广。同时推动AIGC在创意分析、广告生态改善和平台供给匹配中的应用，并建立衡量标准与长效监控机制。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "ByteDance:7703912320143476997",
@@ -104702,9 +104702,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责大学和成人阶段数学试题答案准确性标注与解析质量评估，确保标注规范。同时归纳AI模型的常见错误类型，并对相关学科AIGC效果进行基础评测。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）；数学专业优先"
   },
   {
    "id": "ByteDance:7509779941983586568",
@@ -105517,10 +105517,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 年以上国际生物课程教学经验（优先）",
+   "summary": "研究英语国家高中及大学生物教育体系并推动落地，结合教学经验设计符合学生需求的产品。同时与产品、运营、技术部门合作，提升学生在作业、考试及实用技能方面的学习体验。",
    "no_jd": false,
-   "degree": ""
+   "degree": "研究生及以上学历（必需）；生物专业优先"
   },
   {
    "id": "ByteDance:7605863212438145333",
@@ -109453,10 +109453,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "4 年及以上产品运营、商业化运营或相关工作经验",
+   "summary": "负责中国区商业化广告创意产品的策略运营，协同策略团队推进功能迭代与上线推广。同时推动AIGC在创意分析、广告生态改善和平台供给匹配中的应用，并建立衡量标准与长效监控机制。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "ByteDance:7463407266914765064",
@@ -110918,9 +110918,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责AI产品和系统级软件的交互设计，以行业领先的交互体验高质量完成业务需求。同时开展具备前瞻性业务价值的交互研究，并完成具备业务价值的概念设计。",
    "no_jd": false,
-   "degree": ""
+   "degree": "设计相关学科背景优先"
   },
   {
    "id": "ByteDance:7538348328417986834",
@@ -110942,9 +110942,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责AI产品和系统级软件的交互设计，以行业领先的交互体验高质量完成业务需求。 同时开展具有前瞻业务价值的交互研究，并完成高完成度的概念设计。",
    "no_jd": false,
-   "degree": ""
+   "degree": "设计相关学科背景（优先）"
   },
   {
    "id": "ByteDance:7596971426821703989",
@@ -111493,10 +111493,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上产品工作经验",
+   "summary": "深度参与自研大模型及AI创新业务的迭代，从用户视角定义产品体验，并制定模型训练数据的理想态标准。 与算法等团队紧密协作，结合模型评测、用户调研和线上数据持续制定迭代策略。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "ByteDance:7620382284612602117",
@@ -111781,10 +111781,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年或以上搜索相关的策略产品经验",
+   "summary": "负责豆包知识问答联网部分的产品设计，主导搜索链路的整体规划、策略设计与迭代。 协调跨职能团队推动关键体验落地，以提升回答的可用性、精确度和用户满意度。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "ByteDance:7648857137162930485",
@@ -112118,9 +112118,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "基于内部CADD/AIDD工具平台，与计算团队紧密协作推进药物研发项目。 提出新的计算方法开发方向，并与内部团队共同完成开发与迭代优化。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算化学、药物化学、计算生物学或化学信息学等相关专业硕士及以上学位（必需）"
   },
   {
    "id": "ByteDance:7372073150244440371",
@@ -112478,9 +112478,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "为豆包大模型的对话、创作等功能提供安全能力解决方案，制定兼顾安全与体验的对话安全策略。 通过数据分析和调研确定优化方向，推进并跟进全链路安全体系，动态应对产品安全风险。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）；互联网安全策略经验（优先）"
   },
   {
    "id": "ByteDance:7625854405375838517",
@@ -113630,9 +113630,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责TikTok游戏垂类策略，建设面向游戏直播和短视频的内容理解能力与标签体系。 训练优化游戏内容识别模型，提升标签准确率与召回率并推动其在业务上的落地使用。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）；计算机科学、数据科学或相关领域经验（优先）"
   },
   {
    "id": "ByteDance:7641800993063225653",
@@ -113701,10 +113701,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 年以上互联网视觉设计经验",
+   "summary": "负责豆包的视觉设计工作，包括品牌建设与管理、功能运营活动及IP相关设计。 结合业务和用户洞察完成前期创意与设计执行落地，并与产品设计师共同探索创新产品的设计方向。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上设计专业学历（必需）"
   },
   {
    "id": "ByteDance:7484206234044762376",
@@ -114230,9 +114230,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责AI音乐内容建设，制定完整的AI内容供给策略方案及能力建设规划。 建设音乐内容质量与模型效果评估体系，并协同产品和算法推进训练数据、标注规则与模型评测等工作。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）；AIGC或模型运营等相关经验（优先）"
   },
   {
    "id": "ByteDance:7580226616603347205",
@@ -116203,30 +116203,6 @@
    "degree": "本科及以上学历（必需）；统计学、数学、计算机相关专业（优先）"
   },
   {
-   "id": "ByteDance:7641507023482898693",
-   "org": "ByteDance",
-   "title": "化学反应多尺度算法研究员-AI for Science",
-   "url": "https://jobs.bytedance.com/experienced/position/7641507023482898693/detail",
-   "location": "深圳",
-   "grade": "正式",
-   "unit": "研发",
-   "posted": "2026-05-19",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "china"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-21T03:16:23Z",
-   "title_zh": "",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
    "id": "ByteDance:7503902591853676818",
    "org": "ByteDance",
    "title": "Agentic Lead-广告业务",
@@ -116389,10 +116365,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年及以上的算法类（推荐/搜索）产品经验",
+   "summary": "负责豆包教育相关业务的策略方向产品工作，深入洞察用户需求与AI生成式能力。 与研发、设计团队紧密合作，推进策略迭代、效果评测和产品功能上线等落地项目。",
    "no_jd": false,
-   "degree": ""
+   "degree": "理工科、计算机专业（优先）"
   },
   {
    "id": "ByteDance:6965841431588653343",
@@ -116877,7 +116853,7 @@
   {
    "id": "ByteDance:7716870448986360117",
    "org": "ByteDance",
-   "title": "AI模型数据运营（语音智能方向） - TikTok",
+   "title": "AI模型数据运营（语言智能方向） - TikTok",
    "url": "https://jobs.bytedance.com/experienced/position/7716870448986360117/detail",
    "location": "上海",
    "grade": "正式",
@@ -117781,8 +117757,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上分布式系统的架构设计及开发经验",
+   "summary": "负责搭建AI赋能的技术与业务风险防御体系，防控幂等、并发控制等技术设计问题，并统一解决业务风险依赖人工梳理的难题。同时牵头跨团队的重点风险治理项目推进工作。",
    "no_jd": false,
    "degree": ""
   },
@@ -122389,10 +122365,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年及以上（在美国或欧洲教授国际化学生数学专业课程）",
+   "summary": "研究数学高中及大学教育体系的国际化落地，结合教学经验设计符合学生需求的产品。同时与产品、运营、技术部门协作，提升学生在作业、考试及实用技能方面的学习体验。",
    "no_jd": false,
-   "degree": ""
+   "degree": "硕士研究生学历，数学专业优先"
   },
   {
    "id": "ByteDance:7594710248893466933",
@@ -122486,7 +122462,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "构建并持续优化大模型评测体系，对大模型及相关业务开展安全攻防和评测。同时为内部团队提供消减模型风险的指导建议，并跟踪最新AI安全威胁与防护技术。",
    "no_jd": false,
    "degree": ""
   },
@@ -123302,7 +123278,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责剪映的研发、优化与架构设计，重点攻坚AI成片、智能图片等方向的Agent相关技术难题。同时持续优化产品质量，打造极致的产品体验。",
    "no_jd": false,
    "degree": ""
   },
@@ -125845,8 +125821,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "1 年及以上多模态内容理解或AI相关工作经验",
+   "summary": "负责多模态大模型与创作Agent相关算法的研发与优化，跟进多模态领域前沿技术研究并参与技术规划。同时推动技术在内容创作、特效、素材生成、辅助设计等领域的应用。",
    "no_jd": false,
    "degree": ""
   },
@@ -125869,10 +125845,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上产品经理工作经验",
+   "summary": "应用最新大模型技术，结合TikTok业务场景打造创新产品功能，并推动功能与主框架的迭代。同时与研发、设计密切协作确保高效交付，并输出AIGC行业趋势相关的战略建议。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机科学、人工智能或相关专业优先"
   },
   {
    "id": "ByteDance:7311175866628802843",
@@ -125894,7 +125870,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "探索业务提效场景下的AI Coding，涵盖上下文管理、长期记忆、多Agent等方向。同时构建TDD闭环基建与eval流程，持续迭代Agent能力。",
    "no_jd": false,
    "degree": ""
   },
@@ -125918,9 +125894,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "系统发现、建模并评估大模型智能体系统的安全风险，设计并迭代防护策略与安全机制。同时组织红队测试、构建安全评测基准，并与团队协作将安全能力落地到产品全链路。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，或具备同等水平的实际工作经验与技术能力"
   },
   {
    "id": "ByteDance:7306011864718608650",
@@ -125942,7 +125918,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "结合多媒体与AI算法能力建设AI特效、视频生成、自由创作等应用，并开发视频编辑特效与材质效果。同时与效果产品和设计紧密配合，支持抖音AI创作的各项业务。",
    "no_jd": false,
    "degree": ""
   },
@@ -125965,10 +125941,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上产品经理工作经验",
+   "summary": "负责AI网关产品的全生命周期管理，定义产品路线图与差异化竞争策略。同时与客户、商业化及研发团队紧密协作，推动产品从设计到落地交付，并跟进关键指标持续迭代。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机相关专业优先"
   },
   {
    "id": "ByteDance:7233772385077348666",
@@ -125989,10 +125965,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上模型运营相关工作经验",
+   "summary": "负责LLM训练数据样本标注、模型迭代效果评估、行业应用调研及安全合规保障，并对队列交付全流程（需求分析、方案定制、质检、交付）负责。同时带领团队设计并优化大语言模型训练流程，负责团队业务规划、目标与人效管理，以及AI内容质量管理体系建设。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "ByteDance:7229587975976700221",
@@ -126014,7 +125990,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "参与大规模机器学习在线预估框架的研发与优化，支撑头条、抖音等产品的高效模型推理。同时研究大规模特征与样本处理、模型训练与调度等问题，并与推荐算法团队协作将解决方案落地到业务中。",
    "no_jd": false,
    "degree": ""
   },
@@ -126037,8 +126013,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年及以上（推荐/搜索/广告/机器学习相关背景）",
+   "summary": "负责抖音业务推荐算法工作，与产品、运营团队紧密合作制定长短期业务目标，并持续提升用户体验。深入开展深度学习、多任务学习、learning to rank、模型压缩等研究，同时组织推进组内及跨部门项目并带领团队成长。",
    "no_jd": false,
    "degree": ""
   },
@@ -126061,8 +126037,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年及以上（推荐/搜索/广告/机器学习相关背景）",
+   "summary": "负责抖音多题材内容的业务算法工作，搭建推荐系统并优化模型与策略，持续提升推荐效果。深入理解用户行为，结合数据挖掘优化用户创作和浏览体验。",
    "no_jd": false,
    "degree": ""
   },
@@ -126086,9 +126062,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责抖音推荐feed及同城feed中生活服务多题材内容的推荐算法，优化模型与策略以提升推荐效果。深入理解到店、外卖、酒旅等本地生活业务特性，挖掘算法亮点并优化用户创作与浏览体验。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机相关专业"
   },
   {
    "id": "ByteDance:7147905627624147207",
@@ -126109,10 +126085,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年及以上AI相关工作经验",
+   "summary": "负责大模型研发基建平台（训练、效果评估、RAG、语料管理等）的产品管理，包括用户调研、产品分析与设计、体验优化和客户运营。与研发、设计团队深度合作推动方案落地，并对实际效果和客户体验负责。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "ByteDance:7144997015901882654",
@@ -126133,10 +126109,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上产品管理经验",
+   "summary": "负责AI Guardrail平台的产品规划、战略、架构与路线图，覆盖Prompt注入检测、内容与输出安全、敏感数据防护等能力。同时建立Guardrail评估与验证体系（攻击模拟、AI Red Teaming、Benchmark等），并与AI安全研究和工程团队合作落地成果。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "ByteDance:7097107233972750605",
@@ -126158,9 +126134,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "作为核心技术负责人，主导Agentic AI在风控领域的整体技术架构设计与中长期技术路线规划，搭建Agent技术规范与评估体系。同时攻克多智能体协作、复杂推理规划等核心技术难题，并带领团队完成技术攻关与人才培养。",
    "no_jd": false,
-   "degree": ""
+   "degree": "硕士学位及以上（计算机、机器学习、人工智能等相关专业）"
   },
   {
    "id": "ByteDance:7094517954616002846",
@@ -126181,10 +126157,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上算法研究和开发经验",
+   "summary": "负责今日头条大模型算法的应用研究与落地，覆盖内容理解、摘要总结、文本生成、多模态AIGC、Agent应用等场景。持续跟踪CT/RL/SFT/RAG/Agent等前沿成果以提升算法效果，并与产品、工程、运营团队紧密配合推动项目收益。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机相关专业"
   },
   {
    "id": "ByteDance:7076454821578934564",
@@ -126206,7 +126182,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责头条领域大模型的构建，包括领域预训练、指令微调、训练与推理加速及模型评测。同时探索大语言模型在内容创作、运营和交互体验等场景的应用，并优化对话、文本生成、检索问答等线上NLP算法。",
    "no_jd": false,
    "degree": ""
   },
@@ -126229,10 +126205,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 年以上数据开发、数据仓库或数据相关工作经验",
+   "summary": "负责国际支付数据仓库与数据模型设计，完成离线及实时数据链路开发，并开展数据治理、指标体系建设与数据服务输出。结合业务场景落地智能问答、数据分析助手等AI应用，同时参与RAG、Agent等大模型应用架构设计。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "ByteDance:7000363708703115528",
@@ -126253,10 +126229,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 年以上NLP算法研究与开发经验",
+   "summary": "负责工程效率领域各业务场景下的自然语言处理应用研究与算法落地，覆盖热点发现、信息检索、智能对话、知识图谱及AIOps等方向。持续跟踪NLP前沿成果以提升算法效果，并与产品、业务研发等同学紧密配合推进项目。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机相关专业本科及以上学历"
   },
   {
    "id": "ByteDance:6999983534074005796",
@@ -126277,10 +126253,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上NLP算法研究与开发经验",
+   "summary": "负责工程效率领域各业务场景下的自然语言处理应用研究与算法落地，覆盖热点发现、信息检索、智能对话、知识图谱及AIOps等方向。持续跟踪NLP前沿成果以提升算法效果，并与产品、业务研发等同学紧密配合推进项目。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机相关专业本科及以上学历"
   },
   {
    "id": "ByteDance:6851862722557675784",
@@ -126301,10 +126277,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 年以上数据仓库建模经验",
+   "summary": "负责抖音、今日头条、番茄小说、豆包等业务的用户行为理解与建模，参与增长相关离线、实时数据仓库建设及数据模型架构设计。同时基于“数据+AI”落地智能问答、智能分析等应用，并构建数据流、数据服务与数据工具以保障系统稳定运行。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科学历及以上，计算机、大数据相关专业"
   },
   {
    "id": "ByteDance:6837035866146785549",
@@ -126326,7 +126302,7 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责头条领域大模型的构建，包括领域预训练、指令微调、训练与推理加速及模型评测。探索大语言模型在头条内容创作、运营和交互体验等环节的应用，并优化对话系统、文本生成、检索问答等线上算法。",
    "no_jd": false,
    "degree": ""
   },
@@ -126355,30 +126331,6 @@
    "degree": ""
   },
   {
-   "id": "Microsoft:1970393557044951",
-   "org": "Microsoft",
-   "title": "Senior Researcher(Physical AI and Robotics)",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557044951",
-   "location": "Japan, Tokyo-to, Tokyo",
-   "grade": "",
-   "unit": "Research Sciences",
-   "posted": "2026-10-26",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-21T03:16:23Z",
-   "title_zh": "高级研究员（物理 AI 与机器人）",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
    "id": "Tencent:2101890742808133632",
    "org": "Tencent",
    "title": "WorkBuddy-生态产品经理(生态策略)（北上深）",
@@ -126397,10 +126349,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上生态产品或平台治理相关经验；工作经验栏另注明三年以上工作经验",
+   "summary": "负责WorkBuddy开发者生态治理，围绕开发者入驻、经营到成长的全生命周期完善规则与机制，促进开发者活跃与优质供给。同时建立伙伴分层、认证、质量评价及权益激励机制，并完善准入、低质治理、违规处罚与申诉等规则。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "Tencent:2101490875808002048",
@@ -126421,10 +126373,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年及以上战略分析、商业分析、经营分析、商业化策略或咨询相关经验；工作经验栏另注明三年以上工作经验",
+   "summary": "负责WorkBuddy、CodeBuddy等AI智能体业务的战略规划与商业分析，搭建经营分析体系并监控用户增长、商业化转化、订阅收入等核心指标。输出用户分层、定价策略、渠道ROI、LTV/CAC等专项分析，协同产品、研发、财务等团队推进预算、收入预测与业务目标拆解。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "Tencent:2097618245824724992",
@@ -126445,10 +126397,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年及以上相关工作经验；2 年以上机器学习算法经验，其中 2 年以上 LLM 后训练/强化学习实战；工作经验栏另注明三年以上工作经验",
+   "summary": "负责MaaS平台模型微调体系的产品能力建设，包括RLHF、DPO、GRPO、PPO等方法的选型与迭代，以及基于可验证奖励的推理能力强化训练。同时搭建大规模Rollout、异步训练与奖励模型服务化等RL基础设施，并探索Agentic RL与平台场景结合，形成训练—评测—推理闭环。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "Tencent:2068624480498003968",
@@ -126469,10 +126421,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上海量数据采集、浏览器自动化、AI Agent 基础设施或网络安全相关行业经验；工作经验栏另注明三年以上工作经验",
+   "summary": "研发面向AI Agent产品的边缘浏览器，提供低Token成本、高语义保真的网页上下文，并深度定制基于Playwright/Chromium的浏览器自动化引擎。同时负责动态渲染页面完整性提升、网页内容结构化降噪与正文提取，以及基于Query的内容总结与意图提取。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机相关专业本科及以上学历"
   },
   {
    "id": "Tencent:2054531247396532224",
@@ -126493,10 +126445,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "五年以上工作经验",
+   "summary": "负责WorkBuddy、CodeBuddy等产品的质量保障与AI评测，设计并持续演进LLM及Agent系统的评测体系与Benchmark。跟踪业界评测基准并结合业务适配创新，从零搭建评测集、评测执行器与评测流程。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机科学、软件工程、人工智能或相关专业"
   },
   {
    "id": "Tencent:2111994268896903168",
@@ -126517,10 +126469,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验；任职要求中为 5 年及以上 ToB / 技术类产品经验",
+   "summary": "负责可观测平台AI能力的产品规划与定义，设计智能Agent的交互框架，覆盖智能配置、智能问答与辅助排障。统一Metrics、Log、Trace数据底座与全域业务拓扑，并推进告警降噪、根因定位等智能运维闭环。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "Tencent:2034117546277498880",
@@ -126541,10 +126493,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验；任职要求中为 5 年以上B端产品经理经验",
+   "summary": "负责面向AI推理场景的异构计算产品定义与规划，以及高性能训练集群的产品规划，提升推理效率与分布式训练的加速、易用性和可观测性。跟踪AI市场与技术趋势制定长期规划，并协助客户解决异构计算产品使用问题、输出解决方案。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科以上学历，计算机、人工智能、数学等相关专业"
   },
   {
    "id": "Tencent:2102397445018402816",
@@ -126565,8 +126517,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "五年以上工作经验；任职要求中为 5 年以上互联网产品经验",
+   "summary": "负责WorkBuddy产品的整体规划与版本落地，设计优化Agent任务编排、工具调用链路及异常恢复闭环。推动产品从需求评审到上线全流程，并通过数据埋点与用户反馈验证效果、迭代核心功能。",
    "no_jd": false,
    "degree": ""
   },
@@ -126589,10 +126541,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "五年以上工作经验；任职要求中为 5 年以上云计算售前、解决方案相关经验",
+   "summary": "为泰国、印尼SVIP客户设计腾讯云技术方案，主导售前分析、投标文档撰写与POC交付落地。协同销售、产品等团队推动IaaS搬迁与AI产品方案拓展，并收集客户反馈推动产品迭代。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机科学、信息技术、通信工程等相关专业优先"
   },
   {
    "id": "Tencent:2091744211757088768",
@@ -126613,10 +126565,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "五年以上工作经验；任职要求中为 5 年以上云计算/AI产品渠道销售或伙伴拓展经验",
+   "summary": "搭建腾讯云国际站Agentic AI赛道的渠道伙伴生态，推动AI产品从商机到规模销售的端到端转化并达成业绩指标。主导覆盖全球的技术型伙伴与模型API聚合分发伙伴，制定商业计划并推进渠道招募、赋能与收入上量。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "Tencent:2079883570960318464",
@@ -126637,10 +126589,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验；任职要求中为 3 年以上顶级管理咨询公司或一线大厂战略/商业化部门经验，或 3 年以上头部云厂商解决方案经验",
+   "summary": "为鞋服、运动、美妆、珠宝等赛道客户构建AI数智化零售解决方案并推进项目落地，沉淀行业方法论。深入调研重点零售客户，诊断业务痛点并输出战略规划，对接国内外头部企业C-Level推动战略合作。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "Tencent:2046443162679013376",
@@ -126661,10 +126613,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "一年以上工作经验；任职要求中为 1-3 年机器学习或深度学习、LLM/VLM相关开发经验",
+   "summary": "结合游戏平台业务场景，负责深度学习与大语言模型的训练精调、部署及智能体Agent开发。参与用户行为数据的ETL与特征工程，构建用户画像并服务线上AI应用，同时跟踪前沿技术推动落地。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机科学、人工智能或数学专业硕士及以上学历"
   },
   {
    "id": "Tencent:2000481633232375808",
@@ -126685,10 +126637,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "五年以上工作经验；任职要求中为 5 年以上算法研发经验，其中近 3 年深度聚焦于AIGC视频生成/编辑领域",
+   "summary": "负责影视AIGC方向视频生成与编辑模型的长期技术路线规划、核心架构设计与研发。作为技术负责人带领团队攻克高真实度、强可控性与长时序一致性等影视场景难题，把控项目进度与交付质量。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机科学、人工智能、多媒体或相关专业硕士/博士学历"
   },
   {
    "id": "Tencent:1977621466354700288",
@@ -126709,10 +126661,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "两年以上工作经验",
+   "summary": "将前沿AI技术系统融入影视制作流程，实现提质、降本、增效，并提供AI解决方案与工具建设。构建面向内容制作的AIGC管线，参与头部S级电视剧和动画的AI制作。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，影视技术、智能影像艺术、设计、动画等相关专业优先"
   },
   {
    "id": "Tencent:2123589031064416256",
@@ -126757,8 +126709,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "主要从影视工业视角参与AI视频模型的训练数据规划与生成内容质量评测，牵头制定评测维度并对生成结果做专业评审。同时探索AIGC视频工具，把实际应用洞察反馈到数据与评测策略中。",
    "no_jd": false,
    "degree": ""
   },
@@ -126781,10 +126733,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验；3 年及以上 KA 销售经验",
+   "summary": "负责具身智能行业客户的销售与客户管理，拓展机器人厂商、大模型公司等客户的训练算力、数据平台与大模型服务业务。同时完成年度销售指标，协调内部资源解决重大客户需求。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科以上学历"
   },
   {
    "id": "Tencent:2102293761081131008",
@@ -126805,10 +126757,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上产品经验（其中至少 2 年 B2B 交易市场 / 云市场 / 企业采购 SaaS 类产品经验）；工作经验栏：三年以上工作经验",
+   "summary": "负责企业应用市场的资产可见性、采购链路与授权计费规则设计，工作重心在交付与验收流程。同时搭建企业资产台账与使用健康度体系，驱动续费与增购。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "Tencent:2021521585860673536",
@@ -126853,10 +126805,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上的工程编码经验；工作经验栏：三年以上工作经验",
+   "summary": "作为研究者探索Agentic Workflow与Agentic Memory，并通过GRPO等强化学习方法训练模型适配自研agent。同时作为工程师设计前后端与推理架构，在有限算力下打造通用可扩展的智能体工作流方案。",
    "no_jd": false,
-   "degree": ""
+   "degree": "自然语言处理/机器学习/模式识别/人工智能/计算机等相关专业硕士以上学历"
   },
   {
    "id": "Tencent:2101515490991190016",
@@ -126877,8 +126829,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "负责设计AI Agent全生命周期安全架构，涵盖可信鉴权、生态准入与运行时防护，并构建数据泄漏监测。同时为公有云、专有云等客户做安全咨询与解决方案设计，推动安全能力产品化。",
    "no_jd": false,
    "degree": ""
   },
@@ -126901,10 +126853,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上 AI 研发或项目经验；工作经验栏：三年以上工作经验",
+   "summary": "负责高性能计算集群的平台开发，包括算力调度、网络监控与故障迁移自愈，并做AI框架的云平台适配与性能调优。同时优化大模型训练与推理性能，探索自研AI芯片的分布式训练与推理云化能力。",
    "no_jd": false,
-   "degree": ""
+   "degree": "人工智能、计算机、数学等相关专业（未注明学历层次）"
   },
   {
    "id": "Tencent:2089604837229641728",
@@ -126925,8 +126877,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "一年以上工作经验",
+   "summary": "负责微信小程序智能体评测平台的设计与开发，保障大规模、高频次评测任务稳定运行。同时排查评测Badcase并参与Agent核心链路的开发与调优。",
    "no_jd": false,
    "degree": ""
   },
@@ -126949,8 +126901,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上游戏美术经验；工作经验栏：五年以上工作经验",
+   "summary": "负责射击游戏版本前期概念设计，输出主题世界观、场景氛围与玩法创意的关键视觉方案。同时用AI工具快速把创意可视化，并探索AI在概念设计环节的提效方法。",
    "no_jd": false,
    "degree": ""
   },
@@ -126973,10 +126925,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 年以上互联网项目管理经验；工作经验栏：两年以上工作经验",
+   "summary": "负责AI云网络产研项目的计划制定、进度跟踪与风险应对，对项目范围、进度和交付质量负责。同时统筹人力与合作伙伴资源，沉淀项目标准打法与SOP。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、网络、通讯或相关专业本科及以上学历"
   },
   {
    "id": "Tencent:2130962816956542976",
@@ -126997,10 +126949,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "1-3 年以上游戏买量创意策划、信息流短视频编导或 AI 短剧创作经验；工作经验栏：三年以上工作经验",
+   "summary": "负责休闲游戏买量视频的选题、脚本与分镜设计，精准打造前3秒钩子与下载引导。同时用AI视频工具独立完成成片，并跟踪点击率与转化成本进行高频迭代。",
    "no_jd": false,
-   "degree": ""
+   "degree": "大专及以上学历"
   },
   {
    "id": "Tencent:2130962819116613632",
@@ -127021,10 +126973,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "负责休闲游戏买量视频与试玩广告的选题、脚本撰写和分镜设计，精准设计前 3 秒钩子与下载引导。需用 AI 视频工具配合剪映/PR 独立完成成片，并监测热梗与竞品，跟踪点击率和转化成本以高频迭代跑量素材。",
    "no_jd": false,
-   "degree": ""
+   "degree": "大专及以上学历"
   },
   {
    "id": "Tencent:2111019469454356480",
@@ -127045,10 +126997,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "五年以上工作经验（工作经验栏）；任职要求为 3 年以上 IT/互联网/医疗行业工作经验",
+   "summary": "面向医疗行业海外大客户，基于腾讯云 IaaS/PaaS/MaaS/SaaS 设计定制解决方案，并提供售前技术咨询与 AI FDE 支持。同时跟踪医疗与 AI 行业趋势，为客户提供数字化规划和落地咨询建议。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "Tencent:2079039161486192640",
@@ -127069,10 +127021,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "五年以上工作经验（工作经验栏）；任职要求为 3 年及以上云服务、AI、SaaS、ICT 相关行业销售经验",
+   "summary": "负责智慧文旅行业大客户的拓展与深耕，完成客户开发、维护及销售指标。结合 AI+公有云方案服务文旅客户出海，搭建合作生态并跟踪海外文旅与 AI 市场动态。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "Tencent:2046110875739389952",
@@ -127093,10 +127045,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "负责企业微信 SaaS 与 AI 产品的商业化策略制定，包括商业模式设计与优化。同时开展市场和竞品研究，定期评估商业化效果并提出提升盈利能力的方案。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "Tencent:2094760861490135040",
@@ -127117,8 +127069,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "负责营销推荐算法多个方向的技术规划与团队管理，推动大模型、生成式建模等前沿技术在广告推荐中落地。同时探索多模态与 Agent 应用，持续提升模型效果、训练效率和泛化能力。",
    "no_jd": false,
    "degree": ""
   },
@@ -127141,8 +127093,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "主导 AI 围栏产品的设计与落地，解决模型输入输出合规、提示词注入防护和实时安全兜底等问题。同时设计多模型协同与路由机制，权衡风控效果、延迟与算力成本，并探索前沿审核方向。",
    "no_jd": false,
    "degree": ""
   },
@@ -127165,10 +127117,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "两年以上工作经验",
+   "summary": "围绕大模型、Agent、工作流等方向参与产品设计，将模型能力与用户场景结合并推进版本落地。同时联动算法与工程团队，搭建 AI 产品评估体系并沉淀可复用的产品方法论。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，国内外优秀院校优先；数学、计算机、工程、物理、认知科学、心理学、哲学等相关背景优先"
   },
   {
    "id": "Tencent:2128718586930446336",
@@ -127189,8 +127141,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "参与 AI 操作小程序的产品策划，包括小程序 AI 接入框架的迭代与开放能力设计。同时梳理适合 AI 参与的任务场景，优化 AI 执行效果，并探索大模型与 Agent 在小程序中的应用。",
    "no_jd": false,
    "degree": ""
   },
@@ -127213,8 +127165,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "五年以上工作经验",
+   "summary": "配合算法工程师推动深度学习算法落地，打造高吞吐、低延时的推理系统。同时优化大模型推理性能与成本，并提升推理框架的易用性和可调试性。",
    "no_jd": false,
    "degree": ""
   },
@@ -127237,8 +127189,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "负责大模型 API/Token 业务的整体商业化运营，推动有效 Token 消耗量增长并对服务质量负责。同时开展成本、毛利与容量的量化分析，并推进海外定价与生态伙伴的联合推广。",
    "no_jd": false,
    "degree": ""
   },
@@ -127261,8 +127213,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验；3 年海外社媒内容或效果广告素材经验",
+   "summary": "负责跟踪海外媒体内容趋势与竞品素材，将产品卖点转化为海外用户可感知的场景，策划并产出高转化的广告创意素材。同时管理外部创作者与代理的内容供给，并与投放团队形成数据闭环，复盘 Hook Rate、CTR、CVR、CPA 等指标以沉淀方法论。",
    "no_jd": false,
    "degree": ""
   },
@@ -127285,8 +127237,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上产品经理经验；三年以上工作经验",
+   "summary": "负责 AI 产品海外增长相关功能的设计与迭代，围绕 SEO、GEO、社媒达人合作和广告投放建设可复用的增长工具。同时参与 Agent 的需求分析与功能定义，并搭建增长指标与数据监控体系以评估增长举措效果。",
    "no_jd": false,
    "degree": ""
   },
@@ -127310,9 +127262,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责大模型分布式训练框架（基于 Megatron-LM / DeepSpeed 等）的底层架构设计与核心代码开发，支撑千亿/万亿模型的高效稳定训练。同时负责 PPO/GRPO/DPO 等强化学习训练框架的开发优化，解决 Actor 生成与 Critic/Reward 训练中的资源调度与通信瓶颈。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机相关专业"
   },
   {
    "id": "Tencent:2020821173599895552",
@@ -127333,10 +127285,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "一年以上工作经验",
+   "summary": "负责基于深度强化学习与大语言模型的游戏智能体算法设计、模型训练及工程落地。同时探索多模态大模型在游戏 UGC 与内容生成管线中的应用，并预研 AI 游戏功能。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机/人工智能/数学等相关专业硕士及以上学历（必需）"
   },
   {
    "id": "Tencent:1930438817001635840",
@@ -127357,10 +127309,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上网络通信、高性能计算或 AI 基础设施相关工作经验；三年以上工作经验",
+   "summary": "负责面向超大规模 AI 数据中心的高性能通信库与融合算子（如 MoE Kernel）的研发、优化及规模化落地。聚焦集合通信、专家并行通信与计算通信融合，开展从网络、通信库到训推框架的端到端协同优化。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机/网络通信/软件工程或相关专业，硕士及以上学历（必需）"
   },
   {
    "id": "Tencent:2077641748443742208",
@@ -127381,8 +127333,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上产品经验，至少 2 年深度参与过开发者平台 / 开放平台 / API 平台的产品设计；三年以上工作经验",
+   "summary": "主导开发者从注册、凭证申请到首次调用成功的端到端接入流程，负责开发者凭证的全生命周期管理，并设计 API 文档站、SDK、调试工具等开发者工具。同时负责接口配额、用量与权限体系设计，以及 Skill / MCP / 模型等能力的上架审核与创作者工作台。",
    "no_jd": false,
    "degree": ""
   },
@@ -127405,10 +127357,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "两年以上工作经验",
+   "summary": "针对图像、视频扩散模型及多模态自回归模型等开展强化学习算法研究，探索统一多模态框架下的强化学习方法。同时设计强化学习训练框架与奖励建模策略，提升大规模训练稳定性并解决奖励作弊等问题。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机科学或相关专业（必需）"
   },
   {
    "id": "Tencent:2100482610328420352",
@@ -127429,8 +127381,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "负责企业微信内邮箱相关产品的功能设计与策略设计，持续提升邮箱使用体验。同时探索邮箱与 AI 结合的机会点，并挖掘企业微信在各行业与场景中的需求。",
    "no_jd": false,
    "degree": ""
   },
@@ -127453,10 +127405,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "五年以上工作经验",
+   "summary": "参与 Coding 方向大模型算法研发，构建能够完成游戏场景软件工程任务的代码智能体系统。同时提升 Code Agent 的代码能力、指令遵循与长程任务执行能力，并参与预训练与后训练优化及游戏场景评测体系建设。",
    "no_jd": false,
-   "degree": ""
+   "degree": "硕士及以上学历（必需）"
   },
   {
    "id": "Tencent:2067065220651728896",
@@ -127477,10 +127429,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "一年以上工作经验",
+   "summary": "基于 UE5 / Unity / Houdini / Blender 搭建合成数据生产管线，完成场景配置、相机轨迹与灯光等全流程开发。同时实现程序化内容生成与批量渲染，自动导出 GBuffer、语义分割等引擎数据，并优化渲染效率与单条视频成本。",
    "no_jd": false,
-   "degree": ""
+   "degree": "硕士及以上学历，图形学、游戏开发或 3D 视觉方向（必需）"
   },
   {
    "id": "Tencent:2067065229401042944",
@@ -127501,58 +127453,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "一年以上",
+   "summary": "主要负责基于扩散模型的视频生成推理加速，针对消费级显卡优化端侧高效生成管线。同时设计高并发推理服务、超低延迟音视频编码管线，并跟踪投机采样等前沿加速方法。",
    "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "Tencent:2067065222975369216",
-   "org": "Tencent",
-   "title": "光子 AI-视频生成基础模型研究员",
-   "url": "https://careers.tencent.com/jobdesc.html?postId=2067065222975369216",
-   "location": "深圳, 中国",
-   "grade": "",
-   "unit": "IEG · 技术 · 预算专用-光子技术发展部公共产品",
-   "posted": "2026-12-16",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "china"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-21T03:16:23Z",
-   "title_zh": "",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "Tencent:2067065225080913920",
-   "org": "Tencent",
-   "title": "光子 AI-可控视频生成研究员",
-   "url": "https://careers.tencent.com/jobdesc.html?postId=2067065225080913920",
-   "location": "深圳, 中国",
-   "grade": "",
-   "unit": "IEG · 技术 · 预算专用-光子技术发展部公共产品",
-   "posted": "2026-12-16",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "china"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-21T03:16:23Z",
-   "title_zh": "",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
+   "degree": "硕士及以上学历，系统/AI 推理或音视频流媒体方向（必需）"
   },
   {
    "id": "Tencent:2075441482017456128",
@@ -127573,8 +127477,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "一年以上",
+   "summary": "主要负责构建基于大语言模型的游戏 Agent 系统，并持续迭代优化其核心性能。同时推动 LLM 智能体在在线游戏中的工程落地，并针对推理、规划、工具使用与记忆机制进行游戏场景适配。",
    "no_jd": false,
    "degree": ""
   },
@@ -127597,10 +127501,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "不限",
+   "summary": "主要负责 GVoice 游戏语音中多语种语音识别与语音合成模型的定制设计、训练与迭代优化。同时负责多语种模型的端云推理优化、数据集与评测体系建设，并跟踪低资源语种建模等前沿技术。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、人工智能、电子工程等相关专业硕士及以上学历（必需）"
   },
   {
    "id": "Tencent:2100407809228320768",
@@ -127669,8 +127573,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "一年以上",
+   "summary": "主要负责大模型后训练框架与 RL 训练的设计、开发与优化，支撑 LLM 高效稳定训练。同时追踪 Verl、Slime、ROLL、AReal 等开源生态技术，并与搜索算法团队合作落地高性能 AI 搜索大模型。",
    "no_jd": false,
    "degree": ""
   },
@@ -127693,8 +127597,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "一年以上",
+   "summary": "主要负责开发和优化 LLM、VLM 等大模型推理引擎，构建 AI Search 与智能 Agent 场景的推理基础架构。同时跟进 LLM Infra 前沿技术，并与搜索算法同学联合优化模型结构与推理效率。",
    "no_jd": false,
    "degree": ""
   },
@@ -127717,10 +127621,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上",
+   "summary": "主要负责 NVIDIA、昇腾等算力平台的底层性能优化与调优，构建高性能算力平台。同时攻关 GPU、NPU 的硬件、驱动与计算库疑难问题，并参与学术研究与论文发表。",
    "no_jd": false,
-   "degree": ""
+   "degree": "人工智能、计算机、数学等相关专业"
   },
   {
    "id": "Tencent:2076588782953611264",
@@ -127741,34 +127645,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "五年以上",
+   "summary": "主要负责影视场景下视频生成与编辑核心算法的研发，涵盖 Text-to-Video、Image-to-Video、视频编辑等方向。同时攻克生成视频的 AI 感、时序一致性与画质问题，并将算法能力转化为影视 AIGC 产品功能。",
    "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "Tencent:2067065227102564352",
-   "org": "Tencent",
-   "title": "光子 AI-视频生成内容理解与反馈研究员",
-   "url": "https://careers.tencent.com/jobdesc.html?postId=2067065227102564352",
-   "location": "深圳, 中国",
-   "grade": "",
-   "unit": "IEG · 技术 · 预算专用-光子技术发展部公共产品",
-   "posted": "2026-12-16",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "china"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-21T03:16:23Z",
-   "title_zh": "",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
+   "degree": "计算机科学、人工智能或相关专业硕士及以上学历（必需）"
   },
   {
    "id": "Tencent:2100246028098912256",
@@ -127789,8 +127669,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "负责搭建特效自动化批量生成管线，并开发 Niagara 特效模板与工具以提升生产效率。同时制定 2D 序列帧生产规范、参与 AI 训练数据与模型评测，并保证特效质量与运行性能。",
    "no_jd": false,
    "degree": ""
   },
@@ -127813,10 +127693,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "负责《彩虹六号》国服匹配系统与 AI BOT 机制的设计与迭代，撰写需求文档并与海外团队协作落地。同时基于数据分析与玩家反馈持续优化系统体验与留存。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "Tencent:2119617485031518208",
@@ -127837,8 +127717,32 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "负责文生图、图生图及视频模型的美学类目体系与分级数据标准建设，定义各专业设计领域的样本与标准。同时把控数据寻源与版权合规，并培训、抽检标注供应商。",
+   "no_jd": false,
+   "degree": "本科及以上学历，设计、美术、建筑、数字媒体、动画、摄影等相关专业"
+  },
+  {
+   "id": "Tencent:2100123327883554816",
+   "org": "Tencent",
+   "title": "腾讯云DataBuddy-Data+AI平台技术架构师",
+   "url": "https://careers.tencent.com/jobdesc.html?postId=2100123327883554816",
+   "location": "北京, 中国",
+   "grade": "",
+   "unit": "CSIG · 技术 · 腾讯云-大数据",
+   "posted": "2026-12-15",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "eng",
+   "kind": "",
+   "regions": [
+    "china"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-21T03:16:23Z",
+   "title_zh": "",
+   "yoe": "五年以上工作经验",
+   "summary": "负责 Data+AI 一体化框架和运行平台的设计、开发与技术演进，推动平台 AI 原生化。同时解决高可用与数据一致性问题，主导性能优化与稳定性提升。",
    "no_jd": false,
    "degree": ""
   },
@@ -127861,32 +127765,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "Tencent:2100123327883554816",
-   "org": "Tencent",
-   "title": "腾讯云DataBuddy-Data+AI平台技术架构师",
-   "url": "https://careers.tencent.com/jobdesc.html?postId=2100123327883554816",
-   "location": "北京, 中国",
-   "grade": "",
-   "unit": "CSIG · 技术 · 腾讯云-大数据",
-   "posted": "2026-12-15",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "eng",
-   "kind": "",
-   "regions": [
-    "china"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-21T03:16:23Z",
-   "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "五年以上工作经验",
+   "summary": "针对 Agent 场景进行 CPU 负载分析、优化与选型，建立工作负载、Benchmark 与性能评测体系。同时定位 CPU、缓存、内存、NUMA 等瓶颈，推动软硬件协同优化。",
    "no_jd": false,
    "degree": ""
   },
@@ -127909,8 +127789,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "两年以上工作经验",
+   "summary": "参与 Agent 全链路 tracing 与可观测系统、质量评估体系及 debugging 工具的设计与开发。同时参与标注、SBS 评测和数据管道等核心平台的架构建设。",
    "no_jd": false,
    "degree": ""
   },
@@ -127933,10 +127813,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "五年以上工作经验",
+   "summary": "为 CodeBuddy、WorkBuddy 等产品设计演示方案与 POC，支持售前打标与客户方案输出。同时对接客户技术团队，结合云原生与 AI 能力制定符合场景的解决方案。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "Tencent:2074756585305059328",
@@ -127957,8 +127837,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "五年以上工作经验",
+   "summary": "负责企业智能体产品（WorkBuddy、CodeBuddy、Managed Agents）的路线图与客户成功路径规划。同时负责企业智能体对 AI 资产、办公套件及第三方 SaaS 的管理与打通。",
    "no_jd": false,
    "degree": ""
   },
@@ -127981,10 +127861,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "负责模型训练与推理平台开发，将模型优化技术应用到训练与在线服务中以提升性能、降低资源占用。同时负责业务侧模型部署与评测，以及团队 GPU 资源管理与调度。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机相关专业，本科及以上学历"
   },
   {
    "id": "Tencent:2077641744157159424",
@@ -128005,10 +127885,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "负责 WorkBuddy 生态经营工具建设，涵盖商业化方案、数据分析工具与运营工具。同时协同生态运营与合作团队，识别伙伴经营痛点并推动重点能力上线。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "Tencent:2054462480285085696",
@@ -128053,8 +127933,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "主导城市响应系统的架构设计，定义事件、记忆、传播、反馈各环节的规则与数据结构。同时负责LLM生成式内容框架的设计，并与程序和AI工程团队协作推进落地。",
    "no_jd": false,
    "degree": ""
   },
@@ -128077,8 +127957,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "一年以上工作经验",
+   "summary": "研究大模型、世界模型和AI Agent在游戏中的落地形态，定义AI原生玩法的体验目标、技术边界与验证路径。与算法、引擎团队共创原型，评估模型在游戏场景下的表现并沉淀可复用的评估框架。",
    "no_jd": false,
    "degree": ""
   },
@@ -128101,8 +127981,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "一年以上工作经验",
+   "summary": "负责微信输入法AI方向的产品策划，探索LLM、Agent、多模态和语音识别等技术在输入与表达场景的落地方案。深挖用户真实需求并设计端到端产品方案，同时定义模型效果标准与评测体系，协同团队推动迭代。",
    "no_jd": false,
    "degree": ""
   },
@@ -128125,10 +128005,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "负责腾讯云大模型训推平台的二线技术支持，解决客户在训练和推理环节的技术问题，并复盘故障以优化诊断工具。同时参与运维体系建设，开发可观测诊断与自动化运维工具，并负责GPU资源容量规划与性能调优。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机相关专业"
   },
   {
    "id": "Tencent:2037411502792798208",
@@ -128149,8 +128029,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "不限",
+   "summary": "配合算法工程师推动深度学习算法落地，打造高吞吐、低延时的大模型推理系统。负责优化推理性能与成本，并改进推理框架的易用性和可调试性。",
    "no_jd": false,
    "degree": ""
   },
@@ -128173,10 +128053,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "不限",
+   "summary": "负责Agent Harness框架的设计与开发，包括Agent调度、任务编排与执行上下文管理，并构建与优化AI Agent记忆系统。同时负责业务后训练的数据合版等工作，推动Agent能力在相关业务中部署落地。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、电子工程、数学或机器学习相关专业方向硕士及以上学历"
   },
   {
    "id": "Tencent:2041772169679241216",
@@ -128197,10 +128077,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "深入行业场景，将模糊需求拆解为技术路线图，主导技术选型与架构设计，并端到端交付Agent开发和AI Coding等产品。负责Prompt优化、RAG调优与模型微调评测，开发提效工具和智能体并推动AI工具嵌入生产工作流。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上，计算机/AI/数学/物理等工程相关专业"
   },
   {
    "id": "Tencent:2031289374469160960",
@@ -128221,8 +128101,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "一年以上工作经验",
+   "summary": "负责生成式大模型预训练相关工作，包括大规模模型预训练、长文本预训练和线性模型结构探索。同时探索高效的模型知识嵌入与在线学习更新方法，并研究文本模型预训练的scaling law。",
    "no_jd": false,
    "degree": ""
   },
@@ -128245,8 +128125,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "负责故事大纲、分集大纲和完整剧本的创作，塑造人物并撰写对白，并根据导演和制片意见快速迭代修改剧本。同时进行文学策划与剧本拆解，建立项目的文学圣经，并把剧本拆解为场次表和镜头级描述供AI生产使用。",
    "no_jd": false,
    "degree": ""
   },
@@ -128269,8 +128149,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "提出作品的整体视觉方向，并制作情绪板、关键场景概念图等视觉提案。主导角色、场景与道具设计，同时建立视觉规范，每日审核AI生成画面的前后一致性，并与流程TD合作训练角色和场景专属模型。",
    "no_jd": false,
    "degree": ""
   },
@@ -128293,10 +128173,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "五年以上工作经验（工作经验栏）；任职要求中为 3 年以上 SaaS、企服、云计算渠道拓新及业绩操盘经验",
+   "summary": "负责腾讯云 AI 产品华东区域新渠道的开拓、签约与商机推进，达成区域销售业绩。 挖掘并筛选企服 SaaS 等增量合作伙伴，完成洽谈签约与获客辅导，推动渠道落地首单并提升区域渗透率。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "Tencent:2094685086845939712",
@@ -128317,8 +128197,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "一年以上工作经验",
+   "summary": "负责企业微信内 AI 语音相关产品的策划、功能设计与推动上线。 联动算法、工程与数据团队，推进语音能力落地并优化识别准确率、速度与留存等指标。",
    "no_jd": false,
    "degree": ""
   },
@@ -128341,8 +128221,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "研发与优化大模型推理引擎及 PD 分离推理调度系统，提升大规模分布式推理系统的整体效率。 支持主流 GPU 与异构 AI 芯片，优化大模型推理性能，打造成本优势。",
    "no_jd": false,
    "degree": ""
   },
@@ -128365,10 +128245,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验；任职要求中为硕士毕业 3 年以上 / 本科毕业 5 年以上",
+   "summary": "围绕 AI C 端产品与 GenAI 应用赛道开展竞品与用户研究，输出商业化路径与增长策略建议。 运用 AI 工具革新市场研究流程，并与产品、运营、算法团队协同将研究结论落地。",
    "no_jd": false,
-   "degree": ""
+   "degree": "统招本科及以上学历，硕士优先"
   },
   {
    "id": "Tencent:1962418323614490624",
@@ -128389,8 +128269,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "五年以上工作经验",
+   "summary": "负责游戏内音频算法的实现与优化，设计研发业内领先的音频算法与音效解决方案。 解决游戏音频疑难问题，专注 DSP 与 3D 音频算法的工程落地。",
    "no_jd": false,
    "degree": ""
   },
@@ -128413,8 +128293,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "一年以上工作经验；任职要求中为 0-3 年咨询公司/游戏战略相关岗位经验",
+   "summary": "追踪“AI+游戏”等前沿趋势，分析其对研发管线、产品形态与行业格局的影响，为管理层提供决策支持。 深入业务场景探索 AI 应用，沉淀专题研究与方法论，并运用 AI Agent 等工具提升工作效率。",
    "no_jd": false,
    "degree": ""
   },
@@ -128437,8 +128317,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "五年以上工作经验；任职要求中为 8 年以上头部咨询公司相关经验",
+   "summary": "统筹研究“AI+游戏”等新兴趋势对研发管线、产品形态与行业格局的影响，为管理层提供战略决策支持。 构建并迭代研究体系，带领团队开展专题研究，并负责团队搭建、管理与人才培养。",
    "no_jd": false,
    "degree": ""
   },
@@ -128461,10 +128341,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "从事 Omni 多模态大模型研发，包括训练数据构造、基础模型算法设计，以及预训练、SFT 与 RL 的优化和评测。 探索 Omni 模态理解与生成的新范式及下一代模型架构，突破多模态模型能力边界。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、人工智能、数学等相关专业全日制本科（优先）以上"
   },
   {
    "id": "Tencent:2122156553934123008",
@@ -128485,10 +128365,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "两年以上工作经验",
+   "summary": "负责 WeLM 基座模型的后训练算法研发，探索 SFT、RL、OPD 等技术以提升复杂推理、代码与指令遵循能力。 研究长程 Agent、环境 Scaling、模型自进化与持续学习等方向，构建可规模化的 Agent 训练体系。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、人工智能等相关专业"
   },
   {
    "id": "Tencent:2131218687095648256",
@@ -128509,8 +128389,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "五年以上工作经验；任职要求中为从事导演工作 5 年以上，作为导演或第一副导演完成过 3 部以上影视作品",
+   "summary": "统筹影视作品的选题策划、整体风格定调及全流程制作，对作品创作质量负责。 与编剧共同打磨剧本、完成分镜与镜头设计，并带领约 10 人团队统筹实拍、AI 生成与后期剪辑。",
    "no_jd": false,
    "degree": ""
   },
@@ -128533,10 +128413,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "两年以上工作经验",
+   "summary": "负责搭建NPC多模态数据处理管线，覆盖采集、清洗、合成到质量评估全链路，并建立自动化质检体系。设计对话质量、人设稳定性等评测指标与评分流水线，通过数据与模型协同优化SFT/RLHF/DPO训练策略。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机科学、人工智能、数学或相关专业硕士及以上学历（必需）"
   },
   {
    "id": "Tencent:1967856352005083136",
@@ -128557,10 +128437,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "从事多模态生成大模型基础模型的算法训练与优化，涵盖图像生成、视频生成及多模态编辑。同时研发Diffusion、自回归等基础模型，并负责大模型训练与推理加速。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、人工智能、数学等相关专业的全日制本科（优先）以上"
   },
   {
    "id": "Tencent:2098253020012916736",
@@ -128581,10 +128461,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "负责WorkBuddy移动端产品的整体规划与全生命周期管理，统筹App、微信小程序及智能硬件等多端体验。主导交互设计与数据埋点分析，以指标驱动迭代并推动与腾讯云生态的融合。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需），计算机科学、软件工程、人工智能等相关专业优先"
   },
   {
    "id": "Tencent:2098332756202401792",
@@ -128605,8 +128485,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "开发训推框架加速方案，满足公有云客户的极致性能需求，并分析定位应用中的性能瓶颈。跟踪前沿研究并转化为框架功能，同时支持腾讯内部核心业务的训推框架交付与迭代。",
    "no_jd": false,
    "degree": ""
   },
@@ -128629,8 +128509,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "利用游戏海量数据构建游戏大模型，开展社交网络分析、推荐与异常用户挖掘等工作。负责海量文本与多模态数据的内容理解、质量检测、去重聚类及数据合成等算法。",
    "no_jd": false,
    "degree": ""
   },
@@ -128653,10 +128533,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "五年以上工作经验",
+   "summary": "负责WorkBuddy与CodeBuddy的商业化策划与售前技术支持，针对多行业客户设计定制化解决方案。主导从技术交流到投标签约的售前全流程，并对产品销售收入与市场份额增长负责。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机科学、软件工程或相关专业本科及以上学历（必需）"
   },
   {
    "id": "Tencent:2116858006519070720",
@@ -128677,34 +128557,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "五年以上工作经验",
+   "summary": "负责WorkBuddy与CodeBuddy的产品质量保障及AI评测，设计LLM与Agent系统的评测体系并构建Benchmark。从无到有制定评测算法、标准与流程，搭建评测集与评测执行器。",
    "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "Tencent:2075441484701806592",
-   "org": "Tencent",
-   "title": "光子 AI-高级研究员-语音合成与多模态大模型",
-   "url": "https://careers.tencent.com/jobdesc.html?postId=2075441484701806592",
-   "location": "深圳, 中国",
-   "grade": "",
-   "unit": "IEG · 技术 · 预算专用-光子技术发展部公共产品",
-   "posted": "2026-12-10",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "china"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-21T03:16:23Z",
-   "title_zh": "",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机科学、软件工程、人工智能或相关专业（必需）"
   },
   {
    "id": "Tencent:2128148403958493184",
@@ -128725,10 +128581,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "围绕AgentHosting、ClawPro等产品挖掘企业场景中的Agent应用机会，负责重点场景的产品设计与原型验证。通过Demo与用户试点推动产品试用与迭代，协同研发、设计与客户团队推动规模化落地。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "Tencent:2064594834597003264",
@@ -128749,10 +128605,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "一年以上工作经验",
+   "summary": "研发分布式多源Dataloader，优化预处理流水线、IO瓶颈与数据倾斜，并对接对象存储与分布式文件系统。设计高吞吐的Checkpoint存储、加载与压缩方案，保障极端场景下的训练连续性。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "Tencent:1958073221844717568",
@@ -128773,8 +128629,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "一年以上工作经验",
+   "summary": "主要负责混元大模型基础设施链路的稳定性治理与规范建设，并联动框架、算力、网络模块完善关键指标采集。同时构建故障节点与慢节点检测平台能力，推进任务自动续训，并响应解决日常大模型任务的故障问题。",
    "no_jd": false,
    "degree": ""
   },
@@ -128797,8 +128653,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "一年以上工作经验",
+   "summary": "负责大模型训练与推理场景专用存储系统的设计研发，构建一体化分层存储架构并对接训推框架。同时优化推理侧的全链路IO路径以提升TTFT、TBT等性能指标，并保障万卡训练场景下的存储稳定性与高吞吐。",
    "no_jd": false,
    "degree": ""
   },
@@ -128821,8 +128677,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "一年以上工作经验",
+   "summary": "负责企业微信基础模块与AI相关功能的产品策划，包括功能策略制定、设计及推动上线。同时持续洞察企业通讯与协同工具中AI结合的需求，提升用户体验。",
    "no_jd": false,
    "degree": ""
   },
@@ -128845,10 +128701,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验（工作经验栏）；任职要求第1条另写“1年以上工作经验”",
+   "summary": "负责构建覆盖多模态生成与理解的混元大模型评测体系，设计多维度指标并协同相关团队执行评测流程。同时持续监控模型效果，通过数据分析进行结果归因，为模型更新调优提供问题分析结论。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机/数字媒体/影视平面（建模师、独立开发者等）等相关专业硕士或以上学历（必需）"
   },
   {
    "id": "Tencent:2007768439787249664",
@@ -128869,8 +128725,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "两年以上工作经验",
+   "summary": "负责通用多模态大模型的推理部署与性能优化，包括推理框架优化、提升整体吞吐并降低部署成本。同时推动多模态理解、生成及语音大模型的落地，并针对业务需求定制部署方案。",
    "no_jd": false,
    "degree": ""
   },
@@ -128893,10 +128749,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "五年以上工作经验（工作经验栏）；任职要求第1条另写“3年及以上工作经验”",
+   "summary": "负责大数据基础产品数据智能能力建设，结合AI打造自治系统以提升平台业务、运营与系统效率。同时探索GenAI与大数据的融合场景，推进DataOps与MLOps一体化，并研究自然语言查询、RAG等Data+AI前沿方向。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机相关专业，本科及以上学历（必需）"
   },
   {
    "id": "Tencent:2052284145601789952",
@@ -128917,10 +128773,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "五年以上工作经验（工作经验栏）；任职要求第1条另写“3年及以上工作经验”",
+   "summary": "负责大数据基础产品数据智能能力建设，结合AI打造自治系统以提升平台业务、运营与系统效率。同时探索GenAI与大数据的融合场景，推进DataOps与MLOps一体化，并研究自然语言查询、RAG等Data+AI前沿方向。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机相关专业，本科及以上学历（必需）"
   },
   {
    "id": "Tencent:1958568465963044864",
@@ -128941,10 +128797,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "两年以上工作经验",
+   "summary": "负责深度学习训练算子的设计、实现与优化，基于CUDA、CUTLASS、Triton提升吞吐、延迟与显存利用率。同时参与3D并行训练体系下的算子与通信方案设计，并与分布式训练团队协作提升大规模训练效率。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、软件工程、数学、电子信息、自动化等相关专业，本科及以上学历（必需）"
   },
   {
    "id": "Tencent:2028422699864457216",
@@ -128965,8 +128821,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "负责搭建和探索前沿AIGC工作流，训练模型并创作不同风格的美术内容，推动技术落地美术生产。同时指导和培训美术团队使用AIGC工具，并对工具进行二次开发以提升生产效率。",
    "no_jd": false,
    "degree": ""
   },
@@ -128989,10 +128845,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "两年以上工作经验",
+   "summary": "负责QQ游戏大厅的产品规划与功能迭代，主导产品AI化升级并输出可落地的AI产品方案。同时构建AI产品研发管线，通过数据分析挖掘用户需求，协同多方团队推进项目落地与效果闭环。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "Tencent:2074414767455518720",
@@ -129013,8 +128869,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "一年以上工作经验",
+   "summary": "负责研发与优化大模型推理引擎及PD分离推理调度系统，支持主流GPU和异构AI芯片。主要通过优化推理性能来打造极致的性能与成本优势。",
    "no_jd": false,
    "degree": ""
   },
@@ -129037,10 +128893,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "负责混元大模型全链路一站式AI Infra平台的产品设计，并搭建AI评测平台的核心能力与评测闭环。同时协调算法、工程、框架和算力等团队推进需求落地，并持续优化研发流程效率。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "Tencent:2061810859658887168",
@@ -129061,8 +128917,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "一年以上工作经验",
+   "summary": "参与Research场景下Agent框架的研发与维护，支持强化学习、数据生成及自动化评估，并优化框架的易用性与稳定性。同时负责接入外部Agent策略与评估逻辑，并配合算法团队推进新Agent范式的工程化落地。",
    "no_jd": false,
    "degree": ""
   },
@@ -129085,10 +128941,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "五年以上工作经验",
+   "summary": "为美术制作、任务管理等生产管线开发和维护流程工具与服务，以提升美术环节的管理和生产效率。同时调研PM、策划、美术等角色的需求，解决各环节间的流程问题，并对整个项目流程工具负责。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "Tencent:2009212421759193088",
@@ -129109,10 +128965,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "两年以上工作经验",
+   "summary": "负责企业微信移动端、桌面端及Web端的设计工作，参与产品初期构思并输出完整设计方案。同时注重体验，推动产品持续优化与更新。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "Tencent:2074683054592536576",
@@ -129133,10 +128989,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "负责多模态大模型（VLM）后训练的全流程算法研发，包括SFT及RLHF、GRPO等强化学习对齐，以提升视觉感知与理解能力。同时致力于降低多模态模型幻觉，并通过线上Badcase监控与数据飞轮优化多轮图文交互体验。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机科学/软件工程/人工智能等相关专业硕士及以上学历（必需）"
   },
   {
    "id": "Tencent:1985253844522782720",
@@ -129181,10 +129037,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "挖掘企业微信产品能力的应用场景，与合作伙伴共创AI相关的产品或服务，并分析AI产业生态与价值链。负责AI类合作伙伴的招募、共创与管理，设计兼顾企微、用户和生态多方利益的合作模式。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "Tencent:1961707720809795584",
@@ -129205,10 +129061,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "从事视频世界大模型的研发，包括训练数据构造、基础模型算法设计，以及预训练、SFT、RL相关的优化与模型评测。同时探索世界模型的不同实现范式与下一代模型架构。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、人工智能、数学等相关专业的全日制本科（优先）以上"
   },
   {
    "id": "Tencent:2097881104529932288",
@@ -129229,10 +129085,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "五年以上工作经验",
+   "summary": "搭建腾讯云国际站Agentic AI赛道的渠道伙伴生态体系，推动AI产品从商机、验证到规模销售的端到端转化并达成业绩指标。同时主导全球技术型及模型API聚合类伙伴的商业计划，推进渠道招募、赋能与收入增长。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "Tencent:2127292001245380608",
@@ -129253,10 +129109,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "1-3年工作经验（硕士及以上学历）",
+   "summary": "负责微信助手小微的Agent Harness框架设计与开发，包括Agent调度、任务编排与执行上下文管理。同时推进Agent Harness在长程任务场景下的能力迭代与稳定性建设，并促进其在相关业务中的落地。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、电子工程、数学或机器学习相关专业方向硕士及以上学历（必需）"
   },
   {
    "id": "Tencent:2124459868613165056",
@@ -129277,8 +129133,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "两年以上工作经验",
+   "summary": "主要负责设计并落地游戏AI bot行为，包括PVP假人与PVE怪物，并参与射击玩法的核心设计。同时搭建AI工作流与研发提效体系，探索生成式AI的创新玩法。",
    "no_jd": false,
    "degree": ""
   },
@@ -129301,10 +129157,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验；5 年以上 AI 研发或项目经验（任职要求）",
+   "summary": "负责高性能计算集群的平台开发，涵盖算力调度、网络监控与故障自愈，并推进主流AI框架的云平台适配与性能调优。同时负责AI模型训练与推理的性能优化，跟踪行业趋势并参与AI技术路线规划。",
    "no_jd": false,
-   "degree": ""
+   "degree": "人工智能、计算机、数学等相关专业"
   },
   {
    "id": "Tencent:2130143456511832064",
@@ -129325,10 +129181,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验；3 年以上 AI 研发或项目经验（任职要求）",
+   "summary": "负责高性能计算集群的训练与推理性能优化，包括集群性能分析、集合通信调优和容错训练，以提升GPU利用率。同时负责主流LLM/VLM推理的性能优化及AI框架在云平台上的适配调优。",
    "no_jd": false,
-   "degree": ""
+   "degree": "人工智能、计算机、数学等相关专业"
   },
   {
    "id": "Tencent:2130143455521976320",
@@ -129349,10 +129205,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "五年以上工作经验；5 年以上云计算、AI Infra、半导体或相关领域的商业分析、经营分析、产品规划经验（任职要求）",
+   "summary": "负责将AI Infra异构计算的技术价值转化为商业价值，搭建成本与动态定价模型，并制定配额与售卖策略。同时建立经营分析体系，监控收入与资源利用率，并追踪竞品动态以参与产品规划。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历；计算机、数学、统计、金融、经济等相关专业优先"
   },
   {
    "id": "Tencent:2084184533015638016",
@@ -129373,10 +129229,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "五年以上工作经验；3 年以上产品经理相关工作经验（任职要求）",
+   "summary": "负责大数据、数据湖、分布式计算及AI Search等产品的规划与落地，制定路线图并通过数据分析驱动优化。同时负责产品推广材料的撰写，并对接公共云客户、提供售前技术支持。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历；计算机、软件工程、数据科学、人工智能、信息管理等相关专业优先"
   },
   {
    "id": "Tencent:2125498840730746880",
@@ -129397,10 +129253,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验；3 年及以上产品经理工作经验（任职要求）",
+   "summary": "负责企业微信AI产品的商业化策略与设计，包括收费模式、定价、套餐权益及试用、购买、续费流程。同时建立从试用到付费、续费的指标体系，跟踪转化与收入并推动策略优化。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "Tencent:2129931831796215808",
@@ -129421,10 +129277,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验；2～5 年语音产品、AI助手或智能座舱产品经验（任职要求）",
+   "summary": "作为智能座舱语音模块负责人，规划语音场景与版本，输出PRD、交互流程及异常降级方案。同时联合团队定义ASR、TTS、S2S模型需求，并建立评测集与端到端体验指标持续优化。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "Tencent:2129931834300219392",
@@ -129445,10 +129301,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验；2～5 年语音产品、AI助手或智能座舱产品经验（任职要求）",
+   "summary": "作为智能座舱语音模块负责人，规划语音场景与版本，输出PRD、交互流程及异常降级方案。同时联合团队定义ASR、TTS、S2S模型需求，并建立评测集与端到端体验指标持续优化。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "Tencent:2072330929078190080",
@@ -129469,10 +129325,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "两年以上工作经验",
+   "summary": "负责视频生成与世界模型结合的强化学习训练框架的设计、开发与性能优化。同时深入优化RL训练全链路，包括数据加载、显存管理、通信效率与并行策略，并跟进前沿算法进展做原型验证。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机相关专业"
   },
   {
    "id": "Tencent:2084268346076999680",
@@ -129494,9 +129350,9 @@
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
    "yoe": "",
-   "summary": "",
+   "summary": "负责小微对话效果优化，覆盖闲聊、角色扮演与问答场景，推进数据构建、后训练与线上实验。同时优化生成式追问推荐与经验簿自进化系统，并负责人脸记忆与人物图谱能力优化。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、电子工程、数学、机器学习等相关专业，硕士及以上学历"
   },
   {
    "id": "Tencent:2119283317944795136",
@@ -129517,8 +129373,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "五年以上工作经验",
+   "summary": "负责腾讯经营平台（视频号、小店、企业微信等）的产品规划与落地，围绕经营全链路构建AI Agent能力，覆盖经营洞察、诊断与策略建议，并打通广告投放与商家后链路数据以提升客户ROI。设计Agent的交互流程与效果评测机制，并跨团队推动方案规模化与产品价值度量。",
    "no_jd": false,
    "degree": ""
   },
@@ -129541,8 +129397,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "一年以上工作经验",
+   "summary": "主导AIGC短片项目全流程，涵盖剧本分镜、美术风格设定、图像视频生成、剪辑配乐到成片输出。灵活运用多模态AI工具保证多镜头风格一致性与情绪节奏，并与编剧、产品、技术协同落地创意方案。",
    "no_jd": false,
    "degree": ""
   },
@@ -129565,8 +129421,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "两年以上工作经验",
+   "summary": "参与大模型强化学习系统的设计与研发，搭建推理采样、环境交互、奖励评估与模型训练的完整链路。优化训练与推理引擎协同及沙箱等环境基础设施，支持PPO、GRPO等算法落地并建设评测与可观测性体系。",
    "no_jd": false,
    "degree": ""
   },
@@ -129589,10 +129445,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "两年以上工作经验",
+   "summary": "负责自研大规模预训练框架的研发与演进，支撑千亿至万亿参数的稠密与MoE模型及多模态数据的联合训练。优化混合并行、长序列注意力、高性能算子与FP8低精度训练，并参与万卡级训练基础设施的容错与稳定性建设。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、人工智能等相关专业硕士及以上学历"
   },
   {
    "id": "Tencent:2128690344219557888",
@@ -129613,8 +129469,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "作为AI视频方向的数据对接人，将视频生成模型的算法需求转化为标注与评测规则，并独立负责多个并行项目的全生命周期管理。统筹100–500人规模的标注或评测团队，搭建质量管控体系，并通过bad case归因驱动算法优化。",
    "no_jd": false,
    "degree": ""
   },
@@ -129637,10 +129493,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "拓展AI与云计算方向的代理商及客户，建立并维护渠道伙伴体系，推动WorkBuddy企业版及GPU/MaaS产品的销售达成。挖掘传统行业的AI提效需求，输出落地方案并独立完成产品演示，联合代理商推进签约及从POC到规模化调用。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上"
   },
   {
    "id": "Tencent:2095048211722059776",
@@ -129661,10 +129517,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "两年以上工作经验",
+   "summary": "负责腾讯云AI Infra平台及大语言模型的精度、推理性能、长稳压测等测试与评测，设计评测方法与评测集。建设大规模评测流水线、容器沙箱与自动化门禁，并探索Agent、MCP等智能化测试提效的工作流。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "Tencent:2084637516971032576",
@@ -129685,8 +129541,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "两年以上工作经验",
+   "summary": "面向研发效能建设大模型研发基础设施，优化调度、路由与部署策略以提升系统吞吐与稳定性。运营沙箱CPU集群、GPU集群与Kubernetes，负责SLA、可观测性与故障恢复，保障评估与实验任务稳定、可复现。",
    "no_jd": false,
    "degree": ""
   },
@@ -129733,10 +129589,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "负责AI推理基础设施及集群管理平台的架构设计与核心研发，建设GPU资源调度、共享与弹性伸缩能力。推进多集群管理、跨集群调度与容灾，并完善多租户治理及平台稳定性与可观测性建设。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "Tencent:2119629462948720640",
@@ -129757,10 +129613,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "负责大模型分布式推理平台及多模态推理引擎的开发与维护，覆盖任务调度、动态批处理、显存管理与算子融合。针对图像与视频生成推理链路实现量化、蒸馏与并行加速，并进行GPU/NPU异构硬件适配与性能调优。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、电子、自动化等相关专业本科及以上学历"
   },
   {
    "id": "Tencent:2118266924143132672",
@@ -129781,10 +129637,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "全面负责腾讯云WAND音视频与多模态AIGC产品的运营，围绕场景落地、规模化推广和商业价值提升推动业务增长。同时调研行业趋势、挖掘客户需求并输出解决方案，联动产品、研发等团队推进运营专项落地。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "Tencent:2118293752752816128",
@@ -129805,10 +129661,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "一年以上（工作经验栏）；任职要求中另写三年以上AI应用、多模态、媒体处理或云PaaS领域的架构设计、解决方案或技术咨询经验",
+   "summary": "作为MPaaS AI多模态能力的售前技术负责人，面向客户输出生图、生视频和媒体处理相关的整体解决方案，支撑商机转化与项目赢单。同时负责AI多模态与媒体处理融合方案的架构设计、客户技术交流与POC验证，并把客户需求反馈给研发团队。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机、人工智能、通信或相关专业背景"
   },
   {
    "id": "Tencent:2072330945872183296",
@@ -129829,8 +129685,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "两年以上工作经验",
+   "summary": "与大模型算法团队联合优化推理引擎，支撑LLM、VLM、DiT等模型的高效部署。主要负责PD分离、低比特计算、并行和算子等推理性能优化，并适配主流GPU与异构AI芯片。",
    "no_jd": false,
    "degree": ""
   },
@@ -129853,8 +129709,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "五年以上工作经验（工作经验栏）；任职要求中另写2年以上AIGC/多模态生成方向的产品主导经验",
+   "summary": "负责WorkBuddy生图、生视频能力的产品规划与落地，定义文生图、图生图及文/图生视频的完整产品链路。同时将生成能力嵌入儿童创意、营销物料和视频生成等业务场景，建立生成质量评价体系并探索Agent原生的多模态交互。",
    "no_jd": false,
    "degree": ""
   },
@@ -129877,8 +129733,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "五年以上工作经验（工作经验栏）；任职要求中另写2年以上语音交互/语音助手方向产品经验",
+   "summary": "负责WorkBuddy全链路语音交互产品体系，覆盖语音输入、语音对话的打断与多轮交互以及语音输出和端上唤醒。同时打磨移动端与硬件场景的语音体验，建立识别准确率、响应延迟等量化指标并推动端到端优化。",
    "no_jd": false,
    "degree": ""
   },
@@ -129901,10 +129757,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "负责游戏研发阶段多模态模型的数据处理，涵盖文档OCR、版面理解、表格公式识别及图表图片视频解析，以业务问题驱动提升模型效果。同时主导数据闭环建设，包括难例挖掘、多模型交叉标注和数据分布优化，并攻关复杂表格、公式等解析难题。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机视觉、自然语言处理、机器学习或相关方向硕士及以上学历，有算法研发经验者优先"
   },
   {
    "id": "Tencent:2092937311057788928",
@@ -129925,8 +129781,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "一年以上工作经验",
+   "summary": "研发全双工语音会话服务，接入S2S/Omni实时模型，设计会话状态机与事件协议，支持边听边说、语义判停和自然插话的多轮对话。同时建设WebRTC/WebSocket流式多模态交互链路，对接业务API与Agent，并负责线上性能与交互质量的可观测性建设。",
    "no_jd": false,
    "degree": ""
   },
@@ -129949,10 +129805,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验（工作经验栏）；任职要求中另写3年以上游戏/广告/推荐/搜索等相关算法研究与实战经验",
+   "summary": "负责游戏运营阶段多模态模型的数据治理与加工，涵盖玩家行为、玩家反馈和游戏数据的清洗、特征提取与格式化。同时利用运营数据构建用户画像、用户偏好和生命周期等模型，支撑玩法优化与运营策略调整。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、数学、统计学等相关专业硕士以上学历"
   },
   {
    "id": "Tencent:2127416929068167168",
@@ -129973,10 +129829,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "制定Agent在信息查找、内容总结和任务执行等场景下的评分规则与上线验收标准，建设评测集与评测流程。同时结合用户反馈和执行日志定位问题，比较不同模型与路由策略在结果质量、成功率和耗时上的表现，推动效果优化。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "Tencent:2124782867933474816",
@@ -129997,10 +129853,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "负责企业微信AI协作产品（频道方向）的策划与定义，包括用户调研、场景选择、产品设计和效果评估。同时探索AI在上下文理解、行动项提取和任务跟进等场景中的应用，设计人与Agent共同协作的流程。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "Tencent:2061654749727600640",
@@ -130021,8 +129877,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "一年以上工作经验",
+   "summary": "负责 Research 场景下 Agent 框架的研发与维护，统一封装模型调用、工具调用、上下文管理和评估逻辑，支持强化学习、数据生成和实验复现。另需优化框架的稳定性、并发与性能，并与算法团队推进强化学习训练链路和评测方法的工程化落地。",
    "no_jd": false,
    "degree": ""
   },
@@ -130045,8 +129901,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "一年以上工作经验",
+   "summary": "配合算法工程师将深度学习算法落地为高吞吐、低延时的推理系统，并优化大模型推理性能与成本。同时负责优化推理框架的易用性和可调试性，关注 CPU/GPU 异构加速瓶颈与分布式推理。",
    "no_jd": false,
    "degree": ""
   },
@@ -130069,10 +129925,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "五年以上工作经验",
+   "summary": "负责腾讯云 MaaS 产品的质量保障与稳定性体系建设，并搭建模型评测体系、构建评测集及推进评测工程化。另需跟踪业界评测基准与模型动态，建设评测工具和平台以实现评测自动化。",
    "no_jd": false,
-   "degree": ""
+   "degree": "大学本科及以上学历，计算机科学与技术、软件工程、大数据技术、人工智能、智能科学与技术等专业"
   },
   {
    "id": "Tencent:2126318605057572864",
@@ -130093,10 +129949,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "五年以上工作经验",
+   "summary": "负责腾讯文档全端文档与 AI 产品的中长期战略规划，定义 AI 原生文档的交互标准与“人-Agent”协作机制。统筹大模型与 Agent 在文档场景的应用，对采纳率、留存率等核心业务指标负责。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "Tencent:2126318607322497024",
@@ -130117,10 +129973,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "两年以上工作经验",
+   "summary": "负责腾讯文档全端 AI 核心功能模块的产品设计、需求撰写与版本迭代，设计清晰易用的人机协作交互流程。推进大模型与 Agent 在文档场景的产品化落地，包括评测集建设与 Badcase 分析。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "Tencent:2071610936929730560",
@@ -130141,8 +129997,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "负责团队目标对齐、研发计划制定与进度跟踪，并构建游戏研发管线，包括数据管线和模型评测系统。另需统筹项目人力、预算与外包资源，管理跨部门协作、风险预警与里程碑评审机制。",
    "no_jd": false,
    "degree": ""
   },
@@ -130165,8 +130021,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "一年以上工作经验",
+   "summary": "负责大模型专用分层存储系统的设计研发，对接大模型训推框架，解决数据流转效率与一致性问题。面向推理优化 TTFT、TBT 等 IO 路径与性能指标，并保障训练场景下的存储稳定性与吞吐。",
    "no_jd": false,
    "degree": ""
   },
@@ -130189,10 +130045,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "负责 WorkBuddy 企业应用市场的产品规划，打通企业客户从试用、采购、部署到续费的全流程。另需建设企业能力分发、权限审计与成本管控功能，并设计服务商入驻、计费与分成机制。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "Tencent:2092592084296052736",
@@ -130213,10 +130069,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "负责 AIGC 平台项目的计划制定、进度跟进与风险管理，确保项目按期高质量交付。统筹产品、开发、测试等角色协作，协调需求、资源与质量管控，并推动项目流程持续改进。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、通讯、人工智能或相关专业本科及以上学历"
   },
   {
    "id": "Tencent:2059914529491562496",
@@ -130237,10 +130093,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "构建游戏模型评测体系与评测流程，设计覆盖多模态生成与理解的多维指标，并定期监控模型效果。通过数据分析对评测结果进行归因，为模型调优提供问题结论，并搭建自动化评测流水线。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机等相关专业硕士或以上学历"
   },
   {
    "id": "Tencent:2059914527440551936",
@@ -130261,10 +130117,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验；任职要求中另为 5 年以上模型数据相关工作经验",
+   "summary": "作为模型数据团队的技术负责人，统筹数据治理到模型训练的衔接，制定数据标准、质量规范和技术路线，并搭建数据采集、清洗、标注与质量评估管线。主要负责海量文本与多模态数据的内容理解、质量检测、去重聚类和数据合成等算法，分析数据问题以持续提升模型效果，并带领团队交付。",
    "no_jd": false,
-   "degree": ""
+   "degree": "硕士及以上学历（必需）；计算机视觉、自然语言处理或多模态方向背景优先"
   },
   {
    "id": "Tencent:2108092179762298880",
@@ -130285,8 +130141,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "五年以上工作经验；任职要求中为 6 年及以上 ToB 产品运营/商业运营经验，其中 3 年以上 AI / Cloud / 企业 SaaS 方向",
+   "summary": "负责企业版套餐与 Seat/Token/Credit 定价设计、报价审批及经营分析，包括推理成本核算、产品 P&L 拆解与毛利管控。同时统筹企业合规资质管理、客户健康度监控与续约增长，并协调产研、安全、法务、销售等跨职能团队推动产品上线。",
    "no_jd": false,
    "degree": ""
   },
@@ -130309,8 +130165,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "两年以上工作经验",
+   "summary": "负责 WeTalk Agent Harness 的设计与开发，包括 Agent Loop、编排和运行环境等核心能力。同时建设上下文工程（压缩、Skill、跨会话 Memory、检索、长任务状态管理）并搭建 Agent 评测体系，推动模型、Prompt、Tool 等策略持续优化。",
    "no_jd": false,
    "degree": ""
   },
@@ -130333,8 +130189,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "一年以上工作经验",
+   "summary": "负责开发优化大模型训练框架，支持万卡以上规模的高效稳定训练，并参与 NLP 与多模态大模型的结构设计及效率验证。同时开展文生图、文生视频、文生 3D 等业务的训练性能加速，以及低精度和大窗口训练的性能优化。",
    "no_jd": false,
    "degree": ""
   },
@@ -130357,8 +130213,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "负责企业微信文档、智能表格中 AI 能力的策划，包括需求调研、产品设计、效果评测及上线推动。同时探索大模型与 Agent 在内容生成、信息整理、数据分析和可视化中的应用，并基于用户反馈持续优化产品效果。",
    "no_jd": false,
    "degree": ""
   },
@@ -130381,8 +130237,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "两年以上工作经验",
+   "summary": "负责企业微信智能文档的产品策划，包括策略制定、功能设计及推动上线。主要负责智能文档主框架、编辑与浏览体验，以及其与企业微信基础功能的结合。",
    "no_jd": false,
    "degree": ""
   },
@@ -130405,10 +130261,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "两年以上工作经验；任职要求中为 3 年以上产品经验，其中至少 1 年 AI 或大模型应用产品经验",
+   "summary": "负责 WorkBuddy 开放平台开发者工具的规划与迭代，支持开发者通过插件、连接器（MCP）、buddy 应用和 Agent 构建生态能力，并用大模型降低创建门槛。同时建设面向生产力场景的效果评测工具，研究办公场景与提效需求，打通开发、调试、评测、发布流程。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "Tencent:2126226563182804992",
@@ -130429,10 +130285,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验；任职要求中为 5 年以上互联网产品经验，其中 2 年以上海外业务产品经验",
+   "summary": "负责 WorkBuddy 海外开放平台的规划，涵盖开发者入驻、能力发布与审核、分发和商业化等核心链路。同时研究海外市场开发者生态与竞品，推进海外主流 SaaS 连接器建设，并与法务、安全团队将各地区合规要求转化为平台规则。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "Tencent:2082710399224033280",
@@ -130453,8 +130309,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "两年以上工作经验",
+   "summary": "负责分布式训练基础设施的建设与优化，包括显存管理、计算资源调度与通信效率提升。同时负责微信小程序 Coding Agent 场景下 LLM 推理服务的建设与优化（如 vLLM/SGLang 适配、KV Cache 管理、长上下文推理），以及 GPU 资源精细化管理。",
    "no_jd": false,
    "degree": ""
   },
@@ -130477,10 +130333,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验；任职要求中为 3 年以上后台开发经验",
+   "summary": "负责腾讯云对象存储 COS 之上的多模态数据基础能力建设，包括元数据、索引、向量、版本与查询规划，构建高性能的 AI 数据底座。同时搭建多模态数据处理管线（采集、清洗、特征抽取、质量评估），并深度适配 Ray、Spark、Flink、PyTorch 等框架优化端到端性能。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机相关专业"
   },
   {
    "id": "Tencent:2101537293146959872",
@@ -130501,8 +130357,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "一年以上工作经验",
+   "summary": "负责微信小程序小工具方向的 AI 产品功能设计与体验优化，结合数据分析推动产品迭代。同时参与大模型链路与 Agent 编排设计，协同算法和多个团队推进落地，并关注竞品与行业趋势。",
    "no_jd": false,
    "degree": ""
   },
@@ -130525,10 +130381,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "负责 WorkBuddy Harness 的智能体策略设计与优化，统筹上下文流转、任务执行，并在效果、稳定性与 Token 效率之间取得平衡。通过搭建评测数据集、实验验证和用户数据分析持续迭代策略，并协同模型、工程与研究团队推进。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，专业不限（必需）"
   },
   {
    "id": "Tencent:2092149663925977088",
@@ -130549,10 +130405,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "负责多模态大模型 Visual2Code 方向的核心算法研发，涵盖 SFT、强化学习和代码执行反馈等后训练方法。同时建设训练数据体系与评测基准，并探索视觉理解、代码执行与修正闭环的 Agentic Vision 新范式。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机视觉、人工智能、机器学习、计算机科学等相关方向硕士及以上学历（必需）"
   },
   {
    "id": "Tencent:2122610663548436480",
@@ -130573,10 +130429,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "负责视频生成大模型的数据标注、管理与生产流程建设，并制定数据质量标准。同时设计模型效果评估方案，与算法、数据团队紧密协作以推动模型效果提升。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）；影视相关专业（广播电视编导、编剧、电影学、导演、戏剧与影视等）优先"
   },
   {
    "id": "Tencent:2125787337215623168",
@@ -130597,8 +130453,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "一年以上工作经验",
+   "summary": "研发面向 AI Infra 的 Agent，包括 Kernel Agent、并行框架 Agent 和性能优化 Agent，覆盖算子生成调优、并行通信优化与端到端加速。同时结合形式化验证与自动化测试，建立 Kernel 的正确性与性能联合评测体系。",
    "no_jd": false,
    "degree": ""
   },
@@ -130621,56 +130477,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "Tencent:2070404304531013632",
-   "org": "Tencent",
-   "title": "微信安全-大模型安全工程师",
-   "url": "https://careers.tencent.com/jobdesc.html?postId=2070404304531013632",
-   "location": "深圳, 中国",
-   "grade": "",
-   "unit": "WXG · WXG公共",
-   "posted": "2026-11-25",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "eng",
-   "kind": "",
-   "regions": [
-    "china"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-21T03:16:23Z",
-   "title_zh": "",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "Tencent:2070404302299643904",
-   "org": "Tencent",
-   "title": "微信安全-大模型安全高级工程师",
-   "url": "https://careers.tencent.com/jobdesc.html?postId=2070404302299643904",
-   "location": "深圳, 中国",
-   "grade": "",
-   "unit": "WXG · WXG公共",
-   "posted": "2026-11-25",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "eng",
-   "kind": "",
-   "regions": [
-    "china"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-21T03:16:23Z",
-   "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "一年以上工作经验",
+   "summary": "负责大模型训推专用分层存储系统的架构设计与研发，解决数据流转效率与一致性问题。重点优化推理场景的 TTFT、TBT 等 IO 性能，以及训练场景下的稳定性与吞吐。",
    "no_jd": false,
    "degree": ""
   },
@@ -130693,10 +130501,58 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "两年以上工作经验",
+   "summary": "参与大模型内容安全风控策略的研发、调优与上线运营，并研究提示词注入、数据投毒等攻防手段。同时参与自动化红队评测体系建设，以及 Agent 调用链路安全等方案落地。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机科学、人工智能、信息安全、网络空间安全、数学等相关专业本科及以上学历（必需）"
+  },
+  {
+   "id": "Tencent:2070404304531013632",
+   "org": "Tencent",
+   "title": "微信安全-大模型安全工程师",
+   "url": "https://careers.tencent.com/jobdesc.html?postId=2070404304531013632",
+   "location": "深圳, 中国",
+   "grade": "",
+   "unit": "WXG · WXG公共",
+   "posted": "2026-11-25",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "eng",
+   "kind": "",
+   "regions": [
+    "china"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-21T03:16:23Z",
+   "title_zh": "",
+   "yoe": "两年以上工作经验",
+   "summary": "参与大模型内容安全风控策略的研发、调优与上线运营，并研究提示词注入、数据投毒等攻防手段。同时参与自动化红队评测体系建设，以及 Agent 调用链路安全等方案落地。",
+   "no_jd": false,
+   "degree": "计算机科学、人工智能、信息安全、网络空间安全、数学等相关专业本科及以上学历（必需）"
+  },
+  {
+   "id": "Tencent:2070404302299643904",
+   "org": "Tencent",
+   "title": "微信安全-大模型安全高级工程师",
+   "url": "https://careers.tencent.com/jobdesc.html?postId=2070404302299643904",
+   "location": "深圳, 中国",
+   "grade": "",
+   "unit": "WXG · WXG公共",
+   "posted": "2026-11-25",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "eng",
+   "kind": "",
+   "regions": [
+    "china"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-21T03:16:23Z",
+   "title_zh": "",
+   "yoe": "五年以上工作经验",
+   "summary": "主导大模型内容安全风控的整体策略规划与安全体系建设，制定模型安全准入规范与基线标准。同时负责安全攻防能力建设、大模型架构安全方案设计，以及策略从验证到全量上线的全生命周期管理。",
+   "no_jd": false,
+   "degree": "计算机科学、人工智能、信息安全、网络空间安全、数学等相关专业硕士及以上学历（必需）"
   },
   {
    "id": "Tencent:2092893584964628480",
@@ -130717,8 +130573,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "五年以上工作经验",
+   "summary": "负责公司整体 AI 平台架构设计和 AI 工程化技术，通过基础设施与软硬件协同优化提升大模型训练和推理效率。同时跟踪前沿异构计算芯片、推理优化和大规模训练的技术演进并推动落地。",
    "no_jd": false,
    "degree": ""
   },
@@ -130741,8 +130597,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "五年以上工作经验",
+   "summary": "主导AI影视样片从立意、分镜、叙事节奏到剪辑、声音呈现的全过程创作，并统筹后期制作与外部供应商对接。同时参与前期题材开发，调动跨行业资源推动融合型创作落地。",
    "no_jd": false,
    "degree": ""
   },
@@ -130765,10 +130621,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "五年以上工作经验",
+   "summary": "负责部门AI产品的整体规划与路线图，主导从需求调研、方案设计到上线迭代的全生命周期管理，并协调算法与研发团队落地。同时推动AI能力在业务场景中商业化，通过效果复盘持续优化产品。",
    "no_jd": false,
-   "degree": ""
+   "degree": "统招本科及以上学历"
   },
   {
    "id": "Tencent:2079258728280010752",
@@ -130789,8 +130645,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "负责游戏发行相关外部平台的AI能力与内容生态建设，调研IEG各游戏在营销、拉新、回流等方面的合作需求并提供AI工具。同时利用AI优化活动和发行工具，推动全链路自动化。",
    "no_jd": false,
    "degree": ""
   },
@@ -130813,8 +130669,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "负责WorkBuddy智能体资产的全链路分发策略，涵盖混合检索、智能排序及新资产冷启动流量扶持。同时搭建评估框架与agent治理体系，提升用户任务的一次完成率。",
    "no_jd": false,
    "degree": ""
   },
@@ -130837,10 +130693,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "五年以上工作经验",
+   "summary": "为零售KA客户规划基于腾讯云的行业数智化解决方案，优化客户体验与库存管理等关键环节。同时协调腾讯云产品资源并跟进落地实施，支撑个性化推荐、智能客服等场景。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "Tencent:2112076044369571840",
@@ -130861,10 +130717,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "负责AIGC大规模分布式推理基础设施的研发与演进，覆盖推理引擎、任务调度与弹性伸缩。同时对文生图、文生视频等多模态推理链路落地量化、算子融合等加速方案，并适配NVIDIA GPU与NPU。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、电子、自动化等相关专业本科及以上学历"
   },
   {
    "id": "Tencent:2119629464882294784",
@@ -130885,10 +130741,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "负责AIGC大规模分布式推理基础设施的研发，保障万卡级任务集群稳定运行。同时面向音视频理解场景推进推理加速与异构硬件适配优化，降低推理延迟与单次成本。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、电子、自动化等相关专业本科及以上学历"
   },
   {
    "id": "Tencent:2124799767354720256",
@@ -130909,10 +130765,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "两年以上工作经验（工作经验栏）；任职要求中为3年以上互联网产品运营、行业运营、生态合作相关经验",
+   "summary": "围绕金融、电商、法律、医疗等重点行业拓展生态合作，推动专业数据、业务系统和工具接入WorkBuddy。同时联合头部开发者共创标杆AI应用，并制定应用增长与商业化策略。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历"
   },
   {
    "id": "Tencent:2092163142850363392",
@@ -130933,10 +130789,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验（工作经验栏）；任职要求中为5年以上工作经验，其中2年以上面向企业客户的解决方案架构师、售前架构师、交付架构师或FDE类岗位经验",
+   "summary": "参与海外目标市场的GTM策略制定，并建设方案库、白皮书和Demo等销售赋能材料。同时支持东南亚、欧洲等区域客户的技术沟通与POC，设计Agent场景落地方案并独立编写演示代码。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机、软件工程、自动化等相关专业"
   },
   {
    "id": "Tencent:2091790982050922496",
@@ -130957,10 +130813,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "不限",
+   "summary": "研发适配搜索业务场景的SLM、LLM等线上推理模型，保障推理引擎性能与稳定性并降低部署成本。同时与搜索算法团队联合优化，跟进LLM Infra前沿技术并推动落地。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机/电子/自动化/软件等相关专业"
   },
   {
    "id": "Tencent:2091790925369094144",
@@ -130981,10 +130837,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "负责微信视频搜索排序系统的大模型化升级，主导生成式排序在精排和混排环节的架构设计与落地。同时开展大模型后训练（SFT、强化学习）、搜索数据飞轮建设，并布局生成式检索、Agentic Search等前沿方向。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、人工智能、数学等相关专业硕士及以上学历（必需）"
   },
   {
    "id": "Tencent:2080545046582702080",
@@ -131005,8 +130861,32 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "一年以上工作经验",
+   "summary": "设计和研发Agent记忆系统，涵盖记忆的写入、整合、检索、生命周期管理以及多智能体协作调度。同时支持多模态记忆输入，并构建记忆准确性、召回率和时效性的评估体系。",
+   "no_jd": false,
+   "degree": "本科及以上学历，计算机相关专业（必需）"
+  },
+  {
+   "id": "Tencent:2080544639538081792",
+   "org": "Tencent",
+   "title": "AI大模型架构师",
+   "url": "https://careers.tencent.com/jobdesc.html?postId=2080544639538081792",
+   "location": "深圳, 中国",
+   "grade": "",
+   "unit": "TEG · 技术 · AI",
+   "posted": "2026-11-23",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "eng",
+   "kind": "",
+   "regions": [
+    "china"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-21T03:16:23Z",
+   "title_zh": "",
+   "yoe": "五年以上工作经验",
+   "summary": "负责公司大模型（LLM/VLM/MoE等）的整体技术架构规划，优化千亿、万亿参数模型的分布式训练与推理全流程。同时规划AI基础设施（芯片、存储、通信）及大模型训练、推理的全流程方案。",
    "no_jd": false,
    "degree": ""
   },
@@ -131029,34 +130909,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "一年以上工作经验",
+   "summary": "负责云存储多模态数据检索与漏斗系统的设计研发，包括索引结构、查询性能优化及离线到在线索引的同步机制。同时构建高可用搜索框架，完善监控告警、全链路追踪与容灾备份能力。",
    "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "Tencent:2080544639538081792",
-   "org": "Tencent",
-   "title": "AI大模型架构师",
-   "url": "https://careers.tencent.com/jobdesc.html?postId=2080544639538081792",
-   "location": "深圳, 中国",
-   "grade": "",
-   "unit": "TEG · 技术 · AI",
-   "posted": "2026-11-23",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "eng",
-   "kind": "",
-   "regions": [
-    "china"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-21T03:16:23Z",
-   "title_zh": "",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "Tencent:2092149612814184448",
@@ -131077,10 +130933,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "研发多模态大模型（VLM）的视频感知与理解能力，聚焦时序、运动、事件及时空、因果等推理能力。同时建设视频评测体系与数据飞轮，推进预训练、后训练数据生产及SFT、强化学习等算法研发。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机视觉、人工智能、机器学习等相关方向硕士及以上学历（必需）"
   },
   {
    "id": "Tencent:2110191895966826496",
@@ -131101,8 +130957,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "五年以上工作经验",
+   "summary": "负责AI原生应用从0到1的技术架构与核心功能开发，并建设Agent运行基础设施（Agent Loop、记忆、工具调用、MCP、沙箱、状态恢复）。同时推动模型与Agent协同优化，建设评测与数据闭环，并参与技术团队协作。",
    "no_jd": false,
    "degree": ""
   },
@@ -131125,10 +130981,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "与WorkBuddy、ima、企业微信等业务团队合作，完成AgentRuntime的方案设计、接入、性能优化与生产落地。同时建设生命周期管理、状态持久化、弹性扩缩容等运行时能力，并解决生产环境中的复杂系统问题。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "Tencent:2122587664548020224",
@@ -131149,10 +131005,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "负责语音助手Voice Agent的任务执行策略与多轮对话设计，包括意图理解、工具调用、异步任务协同及记忆策略。同时建设模型效果评测体系与Rubrics，并负责训练数据建设和线上迭代。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "Tencent:2122587662497005568",
@@ -131173,10 +131029,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "负责语音大模型（ASR、TTS、语音对话、音频理解）的评测体系建设，包括评测标准、评测集与效果指标。同时负责语音模型产品策略设计，分析线上数据与用户反馈并推动模型能力落地。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "Tencent:2122537603583623168",
@@ -131197,10 +131053,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "五年以上工作经验",
+   "summary": "负责造化与ForgeAX的产品规划与路线图，覆盖AI原生引擎、影游原生引擎及插件市场。同时设计创作全流程体验及人与智能体的协作范式，并建立体验评测与数据闭环指标。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）；计算机、游戏设计、人工智能、设计等相关专业（优先）"
   },
   {
    "id": "Tencent:2122502104022167552",
@@ -131221,10 +131077,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上云计算工作经验（本科及以上学历）；工作经验栏：五年以上工作经验",
+   "summary": "负责腾讯云公网产品（弹性公网IP、负载均衡、NAT、IPv6、边缘计算等）的功能设计、竞品分析与市场定价，并规划模型路由、Agent加速等AI+网络融合产品。 同时推动网络产品智能化升级，对接多行业客户需求，持续跟踪行业前沿并对产品商业化结果负责。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机相关专业（必需）"
   },
   {
    "id": "Tencent:2112801344187445248",
@@ -131245,10 +131101,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上 Data Infra/AI Infra 方向从业经验；工作经验栏：五年以上工作经验",
+   "summary": "负责腾讯云大数据Data+AI场景化赛道（智驾、具身智能、LLM等）的商业化落地，针对客户场景设计整体Data+AI解决方案并推动转化。 同时作为客户与产研、售中、售后团队之间的桥梁，提炼关键需求以推动产品优化。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、通信等相关专业，本科及以上学历（必需）"
   },
   {
    "id": "Tencent:2112477525690204160",
@@ -131269,10 +131125,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "工作经验栏：五年以上工作经验",
+   "summary": "负责游戏项目整体视觉基调的预研，并原创核心角色与场景概念设计，通过手绘精修输出定稿级原画。 同时主导AI内容生成全流程管线（提示词、AI生图与生视频、Blender辅助构图到剪辑），沉淀工业化的AI辅助资产标准。",
    "no_jd": false,
-   "degree": ""
+   "degree": "美术、动画等相关专业背景（必需）"
   },
   {
    "id": "Tencent:2110189342889783296",
@@ -131293,8 +131149,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2-4 年游戏策划经验（任职要求）；工作经验栏：一年以上工作经验",
+   "summary": "负责AI+情感陪伴类游戏的核心体验设计，包括角色互动、好感度、剧情树和多结局等系统，并搭建可玩原型验证核心假设。 同时与AI工程师协作定义AI对话接入点、Prompt规范与安全边界，并基于测试数据持续调校AI回复的情感浓度与角色一致性。",
    "no_jd": false,
    "degree": ""
   },
@@ -131317,8 +131173,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年及以上产品经验，其中至少 3 年 AI / Cloud Platform / 开发者工具 / 企业 SaaS 方向；工作经验栏：三年以上工作经验",
+   "summary": "负责腾讯云企业智能体产品（WorkBuddy、CodeBuddy、Managed Agents）的路线图与客户成功路径，并规划云端托管智能体的功能矩阵。 同时负责企业智能体与企业AI资产、办公套件及第三方SaaS的生态打通，并与销售和解决方案团队共建“产品+解决方案”体系。",
    "no_jd": false,
    "degree": ""
   },
@@ -131341,8 +131197,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2-5 年数字人、虚拟人、CG音视频或语音/面部数据产品经验（任职要求）；工作经验栏：不限",
+   "summary": "负责数字人（音频、面部微表情、肢体动作、文本）多模态数据的采集与寻源。 同时制定驱动与渲染的人审标注标准并优化数据供给效率，以支撑高逼真数字人合成与实时交互模型的迭代。",
    "no_jd": false,
    "degree": ""
   },
@@ -131365,8 +131221,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "工作经验栏：三年以上工作经验",
+   "summary": "负责图片与视频编辑、生成类多模态模型的推理加速，主导云端推理引擎的核心开发与推理效率优化。 同时将模型蒸馏技术（如DMD、CM）融入推理引擎优化方案，在保证质量的前提下降低推理延迟。",
    "no_jd": false,
    "degree": ""
   },
@@ -131389,8 +131245,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "工作经验栏：三年以上工作经验",
+   "summary": "负责AI技能（Skill）生态的产品规划与交付，推动技能发布、搜索推荐及企业技能库等功能迭代。 同时运营创作者与企业生态、推动用户增长与留存，并推进SkillHub出海，对实际增长结果负责。",
    "no_jd": false,
    "degree": ""
   },
@@ -131413,10 +131269,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 年以上售前或架构师岗位经验；工作经验栏：三年以上工作经验",
+   "summary": "负责WorkBuddy与CodeBuddy的商业化策划与售前技术支持，针对多行业客户定制解决方案并清晰阐述其价值。 同时主导从技术交流、方案设计到投标签约的售前全流程，并与研发团队协作将市场反馈推动产品迭代。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机科学、软件工程或相关专业本科及以上学历（必需）"
   },
   {
    "id": "Tencent:2120402668777287680",
@@ -131437,10 +131293,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上经验（任职要求）；工作经验栏：两年以上工作经验",
+   "summary": "面向头部客户将需求转化为WorkBuddy/CodeBuddy的落地方案，主导场景适配、系统集成与上线交付。 同时基于RAG、MCP与Agent编排打通客户内部系统，并持续跟踪业务指标以调优方案、沉淀可复用的交付模板。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机科学、软件工程或相关专业本科及以上学历（必需）"
   },
   {
    "id": "Tencent:2113523905925922816",
@@ -131461,10 +131317,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验；任职要求中另需 5 年以上 AI 系统、高性能计算或底层系统开发经验",
+   "summary": "负责大规模分布式 KVCache 系统的建设与调度，提升命中率并支持弹性扩缩容。同时优化异构算力下的 H2D/D2H 传输、通信库及跨机房 PD 通信性能，并调研 GPU 机密计算等推理安全方案。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、人工智能、软件工程等相关专业硕士及以上学历（必需）"
   },
   {
    "id": "Tencent:2112764934910820352",
@@ -131485,8 +131341,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验；任职要求中另需 3 年以上游戏策划研发经验",
+   "summary": "负责射击游戏中 AI Bot 的行为设计、配置与体验落地，并建立 AI 验收标准以优化强度、合理性与多样性。同时借助大模型与 Agent 工具辅助方案设计与数据分析，推动 AI 原生研发工作流。",
    "no_jd": false,
    "degree": ""
   },
@@ -131509,8 +131365,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "不限",
+   "summary": "负责 AI 创新产品的需求研究、应用场景探索及具体功能的产品设计，并与研发、设计协作推动落地。同时参与上线后的推广与效果验证，持续改善用户体验与 AI 输出效果。",
    "no_jd": false,
    "degree": ""
   },
@@ -131533,8 +131389,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验；任职要求中另需 3 年及以上搜索、推荐、广告或 agent 策略相关的产品设计经验",
+   "summary": "负责 WorkBuddy agent 生态资产的分发策略制定与执行，包括混合检索与智能排序体系及冷启动流量扶持。同时建立 agent 治理与评估框架，提升用户任务的一次完成率。",
    "no_jd": false,
    "degree": ""
   },
@@ -131557,8 +131413,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验；任职要求中另需 3 年以上互联网产品经理经验",
+   "summary": "负责 WorkBuddy 内生态产品（专家库、技能中心、连接器、灵感案例库）的整体规划与体验优化，并主导 Skill/Plugin/MCP 等开放接入流程的产品设计。同时协同合作伙伴落地 Agent 应用方案，并通过数据评估持续迭代。",
    "no_jd": false,
    "degree": ""
   },
@@ -131581,10 +131437,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "两年以上工作经验；任职要求中另需 3-5 年产品经验",
+   "summary": "负责 ContextX 知识中台（文档解析、Agentic RAG、Memory、向量检索等）的产品规划与迭代，定义模块能力边界与 API 形态。同时搭建解析与检索质量评测体系，深入业务场景挖掘需求并推动接入规模扩大。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "Tencent:2117825034327339008",
@@ -131605,10 +131461,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "三年以上工作经验",
+   "summary": "基于开源 Ray 打造面向大模型的分布式计算框架，涵盖任务调度内核、分布式数据处理、训练及在线服务编排等方向。同时建设 PB 级多模态数据流水线与后训练（RL）基础设施，并与 K8s 深度融合以提升算力利用率。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机相关专业，本科及以上学历（必需）"
   },
   {
    "id": "Tencent:2115001234858622976",
@@ -131629,10 +131485,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "五年以上工作经验；任职要求中另需 5 年以上质量保障、算法评测或相关领域经验，及 2 年以上团队管理或技术牵头经验",
+   "summary": "统筹腾讯电脑管家系列 Agent 及自研微调模型的 AI 评测与质量保障，规划并主导评测体系与评测工程平台建设。同时打通线上反馈到回归评测集的闭环，并带领团队推动评测结论落地为模型与产品改进。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，计算机科学、软件工程、人工智能或相关专业（必需）；硕士（优先）"
   },
   {
    "id": "Tencent:2112801342136434688",
@@ -131653,10 +131509,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "五年以上工作经验；任职要求中另需 5 年以上 Data Infra/AI Infra 方向的从业经验",
+   "summary": "负责腾讯云 Data+AI 场景（智驾、具身智能、LLM 等赛道）的商业化落地，为客户设计整体 Data+AI 解决方案。同时向客户推介产品优势，并作为客户与产研团队的桥梁推动产品能力优化。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、通信等相关专业，本科及以上学历（必需）"
   },
   {
    "id": "Tencent:2115328183858544640",
@@ -131677,8 +131533,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "一年以上工作经验",
+   "summary": "负责游戏研发与运营场景中内部 AI 产品的需求分析、方案设计与原型验证，推动 AI 融入研发流程。同时基于真实任务评估效果，跟进用户试用并根据反馈持续迭代。",
    "no_jd": false,
    "degree": ""
   },
@@ -131701,10 +131557,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上影视行业从业经验（任职要求，与本科及以上学历并列）；工作经验栏：三年以上工作经验",
+   "summary": "负责创意剧情项目的策划、制作与管理，把控从创意到成品的预算、进度和质量。运用AI技术进行剧本视觉化预演和影片落地制作指导，并协调导演、美术、音效等团队与AI技术供应商。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上学历，动画制作、影视制作、导演或相关专业毕业"
   },
   {
    "id": "Tencent:2117199143511437312",
@@ -131725,8 +131581,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上数字化营销、活动运营或产品运营相关工作经验；工作经验栏：三年以上工作经验",
+   "summary": "负责活动运营、内容营销、线索孵化与流转等场景的营销数字化产品规划与落地。将复杂的ToB营销业务需求转化为产品方案和运营SOP，推动产品落地并促进业务提效增长。",
    "no_jd": false,
    "degree": ""
   },
@@ -131749,10 +131605,10 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "五年以上工作经验",
+   "summary": "负责DataBuddy大模型效果优化体系建设，搭建覆盖任务理解到结果可信的评测体系，并沉淀数据飞轮与开展SFT、偏好优化、RL等后训练工作。与产品和工程团队协作定位真实场景中的效果问题，推动从样本构造、模型优化到效果验证的闭环改进。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、人工智能、数学、软件工程等相关专业硕士及以上学历"
   },
   {
    "id": "Tencent:2111019425472884736",
@@ -131773,8 +131629,8 @@
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
    "title_zh": "",
-   "yoe": "",
-   "summary": "",
+   "yoe": "一年以上工作经验",
+   "summary": "负责公司AI加速硬件在单机单卡和超节点场景下的软硬件性能评估、分析调优及业务交付落地。持续优化产品线质量与用户体验，并跟进、定位和解决发现的问题。",
    "no_jd": false,
    "degree": ""
   },
@@ -227429,54 +227285,6 @@
    "degree": "统计、计量经济、计算机科学、电气或计算机工程等相关专业学士、硕士或博士（必需），或同等经验；计算机科学、机器学习、数据科学或相关专业博士（优先）"
   },
   {
-   "id": "Microsoft:1970393557114828",
-   "org": "Microsoft",
-   "title": "Specialist Sales Manager - AI Business Process",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114828",
-   "location": "Germany, Multiple Locations, Multiple Locations",
-   "grade": "",
-   "unit": "Solution Area Specialists",
-   "posted": "2026-12-14",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "europe"
-   ],
-   "salary": "€109,700–€157,400/年",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "专家销售经理 - AI 业务流程",
-   "yoe": "",
-   "summary": "带领 AI 业务流程专家销售团队，负责所在细分市场的销售策略、销售管道管理和业绩预测，推广 Dynamics 365、Copilot Studio 和 AI 智能体。指导团队拿下复杂的大额交易，并负责团队成员的辅导和培养。",
-   "no_jd": false,
-   "degree": "计算机科学、工程、信息技术、工商管理、分析、数据科学或相关专业学士（可选条件之一，也可凭技术相关销售经验替代）；相关专业硕士（优先）"
-  },
-  {
-   "id": "Microsoft:1970393557104571",
-   "org": "Microsoft",
-   "title": "Senior Digital Solution Specialist - AI Business Process (Italian Speaking)",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557104571",
-   "location": "Spain, Barcelona, Barcelona; Ireland, Dublin, Dublin",
-   "grade": "",
-   "unit": "Digital Solution Area Specialists",
-   "posted": "2026-12-14",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "europe"
-   ],
-   "salary": "€53,200–€82,900/年（西班牙；爱尔兰不同）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "高级数字解决方案专家 - AI 业务流程（意大利语）",
-   "yoe": "",
-   "summary": "作为背销售指标的个人贡献者，全程负责 AI 业务流程相关的客户项目，推动客户采用 Dynamics 365、Power Platform 和 Copilot。负责与高管建立关系、开拓和维护销售管道、做方案演示和试点，以及管理续约。",
-   "no_jd": false,
-   "degree": "信息技术或相关专业学士，或工商管理（MBA）、信息技术或相关专业硕士（可选条件之一，也可仅凭技术相关销售经验）"
-  },
-  {
    "id": "Microsoft:1970393557132451",
    "org": "Microsoft",
    "title": "Solution Engineer- AI Biz Solutions -Sales & Services",
@@ -228269,30 +228077,6 @@
    "degree": "计算机、信息技术、工程、商科、文科或相关专业学士，或同等经验（必需）；相关专业硕士（优先，可作为优先条件中替代路径之一）"
   },
   {
-   "id": "Microsoft:1970393557106779",
-   "org": "Microsoft",
-   "title": "Digital Solution Specialist - Cloud & AI (Norwegian speaking)",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557106779",
-   "location": "Ireland, Dublin, Dublin; Spain, Barcelona, Barcelona",
-   "grade": "",
-   "unit": "Digital Solution Area Specialists",
-   "posted": "2026-12-03",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "europe"
-   ],
-   "salary": "€62,200–€92,100/年（爱尔兰；西班牙不同）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "数字化解决方案专员 - 云与 AI（挪威语）",
-   "yoe": "",
-   "summary": "作为中型市场的 Azure 销售负责人，围绕基础架构现代化、数据平台、AI 应用与智能体以及 Copilot 采用，主导以业务成果为导向的客户沟通。负责管理销售管道直至成交，借助 ROI/TCO 业务论证和概念验证加快客户决策，并协调微软内部团队与合作伙伴协同销售。",
-   "no_jd": false,
-   "degree": "计算机、信息技术、工商管理或相关专业学士（必需）"
-  },
-  {
    "id": "Microsoft:1970393557079283",
    "org": "Microsoft",
    "title": "Principal Security Researcher",
@@ -228747,30 +228531,6 @@
    "summary": "作为产品负责人，制定微软遏制和驱逐攻击者能力的愿景、路线图与 AI 战略。与工程团队及事件响应人员紧密合作，设计、交付并扩展安全、可验证的驱逐能力。",
    "no_jd": false,
    "degree": "学士（必需），或同等经验"
-  },
-  {
-   "id": "Microsoft:1970393557055337",
-   "org": "Microsoft",
-   "title": "AI Pentester & Security Risk Researcher",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557055337",
-   "location": "United States, Washington, Redmond; United States, District of Columbia, Washington D.C.",
-   "grade": "",
-   "unit": "Software Engineering",
-   "posted": "2026-11-19",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$119,800–$234,700/年（旧金山湾区和纽约都会区为 $160,200–$261,000/年）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "AI 渗透测试与安全风险研究员",
-   "yoe": "至少 4 年技术工程编码经验（学士）或同等经验；优先：硕士需 6 年，学士需 8 年；5 年以上安全漏洞识别及渗透测试工具使用经验（优先）",
-   "summary": "对 AI 系统、智能体和企业系统进行渗透测试，并通过关联遥测与数据主动发现隐藏风险。将重复出现的风险模式转化为自动化检测和测试用例，并作为风险顾问推动修复。",
-   "no_jd": false,
-   "degree": "计算机科学或相关技术专业学士（必需，或同等经验）；计算机科学或相关技术专业硕士（优先）"
   },
   {
    "id": "Microsoft:1970393557073112",
