@@ -1,6 +1,5 @@
 {
  "updated": "2026-12-22",
- "verify": "2026-12-22 核查补充：以下条目未能在官网直接核实，页面上已在「备注」里注明——AI Safety Database、AI Safety Guide 没有找到同名网站；Columbia AI safety research lab 只找到学生社团 CAIAC，未找到校方实验室；Global AI Safety Fellowship（原主办方网站已跳转，只查到 2025 届）、Gen Stream（只有一个临时站点）、AI Safety Asia、RAND TASP（官网已不再提及，可能并入 CAST）、Navigators Incubator（Coefficient Giving 的项目，页面拒绝访问）、FAS、LawAI、Coefficient Giving 的申请细节来自搜索摘要或第三方页面。AI Safety Collab 与 ENAIS 的 AIS Collab 是否同一项目未确认；BlueDot Context Week 原网址现在显示的是 Deep Field Fellowship；BlueDot AISF — Alignment 现对应 Technical AI Safety 课程；Constellation Incubator 已改名 Founders Residency；PIBBSS 网站已迁至 princint.ai。",
  "programs": [
   {
    "name": "BlueDot AISF — Alignment",

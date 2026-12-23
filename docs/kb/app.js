@@ -256,6 +256,5 @@ fetch("data/kb.json", { cache: "no-cache" }).then(r => r.json()).then(d => {
   $("refreshed").textContent = `申请情况核查于 ${d.updated}`;
   $("ago").textContent = "· 手动整理，不随每日抓取更新";
   $("checked").textContent = "资格与日期只按官网原文整理，以官网为准";
-  $("verify-extra").textContent = d.verify || "";
   renderLists(); renderPeople(); renderRoadmap(); renderToc(); route();
 }).catch(() => { $("refreshed").textContent = "数据加载失败"; });
