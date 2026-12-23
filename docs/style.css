@@ -60,6 +60,7 @@ h1 { margin: 0; font-size: clamp(25px, 3.4vw, 34px); line-height: 1.12; font-wei
 .stat span { font-size: 13px; color: var(--muted); }
 .stat:not([aria-pressed=true]):not(:disabled):hover { border-color: var(--accent); }
 .stat.soon b { color: var(--orange); }
+.stat.starred b { color: var(--amber); }
 .stat[aria-pressed=true] { background: var(--accent); border-color: var(--accent); }
 .stat[aria-pressed=true] b { color: #fff; }
 .stat[aria-pressed=true] span { color: rgba(255, 255, 255, .85); }
@@ -215,6 +216,10 @@ h1 { margin: 0; font-size: clamp(25px, 3.4vw, 34px); line-height: 1.12; font-wei
 .act:hover { border-color: var(--accent) !important; background: var(--accent-soft); color: var(--accent-strong) !important; }
 .act[data-act=applied]:hover { border-color: var(--green) !important; background: var(--green-soft); color: var(--green) !important; }
 @media (hover: none) { .act { border-color: var(--line-2); color: var(--muted); } }
+/* starred: always visible, amber, filled star */
+.act.star[aria-pressed=true] { border-color: #f5dcb2; background: var(--amber-soft); color: var(--amber); }
+.act.star[aria-pressed=true] svg.i { fill: currentColor; }
+.act.star:hover { border-color: var(--amber) !important; background: var(--amber-soft); color: var(--amber) !important; }
 .job.leaving { opacity: 0; transform: translateX(16px); transition: opacity .18s, transform .18s; }
 
 .more { display: block; margin: 16px auto 0; padding: 9px 22px; border: 1px solid var(--line); border-radius: 999px;
@@ -243,8 +248,9 @@ h1 { margin: 0; font-size: clamp(25px, 3.4vw, 34px); line-height: 1.12; font-wei
   .band { padding: 22px 0 66px; }
   .globe { width: 250px; height: 250px; right: -80px; top: -60px; }
   .top { flex-direction: column; }
-  .stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 18px; }
-  .stat { min-width: 0; padding: 9px 12px 10px; }
+  .stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin-top: 18px; }
+  .stat { min-width: 0; padding: 9px 8px 10px 10px; }
+  .stat span { font-size: 12px; }
   .stat b { font-size: 22px; }
   .stat.static { display: none; }
   .bar { padding: 12px 12px 0; gap: 8px; }

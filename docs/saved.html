@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
-<title>已申请与归档</title>
+<title>星标、已申请与归档</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body data-view="saved">
@@ -13,6 +13,7 @@
   <symbol id="i-sort" viewBox="0 0 24 24"><path d="M7 4v16M3 16l4 4 4-4M17 20V4M13 8l4-4 4 4"/></symbol>
   <symbol id="i-top" viewBox="0 0 24 24"><path d="m6 15 6-6 6 6"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3.6 2.6 5.3 5.8.85-4.2 4.1 1 5.8L12 16.9l-5.2 2.75 1-5.8-4.2-4.1 5.8-.85z"/></symbol>
   <symbol id="i-archive" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="4.5" rx="1"/><path d="M5 8.5V19a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8.5M10 12.5h4"/></symbol>
   <symbol id="i-undo" viewBox="0 0 24 24"><path d="M9 7 4.5 11.5 9 16"/><path d="M4.5 11.5H15a4.5 4.5 0 0 1 0 9h-2"/></symbol>
   <symbol id="i-back" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></symbol>
@@ -30,8 +31,8 @@
   <div class="wrap">
     <nav class="sites" aria-label="岗位类别"><a href="./">国际组织</a><a href="ai/">AI 岗位</a></nav>
     <a class="back" href="./"><svg class="i"><use href="#i-back"/></svg>返回全部岗位</a>
-    <h1>已申请与归档</h1>
-    <p class="status">这里的岗位不会出现在主页。标记只保存在当前浏览器里，换设备时请用「导出 / 导入」。</p>
+    <h1>星标、已申请与归档</h1>
+    <p class="status">已申请和已归档的岗位不会出现在主页；星标岗位仍留在主页，这里另列一份，下线后也能看到。标记只保存在当前浏览器里，换设备时请用「导出 / 导入」。</p>
   </div>
 </header>
 
@@ -39,6 +40,7 @@
   <div class="panel">
     <div class="bar">
       <div class="seg tabs" id="tabs" role="group" aria-label="分类">
+        <button type="button" data-v="starred" aria-pressed="false"><svg class="i"><use href="#i-star"/></svg>星标 <span class="n"></span></button>
         <button type="button" data-v="applied" aria-pressed="true"><svg class="i"><use href="#i-check"/></svg>已申请 <span class="n"></span></button>
         <button type="button" data-v="archived" aria-pressed="false"><svg class="i"><use href="#i-archive"/></svg>已归档 <span class="n"></span></button>
       </div>
