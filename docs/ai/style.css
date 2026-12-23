@@ -263,7 +263,8 @@ h1 { margin: 0; font-size: clamp(25px, 3.4vw, 34px); line-height: 1.12; font-wei
   .bar2 { padding: 8px 12px 12px; gap: 8px; }
   .search { flex-basis: 100%; }
   .search input, .select select { font-size: 16px; }
-  .select { flex: 1; }
+  .select { flex: 1 1 0; min-width: 0; }
+  .select select { min-width: 0; width: 100%; text-overflow: ellipsis; }
   .seg:not(.tabs) { width: 100%; }
   .seg:not(.tabs) button { flex: 1; padding: 0 6px; }
   #track button { flex: none; padding: 0 10px; }
@@ -278,6 +279,12 @@ h1 { margin: 0; font-size: clamp(25px, 3.4vw, 34px); line-height: 1.12; font-wei
   .act { height: 38px; }
   .toast { bottom: 76px; }
 }
+@media (max-width: 480px) {
+  .select { padding: 0 26px 0 10px; }
+  .select > .i { display: none; }
+  .select::after { right: 11px; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }

@@ -75,13 +75,22 @@
           <option value="apac">亚太其他</option>
           <option value="other">其他地区</option>
         </select></label>
+      <label class="select" title="经验要求：按岗位写明的最低年限（范围取下限，「优先」的也算）；没写年限或还没读过的岗位归入「未注明年限」"><svg class="i"><use href="#i-brief"/></svg>
+        <select id="yoe">
+          <option value="all">全部年限</option>
+          <option value="1">1 年以内</option>
+          <option value="3">3 年以内</option>
+          <option value="5">5 年以内</option>
+          <option value="8">8 年以内</option>
+          <option value="none">未注明年限</option>
+        </select></label>
       <input type="checkbox" id="open" checked hidden>
     </div>
     <div class="bar2 tracks">
       <div class="seg" id="track" role="group" aria-label="方向">
         <button type="button" data-v="all" aria-pressed="true">全部方向</button>
         <button type="button" data-v="research" aria-pressed="false" title="Research / Applied Scientist、Researcher">研究</button>
-        <button type="button" data-v="eng" aria-pressed="false" title="Machine Learning / Research / AI Engineer（标题写 Software Engineer 的已排除）">ML·研究工程</button>
+        <button type="button" data-v="eng" aria-pressed="false" title="Research Engineer、AI Engineer 等（Software / Machine Learning / 算法工程师已排除）">ML·研究工程</button>
         <button type="button" data-v="solutions" aria-pressed="false" title="Solutions Architect、Forward Deployed Engineer 等面向客户的技术岗">解决方案</button>
         <button type="button" data-v="product" aria-pressed="false" title="产品经理、项目/技术项目经理、设计">产品·项目</button>
         <button type="button" data-v="policy" aria-pressed="false" title="政策、治理、安全、信任与安全、法务">政策·安全</button>

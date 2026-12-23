@@ -122,6 +122,28 @@ const postedAt = j => /^\d{4}-\d\d-\d\d$/.test(j.posted || "") ? Date.parse(j.po
 const isRecent = (j, now) => now - postedAt(j) <= 7 * DAY;
 const closesSoon = (j, now) => { const c = closesAt(j); return c !== null && c > now && c - now <= 7 * DAY; };
 const region = () => $("region")?.value || "all";
+// years of experience the posting asks for: the first "N 年" in its yoe text, the lower end of a range
+// ("至少 4 年（学士）；硕士需 3 年" → 4, "3-5年" → 3, "工作年限不限" → 0); null when it names none
+const ZH_DIGIT = { 一: 1, 二: 2, 两: 2, 三: 3, 四: 4, 五: 5, 六: 6, 七: 7, 八: 8, 九: 9 };
+const zhNum = s => s === "十" ? 10 : s[0] === "十" ? 10 + ZH_DIGIT[s[1]] : s.endsWith("十") ? ZH_DIGIT[s[0]] * 10 :
+  s.includes("十") ? ZH_DIGIT[s[0]] * 10 + ZH_DIGIT[s[2]] : ZH_DIGIT[s];
+const YOE_N = new Map();
+function yoeYears(t) {
+  if (!t) return null;
+  if (YOE_N.has(t)) return YOE_N.get(t);
+  const m = t.match(/(\d+(?:\.\d+)?|[一二两三四五六七八九十]{1,3})\s*(?:[-–—~～至到/]\s*\d+\s*)?\+?\s*多?\s*(?:年|years?\b)/i);
+  let n = m ? (/\d/.test(m[1]) ? parseFloat(m[1]) : zhNum(m[1])) : NaN;
+  if (!(n >= 0 && n <= 40)) n = /应届|不限|无需|无经验|零经验|不要求/.test(t) ? 0 : null;
+  YOE_N.set(t, n);
+  return n;
+}
+const yoeSel = () => $("yoe")?.value || "all";
+const yoeOk = j => {
+  const v = yoeSel();
+  if (v === "all") return true;
+  const n = yoeYears(j.yoe);
+  return v === "none" ? n === null : n !== null && n <= +v;
+};
 // "new" = first seen after the visit before this data update; stays put when the page is reloaded
 const isNew = j => !!state.newSince && j.first_seen > state.newSince;
 
@@ -174,6 +196,7 @@ const savedAt = j => (state.tab === "starred" ? j.star?.at : j.mark?.at) || "";
 
 const query = () => ($("q")?.value || "").trim().toLowerCase();
 const filtersActive = () => !!(query() || state.kind !== "all" || state.track !== "all" || region() !== "all" ||
+  yoeSel() !== "all" ||
   state.orgs.size || state.quick);
 
 // keep: re-render at least as many rows as are on screen now (after marking a job deep in the list)
@@ -191,6 +214,7 @@ function render(keep) {
     (state.kind === "all" || kindOf(j) === state.kind) &&
     (state.track === "all" || j.track === state.track) &&
     (region() === "all" || (j.regions || ["other"]).includes(region())) &&
+    yoeOk(j) &&
     (state.orgs.size === 0 || state.orgs.has(j.org)) &&
     (!q || [j.title, j.title_zh, j.location, j.grade, j.unit, j.org, ORG_ZH[j.org], TRACK_ZH[j.track], j.summary,
       j.yoe, j.degree, j.salary].join(" ").toLowerCase().includes(q)));
@@ -442,6 +466,7 @@ function clearFilters() {
   state.track = "all";
   state.quick = "";
   if ($("region")) $("region").value = "all";
+  if ($("yoe")) $("yoe").value = "all";
   state.orgs.clear();
   pressOnly($("kind"), "all");
   pressOnly($("track"), "all");
@@ -450,11 +475,11 @@ function clearFilters() {
   render();
 }
 
-// type, direction, region, companies and sort are remembered between visits (main page only)
+// type, direction, region, experience, companies and sort are remembered between visits (main page only)
 function saveFilters() {
   if (VIEW !== "main") return;
-  store.set("filters", JSON.stringify({ kind: state.kind, track: state.track, region: region(), orgs: [...state.orgs],
-    sort: $("sort").value }));
+  store.set("filters", JSON.stringify({ kind: state.kind, track: state.track, region: region(), yoe: yoeSel(),
+    orgs: [...state.orgs], sort: $("sort").value }));
 }
 
 function loadFilters(sources) {
@@ -465,6 +490,7 @@ function loadFilters(sources) {
   if (KINDS.includes(f.kind)) { state.kind = f.kind; pressOnly($("kind"), f.kind); }
   if (TRACK_ZH[f.track] || f.track === "all") { state.track = f.track; pressOnly($("track"), f.track); }
   if ([...$("region").options].some(o => o.value === f.region)) $("region").value = f.region;
+  if ($("yoe") && [...$("yoe").options].some(o => o.value === f.yoe)) $("yoe").value = f.yoe;
   (f.orgs || []).filter(o => sources[o]).forEach(o => state.orgs.add(o));
   $("groups").querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", state.orgs.has(c.dataset.org)));
   updateOrgLabel();
@@ -575,7 +601,7 @@ async function init() {
   } catch (e) {
     if ($("refreshed")) $("refreshed").textContent = "还没有数据，请先运行一次抓取。";
   }
-  ["q", "sort", "open", "region"].forEach(id => $(id)?.addEventListener("input", () => render()));
+  ["q", "sort", "open", "region", "yoe"].forEach(id => $(id)?.addEventListener("input", () => render()));
   segment("kind", "kind");
   segment("track", "track");
   segment("tabs", "tab");
