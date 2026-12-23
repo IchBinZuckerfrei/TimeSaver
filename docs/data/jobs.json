@@ -557,6 +557,25 @@
  },
  "jobs": [
   {
+   "id": "ITU:https://www.itu.int/en/action/youth/Pages/itu-secretary-generals-youth-advisory-board.aspx",
+   "org": "ITU",
+   "title": "Member, ITU Secretary-General's Youth Advisory Board (second cohort)",
+   "url": "https://www.itu.int/en/action/youth/Pages/itu-secretary-generals-youth-advisory-board.aspx",
+   "location": "",
+   "grade": "",
+   "unit": "Youth",
+   "posted": "",
+   "deadline": "2027-01-15",
+   "deadline_at": "2027-01-15T23:59:00+01:00",
+   "first_seen": "2026-12-23T05:26:09Z",
+   "title_zh": "国际电联秘书长青年咨询委员会成员（第二届）",
+   "yoe": "",
+   "summary": "作为国际电联秘书长青年咨询委员会第二届成员，就数字发展事务直接向秘书长提供青年视角的意见和建议。参与国际电联部分倡议、磋商、会议和活动，并与世界各地的青年领袖合作，把本代人的数字优先事项转化为切实可行的建议。",
+   "no_jd": false,
+   "languages": "",
+   "lang_req": ""
+  },
+  {
    "id": "Afreximbank:254AF732FF",
    "org": "Afreximbank",
    "title": "Regional Delivery, Operations & Product Manager (RDOPM) - North, West & Central",
