@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-23T06:54:47Z",
+ "updated": "2026-12-23T12:16:03Z",
  "sources": {
   "Aaru": {
    "ok": true,
    "error": null,
    "count": 26,
    "fetched": 38,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Adaption Labs": {
@@ -15,8 +15,8 @@
    "error": null,
    "count": 6,
    "fetched": 10,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "AfterQuery": {
@@ -24,8 +24,8 @@
    "error": null,
    "count": 26,
    "fetched": 41,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 2
   },
   "AGI Inc": {
@@ -33,8 +33,8 @@
    "error": null,
    "count": 3,
    "fetched": 5,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "AI21 Labs": {
@@ -42,8 +42,8 @@
    "error": null,
    "count": 3,
    "fetched": 3,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Aire": {
@@ -51,17 +51,17 @@
    "error": null,
    "count": 0,
    "fetched": 1,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Amazon": {
    "ok": true,
    "error": null,
-   "count": 736,
-   "fetched": 6703,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "count": 730,
+   "fetched": 6681,
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 48
   },
   "AMI Labs": {
@@ -69,8 +69,8 @@
    "error": null,
    "count": 5,
    "fetched": 9,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Anduril": {
@@ -78,8 +78,8 @@
    "error": null,
    "count": 715,
    "fetched": 2651,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 7
   },
   "Anthropic": {
@@ -87,8 +87,8 @@
    "error": null,
    "count": 449,
    "fetched": 735,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 10
   },
   "Apple": {
@@ -96,8 +96,8 @@
    "error": null,
    "count": 67,
    "fetched": 255,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 1
   },
   "Applied Compute": {
@@ -105,8 +105,8 @@
    "error": null,
    "count": 22,
    "fetched": 29,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Applied Intuition": {
@@ -114,8 +114,8 @@
    "error": null,
    "count": 83,
    "fetched": 240,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 2
   },
   "Arcee AI": {
@@ -123,8 +123,8 @@
    "error": null,
    "count": 0,
    "fetched": 0,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Axiom Math": {
@@ -132,8 +132,8 @@
    "error": null,
    "count": 0,
    "fetched": 3,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Baba": {
@@ -141,8 +141,8 @@
    "error": null,
    "count": 11,
    "fetched": 15,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Basecamp Research": {
@@ -150,8 +150,8 @@
    "error": null,
    "count": 6,
    "fetched": 10,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Baseten": {
@@ -159,8 +159,8 @@
    "error": null,
    "count": 62,
    "fetched": 115,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Bolt": {
@@ -168,17 +168,17 @@
    "error": null,
    "count": 2,
    "fetched": 2,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "ByteDance": {
    "ok": true,
    "error": null,
-   "count": 1566,
-   "fetched": 10677,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "count": 1570,
+   "fetched": 10672,
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 74
   },
   "Canva": {
@@ -186,8 +186,8 @@
    "error": null,
    "count": 32,
    "fetched": 36,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Cartesia": {
@@ -195,8 +195,8 @@
    "error": null,
    "count": 14,
    "fetched": 22,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 1
   },
   "Chai Discovery": {
@@ -204,8 +204,8 @@
    "error": null,
    "count": 16,
    "fetched": 24,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "ClickHouse": {
@@ -213,8 +213,8 @@
    "error": null,
    "count": 102,
    "fetched": 229,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Cognition": {
@@ -222,8 +222,8 @@
    "error": null,
    "count": 142,
    "fetched": 187,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 1
   },
   "Cohere": {
@@ -231,8 +231,8 @@
    "error": null,
    "count": 102,
    "fetched": 137,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Crusoe": {
@@ -240,8 +240,8 @@
    "error": null,
    "count": 79,
    "fetched": 241,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "CuspAI": {
@@ -249,35 +249,35 @@
    "error": null,
    "count": 19,
    "fetched": 25,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 1
   },
   "Databricks": {
    "ok": true,
    "error": null,
-   "count": 496,
-   "fetched": 727,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "count": 497,
+   "fetched": 730,
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 3
   },
   "Deel": {
    "ok": true,
    "error": null,
-   "count": 148,
-   "fetched": 220,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "count": 147,
+   "fetched": 219,
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 2
   },
   "Google DeepMind": {
    "ok": true,
    "error": null,
-   "count": 102,
-   "fetched": 127,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "count": 103,
+   "fetched": 128,
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Discord": {
@@ -285,8 +285,8 @@
    "error": null,
    "count": 14,
    "fetched": 27,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "DiscoveryLoop": {
@@ -294,8 +294,8 @@
    "error": null,
    "count": 0,
    "fetched": 1,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "doubleAI": {
@@ -303,8 +303,8 @@
    "error": null,
    "count": 2,
    "fetched": 4,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Dream Labs": {
@@ -312,8 +312,8 @@
    "error": null,
    "count": 4,
    "fetched": 9,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Edison Scientific": {
@@ -321,8 +321,8 @@
    "error": null,
    "count": 13,
    "fetched": 28,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 1
   },
   "Eka Robotics": {
@@ -330,8 +330,8 @@
    "error": null,
    "count": 4,
    "fetched": 14,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "ElevenLabs": {
@@ -339,8 +339,8 @@
    "error": null,
    "count": 41,
    "fetched": 74,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Elorian": {
@@ -348,8 +348,8 @@
    "error": null,
    "count": 5,
    "fetched": 10,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 1
   },
   "Embo": {
@@ -357,8 +357,8 @@
    "error": null,
    "count": 4,
    "fetched": 8,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Emulate": {
@@ -366,8 +366,8 @@
    "error": null,
    "count": 0,
    "fetched": 0,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Engram": {
@@ -375,8 +375,8 @@
    "error": null,
    "count": 1,
    "fetched": 6,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Erebor": {
@@ -384,8 +384,8 @@
    "error": null,
    "count": 0,
    "fetched": 0,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "EvolutionaryScale": {
@@ -393,8 +393,8 @@
    "error": null,
    "count": 4,
    "fetched": 7,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "fal": {
@@ -402,8 +402,8 @@
    "error": null,
    "count": 34,
    "fetched": 55,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 1
   },
   "Fireworks AI": {
@@ -411,8 +411,8 @@
    "error": null,
    "count": 59,
    "fetched": 100,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 1
   },
   "Fluidstack": {
@@ -420,8 +420,8 @@
    "error": null,
    "count": 71,
    "fetched": 219,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Forus": {
@@ -429,8 +429,8 @@
    "error": null,
    "count": 34,
    "fetched": 53,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 1
   },
   "Fundamental": {
@@ -438,8 +438,8 @@
    "error": null,
    "count": 13,
    "fetched": 18,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Fundamental Research Labs": {
@@ -447,8 +447,8 @@
    "error": null,
    "count": 6,
    "fetched": 6,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "General Intuition": {
@@ -456,8 +456,8 @@
    "error": null,
    "count": 1,
    "fetched": 6,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Generalist AI": {
@@ -465,17 +465,17 @@
    "error": null,
    "count": 16,
    "fetched": 35,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 2
   },
   "Genesis AI": {
    "ok": true,
    "error": null,
-   "count": 23,
-   "fetched": 66,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "count": 24,
+   "fetched": 67,
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Genspark": {
@@ -483,8 +483,8 @@
    "error": null,
    "count": 8,
    "fetched": 9,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Goodfire": {
@@ -492,17 +492,17 @@
    "error": null,
    "count": 10,
    "fetched": 16,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Google": {
    "ok": true,
    "error": null,
-   "count": 259,
-   "fetched": 2402,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "count": 261,
+   "fetched": 2439,
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 2
   },
   "Gradium": {
@@ -510,8 +510,8 @@
    "error": null,
    "count": 4,
    "fetched": 6,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Gray Swan AI": {
@@ -519,17 +519,17 @@
    "error": null,
    "count": 9,
    "fetched": 17,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "H Company": {
    "ok": true,
    "error": null,
-   "count": 20,
-   "fetched": 25,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "count": 21,
+   "fetched": 26,
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Hark": {
@@ -537,8 +537,8 @@
    "error": null,
    "count": 32,
    "fetched": 76,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Harmonic": {
@@ -546,17 +546,17 @@
    "error": null,
    "count": 5,
    "fetched": 13,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Harvey": {
    "ok": true,
    "error": null,
    "count": 167,
-   "fetched": 322,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "fetched": 324,
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 1
   },
   "Higgsfield": {
@@ -564,8 +564,8 @@
    "error": null,
    "count": 63,
    "fetched": 100,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 1
   },
   "Humans&": {
@@ -573,8 +573,8 @@
    "error": null,
    "count": 0,
    "fetched": 2,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Imbue": {
@@ -582,8 +582,8 @@
    "error": null,
    "count": 2,
    "fetched": 3,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Inception Labs": {
@@ -591,8 +591,8 @@
    "error": null,
    "count": 5,
    "fetched": 8,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Ineffable Intelligence": {
@@ -600,8 +600,8 @@
    "error": null,
    "count": 1,
    "fetched": 4,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Inflection AI": {
@@ -609,8 +609,8 @@
    "error": null,
    "count": 2,
    "fetched": 4,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Inherent": {
@@ -618,8 +618,8 @@
    "error": null,
    "count": 0,
    "fetched": 0,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Isara": {
@@ -627,17 +627,17 @@
    "error": null,
    "count": 0,
    "fetched": 0,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Isomorphic Labs": {
    "ok": true,
    "error": null,
-   "count": 27,
-   "fetched": 37,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "count": 31,
+   "fetched": 41,
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 2
   },
   "Kyutai": {
@@ -645,8 +645,8 @@
    "error": null,
    "count": 1,
    "fetched": 1,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "LatchBio": {
@@ -654,17 +654,17 @@
    "error": null,
    "count": 24,
    "fetched": 53,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 4
   },
   "Legora": {
    "ok": true,
    "error": null,
-   "count": 175,
-   "fetched": 315,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "count": 178,
+   "fetched": 316,
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 1
   },
   "Lila Sciences": {
@@ -672,8 +672,8 @@
    "error": null,
    "count": 54,
    "fetched": 94,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 5
   },
   "Liquid AI": {
@@ -681,8 +681,8 @@
    "error": null,
    "count": 14,
    "fetched": 21,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Longrun": {
@@ -690,8 +690,8 @@
    "error": null,
    "count": 4,
    "fetched": 6,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Luma AI": {
@@ -699,8 +699,8 @@
    "error": null,
    "count": 9,
    "fetched": 11,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Mercor": {
@@ -708,8 +708,8 @@
    "error": null,
    "count": 43,
    "fetched": 96,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Merge Labs": {
@@ -717,17 +717,17 @@
    "error": null,
    "count": 22,
    "fetched": 31,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 2
   },
   "Microsoft": {
    "ok": true,
    "error": null,
    "count": 216,
-   "fetched": 1995,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "fetched": 1991,
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 1
   },
   "Midjourney": {
@@ -735,8 +735,8 @@
    "error": null,
    "count": 4,
    "fetched": 10,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Mind Robotics": {
@@ -744,8 +744,8 @@
    "error": null,
    "count": 12,
    "fetched": 34,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Mirendil": {
@@ -753,17 +753,17 @@
    "error": null,
    "count": 9,
    "fetched": 20,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Mistral AI": {
    "ok": true,
    "error": null,
-   "count": 199,
-   "fetched": 288,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "count": 201,
+   "fetched": 289,
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 3
   },
   "Modal": {
@@ -771,8 +771,8 @@
    "error": null,
    "count": 38,
    "fetched": 71,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 1
   },
   "Modular": {
@@ -780,8 +780,8 @@
    "error": null,
    "count": 8,
    "fetched": 19,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Ndea": {
@@ -789,8 +789,8 @@
    "error": null,
    "count": 1,
    "fetched": 2,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "NewLimit": {
@@ -798,8 +798,8 @@
    "error": null,
    "count": 12,
    "fetched": 13,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Notion": {
@@ -807,8 +807,8 @@
    "error": null,
    "count": 105,
    "fetched": 174,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Nous Research": {
@@ -816,17 +816,17 @@
    "error": null,
    "count": 5,
    "fetched": 12,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 1
   },
   "Nscale": {
    "ok": true,
    "error": null,
-   "count": 93,
-   "fetched": 177,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "count": 92,
+   "fetched": 176,
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 2
   },
   "Odyssey": {
@@ -834,17 +834,17 @@
    "error": null,
    "count": 13,
    "fetched": 26,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "OpenAI": {
    "ok": true,
    "error": null,
-   "count": 522,
-   "fetched": 892,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "count": 521,
+   "fetched": 891,
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "OpenArt": {
@@ -852,8 +852,8 @@
    "error": null,
    "count": 23,
    "fetched": 33,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "OpenEvidence": {
@@ -861,8 +861,8 @@
    "error": null,
    "count": 0,
    "fetched": 0,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Outset": {
@@ -870,8 +870,8 @@
    "error": null,
    "count": 25,
    "fetched": 31,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Panthalassa": {
@@ -879,17 +879,17 @@
    "error": null,
    "count": 13,
    "fetched": 55,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 1
   },
   "Peec AI": {
    "ok": true,
    "error": null,
-   "count": 20,
-   "fetched": 35,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "count": 22,
+   "fetched": 37,
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Periodic Labs": {
@@ -897,8 +897,8 @@
    "error": null,
    "count": 11,
    "fetched": 27,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 2
   },
   "Perplexity": {
@@ -906,8 +906,8 @@
    "error": null,
    "count": 67,
    "fetched": 148,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Physical Intelligence": {
@@ -915,8 +915,8 @@
    "error": null,
    "count": 11,
    "fetched": 40,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Physical Superintelligence": {
@@ -924,8 +924,8 @@
    "error": null,
    "count": 5,
    "fetched": 8,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Pika": {
@@ -933,8 +933,8 @@
    "error": null,
    "count": 5,
    "fetched": 12,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Poetiq": {
@@ -942,17 +942,17 @@
    "error": null,
    "count": 1,
    "fetched": 2,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Poolside": {
    "ok": true,
    "error": null,
-   "count": 1,
-   "fetched": 3,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "count": 0,
+   "fetched": 2,
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Prime Intellect": {
@@ -960,8 +960,8 @@
    "error": null,
    "count": 21,
    "fetched": 33,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Radical Numerics": {
@@ -969,8 +969,8 @@
    "error": null,
    "count": 8,
    "fetched": 18,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Ramp": {
@@ -978,8 +978,8 @@
    "error": null,
    "count": 124,
    "fetched": 180,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Recursive Superintelligence": {
@@ -987,8 +987,8 @@
    "error": null,
    "count": 4,
    "fetched": 7,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Reflection AI": {
@@ -996,8 +996,8 @@
    "error": null,
    "count": 23,
    "fetched": 40,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 1
   },
   "Reka": {
@@ -1005,8 +1005,8 @@
    "error": null,
    "count": 3,
    "fetched": 3,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Retell AI": {
@@ -1014,8 +1014,8 @@
    "error": null,
    "count": 3,
    "fetched": 5,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Rhoda AI": {
@@ -1023,8 +1023,8 @@
    "error": null,
    "count": 18,
    "fetched": 44,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Ripple": {
@@ -1032,16 +1032,16 @@
    "error": null,
    "count": 40,
    "fetched": 95,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Rippling": {
-   "ok": true,
-   "error": null,
-   "count": 195,
-   "fetched": 429,
-   "checked": "2026-12-23T06:54:47Z",
+   "ok": false,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/api/v2/board/rippling/jobs?page=0&pageSize=100",
+   "count": 0,
+   "fetched": 0,
+   "checked": "2026-12-23T12:16:03Z",
    "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
@@ -1050,8 +1050,8 @@
    "error": null,
    "count": 8,
    "fetched": 22,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Rogo": {
@@ -1059,8 +1059,8 @@
    "error": null,
    "count": 73,
    "fetched": 97,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 1
   },
   "Runway": {
@@ -1068,17 +1068,17 @@
    "error": null,
    "count": 19,
    "fetched": 23,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Rystad Energy": {
    "ok": true,
    "error": null,
    "count": 4,
-   "fetched": 6,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "fetched": 7,
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Sakana AI": {
@@ -1086,8 +1086,8 @@
    "error": null,
    "count": 49,
    "fetched": 72,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Sarvam AI": {
@@ -1095,8 +1095,8 @@
    "error": null,
    "count": 1,
    "fetched": 47,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Scale AI": {
@@ -1104,8 +1104,8 @@
    "error": null,
    "count": 85,
    "fetched": 151,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 2
   },
   "Scaled Cognition": {
@@ -1113,8 +1113,8 @@
    "error": null,
    "count": 3,
    "fetched": 5,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Serval": {
@@ -1122,8 +1122,8 @@
    "error": null,
    "count": 51,
    "fetched": 78,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Sierra": {
@@ -1131,8 +1131,8 @@
    "error": null,
    "count": 122,
    "fetched": 194,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Simile": {
@@ -1140,8 +1140,8 @@
    "error": null,
    "count": 11,
    "fetched": 18,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Skild AI": {
@@ -1149,8 +1149,8 @@
    "error": null,
    "count": 14,
    "fetched": 56,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "SSI": {
@@ -1158,8 +1158,8 @@
    "error": null,
    "count": 0,
    "fetched": 0,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Stability AI": {
@@ -1167,8 +1167,8 @@
    "error": null,
    "count": 1,
    "fetched": 5,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Stripe": {
@@ -1176,8 +1176,8 @@
    "error": null,
    "count": 484,
    "fetched": 727,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Subquadratic": {
@@ -1185,8 +1185,8 @@
    "error": null,
    "count": 2,
    "fetched": 4,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Suno": {
@@ -1194,17 +1194,17 @@
    "error": null,
    "count": 18,
    "fetched": 44,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Superhuman": {
    "ok": true,
    "error": null,
    "count": 34,
-   "fetched": 69,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "fetched": 68,
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 2
   },
   "Surge AI": {
@@ -1212,8 +1212,8 @@
    "error": null,
    "count": 22,
    "fetched": 35,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Taste Labs": {
@@ -1221,17 +1221,17 @@
    "error": null,
    "count": 3,
    "fetched": 5,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Tencent": {
    "ok": true,
    "error": null,
-   "count": 322,
+   "count": 325,
    "fetched": 1924,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 16
   },
   "TensorWave": {
@@ -1239,8 +1239,8 @@
    "error": null,
    "count": 12,
    "fetched": 47,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Tessera Labs": {
@@ -1248,8 +1248,8 @@
    "error": null,
    "count": 16,
    "fetched": 31,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Thinking Machines Lab": {
@@ -1257,17 +1257,17 @@
    "error": null,
    "count": 27,
    "fetched": 54,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "TikTok": {
    "ok": true,
    "error": null,
    "count": 251,
-   "fetched": 3522,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "fetched": 3525,
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 54
   },
   "Together AI": {
@@ -1275,8 +1275,8 @@
    "error": null,
    "count": 38,
    "fetched": 81,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 1
   },
   "Tripo AI": {
@@ -1284,8 +1284,8 @@
    "error": null,
    "count": 14,
    "fetched": 20,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Typesafe": {
@@ -1293,8 +1293,8 @@
    "error": null,
    "count": 13,
    "fetched": 19,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Unconventional AI": {
@@ -1302,8 +1302,8 @@
    "error": null,
    "count": 6,
    "fetched": 32,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "VAST Data": {
@@ -1311,8 +1311,8 @@
    "error": null,
    "count": 150,
    "fetched": 270,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Veeda AI": {
@@ -1320,8 +1320,8 @@
    "error": null,
    "count": 5,
    "fetched": 15,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Verda": {
@@ -1329,8 +1329,8 @@
    "error": null,
    "count": 17,
    "fetched": 37,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Warp Sciences": {
@@ -1338,8 +1338,8 @@
    "error": null,
    "count": 8,
    "fetched": 15,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 1
   },
   "Waymo": {
@@ -1347,8 +1347,8 @@
    "error": null,
    "count": 120,
    "fetched": 309,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 3
   },
   "Wispr Flow": {
@@ -1356,8 +1356,8 @@
    "error": null,
    "count": 9,
    "fetched": 32,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 1
   },
   "World Labs": {
@@ -1365,8 +1365,8 @@
    "error": null,
    "count": 0,
    "fetched": 0,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   },
   "Xaira Therapeutics": {
@@ -1374,8 +1374,8 @@
    "error": null,
    "count": 7,
    "fetched": 7,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 4
   },
   "Zyphra": {
@@ -1383,12 +1383,708 @@
    "error": null,
    "count": 10,
    "fetched": 16,
-   "checked": "2026-12-23T06:54:47Z",
-   "last_ok": "2026-12-23T06:54:47Z",
+   "checked": "2026-12-23T12:16:03Z",
+   "last_ok": "2026-12-23T12:16:03Z",
    "phd": 0
   }
  },
  "jobs": [
+  {
+   "id": "Amazon:10597866",
+   "org": "Amazon",
+   "title": "Applied Scientist - GenAI, Trust and Store Integrity Science",
+   "url": "https://www.amazon.jobs/en/jobs/10597866/applied-scientist-genai-trust-and-store-integrity-science",
+   "location": "Seattle, Washington, USA",
+   "grade": "",
+   "unit": "Amazon.com Services LLC · Applied Science",
+   "posted": "2026-11-05",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "research",
+   "kind": "",
+   "regions": [
+    "us"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-23T12:16:03Z",
+   "title_zh": "应用科学家 - 生成式 AI，信任与商店诚信科学",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "ByteDance:7722368964961470725",
+   "org": "ByteDance",
+   "title": "Strategic AI Partnerships Manager - BytePlus - Korea",
+   "url": "https://jobs.bytedance.com/en/position/7722368964961470725/detail",
+   "location": "Seoul",
+   "grade": "Regular",
+   "unit": "Sales",
+   "posted": "2026-12-23",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "business",
+   "kind": "",
+   "regions": [
+    "apac"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-23T12:16:03Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "ByteDance:7657166155233380613",
+   "org": "ByteDance",
+   "title": "数据科学（AI方向） - 抖音电商",
+   "url": "https://jobs.bytedance.com/experienced/position/7657166155233380613/detail",
+   "location": "上海; 北京",
+   "grade": "正式",
+   "unit": "产品 · 数据分析",
+   "posted": "2026-06-30",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "data",
+   "kind": "",
+   "regions": [
+    "china"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-23T12:16:03Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "ByteDance:7641147961872353541",
+   "org": "ByteDance",
+   "title": "AI商业化策略专家 - 创造力服务平台",
+   "url": "https://jobs.bytedance.com/experienced/position/7641147961872353541/detail",
+   "location": "北京; 上海",
+   "grade": "正式",
+   "unit": "运营",
+   "posted": "2026-05-18",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "business",
+   "kind": "",
+   "regions": [
+    "china"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-23T12:16:03Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "ByteDance:7722421886605347125",
+   "org": "ByteDance",
+   "title": "Seedance影视/动画评测产品经理 - Seed MaaS",
+   "url": "https://jobs.bytedance.com/experienced/position/7722421886605347125/detail",
+   "location": "北京",
+   "grade": "正式",
+   "unit": "产品 · 产品经理",
+   "posted": "2026-12-23",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "product",
+   "kind": "",
+   "regions": [
+    "china"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-23T12:16:03Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "ByteDance:7722328093200927029",
+   "org": "ByteDance",
+   "title": "贷中信贷风控算法Leader-国际支付",
+   "url": "https://jobs.bytedance.com/experienced/position/7722328093200927029/detail",
+   "location": "上海; 北京; 杭州",
+   "grade": "正式",
+   "unit": "研发 · 算法",
+   "posted": "2026-12-23",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "eng",
+   "kind": "",
+   "regions": [
+    "china"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-23T12:16:03Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Databricks:8783416002",
+   "org": "Databricks",
+   "title": "Specialist Solutions Architect - Data Engineering & Warehousing (Financial Services)",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8783416002",
+   "location": "United States",
+   "grade": "",
+   "unit": "Field Engineering - FE Direct Enterprise",
+   "posted": "2026-12-18",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "solutions",
+   "kind": "",
+   "regions": [
+    "us"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-23T12:16:03Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Google DeepMind:136775506975433414",
+   "org": "Google DeepMind",
+   "title": "Frontier Safety Mitigations Research Engineer, DeepMind",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/136775506975433414",
+   "location": "London, UK",
+   "grade": "",
+   "unit": "",
+   "posted": "2026-12-23",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "eng",
+   "kind": "",
+   "regions": [
+    "europe"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-23T12:16:03Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Genesis AI:bee00271-5db9-491b-9482-bcd20932f45a",
+   "org": "Genesis AI",
+   "title": "Lead Certification EU",
+   "url": "https://jobs.ashbyhq.com/genesis/bee00271-5db9-491b-9482-bcd20932f45a",
+   "location": "Paris (remote)",
+   "grade": "Full-time",
+   "unit": "Deployment",
+   "posted": "2026-12-23",
+   "deadline": "",
+   "deadline_at": "",
+   "salary": "",
+   "track": "business",
+   "kind": "",
+   "regions": [
+    "europe"
+   ],
+   "first_seen": "2026-12-23T12:16:03Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Google:102191468235367110",
+   "org": "Google",
+   "title": "Digital Editor, AI Developer Marketing",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/102191468235367110",
+   "location": "Mountain View, CA, USA",
+   "grade": "Mid",
+   "unit": "",
+   "posted": "2026-12-23",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "business",
+   "kind": "",
+   "regions": [
+    "us"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-23T12:16:03Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Google:94380537631646406",
+   "org": "Google",
+   "title": "Group Product Marketing Manager, AI Developer Marketing",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/94380537631646406",
+   "location": "Mountain View, CA, USA",
+   "grade": "Advanced",
+   "unit": "",
+   "posted": "2026-12-23",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "product",
+   "kind": "",
+   "regions": [
+    "us"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-23T12:16:03Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Google:120681405523862214",
+   "org": "Google",
+   "title": "Staff UX Designer, AI and Creation, Slides",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/120681405523862214",
+   "location": "New York, NY, USA",
+   "grade": "Advanced",
+   "unit": "",
+   "posted": "2026-12-23",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "product",
+   "kind": "",
+   "regions": [
+    "us"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-23T12:16:03Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Google:111902354931884742",
+   "org": "Google",
+   "title": "Senior Growth Marketing Manager, AI Developer Marketing",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/111902354931884742",
+   "location": "Mountain View, CA, USA; San Francisco, CA, USA",
+   "grade": "Advanced",
+   "unit": "",
+   "posted": "2026-12-23",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "business",
+   "kind": "",
+   "regions": [
+    "us"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-23T12:16:03Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "H Company:c5152166-fe4a-4b26-876d-c5ba9de4fe81",
+   "org": "H Company",
+   "title": "Forward Deployed Engineer - London",
+   "url": "https://jobs.ashbyhq.com/hcompany/c5152166-fe4a-4b26-876d-c5ba9de4fe81",
+   "location": "Hybrid London (remote)",
+   "grade": "Full-time",
+   "unit": "Deployment · FDE",
+   "posted": "2026-12-23",
+   "deadline": "",
+   "deadline_at": "",
+   "salary": "",
+   "track": "solutions",
+   "kind": "",
+   "regions": [
+    "europe"
+   ],
+   "first_seen": "2026-12-23T12:16:03Z",
+   "title_zh": "前线部署工程师 - 伦敦",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Isomorphic Labs:6293075004",
+   "org": "Isomorphic Labs",
+   "title": "Associate Director, Quality Assurance (Global Regulatory Affairs & Strategy), Cambridge, MA",
+   "url": "https://job-boards.greenhouse.io/isomorphiclabs/jobs/6293075004",
+   "location": "Cambridge, MA",
+   "grade": "",
+   "unit": "Clinical",
+   "posted": "2026-12-23",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "policy",
+   "kind": "",
+   "regions": [
+    "us"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-23T12:16:03Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Isomorphic Labs:6293083004",
+   "org": "Isomorphic Labs",
+   "title": "Global Regulatory Strategy Lead, Cambridge, MA",
+   "url": "https://job-boards.greenhouse.io/isomorphiclabs/jobs/6293083004",
+   "location": "Cambridge, MA",
+   "grade": "",
+   "unit": "Clinical",
+   "posted": "2026-12-23",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "policy",
+   "kind": "",
+   "regions": [
+    "us"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-23T12:16:03Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Isomorphic Labs:6285195004",
+   "org": "Isomorphic Labs",
+   "title": "Head of CMC, Cambridge, MA",
+   "url": "https://job-boards.greenhouse.io/isomorphiclabs/jobs/6285195004",
+   "location": "Cambridge, MA",
+   "grade": "",
+   "unit": "Clinical",
+   "posted": "2026-12-23",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "business",
+   "kind": "",
+   "regions": [
+    "us"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-23T12:16:03Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Isomorphic Labs:6285200004",
+   "org": "Isomorphic Labs",
+   "title": "Medical Director, Immunology, Cambridge, MA",
+   "url": "https://job-boards.greenhouse.io/isomorphiclabs/jobs/6285200004",
+   "location": "Cambridge, MA",
+   "grade": "",
+   "unit": "Clinical",
+   "posted": "2026-12-23",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "business",
+   "kind": "",
+   "regions": [
+    "us"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-23T12:16:03Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Legora:4c534493-f8c2-4489-9663-8f53c70448d6",
+   "org": "Legora",
+   "title": "Technical Delivery Lead, EMEA",
+   "url": "https://jobs.ashbyhq.com/legora/4c534493-f8c2-4489-9663-8f53c70448d6",
+   "location": "London",
+   "grade": "Full-time",
+   "unit": "Global Services",
+   "posted": "2026-12-23",
+   "deadline": "",
+   "deadline_at": "",
+   "salary": "",
+   "track": "business",
+   "kind": "",
+   "regions": [
+    "europe"
+   ],
+   "first_seen": "2026-12-23T12:16:03Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Legora:d57f5730-7b7e-4499-8c7d-de6a34657532",
+   "org": "Legora",
+   "title": "Technical Delivery Lead, EMEA",
+   "url": "https://jobs.ashbyhq.com/legora/d57f5730-7b7e-4499-8c7d-de6a34657532",
+   "location": "Stockholm HQ",
+   "grade": "Full-time",
+   "unit": "Global Services",
+   "posted": "2026-12-23",
+   "deadline": "",
+   "deadline_at": "",
+   "salary": "",
+   "track": "business",
+   "kind": "",
+   "regions": [
+    "europe"
+   ],
+   "first_seen": "2026-12-23T12:16:03Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Legora:3b40836b-383f-4f8a-80eb-729736ac02a5",
+   "org": "Legora",
+   "title": "Technical Delivery Lead, EMEA",
+   "url": "https://jobs.ashbyhq.com/legora/3b40836b-383f-4f8a-80eb-729736ac02a5",
+   "location": "Munich",
+   "grade": "Full-time",
+   "unit": "Global Services",
+   "posted": "2026-12-23",
+   "deadline": "",
+   "deadline_at": "",
+   "salary": "",
+   "track": "business",
+   "kind": "",
+   "regions": [
+    "europe"
+   ],
+   "first_seen": "2026-12-23T12:16:03Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Microsoft:1970393557140431",
+   "org": "Microsoft",
+   "title": "Security Researcher - Platforms and Tooling Manager",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557140431",
+   "location": "United Kingdom, London, London; Germany, Multiple Locations, Multiple Locations",
+   "grade": "",
+   "unit": "Security Research",
+   "posted": "2026-12-23",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "research",
+   "kind": "",
+   "regions": [
+    "europe"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-23T12:16:03Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Mistral AI:af0dd4a9-cdde-4735-937b-84d23195c027",
+   "org": "Mistral AI",
+   "title": "Partner Solution Architect - London",
+   "url": "https://jobs.ashbyhq.com/mistral.ai/af0dd4a9-cdde-4735-937b-84d23195c027",
+   "location": "London",
+   "grade": "Full-time",
+   "unit": "Solutions",
+   "posted": "2026-12-23",
+   "deadline": "",
+   "deadline_at": "",
+   "salary": "",
+   "track": "solutions",
+   "kind": "",
+   "regions": [
+    "europe"
+   ],
+   "first_seen": "2026-12-23T12:16:03Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Mistral AI:beb9ce9e-c90d-466b-b407-6b89be2726d6",
+   "org": "Mistral AI",
+   "title": "Partner Solution Architect - Paris",
+   "url": "https://jobs.ashbyhq.com/mistral.ai/beb9ce9e-c90d-466b-b407-6b89be2726d6",
+   "location": "Paris",
+   "grade": "Full-time",
+   "unit": "Solutions",
+   "posted": "2026-12-23",
+   "deadline": "",
+   "deadline_at": "",
+   "salary": "",
+   "track": "solutions",
+   "kind": "",
+   "regions": [
+    "europe"
+   ],
+   "first_seen": "2026-12-23T12:16:03Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Peec AI:8d30d39e-7f59-4a59-8d85-41f0589fecba",
+   "org": "Peec AI",
+   "title": "Chief of Staff (Product)",
+   "url": "https://jobs.ashbyhq.com/peec/8d30d39e-7f59-4a59-8d85-41f0589fecba",
+   "location": "Berlin",
+   "grade": "Full-time",
+   "unit": "Product",
+   "posted": "2026-12-23",
+   "deadline": "",
+   "deadline_at": "",
+   "salary": "€80K - €110K",
+   "track": "product",
+   "kind": "",
+   "regions": [
+    "europe"
+   ],
+   "first_seen": "2026-12-23T12:16:03Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Peec AI:73ff9f3b-879b-42e8-be4f-a0737d1200a7",
+   "org": "Peec AI",
+   "title": "Founders Associate (Product)",
+   "url": "https://jobs.ashbyhq.com/peec/73ff9f3b-879b-42e8-be4f-a0737d1200a7",
+   "location": "Berlin",
+   "grade": "Full-time",
+   "unit": "Product",
+   "posted": "2026-12-23",
+   "deadline": "",
+   "deadline_at": "",
+   "salary": "€60K - €80K",
+   "track": "product",
+   "kind": "",
+   "regions": [
+    "europe"
+   ],
+   "first_seen": "2026-12-23T12:16:03Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Tencent:2128322881766211584",
+   "org": "Tencent",
+   "title": "魔方在研轻动作风格化游戏预研项目AI 玩法策划（单局方向）",
+   "url": "https://careers.tencent.com/jobdesc.html?postId=2128322881766211584",
+   "location": "深圳, 中国",
+   "grade": "",
+   "unit": "IEG · 产品 · BG公共（IEG）",
+   "posted": "2026-12-23",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "product",
+   "kind": "",
+   "regions": [
+    "china"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-23T12:16:03Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Tencent:2100123159490637824",
+   "org": "Tencent",
+   "title": "星星海实验室- AI Infra CPU 研发工程师",
+   "url": "https://careers.tencent.com/jobdesc.html?postId=2100123159490637824",
+   "location": "深圳, 中国",
+   "grade": "",
+   "unit": "CSIG · 技术 · 腾讯云-星星海实验室",
+   "posted": "2026-12-15",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "eng",
+   "kind": "",
+   "regions": [
+    "china"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-23T12:16:03Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Tencent:2083105481152446464",
+   "org": "Tencent",
+   "title": "Tencent Cloud Korea AI Business Development Manager",
+   "url": "https://careers.tencent.com/jobdesc.html?postId=2083105481152446464",
+   "location": "首尔, 韩国",
+   "grade": "",
+   "unit": "CSIG · 销售、服务与支持",
+   "posted": "2026-12-23",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "business",
+   "kind": "",
+   "regions": [
+    "apac"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-23T12:16:03Z",
+   "title_zh": "",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": ""
+  },
   {
    "id": "Mirendil:a23a1cad-ecc6-4059-94d1-a11df1c4b103",
    "org": "Mirendil",
@@ -4509,30 +5205,6 @@
    "title_zh": "基础设施运营负责人（美国）",
    "yoe": "10 年以上（数据中心运营、基础设施管理或规模化设施管理）",
    "summary": "该职位负责区域内数据中心运营的端到端管理，包括运营标准、容量规划、安全合规与供应商管理。同时带领多站点运营团队，并向高管层汇报运营指标、风险与改进计划。",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "Nscale:4979310101",
-   "org": "Nscale",
-   "title": "HSE Site Coordinator, Glomfjord",
-   "url": "https://job-boards.eu.greenhouse.io/nscaleoperationsukltd/jobs/4979310101",
-   "location": "Norway",
-   "grade": "",
-   "unit": "Global Operations EMEA",
-   "posted": "2026-09-17",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "other",
-   "kind": "",
-   "regions": [
-    "europe"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-23T03:30:43Z",
-   "title_zh": "HSE现场协调员，Glomfjord",
-   "yoe": "",
-   "summary": "该职位在 Glomfjord 站点协助落实健康、安全与环境（HSE）标准，参与安全巡检、审计、事故调查与环境合规工作。同时支持现场安全引导、LOTO 管理与培训记录维护，并逐步培养 HSE 专业能力。",
    "no_jd": false,
    "degree": ""
   },
@@ -34351,30 +35023,6 @@
    "degree": ""
   },
   {
-   "id": "Databricks:8423167002",
-   "org": "Databricks",
-   "title": "Business Development Representative",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8423167002",
-   "location": "Washington, D.C.",
-   "grade": "",
-   "unit": "Sales Development",
-   "posted": "2026-03-02",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$95,000 USD（本地薪资范围）",
-   "first_seen": "2026-12-23T02:25:51Z",
-   "title_zh": "业务拓展代表",
-   "yoe": "2 年以上（销售或业务拓展经验）",
-   "summary": "向潜在客户介绍 Databricks，通过个性化邮件、电话和社交销售进行入站与出站沟通，推动管线建设与产品采用。 与销售团队共同制定区域策略，识别客户的大数据与 AI 应用场景以促进消费增长。",
-   "no_jd": false,
-   "degree": "学士学位（必需）"
-  },
-  {
    "id": "Databricks:8423165002",
    "org": "Databricks",
    "title": "Business Development Representative",
@@ -34421,6 +35069,30 @@
    "summary": "负责 ANZ 市场的业务拓展，评估并跟进营销活动产生的入站线索，并通过个性化邮件、电话与社交销售开展外展。 识别客户需求，展示 Databricks 如何解决其数据挑战，并将沟通推进为销售机会。",
    "no_jd": false,
    "degree": ""
+  },
+  {
+   "id": "Databricks:8423167002",
+   "org": "Databricks",
+   "title": "Business Development Representative",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8423167002",
+   "location": "Washington, D.C.",
+   "grade": "",
+   "unit": "Sales Development",
+   "posted": "2026-03-02",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "business",
+   "kind": "",
+   "regions": [
+    "us"
+   ],
+   "salary": "$95,000 USD（本地薪资范围）",
+   "first_seen": "2026-12-23T02:25:51Z",
+   "title_zh": "业务拓展代表",
+   "yoe": "2 年以上（销售或业务拓展经验）",
+   "summary": "向潜在客户介绍 Databricks，通过个性化邮件、电话和社交销售进行入站与出站沟通，推动管线建设与产品采用。 与销售团队共同制定区域策略，识别客户的大数据与 AI 应用场景以促进消费增长。",
+   "no_jd": false,
+   "degree": "学士学位（必需）"
   },
   {
    "id": "Databricks:8958450002",
@@ -34567,30 +35239,6 @@
    "degree": ""
   },
   {
-   "id": "Databricks:8813844002",
-   "org": "Databricks",
-   "title": "Delivery Solutions Architect",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8813844002",
-   "location": "Tokyo, Japan",
-   "grade": "",
-   "unit": "Delivery Solutions Architects",
-   "posted": "2026-09-16",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "solutions",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-23T02:25:51Z",
-   "title_zh": "交付解决方案架构师",
-   "yoe": "5 年以上解决方案架构、解决方案工程、技术咨询、专业服务、数据工程或相关技术岗位经验",
-   "summary": "作为可信赖的技术顾问，帮助客户设计、实施、扩展并优化数据与 AI 解决方案，主导复杂用例的技术执行策略并引导架构决策。 与销售、解决方案架构和现场工程团队协作，推动客户从技术赢单到生产落地，并通过技术领导力促进采用、消耗与业务成果。",
-   "no_jd": false,
-   "degree": "计算机科学、工程或同等经验的学士学位（必需）"
-  },
-  {
    "id": "Databricks:8860663002",
    "org": "Databricks",
    "title": "Delivery Solutions Architect",
@@ -34639,28 +35287,28 @@
    "degree": ""
   },
   {
-   "id": "Databricks:8907990002",
+   "id": "Databricks:8813844002",
    "org": "Databricks",
    "title": "Delivery Solutions Architect",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8907990002",
-   "location": "Canada",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8813844002",
+   "location": "Tokyo, Japan",
    "grade": "",
    "unit": "Delivery Solutions Architects",
-   "posted": "2026-11-02",
+   "posted": "2026-09-16",
    "deadline": "",
    "deadline_at": "",
    "track": "solutions",
    "kind": "",
    "regions": [
-    "other"
+    "apac"
    ],
-   "salary": "$175,800–$241,800 CAD/年",
+   "salary": "",
    "first_seen": "2026-12-23T02:25:51Z",
    "title_zh": "交付解决方案架构师",
-   "yoe": "7 年以上在数据与 AI 领域负责技术项目或项目集交付的经验",
-   "summary": "作为上线后的技术负责人，推动重点客户用例从上线到健康消耗，协调多个销售团队与内部利益相关方，负责赋能、成功及运营治理工作。 制定用例推进与产品采用计划，协同专业服务提出 PS 方案，并向技术总经理报告客户健康度、风险与 KPI。",
+   "yoe": "5 年以上解决方案架构、解决方案工程、技术咨询、专业服务、数据工程或相关技术岗位经验",
+   "summary": "作为可信赖的技术顾问，帮助客户设计、实施、扩展并优化数据与 AI 解决方案，主导复杂用例的技术执行策略并引导架构决策。 与销售、解决方案架构和现场工程团队协作，推动客户从技术赢单到生产落地，并通过技术领导力促进采用、消耗与业务成果。",
    "no_jd": false,
-   "degree": "计算机科学、信息系统、工程等专业学士学位，或同等工作经验（必需）"
+   "degree": "计算机科学、工程或同等经验的学士学位（必需）"
   },
   {
    "id": "Databricks:8980913002",
@@ -34707,6 +35355,30 @@
    "title_zh": "交付解决方案架构师",
    "yoe": "5 年以上在数据与 AI 领域负责技术项目或项目集交付的经验",
    "summary": "负责重点客户用例从赢单到生产的技术账户策略与执行计划，并作为用例的技术负责人推动上线、赋能和健康消耗。 与客户高管建立关系，协调产品与专业服务等内部团队解决升级问题，并向技术总经理报告使用情况、客户健康度与风险。",
+   "no_jd": false,
+   "degree": "计算机科学、信息系统、工程等专业学士学位，或同等工作经验（必需）"
+  },
+  {
+   "id": "Databricks:8907990002",
+   "org": "Databricks",
+   "title": "Delivery Solutions Architect",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8907990002",
+   "location": "Canada",
+   "grade": "",
+   "unit": "Delivery Solutions Architects",
+   "posted": "2026-11-02",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "solutions",
+   "kind": "",
+   "regions": [
+    "other"
+   ],
+   "salary": "$175,800–$241,800 CAD/年",
+   "first_seen": "2026-12-23T02:25:51Z",
+   "title_zh": "交付解决方案架构师",
+   "yoe": "7 年以上在数据与 AI 领域负责技术项目或项目集交付的经验",
+   "summary": "作为上线后的技术负责人，推动重点客户用例从上线到健康消耗，协调多个销售团队与内部利益相关方，负责赋能、成功及运营治理工作。 制定用例推进与产品采用计划，协同专业服务提出 PS 方案，并向技术总经理报告客户健康度、风险与 KPI。",
    "no_jd": false,
    "degree": "计算机科学、信息系统、工程等专业学士学位，或同等工作经验（必需）"
   },
@@ -35023,11 +35695,11 @@
    "degree": "计算机科学、信息系统、工程等相关专业学士，或同等实践经验（必需）"
   },
   {
-   "id": "Databricks:8960976002",
+   "id": "Databricks:8960958002",
    "org": "Databricks",
    "title": "Deployment Strategist",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8960976002",
-   "location": "Munich, Germany",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8960958002",
+   "location": "London, United Kingdom",
    "grade": "",
    "unit": "Professional Services Operations",
    "posted": "2026-11-26",
@@ -35095,10 +35767,10 @@
    "degree": ""
   },
   {
-   "id": "Databricks:8960958002",
+   "id": "Databricks:8960956002",
    "org": "Databricks",
    "title": "Deployment Strategist",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8960958002",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8960956002",
    "location": "London, United Kingdom",
    "grade": "",
    "unit": "Professional Services Operations",
@@ -35119,11 +35791,11 @@
    "degree": ""
   },
   {
-   "id": "Databricks:8960956002",
+   "id": "Databricks:8960976002",
    "org": "Databricks",
    "title": "Deployment Strategist",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8960956002",
-   "location": "London, United Kingdom",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8960976002",
+   "location": "Munich, Germany",
    "grade": "",
    "unit": "Professional Services Operations",
    "posted": "2026-11-26",
@@ -35911,30 +36583,6 @@
    "degree": "学士学位（必需）"
   },
   {
-   "id": "Databricks:8294402002",
-   "org": "Databricks",
-   "title": "Enterprise Account Executive - Hunter (New Logo)",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8294402002",
-   "location": "Japan",
-   "grade": "",
-   "unit": "Enterprise Sales",
-   "posted": "2025-11-26",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-23T02:25:51Z",
-   "title_zh": "企业客户销售专员——猎手型（新客户）",
-   "yoe": "5 年以上（多项经验要求，包括复杂大额软件交易销售、销售方法论、新市场猎取）",
-   "summary": "担任 Hunter 角色，主要任务是在多个行业中识别、获取并拓展新的企业客户。工作重点包括制定未开拓市场的策略、管理复杂长周期销售，并与 C 级高管及工程、架构、数据科学等角色建立关系，推动新客户的 Databricks 使用增长。",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
    "id": "Databricks:8910864002",
    "org": "Databricks",
    "title": "Enterprise Account Executive - Hunter (New Logo)",
@@ -35955,6 +36603,30 @@
    "title_zh": "企业客户销售专员——猎手型（新客户）",
    "yoe": "7 年以上配额承担型企业软件/云销售经验（面向大型韩国企业客户）；5 年以上严格销售框架（如 MEDDPICC、Challenger Sale）实践经验",
    "summary": "负责在韩国主要行业中开拓全新的企业客户（新 logo），从零建立高管发起人关系，并应对多层级采购与合规流程。 同时与系统集成商、云平台伙伴协作，推动新客户的上线部署与消费增长，并完成高价值软件交易。",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Databricks:8294402002",
+   "org": "Databricks",
+   "title": "Enterprise Account Executive - Hunter (New Logo)",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8294402002",
+   "location": "Japan",
+   "grade": "",
+   "unit": "Enterprise Sales",
+   "posted": "2025-11-26",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "business",
+   "kind": "",
+   "regions": [
+    "apac"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-23T02:25:51Z",
+   "title_zh": "企业客户销售专员——猎手型（新客户）",
+   "yoe": "5 年以上（多项经验要求，包括复杂大额软件交易销售、销售方法论、新市场猎取）",
+   "summary": "担任 Hunter 角色，主要任务是在多个行业中识别、获取并拓展新的企业客户。工作重点包括制定未开拓市场的策略、管理复杂长周期销售，并与 C 级高管及工程、架构、数据科学等角色建立关系，推动新客户的 Databricks 使用增长。",
    "no_jd": false,
    "degree": ""
   },
@@ -36247,26 +36919,26 @@
    "degree": ""
   },
   {
-   "id": "Databricks:8540455002",
+   "id": "Databricks:8934111002",
    "org": "Databricks",
    "title": "Forward Deployed Engineer",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8540455002",
-   "location": "Seoul, South Korea",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8934111002",
+   "location": "Remote - Brazil; Sao Paulo, Brazil",
    "grade": "",
    "unit": "Professional Services Operations",
-   "posted": "2026-05-13",
+   "posted": "2026-12-03",
    "deadline": "",
    "deadline_at": "",
    "track": "solutions",
    "kind": "",
    "regions": [
-    "apac"
+    "other"
    ],
    "salary": "",
    "first_seen": "2026-12-23T02:25:51Z",
    "title_zh": "前线部署工程师",
-   "yoe": "7 年以上（数据工程、数据平台与分析或软件工程）",
-   "summary": "与韩国客户合作，设计并交付生产级数据与 AI 系统，包括架构设计、数据摄取及 ML/AI 模型集成。同时负责主导架构与设计决策，并向客户提供实施指导与培训。",
+   "yoe": "",
+   "summary": "为最具战略意义的客户设计并交付定制全栈应用，涵盖后端、前端与系统集成。同时主导架构决策，并沉淀可复用的加速器与框架以扩大影响力。",
    "no_jd": false,
    "degree": ""
   },
@@ -36295,26 +36967,26 @@
    "degree": "学士（工程、计算机或相关领域）或同等实践经验（必需）"
   },
   {
-   "id": "Databricks:8934111002",
+   "id": "Databricks:8540455002",
    "org": "Databricks",
    "title": "Forward Deployed Engineer",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8934111002",
-   "location": "Remote - Brazil; Sao Paulo, Brazil",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8540455002",
+   "location": "Seoul, South Korea",
    "grade": "",
    "unit": "Professional Services Operations",
-   "posted": "2026-12-03",
+   "posted": "2026-05-13",
    "deadline": "",
    "deadline_at": "",
    "track": "solutions",
    "kind": "",
    "regions": [
-    "other"
+    "apac"
    ],
    "salary": "",
    "first_seen": "2026-12-23T02:25:51Z",
    "title_zh": "前线部署工程师",
-   "yoe": "",
-   "summary": "为最具战略意义的客户设计并交付定制全栈应用，涵盖后端、前端与系统集成。同时主导架构决策，并沉淀可复用的加速器与框架以扩大影响力。",
+   "yoe": "7 年以上（数据工程、数据平台与分析或软件工程）",
+   "summary": "与韩国客户合作，设计并交付生产级数据与 AI 系统，包括架构设计、数据摄取及 ML/AI 模型集成。同时负责主导架构与设计决策，并向客户提供实施指导与培训。",
    "no_jd": false,
    "degree": ""
   },
@@ -36847,28 +37519,28 @@
    "degree": "学士学位（必需）"
   },
   {
-   "id": "Databricks:8569558002",
+   "id": "Databricks:8569594002",
    "org": "Databricks",
    "title": "Lakebase Sales Specialist",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569558002",
-   "location": "Herzliya, Israel",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569594002",
+   "location": "Singapore",
    "grade": "",
    "unit": "HQ Management",
-   "posted": "2026-06-22",
+   "posted": "2026-06-03",
    "deadline": "",
    "deadline_at": "",
    "track": "business",
    "kind": "",
    "regions": [
-    "other"
+    "apac"
    ],
    "salary": "",
    "first_seen": "2026-12-23T02:25:51Z",
    "title_zh": "Lakebase 销售专家",
-   "yoe": "",
-   "summary": "负责在指定区域内推动 Lakebase 托管 Postgres 的新收入，与区域 AE 合作开展复杂的多方销售周期。同时协调概念验证，赋能 AE 与 SA 团队，并通过与合作伙伴共同推进销售机会。",
+   "yoe": "7 年以上企业 SaaS 销售经验",
+   "summary": "负责大中华区战略企业客户的 Lakebase 商机拓展与成交，与区域 AE 协作推动平台、应用和数据团队采用。主导复杂多干系人销售周期与概念验证，并在销售团队中推广 Lakebase 最佳实践。",
    "no_jd": false,
-   "degree": "学士学位或同等实践经验（必需）"
+   "degree": "学士或同等实践经验（必需）"
   },
   {
    "id": "Databricks:8569574002",
@@ -36895,6 +37567,30 @@
    "degree": "学士学位或同等实践经验（必需）"
   },
   {
+   "id": "Databricks:8569558002",
+   "org": "Databricks",
+   "title": "Lakebase Sales Specialist",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569558002",
+   "location": "Herzliya, Israel",
+   "grade": "",
+   "unit": "HQ Management",
+   "posted": "2026-06-22",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "business",
+   "kind": "",
+   "regions": [
+    "other"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-23T02:25:51Z",
+   "title_zh": "Lakebase 销售专家",
+   "yoe": "",
+   "summary": "负责在指定区域内推动 Lakebase 托管 Postgres 的新收入，与区域 AE 合作开展复杂的多方销售周期。同时协调概念验证，赋能 AE 与 SA 团队，并通过与合作伙伴共同推进销售机会。",
+   "no_jd": false,
+   "degree": "学士学位或同等实践经验（必需）"
+  },
+  {
    "id": "Databricks:8569403002",
    "org": "Databricks",
    "title": "Lakebase Sales Specialist",
@@ -36915,30 +37611,6 @@
    "title_zh": "Lakebase 销售专家",
    "yoe": "7 年以上企业 SaaS 销售经验",
    "summary": "负责在划定区域内识别、推进并促成 Lakebase 商机，与区域客户经理协作，向平台、应用和数据团队推广托管 Postgres 的价值。主导复杂多干系人销售周期并组织概念验证，同时赋能销售团队推广 Lakebase。",
-   "no_jd": false,
-   "degree": "学士或同等实践经验（必需）"
-  },
-  {
-   "id": "Databricks:8569594002",
-   "org": "Databricks",
-   "title": "Lakebase Sales Specialist",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569594002",
-   "location": "Singapore",
-   "grade": "",
-   "unit": "HQ Management",
-   "posted": "2026-06-03",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-23T02:25:51Z",
-   "title_zh": "Lakebase 销售专家",
-   "yoe": "7 年以上企业 SaaS 销售经验",
-   "summary": "负责大中华区战略企业客户的 Lakebase 商机拓展与成交，与区域 AE 协作推动平台、应用和数据团队采用。主导复杂多干系人销售周期与概念验证，并在销售团队中推广 Lakebase 最佳实践。",
    "no_jd": false,
    "degree": "学士或同等实践经验（必需）"
   },
@@ -37183,30 +37855,6 @@
    "degree": "计算机科学、信息系统、工程等相关学士学位，或同等工作经验（必需）"
   },
   {
-   "id": "Databricks:8963506002",
-   "org": "Databricks",
-   "title": "Manager, Delivery Solutions Architects",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8963506002",
-   "location": "Munich, Germany",
-   "grade": "",
-   "unit": "Field Engineering - FE Invested DSA",
-   "posted": "2026-11-27",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "solutions",
-   "kind": "",
-   "regions": [
-    "europe"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-23T02:25:51Z",
-   "title_zh": "交付解决方案架构师经理",
-   "yoe": "面向客户岗位 7 年以上，并有领导售前或售后顾问/解决方案架构师团队的经验",
-   "summary": "领导一支交付解决方案架构师团队，与销售、售前和 FDE 团队合作，为主要客户制定售后交付策略。负责团队招聘与辅导、分配客户账户，并推动 AI 转型、用量增长与团队内部的 AI 战略执行。",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
    "id": "Databricks:8801844002",
    "org": "Databricks",
    "title": "Manager, Delivery Solutions Architects",
@@ -37229,6 +37877,30 @@
    "summary": "组建并领导负责客户售后成功的 DSA 团队，制定技术策略并决定团队产能投入。同时培养团队成员、搭建运营机制与方法论，推动用例从启动到生产，并达成用量增长与续约等客户成果指标。",
    "no_jd": false,
    "degree": "计算机科学、信息系统、工程等相关学士学位，或同等工作经验（必需）"
+  },
+  {
+   "id": "Databricks:8963506002",
+   "org": "Databricks",
+   "title": "Manager, Delivery Solutions Architects",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8963506002",
+   "location": "Munich, Germany",
+   "grade": "",
+   "unit": "Field Engineering - FE Invested DSA",
+   "posted": "2026-11-27",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "solutions",
+   "kind": "",
+   "regions": [
+    "europe"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-23T02:25:51Z",
+   "title_zh": "交付解决方案架构师经理",
+   "yoe": "面向客户岗位 7 年以上，并有领导售前或售后顾问/解决方案架构师团队的经验",
+   "summary": "领导一支交付解决方案架构师团队，与销售、售前和 FDE 团队合作，为主要客户制定售后交付策略。负责团队招聘与辅导、分配客户账户，并推动 AI 转型、用量增长与团队内部的 AI 战略执行。",
+   "no_jd": false,
+   "degree": ""
   },
   {
    "id": "Databricks:8896139002",
@@ -38383,30 +39055,6 @@
    "degree": ""
   },
   {
-   "id": "Databricks:8910866002",
-   "org": "Databricks",
-   "title": "Senior Engagement Manager, Forward Deployed Engineering",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8910866002",
-   "location": "Amsterdam, Netherlands",
-   "grade": "",
-   "unit": "Professional Services Operations",
-   "posted": "2026-12-01",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "solutions",
-   "kind": "",
-   "regions": [
-    "europe"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-23T02:25:51Z",
-   "title_zh": "高级项目经理，前线部署工程",
-   "yoe": "数据、分析、云或 AI 领域的专业服务或咨询销售、结构化与管理经验 7 年以上；客户面对面角色 10 年以上",
-   "summary": "负责 Benelux 地区大客户的专业服务业务，将客户的数据与 AI 目标转化为结构化项目，并协调 FDE 与合作伙伴共同交付。 同时负责完成服务预订目标、推动销售与交付顺利衔接，并以严格的商业纪律管理管道与预测。",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
    "id": "Databricks:8884904002",
    "org": "Databricks",
    "title": "Senior Engagement Manager, Forward Deployed Engineering",
@@ -38427,6 +39075,30 @@
    "title_zh": "高级项目经理，前线部署工程",
    "yoe": "负责专业服务业务 7–10 年；高级客户面对面角色 10 年以上",
    "summary": "负责 FDE 与培训组织的端到端 GTM，与客户团队独立规划涉及多个数据与 AI 工作流的复杂项目。 推动标准及定制化专业服务与培训的销售，挖掘存量客户的追加与交叉销售机会，并主动监控客户满意度。",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Databricks:8910866002",
+   "org": "Databricks",
+   "title": "Senior Engagement Manager, Forward Deployed Engineering",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8910866002",
+   "location": "Amsterdam, Netherlands",
+   "grade": "",
+   "unit": "Professional Services Operations",
+   "posted": "2026-12-01",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "solutions",
+   "kind": "",
+   "regions": [
+    "europe"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-23T02:25:51Z",
+   "title_zh": "高级项目经理，前线部署工程",
+   "yoe": "数据、分析、云或 AI 领域的专业服务或咨询销售、结构化与管理经验 7 年以上；客户面对面角色 10 年以上",
+   "summary": "负责 Benelux 地区大客户的专业服务业务，将客户的数据与 AI 目标转化为结构化项目，并协调 FDE 与合作伙伴共同交付。 同时负责完成服务预订目标、推动销售与交付顺利衔接，并以严格的商业纪律管理管道与预测。",
    "no_jd": false,
    "degree": ""
   },
@@ -38719,14 +39391,14 @@
    "degree": "计算机科学、工程或定量学科学士或硕士（或同等经验）；更高学位更受重视"
   },
   {
-   "id": "Databricks:8885049002",
+   "id": "Databricks:8905967002",
    "org": "Databricks",
    "title": "Senior Solutions Architect - Digital Natives",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8885049002",
-   "location": "Sweden",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8905967002",
+   "location": "Finland",
    "grade": "",
    "unit": "Field Engineering - Other",
-   "posted": "2026-10-20",
+   "posted": "2026-10-21",
    "deadline": "",
    "deadline_at": "",
    "track": "solutions",
@@ -38743,14 +39415,14 @@
    "degree": "计算机科学、工程或定量学科的学士或硕士（或同等经验）（必需）；高级学位更受重视"
   },
   {
-   "id": "Databricks:8905967002",
+   "id": "Databricks:8885049002",
    "org": "Databricks",
    "title": "Senior Solutions Architect - Digital Natives",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8905967002",
-   "location": "Finland",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8885049002",
+   "location": "Sweden",
    "grade": "",
    "unit": "Field Engineering - Other",
-   "posted": "2026-10-21",
+   "posted": "2026-10-20",
    "deadline": "",
    "deadline_at": "",
    "track": "solutions",
@@ -38983,14 +39655,14 @@
    "degree": ""
   },
   {
-   "id": "Databricks:7606848002",
+   "id": "Databricks:8874892002",
    "org": "Databricks",
    "title": "Solutions Architect",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7606848002",
-   "location": "Melbourne, Australia; Sydney, Australia",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8874892002",
+   "location": "Australia",
    "grade": "",
-   "unit": "Field Engineering",
-   "posted": "2024-08-21",
+   "unit": "Field Engineering - Other",
+   "posted": "2026-10-12",
    "deadline": "",
    "deadline_at": "",
    "track": "solutions",
@@ -39002,9 +39674,33 @@
    "first_seen": "2026-12-23T02:25:51Z",
    "title_zh": "解决方案架构师",
    "yoe": "",
-   "summary": "在分配区域内与客户建立关系，并与 AE 合作提供技术与业务价值，推动 Databricks 数据智能平台的采用。 负责设计复杂的解决方案架构、开展概念验证，并通过参考架构、示例应用和研讨会推广最佳实践。",
+   "summary": "在分配区域内与客户建立成功关系，并与 AE 合作提供技术与业务价值。 作为大数据分析专家担任客户顾问，设计复杂解决方案架构，并通过参考架构、示例应用和社区活动推广最佳实践。",
    "no_jd": false,
    "degree": ""
+  },
+  {
+   "id": "Databricks:8919008002",
+   "org": "Databricks",
+   "title": "Solutions Architect",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8919008002",
+   "location": "Germany; Munich, Germany",
+   "grade": "",
+   "unit": "Field Engineering - Other",
+   "posted": "2026-11-17",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "solutions",
+   "kind": "",
+   "regions": [
+    "europe"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-23T02:25:51Z",
+   "title_zh": "解决方案架构师",
+   "yoe": "4 年以上",
+   "summary": "负责端到端技术战略，从技术探索、价值验证到生产部署和消费增长，并与客户技术人员及高层（最高至 C 级）建立关系。 通过定制化解决方案展示 Databricks 的竞争优势，编写参考架构和演示应用，并协调内外部资源交付复杂方案。",
+   "no_jd": false,
+   "degree": "计算机、工程或定量学科学士或硕士（或同等经验）（必需）"
   },
   {
    "id": "Databricks:8910860002",
@@ -39031,54 +39727,6 @@
    "degree": ""
   },
   {
-   "id": "Databricks:7896350002",
-   "org": "Databricks",
-   "title": "Solutions Architect",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7896350002",
-   "location": "Mexico City",
-   "grade": "",
-   "unit": "Field Engineering",
-   "posted": "2025-03-06",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "solutions",
-   "kind": "",
-   "regions": [
-    "other"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-23T02:25:51Z",
-   "title_zh": "解决方案架构师",
-   "yoe": "",
-   "summary": "作为重要客户的主要技术对接人，制定并落实账户技术战略，推动 ML 与 AI 的深入应用。 同时管理多个账户，组织一对多活动（如网络研讨会、工作坊），并与业务伙伴密切合作。",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "Databricks:8608603002",
-   "org": "Databricks",
-   "title": "Solutions Architect",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8608603002",
-   "location": "Munich, Germany",
-   "grade": "",
-   "unit": "Field Engineering - Other",
-   "posted": "2026-07-01",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "solutions",
-   "kind": "",
-   "regions": [
-    "europe"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-23T02:25:51Z",
-   "title_zh": "解决方案架构师",
-   "yoe": "",
-   "summary": "在分配区域内与客户建立成功关系，并与 AE 合作提供技术与业务价值。 作为大数据分析专家和客户顾问，设计与实施架构方案，并通过参考架构、示例应用和社区活动推广最佳实践。",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
    "id": "Databricks:8885035002",
    "org": "Databricks",
    "title": "Solutions Architect",
@@ -39093,78 +39741,6 @@
    "kind": "",
    "regions": [
     "europe"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-23T02:25:51Z",
-   "title_zh": "解决方案架构师",
-   "yoe": "6 年以上（解决方案架构、数据工程、技术售前或资深动手技术岗位）",
-   "summary": "负责账户的端到端技术战略，主导涵盖数据工程、ML/AI 和实时分析的复杂架构讨论，并担任客户技术负责人与架构师的可信顾问。 同时协调 DSA、SSA 和合作伙伴等跨职能资源，在竞争场景中通过定制方案展示差异化，并推动账户内的平台采用与消费增长。",
-   "no_jd": false,
-   "degree": "计算机科学、工程或定量学科的学士或硕士学位（或同等经验）"
-  },
-  {
-   "id": "Databricks:8607718002",
-   "org": "Databricks",
-   "title": "Solutions Architect",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8607718002",
-   "location": "Seoul, South Korea",
-   "grade": "",
-   "unit": "Field Engineering - Other",
-   "posted": "2026-06-26",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "solutions",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-23T02:25:51Z",
-   "title_zh": "解决方案架构师",
-   "yoe": "",
-   "summary": "在分配区域内与客户建立成功关系，并与 AE 合作提供技术与业务价值。 作为大数据分析专家和客户顾问，设计与实施架构方案，并通过参考架构、示例应用和社区活动推广最佳实践。",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "Databricks:8874892002",
-   "org": "Databricks",
-   "title": "Solutions Architect",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8874892002",
-   "location": "Australia",
-   "grade": "",
-   "unit": "Field Engineering - Other",
-   "posted": "2026-10-12",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "solutions",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-23T02:25:51Z",
-   "title_zh": "解决方案架构师",
-   "yoe": "",
-   "summary": "在分配区域内与客户建立成功关系，并与 AE 合作提供技术与业务价值。 作为大数据分析专家担任客户顾问，设计复杂解决方案架构，并通过参考架构、示例应用和社区活动推广最佳实践。",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "Databricks:8783421002",
-   "org": "Databricks",
-   "title": "Solutions Architect",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8783421002",
-   "location": "Singapore",
-   "grade": "",
-   "unit": "Field Engineering - Other",
-   "posted": "2026-09-03",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "solutions",
-   "kind": "",
-   "regions": [
-    "apac"
    ],
    "salary": "",
    "first_seen": "2026-12-23T02:25:51Z",
@@ -39199,38 +39775,14 @@
    "degree": "计算机科学、工程或定量学科的学士或硕士学位（或同等经验）"
   },
   {
-   "id": "Databricks:8937362002",
+   "id": "Databricks:7896350002",
    "org": "Databricks",
    "title": "Solutions Architect",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8937362002",
-   "location": "Remote - Denmark",
-   "grade": "",
-   "unit": "Field Engineering - Other",
-   "posted": "2026-11-25",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "solutions",
-   "kind": "",
-   "regions": [
-    "europe"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-23T02:25:51Z",
-   "title_zh": "解决方案架构师",
-   "yoe": "6 年以上（解决方案架构、数据工程、技术售前或资深技术岗位）",
-   "summary": "为客户制定端到端技术战略，主导架构讨论，推动平台落地，并担任客户技术负责人和架构师的可信顾问。 需要动手编写代码、构建概念验证和原型，并发展某一领域的技术专长。",
-   "no_jd": false,
-   "degree": "计算机、工程或定量学科学士或硕士（或同等经验）（必需）"
-  },
-  {
-   "id": "Databricks:5898477002",
-   "org": "Databricks",
-   "title": "Solutions Architect",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=5898477002",
-   "location": "Toronto, Canada",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7896350002",
+   "location": "Mexico City",
    "grade": "",
    "unit": "Field Engineering",
-   "posted": "2022-04-05",
+   "posted": "2025-03-06",
    "deadline": "",
    "deadline_at": "",
    "track": "solutions",
@@ -39238,13 +39790,61 @@
    "regions": [
     "other"
    ],
-   "salary": "$164,500–$224,000 CAD（未注明周期）",
+   "salary": "",
    "first_seen": "2026-12-23T02:25:51Z",
    "title_zh": "解决方案架构师",
-   "yoe": "5 年以上",
-   "summary": "与客户技术负责人合作设计可扩展的数据架构，推动 Databricks Lakehouse 成为客户的标准数据架构，并制定账户规划。 制作参考架构和演示应用，在技术售前阶段证明方案价值，并推广 Spark、Delta Lake 等开源项目。",
+   "yoe": "",
+   "summary": "作为重要客户的主要技术对接人，制定并落实账户技术战略，推动 ML 与 AI 的深入应用。 同时管理多个账户，组织一对多活动（如网络研讨会、工作坊），并与业务伙伴密切合作。",
    "no_jd": false,
-   "degree": "计算机科学、应用数学或运筹学等定量学科学位（优先）"
+   "degree": ""
+  },
+  {
+   "id": "Databricks:8607718002",
+   "org": "Databricks",
+   "title": "Solutions Architect",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8607718002",
+   "location": "Seoul, South Korea",
+   "grade": "",
+   "unit": "Field Engineering - Other",
+   "posted": "2026-06-26",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "solutions",
+   "kind": "",
+   "regions": [
+    "apac"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-23T02:25:51Z",
+   "title_zh": "解决方案架构师",
+   "yoe": "",
+   "summary": "在分配区域内与客户建立成功关系，并与 AE 合作提供技术与业务价值。 作为大数据分析专家和客户顾问，设计与实施架构方案，并通过参考架构、示例应用和社区活动推广最佳实践。",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Databricks:8783421002",
+   "org": "Databricks",
+   "title": "Solutions Architect",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8783421002",
+   "location": "Singapore",
+   "grade": "",
+   "unit": "Field Engineering - Other",
+   "posted": "2026-09-03",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "solutions",
+   "kind": "",
+   "regions": [
+    "apac"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-23T02:25:51Z",
+   "title_zh": "解决方案架构师",
+   "yoe": "6 年以上（解决方案架构、数据工程、技术售前或资深动手技术岗位）",
+   "summary": "负责账户的端到端技术战略，主导涵盖数据工程、ML/AI 和实时分析的复杂架构讨论，并担任客户技术负责人与架构师的可信顾问。 同时协调 DSA、SSA 和合作伙伴等跨职能资源，在竞争场景中通过定制方案展示差异化，并推动账户内的平台采用与消费增长。",
+   "no_jd": false,
+   "degree": "计算机科学、工程或定量学科的学士或硕士学位（或同等经验）"
   },
   {
    "id": "Databricks:8437008002",
@@ -39271,14 +39871,14 @@
    "degree": ""
   },
   {
-   "id": "Databricks:8919008002",
+   "id": "Databricks:8608603002",
    "org": "Databricks",
    "title": "Solutions Architect",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8919008002",
-   "location": "Germany; Munich, Germany",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8608603002",
+   "location": "Munich, Germany",
    "grade": "",
    "unit": "Field Engineering - Other",
-   "posted": "2026-11-17",
+   "posted": "2026-07-01",
    "deadline": "",
    "deadline_at": "",
    "track": "solutions",
@@ -39289,8 +39889,80 @@
    "salary": "",
    "first_seen": "2026-12-23T02:25:51Z",
    "title_zh": "解决方案架构师",
-   "yoe": "4 年以上",
-   "summary": "负责端到端技术战略，从技术探索、价值验证到生产部署和消费增长，并与客户技术人员及高层（最高至 C 级）建立关系。 通过定制化解决方案展示 Databricks 的竞争优势，编写参考架构和演示应用，并协调内外部资源交付复杂方案。",
+   "yoe": "",
+   "summary": "在分配区域内与客户建立成功关系，并与 AE 合作提供技术与业务价值。 作为大数据分析专家和客户顾问，设计与实施架构方案，并通过参考架构、示例应用和社区活动推广最佳实践。",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Databricks:5898477002",
+   "org": "Databricks",
+   "title": "Solutions Architect",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=5898477002",
+   "location": "Toronto, Canada",
+   "grade": "",
+   "unit": "Field Engineering",
+   "posted": "2022-04-05",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "solutions",
+   "kind": "",
+   "regions": [
+    "other"
+   ],
+   "salary": "$164,500–$224,000 CAD（未注明周期）",
+   "first_seen": "2026-12-23T02:25:51Z",
+   "title_zh": "解决方案架构师",
+   "yoe": "5 年以上",
+   "summary": "与客户技术负责人合作设计可扩展的数据架构，推动 Databricks Lakehouse 成为客户的标准数据架构，并制定账户规划。 制作参考架构和演示应用，在技术售前阶段证明方案价值，并推广 Spark、Delta Lake 等开源项目。",
+   "no_jd": false,
+   "degree": "计算机科学、应用数学或运筹学等定量学科学位（优先）"
+  },
+  {
+   "id": "Databricks:7606848002",
+   "org": "Databricks",
+   "title": "Solutions Architect",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7606848002",
+   "location": "Melbourne, Australia; Sydney, Australia",
+   "grade": "",
+   "unit": "Field Engineering",
+   "posted": "2024-08-21",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "solutions",
+   "kind": "",
+   "regions": [
+    "apac"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-23T02:25:51Z",
+   "title_zh": "解决方案架构师",
+   "yoe": "",
+   "summary": "在分配区域内与客户建立关系，并与 AE 合作提供技术与业务价值，推动 Databricks 数据智能平台的采用。 负责设计复杂的解决方案架构、开展概念验证，并通过参考架构、示例应用和研讨会推广最佳实践。",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Databricks:8937362002",
+   "org": "Databricks",
+   "title": "Solutions Architect",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8937362002",
+   "location": "Remote - Denmark",
+   "grade": "",
+   "unit": "Field Engineering - Other",
+   "posted": "2026-11-25",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "solutions",
+   "kind": "",
+   "regions": [
+    "europe"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-23T02:25:51Z",
+   "title_zh": "解决方案架构师",
+   "yoe": "6 年以上（解决方案架构、数据工程、技术售前或资深技术岗位）",
+   "summary": "为客户制定端到端技术战略，主导架构讨论，推动平台落地，并担任客户技术负责人和架构师的可信顾问。 需要动手编写代码、构建概念验证和原型，并发展某一领域的技术专长。",
    "no_jd": false,
    "degree": "计算机、工程或定量学科学士或硕士（或同等经验）（必需）"
   },
@@ -39343,30 +40015,6 @@
    "degree": "计算机、工程或定量学科学士或硕士（或同等经验）（必需）"
   },
   {
-   "id": "Databricks:8909208002",
-   "org": "Databricks",
-   "title": "Solutions Architect - Agencies",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8909208002",
-   "location": "Northeast - United States",
-   "grade": "",
-   "unit": "Field Engineering - FE Direct Enterprise",
-   "posted": "2026-11-16",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "solutions",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$180,000–$247,500 USD（未注明周期；Zone 1–4 区间相同）",
-   "first_seen": "2026-12-23T02:25:51Z",
-   "title_zh": "解决方案架构师（代理商）",
-   "yoe": "6 年以上",
-   "summary": "为广告公司客户制定端到端技术战略，主导架构讨论，推动平台采用，并担任客户技术负责人的可信顾问。 通过定制化解决方案展示竞争优势，设计可扩展的数据与 AI 架构，并发展特定技术领域的专长。",
-   "no_jd": false,
-   "degree": "计算机、工程或定量学科学士或硕士（或同等经验）（必需）"
-  },
-  {
    "id": "Databricks:8970734002",
    "org": "Databricks",
    "title": "Solutions Architect - Agencies",
@@ -39383,6 +40031,30 @@
     "us"
    ],
    "salary": "$180,000–$247,500 USD（未注明周期）",
+   "first_seen": "2026-12-23T02:25:51Z",
+   "title_zh": "解决方案架构师（代理商）",
+   "yoe": "6 年以上",
+   "summary": "为广告公司客户制定端到端技术战略，主导架构讨论，推动平台采用，并担任客户技术负责人的可信顾问。 通过定制化解决方案展示竞争优势，设计可扩展的数据与 AI 架构，并发展特定技术领域的专长。",
+   "no_jd": false,
+   "degree": "计算机、工程或定量学科学士或硕士（或同等经验）（必需）"
+  },
+  {
+   "id": "Databricks:8909208002",
+   "org": "Databricks",
+   "title": "Solutions Architect - Agencies",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8909208002",
+   "location": "Northeast - United States",
+   "grade": "",
+   "unit": "Field Engineering - FE Direct Enterprise",
+   "posted": "2026-11-16",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "solutions",
+   "kind": "",
+   "regions": [
+    "us"
+   ],
+   "salary": "$180,000–$247,500 USD（未注明周期；Zone 1–4 区间相同）",
    "first_seen": "2026-12-23T02:25:51Z",
    "title_zh": "解决方案架构师（代理商）",
    "yoe": "6 年以上",
@@ -39415,30 +40087,6 @@
    "degree": "计算机、工程或定量学科学士或硕士（或同等经验）（必需）"
   },
   {
-   "id": "Databricks:8755476002",
-   "org": "Databricks",
-   "title": "Solutions Architect - Communications, Media, Entertainment and Games",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8755476002",
-   "location": "Remote - New York",
-   "grade": "",
-   "unit": "Field Engineering - FE Direct Enterprise",
-   "posted": "2026-08-27",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "solutions",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$180,000–$247,500 USD（未注明周期）",
-   "first_seen": "2026-12-23T02:25:51Z",
-   "title_zh": "解决方案架构师（通信、媒体、娱乐与游戏）",
-   "yoe": "6 年以上",
-   "summary": "为传媒、娱乐与游戏行业客户制定端到端技术战略，主导架构讨论，设计可扩展的数据与 AI 解决方案。 担任客户技术顾问，通过定制化演示在竞争场景中赢得技术机会，并推动平台采用与消费增长。",
-   "no_jd": false,
-   "degree": "计算机、工程或定量学科学士或硕士（或同等经验）（必需）"
-  },
-  {
    "id": "Databricks:8755492002",
    "org": "Databricks",
    "title": "Solutions Architect - Communications, Media, Entertainment and Games",
@@ -39447,6 +40095,30 @@
    "grade": "",
    "unit": "Field Engineering - FE Direct Enterprise",
    "posted": "2026-08-27",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "solutions",
+   "kind": "",
+   "regions": [
+    "other"
+   ],
+   "salary": "$180,000–$247,500 USD（基本薪资范围，Zone 1–4 相同，周期未注明）",
+   "first_seen": "2026-12-23T02:25:51Z",
+   "title_zh": "解决方案架构师（通信、媒体、娱乐与游戏）",
+   "yoe": "6+ 年（解决方案架构、数据工程、技术售前或资深实战技术岗位经验）",
+   "summary": "负责为客户制定端到端技术战略，主导复杂架构讨论，推动平台采用和消费增长，并作为客户技术负责人与架构师的可信顾问。同时需发展一个技术专长方向（archetype），在团队中成为该领域的核心资源。",
+   "no_jd": false,
+   "degree": "计算机科学、工程或定量学科的学士或硕士学位（或同等经验）"
+  },
+  {
+   "id": "Databricks:8487768002",
+   "org": "Databricks",
+   "title": "Solutions Architect - Communications, Media, Entertainment and Games",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8487768002",
+   "location": "Philadelphia, Pennsylvania",
+   "grade": "",
+   "unit": "Field Engineering - FE Direct Enterprise",
+   "posted": "2026-05-11",
    "deadline": "",
    "deadline_at": "",
    "track": "solutions",
@@ -39487,28 +40159,28 @@
    "degree": "计算机科学、工程或定量学科的学士或硕士学位（或同等经验）"
   },
   {
-   "id": "Databricks:8487768002",
+   "id": "Databricks:8755476002",
    "org": "Databricks",
    "title": "Solutions Architect - Communications, Media, Entertainment and Games",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8487768002",
-   "location": "Philadelphia, Pennsylvania",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8755476002",
+   "location": "Remote - New York",
    "grade": "",
    "unit": "Field Engineering - FE Direct Enterprise",
-   "posted": "2026-05-11",
+   "posted": "2026-08-27",
    "deadline": "",
    "deadline_at": "",
    "track": "solutions",
    "kind": "",
    "regions": [
-    "other"
+    "us"
    ],
-   "salary": "$180,000–$247,500 USD（基本薪资范围，Zone 1–4 相同，周期未注明）",
+   "salary": "$180,000–$247,500 USD（未注明周期）",
    "first_seen": "2026-12-23T02:25:51Z",
    "title_zh": "解决方案架构师（通信、媒体、娱乐与游戏）",
-   "yoe": "6+ 年（解决方案架构、数据工程、技术售前或资深实战技术岗位经验）",
-   "summary": "负责为客户制定端到端技术战略，主导复杂架构讨论，推动平台采用和消费增长，并作为客户技术负责人与架构师的可信顾问。同时需发展一个技术专长方向（archetype），在团队中成为该领域的核心资源。",
+   "yoe": "6 年以上",
+   "summary": "为传媒、娱乐与游戏行业客户制定端到端技术战略，主导架构讨论，设计可扩展的数据与 AI 解决方案。 担任客户技术顾问，通过定制化演示在竞争场景中赢得技术机会，并推动平台采用与消费增长。",
    "no_jd": false,
-   "degree": "计算机科学、工程或定量学科的学士或硕士学位（或同等经验）"
+   "degree": "计算机、工程或定量学科学士或硕士（或同等经验）（必需）"
   },
   {
    "id": "Databricks:8755482002",
@@ -39895,28 +40567,28 @@
    "degree": ""
   },
   {
-   "id": "Databricks:8951434002",
+   "id": "Databricks:8502991002",
    "org": "Databricks",
    "title": "Solutions Architect - Games",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8951434002",
-   "location": "California",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8502991002",
+   "location": "West Coast - United States",
    "grade": "",
    "unit": "Field Engineering - FE Direct Enterprise",
-   "posted": "2026-11-19",
+   "posted": "2026-05-07",
    "deadline": "",
    "deadline_at": "",
    "track": "solutions",
    "kind": "",
    "regions": [
-    "other"
+    "us"
    ],
-   "salary": "$180,000–$247,500 USD/年",
+   "salary": "$180,000–$247,500 USD（Zone 1–3 相同，原文未注明周期）",
    "first_seen": "2026-12-23T02:25:51Z",
    "title_zh": "解决方案架构师（游戏）",
-   "yoe": "6 年以上（解决方案架构、数据工程、技术售前或资深动手技术岗位经验）",
-   "summary": "负责为游戏行业客户制定端到端技术战略，主导复杂架构讨论并推动平台采用与消费增长。同时作为客户技术负责人和架构师的可信顾问，并协调内部资源为复杂需求交付完整方案。",
+   "yoe": "6 年以上（解决方案架构、数据工程、技术售前或资深动手技术岗位）",
+   "summary": "负责为游戏行业客户制定端到端技术战略，主导复杂架构讨论（数据工程、ML/AI、实时分析），推动平台采用和消费增长，并担任客户技术负责人的可信顾问。同时需发展一个技术专长方向，协调 DSA、SSA 和合作伙伴，为客户交付完整解决方案。",
    "no_jd": false,
-   "degree": "计算机、工程或定量学科的学士或硕士学位（或同等经验）（必需）"
+   "degree": "计算机、工程或定量学科的学士或硕士（或同等经验）（必需）"
   },
   {
    "id": "Databricks:8951414002",
@@ -39943,28 +40615,28 @@
    "degree": "计算机、工程或定量学科的学士或硕士（或同等经验）（必需）"
   },
   {
-   "id": "Databricks:8502991002",
+   "id": "Databricks:8951434002",
    "org": "Databricks",
    "title": "Solutions Architect - Games",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8502991002",
-   "location": "West Coast - United States",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8951434002",
+   "location": "California",
    "grade": "",
    "unit": "Field Engineering - FE Direct Enterprise",
-   "posted": "2026-05-07",
+   "posted": "2026-11-19",
    "deadline": "",
    "deadline_at": "",
    "track": "solutions",
    "kind": "",
    "regions": [
-    "us"
+    "other"
    ],
-   "salary": "$180,000–$247,500 USD（Zone 1–3 相同，原文未注明周期）",
+   "salary": "$180,000–$247,500 USD/年",
    "first_seen": "2026-12-23T02:25:51Z",
    "title_zh": "解决方案架构师（游戏）",
-   "yoe": "6 年以上（解决方案架构、数据工程、技术售前或资深动手技术岗位）",
-   "summary": "负责为游戏行业客户制定端到端技术战略，主导复杂架构讨论（数据工程、ML/AI、实时分析），推动平台采用和消费增长，并担任客户技术负责人的可信顾问。同时需发展一个技术专长方向，协调 DSA、SSA 和合作伙伴，为客户交付完整解决方案。",
+   "yoe": "6 年以上（解决方案架构、数据工程、技术售前或资深动手技术岗位经验）",
+   "summary": "负责为游戏行业客户制定端到端技术战略，主导复杂架构讨论并推动平台采用与消费增长。同时作为客户技术负责人和架构师的可信顾问，并协调内部资源为复杂需求交付完整方案。",
    "no_jd": false,
-   "degree": "计算机、工程或定量学科的学士或硕士（或同等经验）（必需）"
+   "degree": "计算机、工程或定量学科的学士或硕士学位（或同等经验）（必需）"
   },
   {
    "id": "Databricks:8951419002",
@@ -40039,14 +40711,14 @@
    "degree": "计算机、工程或定量学科的学士或硕士（或同等经验）（必需）"
   },
   {
-   "id": "Databricks:8231231002",
+   "id": "Databricks:8085877002",
    "org": "Databricks",
    "title": "Solutions Architect - Healthcare/Life Sciences Team (HLS)",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8231231002",
-   "location": "Remote - California",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8085877002",
+   "location": "Remote - Illinois",
    "grade": "",
    "unit": "Field Engineering",
-   "posted": "2025-10-28",
+   "posted": "2025-07-21",
    "deadline": "",
    "deadline_at": "",
    "track": "solutions",
@@ -40063,14 +40735,14 @@
    "degree": "计算机或相关领域学士（必需）"
   },
   {
-   "id": "Databricks:8085877002",
+   "id": "Databricks:8231231002",
    "org": "Databricks",
    "title": "Solutions Architect - Healthcare/Life Sciences Team (HLS)",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8085877002",
-   "location": "Remote - Illinois",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8231231002",
+   "location": "Remote - California",
    "grade": "",
    "unit": "Field Engineering",
-   "posted": "2025-07-21",
+   "posted": "2025-10-28",
    "deadline": "",
    "deadline_at": "",
    "track": "solutions",
@@ -40711,30 +41383,6 @@
    "degree": "计算机科学、信息系统、工程等相关学士学位，或同等工作经验（必需）"
   },
   {
-   "id": "Databricks:8583353002",
-   "org": "Databricks",
-   "title": "Sr. Delivery Solutions Architect",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8583353002",
-   "location": "Tokyo, Japan",
-   "grade": "",
-   "unit": "Delivery Solutions Architects",
-   "posted": "2026-08-26",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "solutions",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-23T02:25:51Z",
-   "title_zh": "高级交付解决方案架构师",
-   "yoe": "8 年以上（解决方案架构、技术咨询、专业服务、数据工程或相关高级技术岗位）",
-   "summary": "为高价值复杂客户制定技术执行策略，协调 Databricks、客户及实施合作伙伴团队，推动多业务单元用例落地并取得可衡量的业务成果。同时作为资深技术顾问设计安全、可治理、可扩展的架构，主导复杂技术升级并指导其他 DSA。",
-   "no_jd": false,
-   "degree": "计算机科学、工程或同等经验的学士学位（必需）"
-  },
-  {
    "id": "Databricks:8870714002",
    "org": "Databricks",
    "title": "Sr. Delivery Solutions Architect",
@@ -40759,28 +41407,28 @@
    "degree": "计算机科学、工程或同等经验的学士学位（必需）"
   },
   {
-   "id": "Databricks:8922951002",
+   "id": "Databricks:8583353002",
    "org": "Databricks",
-   "title": "Sr. Deployment Strategist",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8922951002",
-   "location": "Seoul, South Korea",
+   "title": "Sr. Delivery Solutions Architect",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8583353002",
+   "location": "Tokyo, Japan",
    "grade": "",
-   "unit": "Professional Services Operations",
-   "posted": "2026-11-02",
+   "unit": "Delivery Solutions Architects",
+   "posted": "2026-08-26",
    "deadline": "",
    "deadline_at": "",
-   "track": "business",
+   "track": "solutions",
    "kind": "",
    "regions": [
     "apac"
    ],
    "salary": "",
    "first_seen": "2026-12-23T02:25:51Z",
-   "title_zh": "高级部署策略师",
-   "yoe": "2 年以上 Deployment Strategist 经验，或 2 年以上高成长初创公司建设者/创始人经验（理想经验）；替代方案为 5 年以上顶级科技公司或咨询公司的高级客户面向产品或交付岗位经验",
-   "summary": "作为客户复杂业务问题与 Databricks 技术方案之间的桥梁，与销售合作深入调研、量化业务价值，并界定试点范围（MVP、成功标准与时间线）。同时担任项目负责人，撰写 PRD、管理工程待办与范围，并推动项目上线、全面采用及后续交接。",
+   "title_zh": "高级交付解决方案架构师",
+   "yoe": "8 年以上（解决方案架构、技术咨询、专业服务、数据工程或相关高级技术岗位）",
+   "summary": "为高价值复杂客户制定技术执行策略，协调 Databricks、客户及实施合作伙伴团队，推动多业务单元用例落地并取得可衡量的业务成果。同时作为资深技术顾问设计安全、可治理、可扩展的架构，主导复杂技术升级并指导其他 DSA。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机科学、工程或同等经验的学士学位（必需）"
   },
   {
    "id": "Databricks:8922941002",
@@ -40803,6 +41451,30 @@
    "title_zh": "高级部署策略师",
    "yoe": "2 年以上 Deployment Strategist 经验，或 2 年以上高成长初创公司建设者/创始人经验（理想经验）；替代方案为 5 年以上顶级科技公司或咨询公司的高级客户面向产品或交付岗位经验",
    "summary": "作为客户千万美元级业务问题与 Databricks 技术方案之间的桥梁，与销售合作深入调研、量化业务价值（1000 万美元以上问题）并界定试点。同时负责撰写 PRD、管理工程待办与范围，并推动项目上线、采用及后续 FDE 项目的交接。",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Databricks:8922951002",
+   "org": "Databricks",
+   "title": "Sr. Deployment Strategist",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8922951002",
+   "location": "Seoul, South Korea",
+   "grade": "",
+   "unit": "Professional Services Operations",
+   "posted": "2026-11-02",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "business",
+   "kind": "",
+   "regions": [
+    "apac"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-23T02:25:51Z",
+   "title_zh": "高级部署策略师",
+   "yoe": "2 年以上 Deployment Strategist 经验，或 2 年以上高成长初创公司建设者/创始人经验（理想经验）；替代方案为 5 年以上顶级科技公司或咨询公司的高级客户面向产品或交付岗位经验",
+   "summary": "作为客户复杂业务问题与 Databricks 技术方案之间的桥梁，与销售合作深入调研、量化业务价值，并界定试点范围（MVP、成功标准与时间线）。同时担任项目负责人，撰写 PRD、管理工程待办与范围，并推动项目上线、全面采用及后续交接。",
    "no_jd": false,
    "degree": ""
   },
@@ -41023,30 +41695,6 @@
    "degree": ""
   },
   {
-   "id": "Databricks:8829903002",
-   "org": "Databricks",
-   "title": "Sr. Engagement Manager, FDE",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8829903002",
-   "location": "Singapore",
-   "grade": "",
-   "unit": "Professional Services Operations",
-   "posted": "2026-09-23",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "solutions",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-23T02:25:51Z",
-   "title_zh": "高级项目经理，FDE",
-   "yoe": "",
-   "summary": "负责帮助客户通过采用 Databricks 平台实现价值，推动前向部署工程（FDE）团队的项目方案定位与销售。同时与销售、现场工程、合作伙伴等团队协作，估算服务范围、编制工作说明书，并达成 CSAT、签约额与营收等指标。",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
    "id": "Databricks:8885045002",
    "org": "Databricks",
    "title": "Sr. Engagement Manager, FDE",
@@ -41067,6 +41715,30 @@
    "title_zh": "高级项目经理，FDE",
    "yoe": "",
    "summary": "负责在某一业务单元或区域内拓展前向部署工程（FDE）业务，推动高价值项目从业务发现、方案验证到商业化及生产部署。同时承担配额销售责任，制定商业模式，与产品、工程及 GSI/RSI 合作伙伴协作，并指导同事。",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Databricks:8829903002",
+   "org": "Databricks",
+   "title": "Sr. Engagement Manager, FDE",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8829903002",
+   "location": "Singapore",
+   "grade": "",
+   "unit": "Professional Services Operations",
+   "posted": "2026-09-23",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "solutions",
+   "kind": "",
+   "regions": [
+    "apac"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-23T02:25:51Z",
+   "title_zh": "高级项目经理，FDE",
+   "yoe": "",
+   "summary": "负责帮助客户通过采用 Databricks 平台实现价值，推动前向部署工程（FDE）团队的项目方案定位与销售。同时与销售、现场工程、合作伙伴等团队协作，估算服务范围、编制工作说明书，并达成 CSAT、签约额与营收等指标。",
    "no_jd": false,
    "degree": ""
   },
@@ -41263,30 +41935,6 @@
    "degree": ""
   },
   {
-   "id": "Databricks:8592951002",
-   "org": "Databricks",
-   "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592951002",
-   "location": "Charlotte, North Carolina",
-   "grade": "",
-   "unit": "Professional Services Operations",
-   "posted": "2026-06-22",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "solutions",
-   "kind": "",
-   "regions": [
-    "other"
-   ],
-   "salary": "$182,000–$250,208 USD/年（各 Zone 相同）",
-   "first_seen": "2026-12-23T02:25:51Z",
-   "title_zh": "高级前置部署工程师（FDE）- 金融服务",
-   "yoe": "6 年以上（数据工程、数据平台与分析或软件工程）",
-   "summary": "为金融服务客户构建并投入生产端到端的数据与 AI 系统，负责架构设计与关键技术决策，涵盖数据工程、AI 及应用开发。同时深入客户团队，与技术人员至高管沟通并提供指导，推动 Databricks 平台的采用。",
-   "no_jd": false,
-   "degree": "学士（计算机科学、数据科学、信息系统、应用科学、数学或工程等）或同等相关工程工作年限（必需）；Databricks 认证或既往 Databricks 平台实操经验（优先）"
-  },
-  {
    "id": "Databricks:8592938002",
    "org": "Databricks",
    "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
@@ -41311,11 +41959,11 @@
    "degree": "学士（计算机科学、数据科学、信息系统、应用科学、数学或工程等）或同等相关工程工作年限（必需）；Databricks 认证或既往 Databricks 平台实操经验（优先）"
   },
   {
-   "id": "Databricks:8592937002",
+   "id": "Databricks:8438791002",
    "org": "Databricks",
    "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592937002",
-   "location": "Boston, Massachusetts",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8438791002",
+   "location": "Central - United States",
    "grade": "",
    "unit": "Professional Services Operations",
    "posted": "2026-06-22",
@@ -41326,13 +41974,13 @@
    "regions": [
     "us"
    ],
-   "salary": "$182,000–$250,208 USD/年（各 Zone 相同）",
+   "salary": "$182,000–$250,208 USD/年（Zone 1–4 相同）",
    "first_seen": "2026-12-23T02:25:51Z",
    "title_zh": "高级前置部署工程师（FDE）- 金融服务",
-   "yoe": "6 年以上（数据工程、数据平台与分析或软件工程）",
-   "summary": "为金融服务客户构建并投入生产端到端的数据与 AI 系统，负责架构设计与关键技术决策，涵盖数据工程、AI 及应用开发。同时深入客户团队，与技术人员至高管沟通并提供指导，推动 Databricks 平台的采用。",
+   "yoe": "至少 6 年（数据工程、数据平台与分析或软件工程经验）",
+   "summary": "该岗位与金融服务客户合作，使用 Databricks 平台构建并投产数据与 AI 解决方案，主导端到端架构设计与实现，涵盖数据工程、AI 和应用开发。同时负责对接客户系统、提供培训，并将客户反馈和可复用组件反馈给工程与产品团队。",
    "no_jd": false,
-   "degree": "学士（计算机科学、数据科学、信息系统、应用科学、数学或工程等）或同等相关工程工作年限（必需）；Databricks 认证或既往 Databricks 平台实操经验（优先）"
+   "degree": "学士（计算机科学、数据科学、信息系统、应用科学、数学或工程等）或同等相关工程工作年限（必需）"
   },
   {
    "id": "Databricks:8592928002",
@@ -41359,6 +42007,30 @@
    "degree": "学士（计算机科学、数据科学、信息系统、应用科学、数学或工程等）或同等相关工程工作年限（必需）"
   },
   {
+   "id": "Databricks:8592937002",
+   "org": "Databricks",
+   "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592937002",
+   "location": "Boston, Massachusetts",
+   "grade": "",
+   "unit": "Professional Services Operations",
+   "posted": "2026-06-22",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "solutions",
+   "kind": "",
+   "regions": [
+    "us"
+   ],
+   "salary": "$182,000–$250,208 USD/年（各 Zone 相同）",
+   "first_seen": "2026-12-23T02:25:51Z",
+   "title_zh": "高级前置部署工程师（FDE）- 金融服务",
+   "yoe": "6 年以上（数据工程、数据平台与分析或软件工程）",
+   "summary": "为金融服务客户构建并投入生产端到端的数据与 AI 系统，负责架构设计与关键技术决策，涵盖数据工程、AI 及应用开发。同时深入客户团队，与技术人员至高管沟通并提供指导，推动 Databricks 平台的采用。",
+   "no_jd": false,
+   "degree": "学士（计算机科学、数据科学、信息系统、应用科学、数学或工程等）或同等相关工程工作年限（必需）；Databricks 认证或既往 Databricks 平台实操经验（优先）"
+  },
+  {
    "id": "Databricks:8592939002",
    "org": "Databricks",
    "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
@@ -41373,30 +42045,6 @@
    "kind": "",
    "regions": [
     "other"
-   ],
-   "salary": "$182,000–$250,208 USD/年（Zone 1–4 相同）",
-   "first_seen": "2026-12-23T02:25:51Z",
-   "title_zh": "高级前置部署工程师（FDE）- 金融服务",
-   "yoe": "至少 6 年（数据工程、数据平台与分析或软件工程经验）",
-   "summary": "该岗位与金融服务客户合作，使用 Databricks 平台构建并投产数据与 AI 解决方案，主导端到端架构设计与实现，涵盖数据工程、AI 和应用开发。同时负责对接客户系统、提供培训，并将客户反馈和可复用组件反馈给工程与产品团队。",
-   "no_jd": false,
-   "degree": "学士（计算机科学、数据科学、信息系统、应用科学、数学或工程等）或同等相关工程工作年限（必需）"
-  },
-  {
-   "id": "Databricks:8438791002",
-   "org": "Databricks",
-   "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8438791002",
-   "location": "Central - United States",
-   "grade": "",
-   "unit": "Professional Services Operations",
-   "posted": "2026-06-22",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "solutions",
-   "kind": "",
-   "regions": [
-    "us"
    ],
    "salary": "$182,000–$250,208 USD/年（Zone 1–4 相同）",
    "first_seen": "2026-12-23T02:25:51Z",
@@ -41431,11 +42079,35 @@
    "degree": "学士（计算机科学、数据科学、信息系统、应用科学、数学或工程等）或同等相关工程工作年限（必需）"
   },
   {
-   "id": "Databricks:8592908002",
+   "id": "Databricks:8592951002",
    "org": "Databricks",
    "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592908002",
-   "location": "Atlanta, Georgia",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592951002",
+   "location": "Charlotte, North Carolina",
+   "grade": "",
+   "unit": "Professional Services Operations",
+   "posted": "2026-06-22",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "solutions",
+   "kind": "",
+   "regions": [
+    "other"
+   ],
+   "salary": "$182,000–$250,208 USD/年（各 Zone 相同）",
+   "first_seen": "2026-12-23T02:25:51Z",
+   "title_zh": "高级前置部署工程师（FDE）- 金融服务",
+   "yoe": "6 年以上（数据工程、数据平台与分析或软件工程）",
+   "summary": "为金融服务客户构建并投入生产端到端的数据与 AI 系统，负责架构设计与关键技术决策，涵盖数据工程、AI 及应用开发。同时深入客户团队，与技术人员至高管沟通并提供指导，推动 Databricks 平台的采用。",
+   "no_jd": false,
+   "degree": "学士（计算机科学、数据科学、信息系统、应用科学、数学或工程等）或同等相关工程工作年限（必需）；Databricks 认证或既往 Databricks 平台实操经验（优先）"
+  },
+  {
+   "id": "Databricks:8592952002",
+   "org": "Databricks",
+   "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592952002",
+   "location": "Washington, D.C.",
    "grade": "",
    "unit": "Professional Services Operations",
    "posted": "2026-06-22",
@@ -41455,11 +42127,11 @@
    "degree": "学士（计算机科学、数据科学、信息系统、应用科学、数学或工程等）或同等相关工程工作年限（必需）"
   },
   {
-   "id": "Databricks:8592952002",
+   "id": "Databricks:8592908002",
    "org": "Databricks",
    "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592952002",
-   "location": "Washington, D.C.",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592908002",
+   "location": "Atlanta, Georgia",
    "grade": "",
    "unit": "Professional Services Operations",
    "posted": "2026-06-22",
@@ -41600,14 +42272,14 @@
    "degree": ""
   },
   {
-   "id": "Databricks:8959902002",
+   "id": "Databricks:8750820002",
    "org": "Databricks",
    "title": "Sr. Legal Counsel, International Public Sector Compliance",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8959902002",
-   "location": "London, United Kingdom",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8750820002",
+   "location": "Ireland",
    "grade": "",
    "unit": "Legal",
-   "posted": "2026-11-24",
+   "posted": "2026-08-28",
    "deadline": "",
    "deadline_at": "",
    "track": "policy",
@@ -41624,14 +42296,14 @@
    "degree": ""
   },
   {
-   "id": "Databricks:8750820002",
+   "id": "Databricks:8959902002",
    "org": "Databricks",
    "title": "Sr. Legal Counsel, International Public Sector Compliance",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8750820002",
-   "location": "Ireland",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8959902002",
+   "location": "London, United Kingdom",
    "grade": "",
    "unit": "Legal",
-   "posted": "2026-08-28",
+   "posted": "2026-11-24",
    "deadline": "",
    "deadline_at": "",
    "track": "policy",
@@ -41672,11 +42344,11 @@
    "degree": "学士（计算机科学、信息系统、工程等相关专业）或同等实践经验（必需）"
   },
   {
-   "id": "Databricks:8990280002",
+   "id": "Databricks:8990273002",
    "org": "Databricks",
    "title": "Sr. Manager, Field Engineering - CustomerLake",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8990280002",
-   "location": "Amsterdam, Netherlands",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8990273002",
+   "location": "Paris, France",
    "grade": "",
    "unit": "Field Engineering - Unassigned and Exec",
    "posted": "2026-12-17",
@@ -41720,11 +42392,11 @@
    "degree": "计算机科学、数据科学、应用数学、工程或相关技术领域学士及以上，或同等经验（必需）"
   },
   {
-   "id": "Databricks:8990273002",
+   "id": "Databricks:8990280002",
    "org": "Databricks",
    "title": "Sr. Manager, Field Engineering - CustomerLake",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8990273002",
-   "location": "Paris, France",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8990280002",
+   "location": "Amsterdam, Netherlands",
    "grade": "",
    "unit": "Field Engineering - Unassigned and Exec",
    "posted": "2026-12-17",
@@ -41984,30 +42656,6 @@
    "degree": "计算机科学、工程或定量学科的学士或硕士（或同等经验）；更高学位更受重视"
   },
   {
-   "id": "Databricks:8200462002",
-   "org": "Databricks",
-   "title": "Sr. Product Manager, Compute Platform",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8200462002",
-   "location": "San Francisco, California",
-   "grade": "",
-   "unit": "Product",
-   "posted": "2025-10-06",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "product",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$156,600–$215,250 USD/年",
-   "first_seen": "2026-12-23T02:25:51Z",
-   "title_zh": "高级产品经理，计算平台",
-   "yoe": "5 年以上产品管理经验（优先云、分析或数据平台）",
-   "summary": "负责计算平台（经典计算、SQL 仓库和无服务器计算）的产品愿景、战略与路线图。与工程、设计、销售和市场团队协作推动功能发布与采用，并直接与企业客户沟通以确定优先级。",
-   "no_jd": false,
-   "degree": "计算机科学或相关工程领域的教育背景"
-  },
-  {
    "id": "Databricks:8200284002",
    "org": "Databricks",
    "title": "Sr. Product Manager, Compute Platform",
@@ -42032,14 +42680,14 @@
    "degree": "计算机科学或相关工程领域的教育背景"
   },
   {
-   "id": "Databricks:7680573002",
+   "id": "Databricks:8200462002",
    "org": "Databricks",
-   "title": "Sr. Product Manager, Databricks Free Edition",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7680573002",
+   "title": "Sr. Product Manager, Compute Platform",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8200462002",
    "location": "San Francisco, California",
    "grade": "",
    "unit": "Product",
-   "posted": "2024-10-11",
+   "posted": "2025-10-06",
    "deadline": "",
    "deadline_at": "",
    "track": "product",
@@ -42049,11 +42697,11 @@
    ],
    "salary": "$156,600–$215,250 USD/年",
    "first_seen": "2026-12-23T02:25:51Z",
-   "title_zh": "高级产品经理，Databricks Free Edition",
-   "yoe": "5 年以上产品管理经验（优先数据、AI 或开发者平台）",
-   "summary": "负责 Databricks 免费版的愿景、战略与路线图，打造让学习者轻松上手数据与 AI 的体验。与设计、工程和教育合作伙伴协作，并通过用户反馈定义和跟踪学习参与度等成功指标。",
+   "title_zh": "高级产品经理，计算平台",
+   "yoe": "5 年以上产品管理经验（优先云、分析或数据平台）",
+   "summary": "负责计算平台（经典计算、SQL 仓库和无服务器计算）的产品愿景、战略与路线图。与工程、设计、销售和市场团队协作推动功能发布与采用，并直接与企业客户沟通以确定优先级。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机科学或相关工程领域的教育背景"
   },
   {
    "id": "Databricks:8235785002",
@@ -42076,6 +42724,30 @@
    "title_zh": "高级产品经理，Databricks Free Edition",
    "yoe": "5 年以上产品管理经验（优先数据、AI 或面向开发者的平台）",
    "summary": "负责 Databricks Free Edition 的愿景、战略与路线图，打造让学生和从业者便于上手学习数据与 AI 的动手实践体验。 与设计、工程及教育合作伙伴协作，倾听学习者反馈并定义衡量学习参与度的指标。",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Databricks:7680573002",
+   "org": "Databricks",
+   "title": "Sr. Product Manager, Databricks Free Edition",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7680573002",
+   "location": "San Francisco, California",
+   "grade": "",
+   "unit": "Product",
+   "posted": "2024-10-11",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "product",
+   "kind": "",
+   "regions": [
+    "us"
+   ],
+   "salary": "$156,600–$215,250 USD/年",
+   "first_seen": "2026-12-23T02:25:51Z",
+   "title_zh": "高级产品经理，Databricks Free Edition",
+   "yoe": "5 年以上产品管理经验（优先数据、AI 或开发者平台）",
+   "summary": "负责 Databricks 免费版的愿景、战略与路线图，打造让学习者轻松上手数据与 AI 的体验。与设计、工程和教育合作伙伴协作，并通过用户反馈定义和跟踪学习参与度等成功指标。",
    "no_jd": false,
    "degree": ""
   },
@@ -42152,30 +42824,6 @@
    "degree": "计算机科学或相关工程领域的教育或专业背景（未注明学历层级）"
   },
   {
-   "id": "Databricks:7863365002",
-   "org": "Databricks",
-   "title": "Sr. Product Manager, Data Governance",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7863365002",
-   "location": "San Francisco, California",
-   "grade": "",
-   "unit": "Product",
-   "posted": "2025-02-13",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "product",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$156,600–$215,250 USD（Zone 1；未注明周期）",
-   "first_seen": "2026-12-23T02:25:51Z",
-   "title_zh": "高级产品经理，数据治理",
-   "yoe": "5 年以上企业 B2B 产品管理经验",
-   "summary": "负责 Unity Catalog 的治理与安全能力，从与大型企业客户的需求探索到功能正式发布全程推动。 协调工程、营销、销售等内部团队，并为数据与 AI 产品团队构建可扩展的治理服务。",
-   "no_jd": false,
-   "degree": "计算机科学或相关工程领域的教育背景（未注明学历层级）"
-  },
-  {
    "id": "Databricks:7863522002",
    "org": "Databricks",
    "title": "Sr. Product Manager, Data Governance",
@@ -42192,6 +42840,30 @@
     "us"
    ],
    "salary": "$148,800–$204,525 USD（Zone 2；未注明周期）",
+   "first_seen": "2026-12-23T02:25:51Z",
+   "title_zh": "高级产品经理，数据治理",
+   "yoe": "5 年以上企业 B2B 产品管理经验",
+   "summary": "负责 Unity Catalog 的治理与安全能力，从与大型企业客户的需求探索到功能正式发布全程推动。 协调工程、营销、销售等内部团队，并为数据与 AI 产品团队构建可扩展的治理服务。",
+   "no_jd": false,
+   "degree": "计算机科学或相关工程领域的教育背景（未注明学历层级）"
+  },
+  {
+   "id": "Databricks:7863365002",
+   "org": "Databricks",
+   "title": "Sr. Product Manager, Data Governance",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7863365002",
+   "location": "San Francisco, California",
+   "grade": "",
+   "unit": "Product",
+   "posted": "2025-02-13",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "product",
+   "kind": "",
+   "regions": [
+    "us"
+   ],
+   "salary": "$156,600–$215,250 USD（Zone 1；未注明周期）",
    "first_seen": "2026-12-23T02:25:51Z",
    "title_zh": "高级产品经理，数据治理",
    "yoe": "5 年以上企业 B2B 产品管理经验",
@@ -42320,38 +42992,14 @@
    "degree": ""
   },
   {
-   "id": "Databricks:8789428002",
+   "id": "Databricks:8675570002",
    "org": "Databricks",
    "title": "Sr. Solutions Architect",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8789428002",
-   "location": "Singapore",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8675570002",
+   "location": "Milan, Italy",
    "grade": "",
    "unit": "Field Engineering - Other",
-   "posted": "2026-09-09",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "solutions",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-23T02:25:51Z",
-   "title_zh": "高级解决方案架构师",
-   "yoe": "8 年以上（解决方案架构、首席工程师、技术售前领导或资深客户面向技术岗位）",
-   "summary": "作为企业级复杂客户项目的技术权威，负责制定技术与消费策略，推动平台采用和营收增长，并与高管建立长期信任关系。 指导初级解决方案架构师，协调跨职能团队交付企业级方案，并开展竞争策略与技术布道工作。",
-   "no_jd": false,
-   "degree": "计算机、工程或定量学科的学士或硕士学位（或同等经验）（必需）；更高学位更受重视"
-  },
-  {
-   "id": "Databricks:8720995002",
-   "org": "Databricks",
-   "title": "Sr. Solutions Architect",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8720995002",
-   "location": "Munich, Germany",
-   "grade": "",
-   "unit": "Field Engineering - Other",
-   "posted": "2026-09-01",
+   "posted": "2026-09-03",
    "deadline": "",
    "deadline_at": "",
    "track": "solutions",
@@ -42359,13 +43007,13 @@
    "regions": [
     "europe"
    ],
-   "salary": "",
+   "salary": "€112,700–€155,000 EUR",
    "first_seen": "2026-12-23T02:25:51Z",
    "title_zh": "高级解决方案架构师",
-   "yoe": "8 年以上（解决方案架构、首席工程师、技术售前领导或资深客户面向技术岗位）",
-   "summary": "作为企业级复杂客户项目的技术权威，负责制定技术与消费策略，推动平台采用和营收增长，并与高管建立长期信任关系。 指导初级解决方案架构师，协调跨职能团队交付企业级方案，并开展竞争策略与技术布道工作。",
+   "yoe": "",
+   "summary": "在意大利客户中建立技术与商业关系，与客户经理协作提供技术和业务价值，并成为 Databricks 数据智能平台的技术顾问。 撰写参考架构、操作指南和演示应用，主导研讨会与交流活动，并开展复杂的概念验证与解决方案设计。",
    "no_jd": false,
-   "degree": "计算机、工程或定量学科的学士或硕士学位（或同等经验）（必需）；更高学位更受重视"
+   "degree": ""
   },
   {
    "id": "Databricks:8753679002",
@@ -42392,52 +43040,28 @@
    "degree": "计算机、工程或定量学科的学士或硕士学位（或同等经验）（必需）；更高学位更受重视"
   },
   {
-   "id": "Databricks:8632383002",
+   "id": "Databricks:8789428002",
    "org": "Databricks",
    "title": "Sr. Solutions Architect",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8632383002",
-   "location": "Northeast - United States",
-   "grade": "",
-   "unit": "Field Engineering - FE Direct Regulated",
-   "posted": "2026-07-21",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "solutions",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$180,000–$247,500 USD（美国其他地区不同）",
-   "first_seen": "2026-12-23T02:25:51Z",
-   "title_zh": "高级解决方案架构师",
-   "yoe": "",
-   "summary": "担任美国区域大型全球客户的主要技术代表，制定并执行技术战略，推动客户采用 Databricks 解决方案，并与高管及关键影响者建立关系。 指导团队成员、建立客户内部技术支持者网络，并协调虚拟团队推动账户成功。",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "Databricks:8675570002",
-   "org": "Databricks",
-   "title": "Sr. Solutions Architect",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8675570002",
-   "location": "Milan, Italy",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8789428002",
+   "location": "Singapore",
    "grade": "",
    "unit": "Field Engineering - Other",
-   "posted": "2026-09-03",
+   "posted": "2026-09-09",
    "deadline": "",
    "deadline_at": "",
    "track": "solutions",
    "kind": "",
    "regions": [
-    "europe"
+    "apac"
    ],
-   "salary": "€112,700–€155,000 EUR",
+   "salary": "",
    "first_seen": "2026-12-23T02:25:51Z",
    "title_zh": "高级解决方案架构师",
-   "yoe": "",
-   "summary": "在意大利客户中建立技术与商业关系，与客户经理协作提供技术和业务价值，并成为 Databricks 数据智能平台的技术顾问。 撰写参考架构、操作指南和演示应用，主导研讨会与交流活动，并开展复杂的概念验证与解决方案设计。",
+   "yoe": "8 年以上（解决方案架构、首席工程师、技术售前领导或资深客户面向技术岗位）",
+   "summary": "作为企业级复杂客户项目的技术权威，负责制定技术与消费策略，推动平台采用和营收增长，并与高管建立长期信任关系。 指导初级解决方案架构师，协调跨职能团队交付企业级方案，并开展竞争策略与技术布道工作。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、工程或定量学科的学士或硕士学位（或同等经验）（必需）；更高学位更受重视"
   },
   {
    "id": "Databricks:8785045002",
@@ -42488,6 +43112,30 @@
    "degree": ""
   },
   {
+   "id": "Databricks:8537033002",
+   "org": "Databricks",
+   "title": "Sr. Solutions Architect",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8537033002",
+   "location": "Queensland, Australia",
+   "grade": "",
+   "unit": "Field Engineering - Other",
+   "posted": "2026-05-05",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "solutions",
+   "kind": "",
+   "regions": [
+    "apac"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-23T02:25:51Z",
+   "title_zh": "高级解决方案架构师",
+   "yoe": "",
+   "summary": "与客户经理共同制定客户参与策略，担任区域内数据分析架构的专家顾问。 指导初级解决方案架构师，协调与云生态系统及第三方应用的复杂互动，并通过撰写材料和主持研讨会推动技术社区发展。",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
    "id": "Databricks:8959562002",
    "org": "Databricks",
    "title": "Sr. Solutions Architect",
@@ -42512,28 +43160,52 @@
    "degree": "计算机、工程或定量学科的学士或硕士学位（或同等经验）（必需）；更高学位更受重视"
   },
   {
-   "id": "Databricks:8537033002",
+   "id": "Databricks:8632383002",
    "org": "Databricks",
    "title": "Sr. Solutions Architect",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8537033002",
-   "location": "Queensland, Australia",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8632383002",
+   "location": "Northeast - United States",
    "grade": "",
-   "unit": "Field Engineering - Other",
-   "posted": "2026-05-05",
+   "unit": "Field Engineering - FE Direct Regulated",
+   "posted": "2026-07-21",
    "deadline": "",
    "deadline_at": "",
    "track": "solutions",
    "kind": "",
    "regions": [
-    "apac"
+    "us"
+   ],
+   "salary": "$180,000–$247,500 USD（美国其他地区不同）",
+   "first_seen": "2026-12-23T02:25:51Z",
+   "title_zh": "高级解决方案架构师",
+   "yoe": "",
+   "summary": "担任美国区域大型全球客户的主要技术代表，制定并执行技术战略，推动客户采用 Databricks 解决方案，并与高管及关键影响者建立关系。 指导团队成员、建立客户内部技术支持者网络，并协调虚拟团队推动账户成功。",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Databricks:8720995002",
+   "org": "Databricks",
+   "title": "Sr. Solutions Architect",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8720995002",
+   "location": "Munich, Germany",
+   "grade": "",
+   "unit": "Field Engineering - Other",
+   "posted": "2026-09-01",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "solutions",
+   "kind": "",
+   "regions": [
+    "europe"
    ],
    "salary": "",
    "first_seen": "2026-12-23T02:25:51Z",
    "title_zh": "高级解决方案架构师",
-   "yoe": "",
-   "summary": "与客户经理共同制定客户参与策略，担任区域内数据分析架构的专家顾问。 指导初级解决方案架构师，协调与云生态系统及第三方应用的复杂互动，并通过撰写材料和主持研讨会推动技术社区发展。",
+   "yoe": "8 年以上（解决方案架构、首席工程师、技术售前领导或资深客户面向技术岗位）",
+   "summary": "作为企业级复杂客户项目的技术权威，负责制定技术与消费策略，推动平台采用和营收增长，并与高管建立长期信任关系。 指导初级解决方案架构师，协调跨职能团队交付企业级方案，并开展竞争策略与技术布道工作。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、工程或定量学科的学士或硕士学位（或同等经验）（必需）；更高学位更受重视"
   },
   {
    "id": "Databricks:8721003002",
@@ -42848,6 +43520,78 @@
    "degree": "学士或硕士，计算机科学、工程或定量学科（或同等经验）（必需）；高级学位更受重视"
   },
   {
+   "id": "Databricks:8925851002",
+   "org": "Databricks",
+   "title": "Sr. Solutions Engineer",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8925851002",
+   "location": "United States",
+   "grade": "",
+   "unit": "Field Engineering - FE Direct Enterprise",
+   "posted": "2026-11-17",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "solutions",
+   "kind": "",
+   "regions": [
+    "us"
+   ],
+   "salary": "$152,300–$209,450 USD（Zone 1–4 相同，未注明周期）",
+   "first_seen": "2026-12-23T02:25:51Z",
+   "title_zh": "高级解决方案工程师",
+   "yoe": "4 年以上（数据工程、解决方案架构、技术售前或实践型咨询岗位经验）",
+   "summary": "独立主导客户的技术探索、解决方案设计和平台演示，负责一线技术关系，并与客户经理协作制定账户技术策略以扩大平台使用。 同时构建概念验证与现场演示以赢得技术评估，在竞争中阐明 Databricks 差异化，并贡献可复用的 notebook、加速器和参考架构。",
+   "no_jd": false,
+   "degree": "学士或硕士，计算机科学、工程或定量学科（或同等经验）（必需）"
+  },
+  {
+   "id": "Databricks:8918561002",
+   "org": "Databricks",
+   "title": "Sr. Solutions Engineer",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8918561002",
+   "location": "United States",
+   "grade": "",
+   "unit": "Field Engineering - FE Direct Enterprise",
+   "posted": "2026-12-09",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "solutions",
+   "kind": "",
+   "regions": [
+    "us"
+   ],
+   "salary": "$152,300–$209,450 USD（Zone 1–4 相同，未注明周期）",
+   "first_seen": "2026-12-23T02:25:51Z",
+   "title_zh": "高级解决方案工程师",
+   "yoe": "4 年以上（数据工程、解决方案架构、技术售前或实践型咨询岗位经验）",
+   "summary": "独立主导客户的技术探索、解决方案设计和平台演示，负责一线技术关系，并与客户经理协作制定账户技术策略以扩大平台使用。 同时构建概念验证与现场演示以赢得技术评估，在竞争中阐明 Databricks 差异化，并贡献可复用的 notebook、加速器和参考架构。",
+   "no_jd": false,
+   "degree": "学士或硕士，计算机科学、工程或定量学科，或同等实践经验（必需）"
+  },
+  {
+   "id": "Databricks:8969901002",
+   "org": "Databricks",
+   "title": "Sr. Solutions Engineer",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8969901002",
+   "location": "Colorado; Mountain View, California; New York City, New York; Seattle, Washington; United States",
+   "grade": "",
+   "unit": "Field Engineering - FE Direct Emerging",
+   "posted": "2026-12-17",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "solutions",
+   "kind": "",
+   "regions": [
+    "us"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-23T02:25:51Z",
+   "title_zh": "高级解决方案工程师",
+   "yoe": "4 年以上（数据工程、解决方案架构、技术售前或实践型咨询岗位经验）",
+   "summary": "独立主导客户的技术探索、解决方案设计和平台演示，负责一线技术关系，并与客户经理协作制定账户技术策略以扩大平台使用。 同时构建概念验证与现场演示以赢得技术评估，在竞争中阐明 Databricks 差异化，并贡献可复用的 notebook、加速器和参考架构。",
+   "no_jd": false,
+   "degree": "学士或硕士，计算机科学、工程或定量学科，或同等实践经验（必需）"
+  },
+  {
    "id": "Databricks:8918565002",
    "org": "Databricks",
    "title": "Sr. Solutions Engineer",
@@ -42894,78 +43638,6 @@
    "summary": "独立主导客户的技术探索、解决方案设计和平台演示，负责一线技术关系，并与客户经理协作制定账户技术策略以扩大平台使用。 同时构建概念验证与现场演示以赢得技术评估，在竞争中阐明 Databricks 差异化，并贡献可复用的 notebook、加速器和参考架构。",
    "no_jd": false,
    "degree": "学士或硕士，计算机科学、工程或定量学科（或同等经验）（必需）"
-  },
-  {
-   "id": "Databricks:8918561002",
-   "org": "Databricks",
-   "title": "Sr. Solutions Engineer",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8918561002",
-   "location": "United States",
-   "grade": "",
-   "unit": "Field Engineering - FE Direct Enterprise",
-   "posted": "2026-12-09",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "solutions",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$152,300–$209,450 USD（Zone 1–4 相同，未注明周期）",
-   "first_seen": "2026-12-23T02:25:51Z",
-   "title_zh": "高级解决方案工程师",
-   "yoe": "4 年以上（数据工程、解决方案架构、技术售前或实践型咨询岗位经验）",
-   "summary": "独立主导客户的技术探索、解决方案设计和平台演示，负责一线技术关系，并与客户经理协作制定账户技术策略以扩大平台使用。 同时构建概念验证与现场演示以赢得技术评估，在竞争中阐明 Databricks 差异化，并贡献可复用的 notebook、加速器和参考架构。",
-   "no_jd": false,
-   "degree": "学士或硕士，计算机科学、工程或定量学科，或同等实践经验（必需）"
-  },
-  {
-   "id": "Databricks:8925851002",
-   "org": "Databricks",
-   "title": "Sr. Solutions Engineer",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8925851002",
-   "location": "United States",
-   "grade": "",
-   "unit": "Field Engineering - FE Direct Enterprise",
-   "posted": "2026-11-17",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "solutions",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$152,300–$209,450 USD（Zone 1–4 相同，未注明周期）",
-   "first_seen": "2026-12-23T02:25:51Z",
-   "title_zh": "高级解决方案工程师",
-   "yoe": "4 年以上（数据工程、解决方案架构、技术售前或实践型咨询岗位经验）",
-   "summary": "独立主导客户的技术探索、解决方案设计和平台演示，负责一线技术关系，并与客户经理协作制定账户技术策略以扩大平台使用。 同时构建概念验证与现场演示以赢得技术评估，在竞争中阐明 Databricks 差异化，并贡献可复用的 notebook、加速器和参考架构。",
-   "no_jd": false,
-   "degree": "学士或硕士，计算机科学、工程或定量学科（或同等经验）（必需）"
-  },
-  {
-   "id": "Databricks:8969901002",
-   "org": "Databricks",
-   "title": "Sr. Solutions Engineer",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8969901002",
-   "location": "Colorado; Mountain View, California; New York City, New York; Seattle, Washington; United States",
-   "grade": "",
-   "unit": "Field Engineering - FE Direct Emerging",
-   "posted": "2026-12-17",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "solutions",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-23T02:25:51Z",
-   "title_zh": "高级解决方案工程师",
-   "yoe": "4 年以上（数据工程、解决方案架构、技术售前或实践型咨询岗位经验）",
-   "summary": "独立主导客户的技术探索、解决方案设计和平台演示，负责一线技术关系，并与客户经理协作制定账户技术策略以扩大平台使用。 同时构建概念验证与现场演示以赢得技术评估，在竞争中阐明 Databricks 差异化，并贡献可复用的 notebook、加速器和参考架构。",
-   "no_jd": false,
-   "degree": "学士或硕士，计算机科学、工程或定量学科，或同等实践经验（必需）"
   },
   {
    "id": "Databricks:8785041002",
@@ -43016,30 +43688,6 @@
    "degree": "学士或硕士，计算机科学、工程或定量学科（或同等经验）（必需）"
   },
   {
-   "id": "Databricks:8625656002",
-   "org": "Databricks",
-   "title": "Sr. Specialist Solutions Architect",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8625656002",
-   "location": "Melbourne, Australia; Sydney, Australia",
-   "grade": "",
-   "unit": "Field Engineering - Other",
-   "posted": "2026-08-12",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "solutions",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-23T02:25:51Z",
-   "title_zh": "高级专家级解决方案架构师",
-   "yoe": "5 年以上（行业 ML 动手经验，需满足以下任一方向）",
-   "summary": "担任面向客户与 Field Engineering 团队的 ML 与 AI 技术专家，帮助客户在 Databricks 上架构生产级 ML 与 AI 应用，涵盖智能体、端到端 ML 流水线、训练与推理优化及 MLOps。 主要负责企业 GenAI 方案（RAG、智能体系统、AI 评估与监控）的落地，并为 Solution Architects 提供高级技术支持。",
-   "no_jd": false,
-   "degree": "定量学科（计算机、工程、统计、运筹学等）研究生学位或同等实践经验（必需）"
-  },
-  {
    "id": "Databricks:8927382002",
    "org": "Databricks",
    "title": "Sr. Specialist Solutions Architect",
@@ -43062,6 +43710,30 @@
    "summary": "作为 AI/ML 高级专家，帮助客户将 AI 实验转化为在 Databricks 上运行的、受治理且成本可控的智能体与 ML 系统，主导智能体架构设计、概念验证与 MVP。 同时负责建立智能体质量评估与可观测性体系，推动 AI Gateway 作为模型访问、护栏与用量治理的统一控制点，并参与区域 AI 市场拓展与内部赋能。",
    "no_jd": false,
    "degree": ""
+  },
+  {
+   "id": "Databricks:8625656002",
+   "org": "Databricks",
+   "title": "Sr. Specialist Solutions Architect",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8625656002",
+   "location": "Melbourne, Australia; Sydney, Australia",
+   "grade": "",
+   "unit": "Field Engineering - Other",
+   "posted": "2026-08-12",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "solutions",
+   "kind": "",
+   "regions": [
+    "apac"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-23T02:25:51Z",
+   "title_zh": "高级专家级解决方案架构师",
+   "yoe": "5 年以上（行业 ML 动手经验，需满足以下任一方向）",
+   "summary": "担任面向客户与 Field Engineering 团队的 ML 与 AI 技术专家，帮助客户在 Databricks 上架构生产级 ML 与 AI 应用，涵盖智能体、端到端 ML 流水线、训练与推理优化及 MLOps。 主要负责企业 GenAI 方案（RAG、智能体系统、AI 评估与监控）的落地，并为 Solution Architects 提供高级技术支持。",
+   "no_jd": false,
+   "degree": "定量学科（计算机、工程、统计、运筹学等）研究生学位或同等实践经验（必需）"
   },
   {
    "id": "Databricks:8927380002",
@@ -43112,30 +43784,6 @@
    "degree": "计算机科学、信息系统、工程等专业学士学位，或同等工作经验（必需）"
   },
   {
-   "id": "Databricks:8951023002",
-   "org": "Databricks",
-   "title": "Sr. Staff Forward Deployed Engineer",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8951023002",
-   "location": "Remote - Washington D.C.; Washington, D.C.",
-   "grade": "",
-   "unit": "Professional Services Operations",
-   "posted": "2026-11-20",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "solutions",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-23T02:25:51Z",
-   "title_zh": "资深高级前置部署工程师",
-   "yoe": "10 年以上（软件工程、后端开发或分布式系统工程，优选 12 年以上）",
-   "summary": "担任高级职员级前线部署工程师，为联邦政府最大客户定义技术愿景，主导复杂企业级 AI 与数据应用的端到端设计、构建与部署。 同时负责关键架构决策与跨团队交付协调，并将现场遇到的难题反馈给核心工程与产品团队，转化为路线图与开源加速器。",
-   "no_jd": false,
-   "degree": "计算机科学、数据科学、信息系统、应用科学、数学或工程等学士学位，或同等工程职能相关工作年限（必需）"
-  },
-  {
    "id": "Databricks:8555674002",
    "org": "Databricks",
    "title": "Sr. Staff Forward Deployed Engineer",
@@ -43158,6 +43806,30 @@
    "summary": "作为前线部署工程师，嵌入最重要的客户团队，在 Databricks 平台及其他软件栈上设计并交付定制化全栈应用与解决方案。 主要负责架构决策，实现覆盖数据工程、AI 与应用开发的端到端系统，并沉淀可复用的加速器以反哺产品路线图。",
    "no_jd": false,
    "degree": ""
+  },
+  {
+   "id": "Databricks:8951023002",
+   "org": "Databricks",
+   "title": "Sr. Staff Forward Deployed Engineer",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8951023002",
+   "location": "Remote - Washington D.C.; Washington, D.C.",
+   "grade": "",
+   "unit": "Professional Services Operations",
+   "posted": "2026-11-20",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "solutions",
+   "kind": "",
+   "regions": [
+    "us"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-23T02:25:51Z",
+   "title_zh": "资深高级前置部署工程师",
+   "yoe": "10 年以上（软件工程、后端开发或分布式系统工程，优选 12 年以上）",
+   "summary": "担任高级职员级前线部署工程师，为联邦政府最大客户定义技术愿景，主导复杂企业级 AI 与数据应用的端到端设计、构建与部署。 同时负责关键架构决策与跨团队交付协调，并将现场遇到的难题反馈给核心工程与产品团队，转化为路线图与开源加速器。",
+   "no_jd": false,
+   "degree": "计算机科学、数据科学、信息系统、应用科学、数学或工程等学士学位，或同等工程职能相关工作年限（必需）"
   },
   {
    "id": "Databricks:8780673002",
@@ -43184,30 +43856,6 @@
    "degree": ""
   },
   {
-   "id": "Databricks:8524420002",
-   "org": "Databricks",
-   "title": "Sr Staff Strategic Product Operations Manager",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8524420002",
-   "location": "Mountain View, California; San Francisco, California",
-   "grade": "",
-   "unit": "Engineering - Pipeline",
-   "posted": "2026-04-27",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "product",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$199,700–$274,550 USD/年",
-   "first_seen": "2026-12-23T02:25:51Z",
-   "title_zh": "高级资深战略产品运营经理",
-   "yoe": "9 年以上（管理咨询、产品战略、技术项目管理或科技行业运营经验）",
-   "summary": "担任高级职员级战略产品运营经理，统领内部运营体系，定义工程、产品与 GTM 之间的协作模式，并推动产品开发生命周期（PDLC）的优化。 同时为高管提供投资与资源配置分析，并统筹全球支持运营的覆盖模型、KPI 框架与规划预算工作。",
-   "no_jd": false,
-   "degree": "技术、数学或分析类学科（如计算机科学、工程、经济学）学士学位（必需）；MBA 为强烈优先"
-  },
-  {
    "id": "Databricks:8524422002",
    "org": "Databricks",
    "title": "Sr Staff Strategic Product Operations Manager",
@@ -43232,14 +43880,14 @@
    "degree": "技术、数学或分析类学科（如计算机科学、工程、经济学）学士学位（必需）；MBA 为强烈优先"
   },
   {
-   "id": "Databricks:8445428002",
+   "id": "Databricks:8524420002",
    "org": "Databricks",
-   "title": "Sr. Staff Technical Program Manager - Reliability",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8445428002",
+   "title": "Sr Staff Strategic Product Operations Manager",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8524420002",
    "location": "Mountain View, California; San Francisco, California",
    "grade": "",
    "unit": "Engineering - Pipeline",
-   "posted": "2026-03-02",
+   "posted": "2026-04-27",
    "deadline": "",
    "deadline_at": "",
    "track": "product",
@@ -43247,13 +43895,13 @@
    "regions": [
     "us"
    ],
-   "salary": "$189,800–$256,160 USD/年",
+   "salary": "$199,700–$274,550 USD/年",
    "first_seen": "2026-12-23T02:25:51Z",
-   "title_zh": "资深高级技术项目经理 - 可靠性",
-   "yoe": "10 年以上（云基础设施、分布式系统、SRE 或平台工程环境中管理并交付大规模技术项目）",
-   "summary": "担任高级职员级技术项目经理，负责可靠性战略与多季度路线图，协调平台工程、计算集群管理、SRE、安全及云合作伙伴团队执行跨公司的关键可靠性项目。 同时推动可靠性文化建设，包括错误预算、事件复盘与韧性设计实践，并建立项目治理与指标体系。",
+   "title_zh": "高级资深战略产品运营经理",
+   "yoe": "9 年以上（管理咨询、产品战略、技术项目管理或科技行业运营经验）",
+   "summary": "担任高级职员级战略产品运营经理，统领内部运营体系，定义工程、产品与 GTM 之间的协作模式，并推动产品开发生命周期（PDLC）的优化。 同时为高管提供投资与资源配置分析，并统筹全球支持运营的覆盖模型、KPI 框架与规划预算工作。",
    "no_jd": false,
-   "degree": "计算机科学、工程或相关技术领域学士学位（优选）；研究生学位更受青睐（优选）"
+   "degree": "技术、数学或分析类学科（如计算机科学、工程、经济学）学士学位（必需）；MBA 为强烈优先"
   },
   {
    "id": "Databricks:8445423002",
@@ -43280,14 +43928,14 @@
    "degree": "计算机科学、工程或相关技术领域学士（优先）；更高学位（优先）"
   },
   {
-   "id": "Databricks:8818577002",
+   "id": "Databricks:8445428002",
    "org": "Databricks",
-   "title": "Sr Staff Technical Program Manager- Security",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8818577002",
+   "title": "Sr. Staff Technical Program Manager - Reliability",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8445428002",
    "location": "Mountain View, California; San Francisco, California",
    "grade": "",
    "unit": "Engineering - Pipeline",
-   "posted": "2026-09-17",
+   "posted": "2026-03-02",
    "deadline": "",
    "deadline_at": "",
    "track": "product",
@@ -43295,13 +43943,13 @@
    "regions": [
     "us"
    ],
-   "salary": "$189,800–$256,160 USD",
+   "salary": "$189,800–$256,160 USD/年",
    "first_seen": "2026-12-23T02:25:51Z",
-   "title_zh": "高级资深技术项目经理 - 安全",
-   "yoe": "10 年以上（技术项目管理、工程项目管理、安全项目管理或同等技术领导岗位的递进式经验）",
-   "summary": "负责统筹公司级安全项目组合，涵盖信任与安全工程、身份与访问管理、平台安全等领域，推动从战略到风险降低的落地。与高管和副总裁级团队协调优先级与资源，并将安全要求嵌入技术路线图与发布流程。",
+   "title_zh": "资深高级技术项目经理 - 可靠性",
+   "yoe": "10 年以上（云基础设施、分布式系统、SRE 或平台工程环境中管理并交付大规模技术项目）",
+   "summary": "担任高级职员级技术项目经理，负责可靠性战略与多季度路线图，协调平台工程、计算集群管理、SRE、安全及云合作伙伴团队执行跨公司的关键可靠性项目。 同时推动可靠性文化建设，包括错误预算、事件复盘与韧性设计实践，并建立项目治理与指标体系。",
    "no_jd": false,
-   "degree": "计算机科学、计算机工程学士，或同等技术经验（必需）"
+   "degree": "计算机科学、工程或相关技术领域学士学位（优选）；研究生学位更受青睐（优选）"
   },
   {
    "id": "Databricks:8818416002",
@@ -43320,6 +43968,30 @@
     "us"
    ],
    "salary": "$180,200–$243,340 USD",
+   "first_seen": "2026-12-23T02:25:51Z",
+   "title_zh": "高级资深技术项目经理 - 安全",
+   "yoe": "10 年以上（技术项目管理、工程项目管理、安全项目管理或同等技术领导岗位的递进式经验）",
+   "summary": "负责统筹公司级安全项目组合，涵盖信任与安全工程、身份与访问管理、平台安全等领域，推动从战略到风险降低的落地。与高管和副总裁级团队协调优先级与资源，并将安全要求嵌入技术路线图与发布流程。",
+   "no_jd": false,
+   "degree": "计算机科学、计算机工程学士，或同等技术经验（必需）"
+  },
+  {
+   "id": "Databricks:8818577002",
+   "org": "Databricks",
+   "title": "Sr Staff Technical Program Manager- Security",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8818577002",
+   "location": "Mountain View, California; San Francisco, California",
+   "grade": "",
+   "unit": "Engineering - Pipeline",
+   "posted": "2026-09-17",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "product",
+   "kind": "",
+   "regions": [
+    "us"
+   ],
+   "salary": "$189,800–$256,160 USD",
    "first_seen": "2026-12-23T02:25:51Z",
    "title_zh": "高级资深技术项目经理 - 安全",
    "yoe": "10 年以上（技术项目管理、工程项目管理、安全项目管理或同等技术领导岗位的递进式经验）",
@@ -43616,30 +44288,6 @@
    "degree": ""
   },
   {
-   "id": "Databricks:8653264002",
-   "org": "Databricks",
-   "title": "Staff Forward Deployed Engineer",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8653264002",
-   "location": "Berlin, Germany; Munich, Germany",
-   "grade": "",
-   "unit": "Professional Services Operations",
-   "posted": "2026-09-04",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "solutions",
-   "kind": "",
-   "regions": [
-    "europe"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-23T02:25:51Z",
-   "title_zh": "资深前沿部署工程师",
-   "yoe": "6 年以上数据工程、数据平台与分析或软件工程经验",
-   "summary": "与客户合作，使用 Databricks 平台构建并上线数据与 AI 解决方案，负责架构与关键设计决策，实现涵盖数据工程、AI 与应用开发的端到端系统。 同时嵌入客户团队提供集成、培训与技术支持，并沉淀可复用的加速器与最佳实践。",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
    "id": "Databricks:8893780002",
    "org": "Databricks",
    "title": "Staff Forward Deployed Engineer",
@@ -43660,6 +44308,30 @@
    "title_zh": "资深前沿部署工程师",
    "yoe": "7 年以上软件工程、AI 或数据平台与分析经验",
    "summary": "与联邦、州和地方政府客户合作，主导复杂多系统项目的技术设计与落地，负责架构决策并确保方案安全、可扩展。 同时协调内部与合作伙伴团队，指导 FDE 与客户成员，并将技术决策与业务成果挂钩，推动平台在风险账户中的采用。",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Databricks:8653264002",
+   "org": "Databricks",
+   "title": "Staff Forward Deployed Engineer",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8653264002",
+   "location": "Berlin, Germany; Munich, Germany",
+   "grade": "",
+   "unit": "Professional Services Operations",
+   "posted": "2026-09-04",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "solutions",
+   "kind": "",
+   "regions": [
+    "europe"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-23T02:25:51Z",
+   "title_zh": "资深前沿部署工程师",
+   "yoe": "6 年以上数据工程、数据平台与分析或软件工程经验",
+   "summary": "与客户合作，使用 Databricks 平台构建并上线数据与 AI 解决方案，负责架构与关键设计决策，实现涵盖数据工程、AI 与应用开发的端到端系统。 同时嵌入客户团队提供集成、培训与技术支持，并沉淀可复用的加速器与最佳实践。",
    "no_jd": false,
    "degree": ""
   },
@@ -43688,30 +44360,6 @@
    "degree": ""
   },
   {
-   "id": "Databricks:7649411002",
-   "org": "Databricks",
-   "title": "Staff Product Manager",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7649411002",
-   "location": "Berlin, Germany",
-   "grade": "",
-   "unit": "Product",
-   "posted": "2024-09-20",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "product",
-   "kind": "",
-   "regions": [
-    "europe"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-23T02:25:51Z",
-   "title_zh": "资深产品经理",
-   "yoe": "6 年以上经验",
-   "summary": "担任 Databricks Runtime 团队的产品经理，负责从愿景到落地的端到端产品管理，包括收集客户需求、制定长期策略与路线图，并与工程团队共同交付产品。 同时推动发布与市场协作，定义并衡量 OKR，并以 SQL 数据分析优先排序功能，降低客户治理和处理 PB 级数据的复杂度与成本。",
-   "no_jd": false,
-   "degree": "计算机科学或类似专业学士学位"
-  },
-  {
    "id": "Databricks:7649409002",
    "org": "Databricks",
    "title": "Staff Product Manager",
@@ -43732,6 +44380,30 @@
    "title_zh": "资深产品经理",
    "yoe": "6 年以上经验",
    "summary": "担任 Databricks Runtime 团队的产品经理，负责从愿景到落地的端到端产品管理，包括收集客户需求、制定长期策略与路线图，并与工程团队共同交付产品。 同时推动发布与市场协作，定义并衡量 OKR，并以 SQL 数据分析优先排序功能，降低 ETL 与机器学习工作流的运行成本与时间。",
+   "no_jd": false,
+   "degree": "计算机科学或类似专业学士学位"
+  },
+  {
+   "id": "Databricks:7649411002",
+   "org": "Databricks",
+   "title": "Staff Product Manager",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7649411002",
+   "location": "Berlin, Germany",
+   "grade": "",
+   "unit": "Product",
+   "posted": "2024-09-20",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "product",
+   "kind": "",
+   "regions": [
+    "europe"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-23T02:25:51Z",
+   "title_zh": "资深产品经理",
+   "yoe": "6 年以上经验",
+   "summary": "担任 Databricks Runtime 团队的产品经理，负责从愿景到落地的端到端产品管理，包括收集客户需求、制定长期策略与路线图，并与工程团队共同交付产品。 同时推动发布与市场协作，定义并衡量 OKR，并以 SQL 数据分析优先排序功能，降低客户治理和处理 PB 级数据的复杂度与成本。",
    "no_jd": false,
    "degree": "计算机科学或类似专业学士学位"
   },
@@ -44288,6 +44960,30 @@
    "degree": ""
   },
   {
+   "id": "Databricks:8628029002",
+   "org": "Databricks",
+   "title": "Strategic Core Account Executive",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8628029002",
+   "location": "Paris, France",
+   "grade": "",
+   "unit": "Enterprise Sales",
+   "posted": "2026-07-31",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "business",
+   "kind": "",
+   "regions": [
+    "europe"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-23T02:25:51Z",
+   "title_zh": "战略核心客户经理",
+   "yoe": "",
+   "summary": "负责法国市场的现有客户，推动消费增长并识别新的数据与 AI 用例，同时加速交易进程。与团队及生态合作伙伴共同制定业务计划，并通过专业服务、培训和高管参与，帮助客户实现数据与 AI 转型目标。",
+   "no_jd": false,
+   "degree": "学士学位或相关工作经验"
+  },
+  {
    "id": "Databricks:8766584002",
    "org": "Databricks",
    "title": "Strategic Core Account Executive",
@@ -44308,30 +45004,6 @@
    "title_zh": "战略核心客户经理",
    "yoe": "7 年以上企业销售经验，需在大客户账户中超额完成配额",
    "summary": "负责面向财富 500 强大客户开展市场推广活动，推动交易周期缩短，并在账户内扩大 Databricks 的覆盖范围。与 CIO、IT 高管及业务负责人建立关系，通过基于解决方案的销售方式推动价值增长，并在 Salesforce 中跟踪客户信息、管道与收入目标。",
-   "no_jd": false,
-   "degree": "学士学位"
-  },
-  {
-   "id": "Databricks:8929498002",
-   "org": "Databricks",
-   "title": "Strategic Core Account Executive",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8929498002",
-   "location": "Los Angeles, California; San Francisco, California; United States",
-   "grade": "",
-   "unit": "Enterprise Sales",
-   "posted": "2026-11-09",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-23T02:25:51Z",
-   "title_zh": "战略核心客户经理",
-   "yoe": "7 年以上企业销售经验，需在大客户账户中超额完成配额",
-   "summary": "负责 CMEG 领域下的企业客户，主导面向财富 500 强客户的市场推广活动，推动交易周期缩短。与 CIO、IT 高管及业务负责人建立关系，推动账户内的价值增长，并在新的业务部门和用例中扩展 Databricks 的应用。",
    "no_jd": false,
    "degree": "学士学位"
   },
@@ -44360,28 +45032,28 @@
    "degree": "学士学位"
   },
   {
-   "id": "Databricks:8628029002",
+   "id": "Databricks:8929498002",
    "org": "Databricks",
    "title": "Strategic Core Account Executive",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8628029002",
-   "location": "Paris, France",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8929498002",
+   "location": "Los Angeles, California; San Francisco, California; United States",
    "grade": "",
    "unit": "Enterprise Sales",
-   "posted": "2026-07-31",
+   "posted": "2026-11-09",
    "deadline": "",
    "deadline_at": "",
    "track": "business",
    "kind": "",
    "regions": [
-    "europe"
+    "us"
    ],
    "salary": "",
    "first_seen": "2026-12-23T02:25:51Z",
    "title_zh": "战略核心客户经理",
-   "yoe": "",
-   "summary": "负责法国市场的现有客户，推动消费增长并识别新的数据与 AI 用例，同时加速交易进程。与团队及生态合作伙伴共同制定业务计划，并通过专业服务、培训和高管参与，帮助客户实现数据与 AI 转型目标。",
+   "yoe": "7 年以上企业销售经验，需在大客户账户中超额完成配额",
+   "summary": "负责 CMEG 领域下的企业客户，主导面向财富 500 强客户的市场推广活动，推动交易周期缩短。与 CIO、IT 高管及业务负责人建立关系，推动账户内的价值增长，并在新的业务部门和用例中扩展 Databricks 的应用。",
    "no_jd": false,
-   "degree": "学士学位或相关工作经验"
+   "degree": "学士学位"
   },
   {
    "id": "Databricks:8995208002",
@@ -44600,30 +45272,6 @@
    "degree": "学士学位（必需）"
   },
   {
-   "id": "Databricks:8431459002",
-   "org": "Databricks",
-   "title": "Strategic Core Account Executive - Telco",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8431459002",
-   "location": "New Jersey; New York; Remote - Georgia; Remote - New York; Remote - Texas",
-   "grade": "",
-   "unit": "Enterprise Sales",
-   "posted": "2026-02-20",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$311,600–$428,450 USD（未注明周期）",
-   "first_seen": "2026-12-23T02:25:51Z",
-   "title_zh": "战略核心客户经理 - 电信",
-   "yoe": "7 年以上（企业销售经验，且超额完成配额）",
-   "summary": "负责 Telco（电信）领域 Fortune 500 客户的企业销售，管理少量重点企业账户并推动价值导向的增长。 与 CIO、IT 及业务高管建立关系，拓展 Databricks 在新业务单元与用例中的应用并完成营收与管线目标。",
-   "no_jd": false,
-   "degree": "学士学位（必需）"
-  },
-  {
    "id": "Databricks:8931264002",
    "org": "Databricks",
    "title": "Strategic Core Account Executive - Telco",
@@ -44644,6 +45292,30 @@
    "title_zh": "战略核心客户经理 - 电信",
    "yoe": "7 年以上（企业销售经验，且超额完成配额）",
    "summary": "负责 CMEG 电信（Telco）领域一家企业客户的销售，推动价值导向的业务增长。 与 CIO、IT 及业务高管建立关系，拓展 Databricks 在新业务单元与用例中的应用并完成营收与管线目标。",
+   "no_jd": false,
+   "degree": "学士学位（必需）"
+  },
+  {
+   "id": "Databricks:8431459002",
+   "org": "Databricks",
+   "title": "Strategic Core Account Executive - Telco",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8431459002",
+   "location": "New Jersey; New York; Remote - Georgia; Remote - New York; Remote - Texas",
+   "grade": "",
+   "unit": "Enterprise Sales",
+   "posted": "2026-02-20",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "business",
+   "kind": "",
+   "regions": [
+    "us"
+   ],
+   "salary": "$311,600–$428,450 USD（未注明周期）",
+   "first_seen": "2026-12-23T02:25:51Z",
+   "title_zh": "战略核心客户经理 - 电信",
+   "yoe": "7 年以上（企业销售经验，且超额完成配额）",
+   "summary": "负责 Telco（电信）领域 Fortune 500 客户的企业销售，管理少量重点企业账户并推动价值导向的增长。 与 CIO、IT 及业务高管建立关系，拓展 Databricks 在新业务单元与用例中的应用并完成营收与管线目标。",
    "no_jd": false,
    "degree": "学士学位（必需）"
   },
@@ -45008,14 +45680,14 @@
    "degree": "计算机科学、网络安全、数字取证等专业学士，或同等教育与实践经验（必需）"
   },
   {
-   "id": "Databricks:8578144002",
+   "id": "Databricks:8994844002",
    "org": "Databricks",
    "title": "Technical Program Manager",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8578144002",
-   "location": "Auckland, New Zealand",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8994844002",
+   "location": "Brisbane, Australia; Melbourne, Australia; Sydney, Australia",
    "grade": "",
    "unit": "Professional Services Operations",
-   "posted": "2026-06-04",
+   "posted": "2026-12-20",
    "deadline": "",
    "deadline_at": "",
    "track": "product",
@@ -45032,14 +45704,14 @@
    "degree": ""
   },
   {
-   "id": "Databricks:8994844002",
+   "id": "Databricks:8578144002",
    "org": "Databricks",
    "title": "Technical Program Manager",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8994844002",
-   "location": "Brisbane, Australia; Melbourne, Australia; Sydney, Australia",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8578144002",
+   "location": "Auckland, New Zealand",
    "grade": "",
    "unit": "Professional Services Operations",
-   "posted": "2026-12-20",
+   "posted": "2026-06-04",
    "deadline": "",
    "deadline_at": "",
    "track": "product",
@@ -48352,30 +49024,6 @@
    "title_zh": "销售开发代表，中小企业",
    "yoe": "",
    "summary": "负责通过主动外联和及时跟进，识别并接触中小企业（SMB）潜在客户，了解其需求并筛选合格的销售机会。 同时为客户经理安排高质量会议并提供准确背景信息，维护 CRM 中的客户与管道记录。",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "Deel:659bf6ba-a9b3-4f86-8913-095701c2453e",
-   "org": "Deel",
-   "title": "Manager, SDR, Mobility",
-   "url": "https://jobs.deel.com/deel/job-details/659bf6ba-a9b3-4f86-8913-095701c2453e/overview",
-   "location": "Austria; Belgium; Denmark; Estonia; Finland; Greece; Ireland; Luxembourg; Norway; Portugal; Spain; Sweden; United Kingdom (remote)",
-   "grade": "Full-time",
-   "unit": "Sales Development - Mobility",
-   "posted": "2026-12-18",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "europe"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-23T02:25:51Z",
-   "title_zh": "经理，SDR，移动出行",
-   "yoe": "2 年以上销售或销售管理经验",
-   "summary": "负责组建并带领 SDR 团队，设定绩效目标并通过辅导与培训提升成员能力，以产出合格的销售管道。 同时设计外拓与内拓的销售开发打法，监控数据与流程效率，并与销售、市场及运营团队协作确保线索顺利交接。",
    "no_jd": false,
    "degree": ""
   },
@@ -74336,7 +74984,7 @@
    "org": "Verda",
    "title": "MTS – Multi-Cluster Routing",
    "url": "https://jobs.ashbyhq.com/verda/65b9fb3c-837c-4379-ac20-5e9afb03d778",
-   "location": "Santa Clara (remote)",
+   "location": "San Francisco Bay Area (remote)",
    "grade": "Full-time",
    "unit": "Technology · Serverless Containers",
    "posted": "2026-12-22",
@@ -74346,7 +74994,7 @@
    "track": "other",
    "kind": "",
    "regions": [
-    "other"
+    "us"
    ],
    "first_seen": "2026-12-23T02:25:51Z",
    "title_zh": "MTS——多集群路由",
@@ -74360,7 +75008,7 @@
    "org": "Verda",
    "title": "MTS – Storage",
    "url": "https://jobs.ashbyhq.com/verda/e1245eba-8951-4e04-a9f4-5a8435a90198",
-   "location": "Palo Alto (remote)",
+   "location": "San Francisco Bay Area (remote)",
    "grade": "Full-time",
    "unit": "Technology · Serverless Containers",
    "posted": "2026-12-22",
@@ -77455,7 +78103,7 @@
    "id": "AI21 Labs:AF.474",
    "org": "AI21 Labs",
    "title": "Senior Account Executive – US Market",
-   "url": "https://www.ai21.com/careers/senior-account-executive-us-market/AF.474/?+VC+Forum+job+board&gh_src=Israel+VC+Forum+job+board",
+   "url": "https://www.ai21.com/careers/senior-account-executive-us-market/AF.474/",
    "location": "US (remote)",
    "grade": "Full-time",
    "unit": "Business",
@@ -90431,7 +91079,7 @@
    "org": "Google",
    "title": "Technical Program Manager, AI2 Modular Datacenters",
    "url": "https://www.google.com/about/careers/applications/jobs/results/81702824966005446",
-   "location": "Sunnyvale, CA, USA; New York, NY, USA",
+   "location": "Sunnyvale, CA, USA",
    "grade": "Advanced",
    "unit": "",
    "posted": "2026-12-21",
@@ -96335,7 +96983,7 @@
    "org": "ByteDance",
    "title": "海外AI产品营销经理 - 剪映CapCut",
    "url": "https://jobs.bytedance.com/experienced/position/7522824962157431048/detail",
-   "location": "深圳; 上海; 北京",
+   "location": "北京",
    "grade": "正式",
    "unit": "市场",
    "posted": "2025-07-03",
@@ -97144,30 +97792,6 @@
    "yoe": "3-5年产品经验",
    "summary": "负责主播运营和公会运营场景的AI对话问答入口与知识库建设，保障多轮澄清、引用溯源及转人工兜底等体验。同时把运营SOP沉淀为可配置工具包，并通过指标体系与灰度实验推动核心指标达成。",
    "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "ByteDance:7504963853978798354",
-   "org": "ByteDance",
-   "title": "AI策略产品经理-豆包爱学",
-   "url": "https://jobs.bytedance.com/experienced/position/7504963853978798354/detail",
-   "location": "北京",
-   "grade": "正式",
-   "unit": "产品",
-   "posted": "2025-05-16",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "product",
-   "kind": "",
-   "regions": [
-    "china"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-21T03:16:23Z",
-   "title_zh": "",
-   "yoe": "",
-   "summary": "",
-   "no_jd": true,
    "degree": ""
   },
   {
@@ -126667,6 +127291,150 @@
    "degree": "本科及以上学历"
   },
   {
+   "id": "Tencent:1930438817001635840",
+   "org": "Tencent",
+   "title": "AI Infra网络通信工程师（通信库）",
+   "url": "https://careers.tencent.com/jobdesc.html?postId=1930438817001635840",
+   "location": "深圳, 中国",
+   "grade": "",
+   "unit": "TEG · 技术",
+   "posted": "2026-12-23",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "eng",
+   "kind": "",
+   "regions": [
+    "china"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-21T03:16:23Z",
+   "title_zh": "",
+   "yoe": "3 年以上网络通信、高性能计算或 AI 基础设施相关工作经验；三年以上工作经验",
+   "summary": "负责面向超大规模 AI 数据中心的高性能通信库与融合算子（如 MoE Kernel）的研发、优化及规模化落地。聚焦集合通信、专家并行通信与计算通信融合，开展从网络、通信库到训推框架的端到端协同优化。",
+   "no_jd": false,
+   "degree": "计算机/网络通信/软件工程或相关专业，硕士及以上学历（必需）"
+  },
+  {
+   "id": "Tencent:2080544639538081792",
+   "org": "Tencent",
+   "title": "AI大模型架构师",
+   "url": "https://careers.tencent.com/jobdesc.html?postId=2080544639538081792",
+   "location": "深圳, 中国",
+   "grade": "",
+   "unit": "TEG · 技术 · AI",
+   "posted": "2026-12-23",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "eng",
+   "kind": "",
+   "regions": [
+    "china"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-21T03:16:23Z",
+   "title_zh": "",
+   "yoe": "五年以上工作经验",
+   "summary": "负责公司大模型（LLM/VLM/MoE等）的整体技术架构规划，优化千亿、万亿参数模型的分布式训练与推理全流程。同时规划AI基础设施（芯片、存储、通信）及大模型训练、推理的全流程方案。",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Tencent:2080545046582702080",
+   "org": "Tencent",
+   "title": "AI记忆系统研发专家/工程师（上海/北京/深圳）",
+   "url": "https://careers.tencent.com/jobdesc.html?postId=2080545046582702080",
+   "location": "上海, 中国",
+   "grade": "",
+   "unit": "TEG · 技术 · 云架构平台",
+   "posted": "2026-12-23",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "eng",
+   "kind": "",
+   "regions": [
+    "china"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-21T03:16:23Z",
+   "title_zh": "",
+   "yoe": "一年以上工作经验",
+   "summary": "设计和研发Agent记忆系统，涵盖记忆的写入、整合、检索、生命周期管理以及多智能体协作调度。同时支持多模态记忆输入，并构建记忆准确性、召回率和时效性的评估体系。",
+   "no_jd": false,
+   "degree": "本科及以上学历，计算机相关专业（必需）"
+  },
+  {
+   "id": "Tencent:2092149612814184448",
+   "org": "Tencent",
+   "title": "混元视频感知与理解算法研究员（北京/上海）(深圳)",
+   "url": "https://careers.tencent.com/jobdesc.html?postId=2092149612814184448",
+   "location": "北京, 中国",
+   "grade": "",
+   "unit": "TEG · 技术 · 混元-模型算法",
+   "posted": "2026-12-23",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "research",
+   "kind": "",
+   "regions": [
+    "china"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-21T03:16:23Z",
+   "title_zh": "",
+   "yoe": "三年以上工作经验",
+   "summary": "研发多模态大模型（VLM）的视频感知与理解能力，聚焦时序、运动、事件及时空、因果等推理能力。同时建设视频评测体系与数据飞轮，推进预训练、后训练数据生产及SFT、强化学习等算法研发。",
+   "no_jd": false,
+   "degree": "计算机视觉、人工智能、机器学习等相关方向硕士及以上学历（必需）"
+  },
+  {
+   "id": "Tencent:2080545048625332224",
+   "org": "Tencent",
+   "title": "AI搜索引擎研发专家/工程师（上海/深圳/北京）",
+   "url": "https://careers.tencent.com/jobdesc.html?postId=2080545048625332224",
+   "location": "上海, 中国",
+   "grade": "",
+   "unit": "TEG · 技术 · 云架构平台",
+   "posted": "2026-12-23",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "eng",
+   "kind": "",
+   "regions": [
+    "china"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-21T03:16:23Z",
+   "title_zh": "",
+   "yoe": "一年以上工作经验",
+   "summary": "负责云存储多模态数据检索与漏斗系统的设计研发，包括索引结构、查询性能优化及离线到在线索引的同步机制。同时构建高可用搜索框架，完善监控告警、全链路追踪与容灾备份能力。",
+   "no_jd": false,
+   "degree": "本科及以上学历（必需）"
+  },
+  {
+   "id": "Tencent:2091790925369094144",
+   "org": "Tencent",
+   "title": "微信搜索-高级研究员-大模型应用搜索方向",
+   "url": "https://careers.tencent.com/jobdesc.html?postId=2091790925369094144",
+   "location": "广州, 中国",
+   "grade": "",
+   "unit": "WXG · 技术 · 搜一搜",
+   "posted": "2026-12-23",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "research",
+   "kind": "",
+   "regions": [
+    "china"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-21T03:16:23Z",
+   "title_zh": "",
+   "yoe": "三年以上工作经验",
+   "summary": "负责微信视频搜索排序系统的大模型化升级，主导生成式排序在精排和混排环节的架构设计与落地。同时开展大模型后训练（SFT、强化学习）、搜索数据飞轮建设，并布局生成式检索、Agentic Search等前沿方向。",
+   "no_jd": false,
+   "degree": "计算机、人工智能、数学等相关专业硕士及以上学历（必需）"
+  },
+  {
    "id": "Tencent:2034117546277498880",
    "org": "Tencent",
    "title": "腾讯云-AI Infra异构计算产品经理-深圳/北京",
@@ -127457,30 +128225,6 @@
    "summary": "负责基于深度强化学习与大语言模型的游戏智能体算法设计、模型训练及工程落地。同时探索多模态大模型在游戏 UGC 与内容生成管线中的应用，并预研 AI 游戏功能。",
    "no_jd": false,
    "degree": "计算机/人工智能/数学等相关专业硕士及以上学历（必需）"
-  },
-  {
-   "id": "Tencent:1930438817001635840",
-   "org": "Tencent",
-   "title": "AI Infra网络通信工程师（通信库）",
-   "url": "https://careers.tencent.com/jobdesc.html?postId=1930438817001635840",
-   "location": "深圳, 中国",
-   "grade": "",
-   "unit": "TEG · 技术",
-   "posted": "2026-12-17",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "eng",
-   "kind": "",
-   "regions": [
-    "china"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-21T03:16:23Z",
-   "title_zh": "",
-   "yoe": "3 年以上网络通信、高性能计算或 AI 基础设施相关工作经验；三年以上工作经验",
-   "summary": "负责面向超大规模 AI 数据中心的高性能通信库与融合算子（如 MoE Kernel）的研发、优化及规模化落地。聚焦集合通信、专家并行通信与计算通信融合，开展从网络、通信库到训推框架的端到端协同优化。",
-   "no_jd": false,
-   "degree": "计算机/网络通信/软件工程或相关专业，硕士及以上学历（必需）"
   },
   {
    "id": "Tencent:2077641748443742208",
@@ -130627,30 +131371,6 @@
    "degree": ""
   },
   {
-   "id": "Tencent:2070404306368118784",
-   "org": "Tencent",
-   "title": "微信安全-大模型安全工程师",
-   "url": "https://careers.tencent.com/jobdesc.html?postId=2070404306368118784",
-   "location": "广州, 中国",
-   "grade": "",
-   "unit": "WXG · WXG公共",
-   "posted": "2026-11-25",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "eng",
-   "kind": "",
-   "regions": [
-    "china"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-21T03:16:23Z",
-   "title_zh": "",
-   "yoe": "两年以上工作经验",
-   "summary": "参与大模型内容安全风控策略的研发、调优与上线运营，并研究提示词注入、数据投毒等攻防手段。同时参与自动化红队评测体系建设，以及 Agent 调用链路安全等方案落地。",
-   "no_jd": false,
-   "degree": "计算机科学、人工智能、信息安全、网络空间安全、数学等相关专业本科及以上学历（必需）"
-  },
-  {
    "id": "Tencent:2070404304531013632",
    "org": "Tencent",
    "title": "微信安全-大模型安全工程师",
@@ -130697,6 +131417,30 @@
    "summary": "主导大模型内容安全风控的整体策略规划与安全体系建设，制定模型安全准入规范与基线标准。同时负责安全攻防能力建设、大模型架构安全方案设计，以及策略从验证到全量上线的全生命周期管理。",
    "no_jd": false,
    "degree": "计算机科学、人工智能、信息安全、网络空间安全、数学等相关专业硕士及以上学历（必需）"
+  },
+  {
+   "id": "Tencent:2070404306368118784",
+   "org": "Tencent",
+   "title": "微信安全-大模型安全工程师",
+   "url": "https://careers.tencent.com/jobdesc.html?postId=2070404306368118784",
+   "location": "广州, 中国",
+   "grade": "",
+   "unit": "WXG · WXG公共",
+   "posted": "2026-11-25",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "eng",
+   "kind": "",
+   "regions": [
+    "china"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-21T03:16:23Z",
+   "title_zh": "",
+   "yoe": "两年以上工作经验",
+   "summary": "参与大模型内容安全风控策略的研发、调优与上线运营，并研究提示词注入、数据投毒等攻防手段。同时参与自动化红队评测体系建设，以及 Agent 调用链路安全等方案落地。",
+   "no_jd": false,
+   "degree": "计算机科学、人工智能、信息安全、网络空间安全、数学等相关专业本科及以上学历（必需）"
   },
   {
    "id": "Tencent:2092893584964628480",
@@ -130961,126 +131705,6 @@
    "summary": "研发适配搜索业务场景的SLM、LLM等线上推理模型，保障推理引擎性能与稳定性并降低部署成本。同时与搜索算法团队联合优化，跟进LLM Infra前沿技术并推动落地。",
    "no_jd": false,
    "degree": "本科及以上学历，计算机/电子/自动化/软件等相关专业"
-  },
-  {
-   "id": "Tencent:2091790925369094144",
-   "org": "Tencent",
-   "title": "微信搜索-高级研究员-大模型应用搜索方向",
-   "url": "https://careers.tencent.com/jobdesc.html?postId=2091790925369094144",
-   "location": "广州, 中国",
-   "grade": "",
-   "unit": "WXG · 技术 · 搜一搜",
-   "posted": "2026-11-23",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "china"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-21T03:16:23Z",
-   "title_zh": "",
-   "yoe": "三年以上工作经验",
-   "summary": "负责微信视频搜索排序系统的大模型化升级，主导生成式排序在精排和混排环节的架构设计与落地。同时开展大模型后训练（SFT、强化学习）、搜索数据飞轮建设，并布局生成式检索、Agentic Search等前沿方向。",
-   "no_jd": false,
-   "degree": "计算机、人工智能、数学等相关专业硕士及以上学历（必需）"
-  },
-  {
-   "id": "Tencent:2080545046582702080",
-   "org": "Tencent",
-   "title": "AI记忆系统研发专家/工程师（上海/北京/深圳）",
-   "url": "https://careers.tencent.com/jobdesc.html?postId=2080545046582702080",
-   "location": "上海, 中国",
-   "grade": "",
-   "unit": "TEG · 技术 · 云架构平台",
-   "posted": "2026-11-23",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "eng",
-   "kind": "",
-   "regions": [
-    "china"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-21T03:16:23Z",
-   "title_zh": "",
-   "yoe": "一年以上工作经验",
-   "summary": "设计和研发Agent记忆系统，涵盖记忆的写入、整合、检索、生命周期管理以及多智能体协作调度。同时支持多模态记忆输入，并构建记忆准确性、召回率和时效性的评估体系。",
-   "no_jd": false,
-   "degree": "本科及以上学历，计算机相关专业（必需）"
-  },
-  {
-   "id": "Tencent:2080544639538081792",
-   "org": "Tencent",
-   "title": "AI大模型架构师",
-   "url": "https://careers.tencent.com/jobdesc.html?postId=2080544639538081792",
-   "location": "深圳, 中国",
-   "grade": "",
-   "unit": "TEG · 技术 · AI",
-   "posted": "2026-11-23",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "eng",
-   "kind": "",
-   "regions": [
-    "china"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-21T03:16:23Z",
-   "title_zh": "",
-   "yoe": "五年以上工作经验",
-   "summary": "负责公司大模型（LLM/VLM/MoE等）的整体技术架构规划，优化千亿、万亿参数模型的分布式训练与推理全流程。同时规划AI基础设施（芯片、存储、通信）及大模型训练、推理的全流程方案。",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "Tencent:2080545048625332224",
-   "org": "Tencent",
-   "title": "AI搜索引擎研发专家/工程师（上海/深圳/北京）",
-   "url": "https://careers.tencent.com/jobdesc.html?postId=2080545048625332224",
-   "location": "上海, 中国",
-   "grade": "",
-   "unit": "TEG · 技术 · 云架构平台",
-   "posted": "2026-11-23",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "eng",
-   "kind": "",
-   "regions": [
-    "china"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-21T03:16:23Z",
-   "title_zh": "",
-   "yoe": "一年以上工作经验",
-   "summary": "负责云存储多模态数据检索与漏斗系统的设计研发，包括索引结构、查询性能优化及离线到在线索引的同步机制。同时构建高可用搜索框架，完善监控告警、全链路追踪与容灾备份能力。",
-   "no_jd": false,
-   "degree": "本科及以上学历（必需）"
-  },
-  {
-   "id": "Tencent:2092149612814184448",
-   "org": "Tencent",
-   "title": "混元视频感知与理解算法研究员（北京/上海）(深圳)",
-   "url": "https://careers.tencent.com/jobdesc.html?postId=2092149612814184448",
-   "location": "北京, 中国",
-   "grade": "",
-   "unit": "TEG · 技术 · 混元-模型算法",
-   "posted": "2026-11-23",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "china"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-21T03:16:23Z",
-   "title_zh": "",
-   "yoe": "三年以上工作经验",
-   "summary": "研发多模态大模型（VLM）的视频感知与理解能力，聚焦时序、运动、事件及时空、因果等推理能力。同时建设视频评测体系与数据飞轮，推进预训练、后训练数据生产及SFT、强化学习等算法研发。",
-   "no_jd": false,
-   "degree": "计算机视觉、人工智能、机器学习等相关方向硕士及以上学历（必需）"
   },
   {
    "id": "Tencent:2110191895966826496",
@@ -134157,7 +134781,7 @@
   {
    "id": "TikTok:7714334731236346165",
    "org": "TikTok",
-   "title": "AI Data Quality Enforcement Expert- Indonesian Speaking",
+   "title": "AI Data Quality Expert - Indonesian",
    "url": "https://lifeattiktok.com/search/7714334731236346165",
    "location": "Kuala Lumpur",
    "grade": "Regular",
@@ -134172,7 +134796,7 @@
    ],
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
-   "title_zh": "AI数据质量执行专家 - 印尼语",
+   "title_zh": "",
    "yoe": "",
    "summary": "负责制定并持续迭代基础模型训练与评测所用的数据质量标准、判断规则和验收标准，审核数据产出并推动问题闭环。同时参与复杂、模糊及边界案例的裁决讨论，将结论沉淀为可复用的判断规则，并跟踪质量指标、协同生产与算法团队。",
    "no_jd": false,
@@ -137637,7 +138261,7 @@
   {
    "id": "TikTok:7709919543988865333",
    "org": "TikTok",
-   "title": "AI Data Quality Enforcement Expert - Spanish Speaking",
+   "title": "AI Data Quality Expert - Spanish Speaking",
    "url": "https://lifeattiktok.com/search/7709919543988865333",
    "location": "Kuala Lumpur",
    "grade": "Regular",
@@ -137652,7 +138276,7 @@
    ],
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
-   "title_zh": "AI数据质量执行专家 - 西班牙语",
+   "title_zh": "",
    "yoe": "",
    "summary": "负责为基础模型的训练与评测制定并持续迭代数据质量标准、判断规则和验收标准，审核数据输出、发现问题并推动纠错闭环。 同时参与复杂、模糊和边界案例的裁决，将结论沉淀为可复用的判断规则，并跟踪质量指标、分析根因以改进生产流程。",
    "no_jd": false,
@@ -148539,30 +149163,6 @@
    "degree": ""
   },
   {
-   "id": "Databricks:8892965002",
-   "org": "Databricks",
-   "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
-   "location": "Amsterdam, Netherlands",
-   "grade": "",
-   "unit": "Field Engineering - Other",
-   "posted": "2026-10-15",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "solutions",
-   "kind": "",
-   "regions": [
-    "europe"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-21T02:48:54Z",
-   "title_zh": "首席解决方案架构师 - 生成式 AI（EMEA 新兴 DNB）",
-   "yoe": "",
-   "summary": "主要担任 EMEA 新兴数字原生企业业务单元的生成式 AI 与 LLM 技术权威，协助客户团队设计并验证 RAG、智能体、微调与评估等方案，并落地到 Databricks 平台的生产级参考实现。同时负责指导内部 SA/SE 团队、向产品与工程团队反馈客户需求，并对外进行技术布道。",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
    "id": "Databricks:8403943002",
    "org": "Databricks",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
@@ -148640,6 +149240,30 @@
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892968002",
    "location": "Remote - Sweden",
+   "grade": "",
+   "unit": "Field Engineering - Other",
+   "posted": "2026-10-15",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "solutions",
+   "kind": "",
+   "regions": [
+    "europe"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-21T02:48:54Z",
+   "title_zh": "首席解决方案架构师 - 生成式 AI（EMEA 新兴 DNB）",
+   "yoe": "",
+   "summary": "主要担任 EMEA 新兴数字原生企业业务单元的生成式 AI 与 LLM 技术权威，协助客户团队设计并验证 RAG、智能体、微调与评估等方案，并落地到 Databricks 平台的生产级参考实现。同时负责指导内部 SA/SE 团队、向产品与工程团队反馈客户需求，并对外进行技术布道。",
+   "no_jd": false,
+   "degree": ""
+  },
+  {
+   "id": "Databricks:8892965002",
+   "org": "Databricks",
+   "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
+   "location": "Amsterdam, Netherlands",
    "grade": "",
    "unit": "Field Engineering - Other",
    "posted": "2026-10-15",
@@ -148851,30 +149475,6 @@
    "degree": ""
   },
   {
-   "id": "Databricks:8136204002",
-   "org": "Databricks",
-   "title": "Sr. Product Manager, Databricks AI",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8136204002",
-   "location": "Seattle, Washington",
-   "grade": "",
-   "unit": "Product",
-   "posted": "2025-08-25",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "product",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$148,800–$204,525 USD（Zone 2）",
-   "first_seen": "2026-12-21T02:48:54Z",
-   "title_zh": "高级产品经理，Databricks AI",
-   "yoe": "产品管理或同等经验 5 年以上",
-   "summary": "负责定义 Databricks AI 的产品愿景与路线图，推动生成式 AI、智能体和模型相关能力从概念到上线。同时与工程和研究团队紧密合作，直接接触数据与 AI 负责人，挖掘新用例并设计可复用的产品。",
-   "no_jd": false,
-   "degree": "计算机科学、AI/ML 或相关工程领域的技术背景（学历或职业经历均可）"
-  },
-  {
    "id": "Databricks:8136071002",
    "org": "Databricks",
    "title": "Sr. Product Manager, Databricks AI",
@@ -148897,6 +149497,30 @@
    "summary": "负责定义 Databricks AI 的产品愿景与路线图，与工程和研究团队合作，将生成式 AI 与智能体等前沿技术转化为面向企业客户的实用产品。负责从概念到发布的全过程推进，并深入与客户及数据和 AI 负责人沟通以发掘新用例。",
    "no_jd": false,
    "degree": "计算机科学、AI/ML 或相关工程领域的强技术背景（学历或工作经验均可）"
+  },
+  {
+   "id": "Databricks:8136204002",
+   "org": "Databricks",
+   "title": "Sr. Product Manager, Databricks AI",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8136204002",
+   "location": "Seattle, Washington",
+   "grade": "",
+   "unit": "Product",
+   "posted": "2025-08-25",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "product",
+   "kind": "",
+   "regions": [
+    "us"
+   ],
+   "salary": "$148,800–$204,525 USD（Zone 2）",
+   "first_seen": "2026-12-21T02:48:54Z",
+   "title_zh": "高级产品经理，Databricks AI",
+   "yoe": "产品管理或同等经验 5 年以上",
+   "summary": "负责定义 Databricks AI 的产品愿景与路线图，推动生成式 AI、智能体和模型相关能力从概念到上线。同时与工程和研究团队紧密合作，直接接触数据与 AI 负责人，挖掘新用例并设计可复用的产品。",
+   "no_jd": false,
+   "degree": "计算机科学、AI/ML 或相关工程领域的技术背景（学历或职业经历均可）"
   },
   {
    "id": "Databricks:8493857002",
@@ -173819,30 +174443,6 @@
    "degree": ""
   },
   {
-   "id": "Poolside:34f0f256-3d1a-4cb6-a936-d143160c4707",
-   "org": "Poolside",
-   "title": "Finance Manager",
-   "url": "https://jobs.ashbyhq.com/poolside/34f0f256-3d1a-4cb6-a936-d143160c4707",
-   "location": "Remote (EMEA/East Coast)",
-   "grade": "Full-time",
-   "unit": "G&A",
-   "posted": "2026-11-06",
-   "deadline": "",
-   "deadline_at": "",
-   "salary": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "europe"
-   ],
-   "first_seen": "2026-12-21T02:48:54Z",
-   "title_zh": "Finance Manager 财务经理",
-   "yoe": "",
-   "summary": "负责跨国多实体集团的财务数据准确性，包括合并、关联交易、按美国 GAAP 的会计处理、月结、对外报告与审计，并管理税务与合规。同时利用 AI 代理和自动化工具优化财务流程，并逐步参与投资者沟通。",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
    "id": "Prime Intellect:8bd52610-175c-42a7-a7cd-b29c45f9d305",
    "org": "Prime Intellect",
    "title": "Research Engineer - Distributed Training",
@@ -189282,30 +189882,6 @@
    "degree": "计算机学士或同等经验（必需）"
   },
   {
-   "id": "Amazon:10630807",
-   "org": "Amazon",
-   "title": "Applied Scientist, European International Technology, Selection Circularity",
-   "url": "https://www.amazon.jobs/en/jobs/10630807/applied-scientist-european-international-technology-selection-circularity",
-   "location": "Clichy, Ile-de-France, FRA",
-   "grade": "",
-   "unit": "Amazon Technological Services SAS · Applied Science",
-   "posted": "2026-12-16",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "europe"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "应用科学家，欧洲国际技术，选品循环",
-   "yoe": "硕士学位或至少 2 年机器学习应用研究或行业经验",
-   "summary": "构建机器学习和生成式 AI 模型（LLM、RAG、分类与排序），用于解答欧洲客户的售后问题，并把客户引导到维修、保障理赔或退货等合适方案。同时搭建多语言知识检索管道，设计评估方法并开展 A/B 实验。",
-   "no_jd": false,
-   "degree": "硕士学位（或以至少 2 年应用研究/行业经验替代）（必需）"
-  },
-  {
    "id": "Amazon:10628151",
    "org": "Amazon",
    "title": "Delivery Consultant- AI/ML, Data & Machine Learning (DML)",
@@ -190144,30 +190720,6 @@
    "summary": "设计并训练机器人基础模型（如视觉-语言-动作模型、推理与任务规划模型），结合模仿学习与强化学习提升模型性能。负责数据管线建设、在仿真和真实机器人上开展实验验证，并编写训练与评估相关代码。",
    "no_jd": false,
    "degree": "博士，或硕士（需4年以上相关经验）"
-  },
-  {
-   "id": "Amazon:10622865",
-   "org": "Amazon",
-   "title": "Privacy & AI Compliance Program Manager, Ops Trust",
-   "url": "https://www.amazon.jobs/en/jobs/10622865/privacy-ai-compliance-program-manager-ops-trust",
-   "location": "Austin, Texas, USA; Nashville, Tennessee, USA; Arlington, Virginia, USA; Bellevue, Washington, USA",
-   "grade": "",
-   "unit": "Amazon.com Services LLC · Project/Program/Product Management--Non-Tech",
-   "posted": "2026-12-08",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "product",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$104,100–$155,400/年（美国其他地区不同）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "隐私与 AI 合规项目经理，运营信任",
-   "yoe": "至少 6 年项目或项目群管理经验；至少 6 年领导大型复杂项目经验；至少 6 年跨职能项目干系人管理经验；至少 2 年流程改进经验；至少 4 年隐私、法务、合规或风险管理经验",
-   "summary": "负责亚马逊全球运营的隐私审查与AI系统合规项目，与技术、法务和合规团队协作评估并降低风险。跟踪并向运营领导层汇报关键指标，推动流程改进与自动化。",
-   "no_jd": false,
-   "degree": ""
   },
   {
    "id": "Amazon:10622845",
@@ -192208,30 +192760,6 @@
    "summary": "负责面向私募股权公司的 AWS 项目，与其运营合伙人和技术负责人共同制定 AI 采纳路线图，挑选优先落地的投资组合公司并分派给前线部署工程、专业服务或合作伙伴。推动各工作流投入生产并改善 EBITDA、利润率等业务指标，同时参与制定资金与合同条款并沉淀可复用模式。",
    "no_jd": false,
    "degree": "计算机科学、数学或相关专业学士学位"
-  },
-  {
-   "id": "Amazon:10607071",
-   "org": "Amazon",
-   "title": "Sr Robotics Data Collector, Frontier AI & Robotics (FAR)",
-   "url": "https://www.amazon.jobs/en/jobs/10607071/sr-robotics-data-collector-frontier-ai-robotics-far",
-   "location": "San Francisco, California, USA",
-   "grade": "",
-   "unit": "Amazon.com Services LLC · Data Science",
-   "posted": "2026-11-17",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "other",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$23.75–$41.59/小时",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "高级机器人数据采集员，前沿AI与机器人 (FAR)",
-   "yoe": "至少 1 年在机器人、自动驾驶系统或研发实验室环境中的实际数据采集经验",
-   "summary": "独立执行机器人遥操作数据采集与评估，协助研究人员制定和改进 SOP、开展采集试验并排查软硬件问题。负责把控采集团队的数据质量，审核错误趋势、做根因分析，并评估采集数据对模型性能的影响。",
-   "no_jd": false,
-   "degree": "学士学位或同等学历"
   },
   {
    "id": "Amazon:10602475",
@@ -194850,30 +195378,6 @@
    "degree": "计算机科学博士（机器学习、AI、统计或同等方向）（优先）"
   },
   {
-   "id": "Amazon:10581167",
-   "org": "Amazon",
-   "title": "Delivery Consultant - AI/ML, Professional Services",
-   "url": "https://www.amazon.jobs/en/jobs/10581167/delivery-consultant-ai-ml-professional-services",
-   "location": "Warsaw, Woj. Mazowieckie, POL",
-   "grade": "",
-   "unit": "AWS EMEA SARL (Poland Branch) · Solutions Architect",
-   "posted": "2026-10-16",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "europe"
-   ],
-   "salary": "最低 18,141.67 PLN/月",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "交付顾问 - AI/ML，专业服务",
-   "yoe": "",
-   "summary": "为客户设计并实施基于 AWS 的复杂、可扩展且安全的解决方案，包括生成式 AI 与智能体系统，并在项目交付中提供技术指导和故障排除。与干系人合作收集需求、提出迁移策略，作为可信顾问并通过辅导和可复用资产分享知识。",
-   "no_jd": false,
-   "degree": "计算机科学、工程或相关专业学士，或同等经验"
-  },
-  {
    "id": "Amazon:10586387",
    "org": "Amazon",
    "title": "Sr. Product Manager - Technical for Lead Qualification , Marketing Technology, AI, and Analytics (TAA)",
@@ -195254,30 +195758,6 @@
    "title_zh": "AI 高级销售专家 - 医疗，公共部门",
    "yoe": "",
    "summary": "作为英国医疗行业的 AI 销售专家，主导面向 NHS England、ICS、NHS Trusts 等机构的复杂 AI 销售，从发现商机一直跟进到签单。制定并执行 Amazon Bedrock 等 AWS AI 服务的市场进入计划，联合合作伙伴推动落地，并将市场洞察反馈给产品团队。",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "Amazon:10597743",
-   "org": "Amazon",
-   "title": "Senior Partner Solutions Architect, Co-Sell and AI, APJ Partner Core Technology",
-   "url": "https://www.amazon.jobs/en/jobs/10597743/senior-partner-solutions-architect-co-sell-and-ai-apj-partner-core-technology",
-   "location": "SGP",
-   "grade": "",
-   "unit": "Amazon Web Services Singapore Private Limited · Solutions Architect",
-   "posted": "2026-11-06",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "solutions",
-   "kind": "",
-   "regions": [
-    "other"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "高级合作伙伴解决方案架构师，Co-Sell 与 AI，APJ 合作伙伴核心技术",
-   "yoe": "至少 8 年特定技术领域经验；至少 3 年应用与基础设施设计、实施或咨询经验；至少 10 年软件或互联网行业 IT 开发或实施/咨询经验；至少 5 年基础设施架构、数据库架构和网络经验",
-   "summary": "负责亚太及日本地区 Partner Services 的技术战略，借助智能体工作流、集成和赋能内容，帮助合作伙伴加快与 AWS 的入驻、成长和联合销售。主导区域反馈闭环、影响服务路线图，并设计研讨会、实验和思想领导力内容。",
    "no_jd": false,
    "degree": ""
   },
@@ -201234,30 +201714,6 @@
    "degree": "博士，或硕士并有 6 年以上应用研究经验（必需）；另列有工程、计算机、机器学习、机器人、运筹学、统计、数学或同等定量领域博士"
   },
   {
-   "id": "Amazon:10395162",
-   "org": "Amazon",
-   "title": "AI Strategist, Generative AI Innovation Center",
-   "url": "https://www.amazon.jobs/en/jobs/10395162/ai-strategist-generative-ai-innovation-center",
-   "location": "London, England, GBR",
-   "grade": "",
-   "unit": "AWS EMEA SARL (UK Branch) · Applied Science",
-   "posted": "2026-04-17",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "europe"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "AI 战略师，生成式 AI 创新中心",
-   "yoe": "",
-   "summary": "与客户技术及业务负责人和AWS各团队合作，识别生成式AI与机器学习的业务机会并制定实现业务价值的路线图。主导复杂销售机会从构思、范围界定到概念验证和生产交付，并开展研讨会、沉淀最佳实践。",
-   "no_jd": false,
-   "degree": "学士学位，或专业领域/军队相关经验；工商管理、金融、经济、计算机、数据科学、工程或相关专业学士学位，或无服务器分布式方案的咨询、设计与实施经验"
-  },
-  {
    "id": "Amazon:10389713",
    "org": "Amazon",
    "title": "Principal Applied Scientist, Prime Video Personalization & Discovery",
@@ -204280,30 +204736,6 @@
    "summary": "主导 Prime Air 配送无人机机身的载荷与动力学建模，包括有限元分析、气动弹性和振动评估。规划地面振动与飞行试验以校核模型，并编写适航认证报告、指导工程师。",
    "no_jd": false,
    "degree": "工程硕士或同等学历（必需）；航空航天或机械工程博士，结构动力学或气动弹性方向（优先）"
-  },
-  {
-   "id": "Amazon:10610226",
-   "org": "Amazon",
-   "title": "Research Scientist , Special Projects",
-   "url": "https://www.amazon.jobs/en/jobs/10610226/research-scientist-special-projects",
-   "location": "Seattle, Washington, USA",
-   "grade": "",
-   "unit": "Amazon.com Services LLC · Research Science",
-   "posted": "2026-11-23",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$125,500–$169,800/年",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "研究科学家，特别项目",
-   "yoe": "硕士需 1 年以上定量领域研究经验；博士可免",
-   "summary": "在亚马逊特别项目团队中参与打造全新的产品和服务。研究将科学原理应用于业务问题与产品的可行性，并运用预测和数据挖掘等方法。",
-   "no_jd": false,
-   "degree": "定量领域博士，或硕士加 1 年以上定量领域研究经验（必需）；运筹学、应用数学、理论计算机科学或同等专业博士（优先）"
   },
   {
    "id": "Amazon:10613682",
@@ -219748,30 +220180,6 @@
    "degree": "工程、计算机科学或相关专业学士或同等实践经验（必需）；AI、计算机科学或相关技术领域硕士或博士（优先）"
   },
   {
-   "id": "Google:87691074528518854",
-   "org": "Google",
-   "title": "Product Manager, Shopping on Gemini",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/87691074528518854",
-   "location": "Mountain View, CA, USA",
-   "grade": "Mid",
-   "unit": "",
-   "posted": "2026-12-17",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "product",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$163,000–$236,000/年",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "产品经理，Gemini 购物",
-   "yoe": "至少 5 年产品管理或相关技术岗位经验；其中至少 2 年将技术产品从构思推进到上线的经验",
-   "summary": "制定并推进 Gemini 中购物功能的产品路线图，打造对话式、个性化且有据可依的购物体验。与 Commerce、Gemini 及商家平台团队合作，建立评估与质量标准，并通过实验数据推动产品增长。",
-   "no_jd": false,
-   "degree": "学士或同等实践经验（必需）；技术或商科相关专业硕士（优先）"
-  },
-  {
    "id": "Google:126438032063505094",
    "org": "Google",
    "title": "AI Outcome Customer Engineer, Google Cloud",
@@ -219794,6 +220202,30 @@
    "summary": "在战略 AI 客户的技术评估阶段介入，衔接售前方案设计与售后交付，主导企业级 AI 解决方案的前期技术架构与集成设计。深入代码排查客户实施问题，并作为与产品和工程团队的联络人，将一线反馈转化为功能需求。",
    "no_jd": false,
    "degree": "学士或同等实践经验（必需）"
+  },
+  {
+   "id": "Google:87691074528518854",
+   "org": "Google",
+   "title": "Product Manager, Shopping on Gemini",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/87691074528518854",
+   "location": "Mountain View, CA, USA",
+   "grade": "Mid",
+   "unit": "",
+   "posted": "2026-12-17",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "product",
+   "kind": "",
+   "regions": [
+    "us"
+   ],
+   "salary": "$163,000–$236,000/年",
+   "first_seen": "2026-12-20T21:51:36Z",
+   "title_zh": "产品经理，Gemini 购物",
+   "yoe": "至少 5 年产品管理或相关技术岗位经验；其中至少 2 年将技术产品从构思推进到上线的经验",
+   "summary": "制定并推进 Gemini 中购物功能的产品路线图，打造对话式、个性化且有据可依的购物体验。与 Commerce、Gemini 及商家平台团队合作，建立评估与质量标准，并通过实验数据推动产品增长。",
+   "no_jd": false,
+   "degree": "学士或同等实践经验（必需）；技术或商科相关专业硕士（优先）"
   },
   {
    "id": "Google:81347236033635014",
@@ -221236,26 +221668,26 @@
    "degree": "计算机科学或相关领域博士或同等实践经验（必需）"
   },
   {
-   "id": "Google:84515912580768454",
+   "id": "Google:129839602943828678",
    "org": "Google",
-   "title": "Brand Marketing Manager, AI Education, Consumer Apps Marketing",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/84515912580768454",
-   "location": "San Francisco, CA, USA; New York, NY, USA",
-   "grade": "Mid",
+   "title": "Agentic Data Cloud Sales Specialist, Google Cloud (Korean, English)",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/129839602943828678",
+   "location": "Seoul, South Korea",
+   "grade": "Advanced",
    "unit": "",
-   "posted": "2026-12-11",
+   "posted": "2026-12-14",
    "deadline": "",
    "deadline_at": "",
    "track": "business",
    "kind": "",
    "regions": [
-    "us"
+    "apac"
    ],
-   "salary": "$141,000–$205,000/年（美国）",
+   "salary": "",
    "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "品牌营销经理，AI 教育，消费者应用营销",
-   "yoe": "至少 6 年（产品营销经验）",
-   "summary": "构建并推动 Google AI 教育叙事的内容引擎和年度编辑日历，制作多形式的思想领导力内容。负责为每个内容主题制定并执行覆盖自有、赢得和付费渠道的整合推广计划，并管理代理商与外部合作伙伴。",
+   "title_zh": "智能体数据云销售专家，Google Cloud（韩语、英语）",
+   "yoe": "至少 10 年（承担销售指标的企业销售经验）",
+   "summary": "负责开拓全新客户和现有客户中未承诺的数据与 AI 工作负载，主导从需求发现、ROI 业务论证到商务成交的复杂销售周期。面向业务高管和技术决策者进行价值销售，将 BigQuery、Spanner、AlloyDB 等 Agentic Data Cloud 产品定位为 AI 的数据平台。",
    "no_jd": false,
    "degree": "学士或同等实践经验（必需）"
   },
@@ -221282,30 +221714,6 @@
    "summary": "为数据请求、获取、治理和交付工具设计端到端技术需求与产品规格，并承担 Gemini App（含智能体 AI 产品）中从 0 到 1 的模糊挑战。评估 API 与数据流、构建轻量原型，并指导第三方数据供应商的技术集成及将可重复流程沉淀为自助工具。",
    "no_jd": false,
    "degree": "商科、统计、数学、经济、工程或应用科学等相关领域硕士（优先）；学士或同等实践经验（必需）"
-  },
-  {
-   "id": "Google:129839602943828678",
-   "org": "Google",
-   "title": "Agentic Data Cloud Sales Specialist, Google Cloud (Korean, English)",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/129839602943828678",
-   "location": "Seoul, South Korea",
-   "grade": "Advanced",
-   "unit": "",
-   "posted": "2026-12-14",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "智能体数据云销售专家，Google Cloud（韩语、英语）",
-   "yoe": "至少 10 年（承担销售指标的企业销售经验）",
-   "summary": "负责开拓全新客户和现有客户中未承诺的数据与 AI 工作负载，主导从需求发现、ROI 业务论证到商务成交的复杂销售周期。面向业务高管和技术决策者进行价值销售，将 BigQuery、Spanner、AlloyDB 等 Agentic Data Cloud 产品定位为 AI 的数据平台。",
-   "no_jd": false,
-   "degree": "学士或同等实践经验（必需）"
   },
   {
    "id": "Google:141010997564318406",
@@ -222072,30 +222480,6 @@
    "title_zh": "项目经理，ML 站点执行",
    "yoe": "5 年项目管理经验",
    "summary": "统筹全球数据中心的机器学习硬件部署，确保数据中心在人力、关键工具和流程方面准备就绪。负责制定部署计划、跟踪部署进度，并及时清除障碍、通报风险。",
-   "no_jd": false,
-   "degree": "学士或同等实践经验（必需）"
-  },
-  {
-   "id": "Google:121285857746264774",
-   "org": "Google",
-   "title": "Product Manager II, YouTube Shorts Agentic Video Editing",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/121285857746264774",
-   "location": "San Bruno, CA, USA",
-   "grade": "Mid",
-   "unit": "YouTube",
-   "posted": "2026-11-30",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "product",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$163,000–$236,000/年",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "产品经理 II，YouTube Shorts 智能体视频编辑",
-   "yoe": "5 年产品管理或相关技术岗位经验；2 年将技术产品从构想推进到发布的经验；（优先）3 年向高管准备并进行技术演示的经验",
-   "summary": "负责 YouTube Shorts 智能体式 AI 视频编辑工具的产品工作，主导评估以衡量编辑质量并推动快速迭代。与工程、研究和设计团队合作，把 AI 能力转化为直观好用的创作者工具。",
    "no_jd": false,
    "degree": "学士或同等实践经验（必需）"
   },
@@ -224236,6 +224620,30 @@
    "degree": ""
   },
   {
+   "id": "Microsoft:1970393557097324",
+   "org": "Microsoft",
+   "title": "Senior Solution Area Specialist - AI Business Process",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557097324",
+   "location": "United States, Multiple Locations, Multiple Locations",
+   "grade": "",
+   "unit": "Solution Area Specialists",
+   "posted": "2026-12-18",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "business",
+   "kind": "",
+   "regions": [
+    "us"
+   ],
+   "salary": "$107,600–$187,500/年（IC4 美国一般地区；旧金山湾区和纽约地区以及 IC5 职级范围不同）",
+   "first_seen": "2026-12-20T21:51:36Z",
+   "title_zh": "高级解决方案领域专家 - AI 业务流程",
+   "yoe": "至少 4 年（学士）或同等经验；优先：8 年以上（硕士）或 12 年以上（学士）",
+   "summary": "面向大客户的高管和业务决策者，主导 AI 业务流程解决方案的完整销售流程，从客户规划一直到签单。主要负责识别高价值场景、做方案演示、在竞争中体现差异化价值，并辅导销售团队制定交易策略、维护销售管线。",
+   "no_jd": false,
+   "degree": "计算机科学、信息技术、工商管理、信息安全或相关专业学士，或同等经验（必需）；工商管理（MBA）、信息技术、信息安全或相关专业硕士，或上述专业学士，或同等经验（优先）"
+  },
+  {
    "id": "Microsoft:1970393557096761",
    "org": "Microsoft",
    "title": "Cloud Solution Architect - Cloud & AI Applications",
@@ -224282,30 +224690,6 @@
    "summary": "作为面向客户的架构师，专注 Dynamics 365、Power Platform 和 Copilot Studio 等 AI 业务流程应用，提供架构设计、实施和运营健康方面的指导。主要负责主导架构设计会议和概念验证，清除阻碍项目上线的技术问题，并推动产品使用和消耗增长。",
    "no_jd": false,
    "degree": "计算机科学、信息技术、工程、商科、文科或相关专业学士，或同等经验（必需）；上述专业学士或硕士，或同等经验（优先）"
-  },
-  {
-   "id": "Microsoft:1970393557097324",
-   "org": "Microsoft",
-   "title": "Senior Solution Area Specialist - AI Business Process",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557097324",
-   "location": "United States, Multiple Locations, Multiple Locations",
-   "grade": "",
-   "unit": "Solution Area Specialists",
-   "posted": "2026-12-18",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$107,600–$187,500/年（IC4 美国一般地区；旧金山湾区和纽约地区以及 IC5 职级范围不同）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "高级解决方案领域专家 - AI 业务流程",
-   "yoe": "至少 4 年（学士）或同等经验；优先：8 年以上（硕士）或 12 年以上（学士）",
-   "summary": "面向大客户的高管和业务决策者，主导 AI 业务流程解决方案的完整销售流程，从客户规划一直到签单。主要负责识别高价值场景、做方案演示、在竞争中体现差异化价值，并辅导销售团队制定交易策略、维护销售管线。",
-   "no_jd": false,
-   "degree": "计算机科学、信息技术、工商管理、信息安全或相关专业学士，或同等经验（必需）；工商管理（MBA）、信息技术、信息安全或相关专业硕士，或上述专业学士，或同等经验（优先）"
   },
   {
    "id": "Microsoft:1970393557136832",
@@ -226084,30 +226468,6 @@
    "degree": ""
   },
   {
-   "id": "Microsoft:1970393557106849",
-   "org": "Microsoft",
-   "title": "Solution Engineer - Cloud & AI Infrastructure",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557106849",
-   "location": "Thailand, Bangkok, Bangkok",
-   "grade": "",
-   "unit": "Solution Engineering",
-   "posted": "2026-11-30",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "solutions",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "解决方案工程师 - 云与 AI 基础设施",
-   "yoe": "硕士需 3 年以上技术售前或技术咨询经验；学士需 4 年以上；或 5 年以上技术售前/咨询经验；或同等经验；另需 4 年以上云、混合或本地基础设施、架构设计、迁移等相关经验",
-   "summary": "作为技术售前，负责与客户技术决策者合作，通过演示、概念验证等方式设计安全、可扩展的 Azure 云架构。重点帮助客户将 Windows Server、SQL Server、Linux、Oracle 等工作负载迁移并现代化到 Azure，涵盖混合网络、容器化和 AI 基础设施。",
-   "no_jd": false,
-   "degree": "计算机科学、信息技术或相关专业硕士或学士，或同等经验（必需）"
-  },
-  {
    "id": "Microsoft:1970393557078461",
    "org": "Microsoft",
    "title": "Senior Security Researcher - Security Investigations (Microsoft Teams)",
@@ -226612,6 +226972,30 @@
    "degree": "计算机、信息技术、工程、商科、文科等相关专业学士（必需）或同等经验；计算机、信息技术、工程、商科等相关专业硕士（优先）"
   },
   {
+   "id": "Microsoft:1970393557073315",
+   "org": "Microsoft",
+   "title": "Cloud Solution Architect - Cloud & AI Infrastructure",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557073315",
+   "location": "United States, Multiple Locations, Multiple Locations",
+   "grade": "",
+   "unit": "Cloud Solution Architecture",
+   "posted": "2026-11-14",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "solutions",
+   "kind": "",
+   "regions": [
+    "us"
+   ],
+   "salary": "$86,100–$169,800/年（IC3 美国通用范围；旧金山湾区、纽约及 IC4 级别不同）",
+   "first_seen": "2026-12-20T21:51:36Z",
+   "title_zh": "云解决方案架构师 - 云与 AI 基础设施",
+   "yoe": "至少 2 年（学士）；或同等经验",
+   "summary": "帮助客户在 Azure 上迁移、现代化并加固基础设施、应用和数据，主导基于 CAF/WAF 的架构设计。推进概念验证和上线里程碑，解决技术障碍，并通过可复用 IP 加速交付和业务增长。",
+   "no_jd": false,
+   "degree": "计算机、信息技术、工程、商科等相关专业学士（必需）或同等经验；相关专业硕士（优先）"
+  },
+  {
    "id": "Microsoft:1970393557073317",
    "org": "Microsoft",
    "title": "Cloud Solution Architect - Cloud & AI Infrastructure",
@@ -226682,30 +227066,6 @@
    "summary": "面向客户技术决策者主导技术销售与概念验证，按云采用框架（CAF）共同设计安全、弹性的生产级架构。应对竞争和技术异议，并持续深耕云迁移、SAP/Oracle 及 Azure VMware 解决方案。",
    "no_jd": false,
    "degree": "计算机、信息技术或相关专业学士或硕士可缩短经验要求（非必需）；或同等经验"
-  },
-  {
-   "id": "Microsoft:1970393557073315",
-   "org": "Microsoft",
-   "title": "Cloud Solution Architect - Cloud & AI Infrastructure",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557073315",
-   "location": "United States, Multiple Locations, Multiple Locations",
-   "grade": "",
-   "unit": "Cloud Solution Architecture",
-   "posted": "2026-11-14",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "solutions",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$86,100–$169,800/年（IC3 美国通用范围；旧金山湾区、纽约及 IC4 级别不同）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "云解决方案架构师 - 云与 AI 基础设施",
-   "yoe": "至少 2 年（学士）；或同等经验",
-   "summary": "帮助客户在 Azure 上迁移、现代化并加固基础设施、应用和数据，主导基于 CAF/WAF 的架构设计。推进概念验证和上线里程碑，解决技术障碍，并通过可复用 IP 加速交付和业务增长。",
-   "no_jd": false,
-   "degree": "计算机、信息技术、工程、商科等相关专业学士（必需）或同等经验；相关专业硕士（优先）"
   },
   {
    "id": "Microsoft:1970393557072863",
@@ -239400,30 +239760,6 @@
    "title_zh": "网络安全应用AI架构师经理",
    "yoe": "至少 10 年安全相关的技术型客户岗位经验；至少 4 年技术团队管理经验",
    "summary": "组建并管理网络安全专家和应用 AI 架构师团队，帮助战略客户的安全团队设计并落地 AI 驱动的安全工作流。担任复杂部署的高级技术升级对接人，并沉淀可复用的部署手册和参考架构。",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "OpenAI:3ba1a42d-bad4-4809-979e-c7eb772f5998",
-   "org": "OpenAI",
-   "title": "Head of GTM Enablement, APJ",
-   "url": "https://jobs.ashbyhq.com/openai/3ba1a42d-bad4-4809-979e-c7eb772f5998",
-   "location": "Singapore (remote)",
-   "grade": "Full-time",
-   "unit": "Go To Market · Enablement",
-   "posted": "2026-12-11",
-   "deadline": "",
-   "deadline_at": "",
-   "salary": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "GTM 赋能负责人，亚太及日本",
-   "yoe": "",
-   "summary": "领导亚太及日本区的内部销售赋能团队，作为亚太销售副总裁的业务伙伴，制定区域赋能计划并分配团队资源。通过交易辅导和观察客户沟通提升销售和技术团队能力，并与收入运营团队一起衡量赋能对业务的影响。",
    "no_jd": false,
    "degree": ""
   },
