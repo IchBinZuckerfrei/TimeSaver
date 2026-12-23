@@ -7,6 +7,8 @@ Sources: one module per organization in `scraper/sources/` (`ORG` + `fetch()`, o
 few modules without writing files. Postings the user finds outside those career sites (e.g. a call on
 an organization's own page) go by hand into `scraper/extra.json`. Driver postings and postings based
 only in India are left out (`run.wanted`; the India rule is `aijobs/roles.india_only`, shared by both tabs).
+Where an org states a closing date but no time, its module may set `DEADLINE_TZ` (the user's rule:
+UNHCR → Geneva); `run.zone_deadline` then sets `deadline_at` to 23:59 there and `deadline_assumed`.
 
 The site's second tab, 「Private Sector」 (AI roles at big tech, all roles at AI labs and the other
 watch-list companies; no software engineering), is `aijobs/` → `docs/ai/`; see `aijobs/CLAUDE.md`

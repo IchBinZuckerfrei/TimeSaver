@@ -28,7 +28,7 @@ from pathlib import Path
 from scraper import details, sources, translate
 from scraper.common import html_text, page_describe
 from scraper.details import key_text
-from scraper.run import DATA
+from scraper.run import DATA, ZONES, zone_deadline
 
 WORK = Path(__file__).resolve().parent.parent / ".cache" / "pending"
 def _modules():
@@ -106,9 +106,11 @@ def apply():
                 zh[title] = t.strip()
                 n_z += 1
     data = json.loads(DATA.read_text())
+    ZONES.update({org: m.DEADLINE_TZ for org, m in _modules().items() if getattr(m, "DEADLINE_TZ", "")})
     for j in data["jobs"]:
         j["title_zh"] = zh.get(j["title"], j.get("title_zh", ""))
         details.merge(j, cache.get(j["id"], {}))
+        zone_deadline(j)
     details.CACHE.write_text(json.dumps(dict(sorted(cache.items())), ensure_ascii=False, indent=0))
     translate.CACHE.write_text(json.dumps(dict(sorted(zh.items())), ensure_ascii=False, indent=0))
     DATA.write_text(json.dumps(data, ensure_ascii=False, indent=1))

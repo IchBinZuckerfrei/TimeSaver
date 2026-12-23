@@ -13676,14 +13676,15 @@
    "unit": "3. Operational Delivery > 3.1 Programme",
    "posted": "2026-12-19",
    "deadline": "2026-12-27",
-   "deadline_at": "",
+   "deadline_at": "2026-12-27T23:59:00+01:00",
    "first_seen": "2026-12-20T21:19:57Z",
    "title_zh": "高级项目助理",
    "yoe": "G5：高中文凭需 2 年相关经验；学士或以上学位需 1 年；理想人选：至少 3 年相关专业经验",
    "summary": "为项目管理提供行政支持，协助合作伙伴遴选、合作协议的签订、监测和报告，确保符合与合作伙伴实施的框架要求。参与审查运营计划和年中/年终报告，跟踪执行率和支出，使用ERP系统进行规划、预算和报告并协助风险管理。",
    "no_jd": false,
    "languages": "西班牙语（必需，流利）；英语（工作水平）",
-   "lang_req": "西班牙语"
+   "lang_req": "西班牙语",
+   "deadline_assumed": true
   },
   {
    "id": "UNICEF:security-specialist-p-3-ft-00139529-aden-yemen-ecamena-yemen",
@@ -18654,14 +18655,15 @@
    "unit": "2. International Protection & Solutions > 2.2 Thematic and Operational Support",
    "posted": "2026-12-18",
    "deadline": "2027-01-04",
-   "deadline_at": "",
+   "deadline_at": "2027-01-04T23:59:00+01:00",
    "first_seen": "2026-12-18T11:46:52Z",
    "title_zh": "高级性别暴力助理",
    "yoe": "至少 2 年（高中）；学士需 1 年",
    "summary": "负责个案管理、咨询、转介和跟进，重点处理复杂和高风险的性别暴力案件。同时加强政府和保护机构的能力，完善转介路径与标准操作程序，并推动流离失所者参与。",
    "no_jd": false,
    "languages": "英语和西班牙语（至少B2级，必需）；克里奥尔语（优先）",
-   "lang_req": "西班牙语"
+   "lang_req": "西班牙语",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2669492-1",
@@ -18673,14 +18675,15 @@
    "unit": "4. External Relations > 4.3 Private Sector Partnerships",
    "posted": "2026-12-18",
    "deadline": "2026-12-30",
-   "deadline_at": "",
+   "deadline_at": "2026-12-30T23:59:00+01:00",
    "first_seen": "2026-12-18T11:46:52Z",
    "title_zh": "捐助者关怀助理",
    "yoe": "至少 1 年（高中）；学士或以上无需经验",
    "summary": "协助运营难民署香港私营部门伙伴关系组的捐赠者数据库系统，处理每月捐款。协助分析捐赠行为、编制财务报告和仪表板，并为营销活动筛选捐赠人。",
    "no_jd": false,
    "languages": "中文（粤语和普通话）和英语，书面和口头熟练（必需）",
-   "lang_req": "中文（粤语和普通话）"
+   "lang_req": "中文（粤语和普通话）",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2669493",
@@ -18692,14 +18695,15 @@
    "unit": "4. External Relations > 4.3 Private Sector Partnerships",
    "posted": "2026-12-18",
    "deadline": "2026-12-30",
-   "deadline_at": "",
+   "deadline_at": "2026-12-30T23:59:00+01:00",
    "first_seen": "2026-12-18T11:46:52Z",
    "title_zh": "高级数字筹款助理",
    "yoe": "至少 2 年（高中）；学士或以上需 1 年",
    "summary": "在香港负责数字筹款，利用各类推广活动寻找机会，并将其融入数字渠道。管理数字内容和社交媒体，促进捐赠者的获取、留存与互动。",
    "no_jd": false,
    "languages": "中文（粤语和普通话）和英语，书面和口头熟练（必需）",
-   "lang_req": "中文（粤语和普通话）"
+   "lang_req": "中文（粤语和普通话）",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670510-1",
@@ -18711,14 +18715,15 @@
    "unit": "2. International Protection & Solutions > 2.2 Thematic and Operational Support",
    "posted": "2026-12-17",
    "deadline": "2027-01-03",
-   "deadline_at": "",
+   "deadline_at": "2027-01-03T23:59:00+01:00",
    "first_seen": "2026-12-18T11:46:52Z",
    "title_zh": "高级保护助理(境内流离失所者)",
    "yoe": "至少 4 年（高中）；学士或以上需 2 年",
    "summary": "在格雷罗州与社区、地方当局和合作伙伴合作，加强对国内流离失所者的保护协调与社区保护方法。提供技术指导，支持机构能力建设，并促进流离失所者获得权利和服务。",
    "no_jd": false,
    "languages": "英语和西班牙语（至少B2级，必需）",
-   "lang_req": "西班牙语"
+   "lang_req": "西班牙语",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670505-1",
@@ -18730,14 +18735,15 @@
    "unit": "2. International Protection & Solutions > 2.3 Solutions",
    "posted": "2026-12-17",
    "deadline": "2027-01-03",
-   "deadline_at": "",
+   "deadline_at": "2027-01-03T23:59:00+01:00",
    "first_seen": "2026-12-18T11:46:52Z",
    "title_zh": "持久解决办法助理",
    "yoe": "至少 2 年",
    "summary": "在哈利斯科州支持地方融入项目的实施，陪伴参与者并落实墨西哥融入战略。收集衡量难民和寻求庇护者融入程度的信息，总结良好做法和挑战。",
    "no_jd": false,
    "languages": "英语和西班牙语（至少B2级，必需）",
-   "lang_req": "西班牙语"
+   "lang_req": "西班牙语",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670511-1",
@@ -18749,14 +18755,15 @@
    "unit": "3. Operational Delivery > 3.3 Information & Data Management",
    "posted": "2026-12-17",
    "deadline": "2027-01-03",
-   "deadline_at": "",
+   "deadline_at": "2027-01-03T23:59:00+01:00",
    "first_seen": "2026-12-18T11:46:52Z",
    "title_zh": "高级信息管理助理",
    "yoe": "4 年（高中或以上）",
    "summary": "负责信息管理工作，包括数据收集、整理、分析和报告，并就调查方法与工具提供建议。支持难民署行动中的注册、监测评估和数据质量。",
    "no_jd": false,
    "languages": "英语和西班牙语（至少B2级，必需）",
-   "lang_req": "西班牙语"
+   "lang_req": "西班牙语",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670502-2",
@@ -18768,14 +18775,15 @@
    "unit": "3. Operational Delivery > 3.3 Information & Data Management",
    "posted": "2026-12-17",
    "deadline": "2027-01-03",
-   "deadline_at": "",
+   "deadline_at": "2027-01-03T23:59:00+01:00",
    "first_seen": "2026-12-18T11:46:52Z",
    "title_zh": "助理信息管理官员",
    "yoe": "1 年（本科）；研究生或博士无需经验",
    "summary": "在墨西哥统管难民署的信息管理、登记和监测评估工作，并领导数据团队。制定数据、身份管理和统计战略，就数据事务向高级管理层提供建议。",
    "no_jd": false,
    "languages": "英语和西班牙语（至少B2级，必需）",
-   "lang_req": "西班牙语"
+   "lang_req": "西班牙语",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670503-1",
@@ -18787,14 +18795,15 @@
    "unit": "2. International Protection & Solutions > 2.2 Thematic and Operational Support",
    "posted": "2026-12-17",
    "deadline": "2027-01-03",
-   "deadline_at": "",
+   "deadline_at": "2027-01-03T23:59:00+01:00",
    "first_seen": "2026-12-18T11:46:52Z",
    "title_zh": "社区保护助理",
    "yoe": "至少 1 年（高中）",
    "summary": "直接与难民、寻求庇护者和东道社区合作，识别保护风险并强化社区结构和网络。通过培训和技术协助提升政府及伙伴的社区保护能力，并参与社区保护战略的实施。",
    "no_jd": false,
    "languages": "英语和西班牙语（至少B2级，必需）；克里奥尔语（优先）",
-   "lang_req": "西班牙语"
+   "lang_req": "西班牙语",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670515-1",
@@ -18806,14 +18815,15 @@
    "unit": "3. Operational Delivery > 3.3 Information & Data Management",
    "posted": "2026-12-17",
    "deadline": "2027-01-03",
-   "deadline_at": "",
+   "deadline_at": "2027-01-03T23:59:00+01:00",
    "first_seen": "2026-12-18T11:46:52Z",
    "title_zh": "信息管理助理",
    "yoe": "3 年（高中）；学士或以上需 2 年",
    "summary": "负责信息管理工作，包括数据收集、清理、分析和可视化，并为年度报告和捐助方报告提供数据支持。协助维护信息系统并支持行动的监测与评估。",
    "no_jd": false,
    "languages": "英语和西班牙语（至少B2级，必需）",
-   "lang_req": "西班牙语"
+   "lang_req": "西班牙语",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670512-2",
@@ -18863,14 +18873,15 @@
    "unit": "2. International Protection & Solutions > 2.2 Thematic and Operational Support",
    "posted": "2026-12-17",
    "deadline": "2027-01-04",
-   "deadline_at": "",
+   "deadline_at": "2027-01-04T23:59:00+01:00",
    "first_seen": "2026-12-18T11:46:52Z",
    "title_zh": "教育数据与证据官员",
    "yoe": "至少 6 年（含至少 2 年人道或发展领域经验）",
    "summary": "协调全球难民教育数据的收集、验证与质量保证，并负责教育报告。支持教育纳入国家体系的数据工作与分析性伙伴关系，与区域局和国家行动协作。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670683-1",
@@ -18882,14 +18893,15 @@
    "unit": "2. International Protection & Solutions > 2.2 Thematic and Operational Support",
    "posted": "2026-12-17",
    "deadline": "2027-01-04",
-   "deadline_at": "",
+   "deadline_at": "2027-01-04T23:59:00+01:00",
    "first_seen": "2026-12-18T11:46:52Z",
    "title_zh": "学习衡量官员",
    "yoe": "至少 6 年",
    "summary": "支持各国团队设计和实施学习评估，并提供评估工具和情境适配方面的技术意见。负责制定指南、开展能力建设，确保与国家体系和全球标准一致。",
    "no_jd": false,
    "languages": "英语流利（必需）；法语或其他联合国语言（加分）",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670676-1",
@@ -18901,14 +18913,15 @@
    "unit": "2. International Protection & Solutions > 2.2 Thematic and Operational Support",
    "posted": "2026-12-17",
    "deadline": "2026-12-31",
-   "deadline_at": "",
+   "deadline_at": "2026-12-31T23:59:00+01:00",
    "first_seen": "2026-12-18T11:46:52Z",
    "title_zh": "助理社区保护官员",
    "yoe": "1 年（本科）；研究生或博士无需经验",
    "summary": "大量时间在外勤，与受关注社区合作识别风险并发挥其自我保护能力。支持社区保护标准在一线落地，并可能管理部分保护或支持人员。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670644-1",
@@ -18920,14 +18933,15 @@
    "unit": "2. International Protection & Solutions > 2.2 Thematic and Operational Support",
    "posted": "2026-12-17",
    "deadline": "2026-12-31",
-   "deadline_at": "",
+   "deadline_at": "2026-12-31T23:59:00+01:00",
    "first_seen": "2026-12-18T11:46:52Z",
    "title_zh": "助理社区保护官员",
    "yoe": "1 年（本科）；研究生或博士无需经验",
    "summary": "大量时间在外勤，与受关注社区合作识别风险并发挥其自我保护能力。支持社区保护标准在一线落地，并可能管理部分保护或支持人员。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670258-1",
@@ -18939,14 +18953,15 @@
    "unit": "3. Operational Delivery > 3.2 Operations",
    "posted": "2026-12-17",
    "deadline": "2026-12-30",
-   "deadline_at": "",
+   "deadline_at": "2026-12-30T23:59:00+01:00",
    "first_seen": "2026-12-18T11:46:52Z",
    "title_zh": "高级外勤安保助理",
    "yoe": "至少 2 年（高中）；学士或以上需 1 年",
    "summary": "协助落实安全风险管理措施，使难民署人员能在作业区安全开展工作。负责任务规划与协调、安全简报、行动跟踪、安全信息管理和事件报告。",
    "no_jd": false,
    "languages": "英语，以及工作地联合国工作语言（若非英语）（必需，依岗位类别）；国家专业岗位另需当地语言",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670650-1",
@@ -18977,14 +18992,15 @@
    "unit": "5. Administration & Finance > 5.1 Administration",
    "posted": "2026-12-16",
    "deadline": "2026-12-22",
-   "deadline_at": "",
+   "deadline_at": "2026-12-22T23:59:00+01:00",
    "first_seen": "2026-12-18T11:46:52Z",
    "title_zh": "高级行政助理",
    "yoe": "至少 2 年（高中）；学士或以上需 1 年",
    "summary": "提供行政和运营支持，包括服务合同协调、设施管理、供应商联络和运营监测。同时担任办公室的信息技术联络人，协调和支持信息通信技术相关事务。",
    "no_jd": false,
    "languages": "英语和西班牙语（必需）；另依岗位类别要求工作地联合国工作语言（若非英语）",
-   "lang_req": "西班牙语"
+   "lang_req": "西班牙语",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670664",
@@ -18996,14 +19012,15 @@
    "unit": "",
    "posted": "2026-12-16",
    "deadline": "2027-01-06",
-   "deadline_at": "",
+   "deadline_at": "2027-01-06T23:59:00+01:00",
    "first_seen": "2026-12-18T11:46:52Z",
    "title_zh": "法律研究员",
    "yoe": "",
    "summary": "作为法律研究员在华盛顿的难民署多国办公室保护与解决方案组全职工作一年。支持该组就美国庇护法律政策与国际难民法接轨开展工作，如对立法和法规提出意见。",
    "no_jd": false,
    "languages": "西班牙语流利：美国南部边境及美洲保护政策相关工作为必需，其他工作领域为高度优先",
-   "lang_req": "西班牙语（仅限美国南部边境及美洲保护政策工作）"
+   "lang_req": "西班牙语（仅限美国南部边境及美洲保护政策工作）",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670484-2",
@@ -19034,14 +19051,15 @@
    "unit": "2. International Protection & Solutions > 2.2 Thematic and Operational Support",
    "posted": "2026-12-16",
    "deadline": "2026-12-29",
-   "deadline_at": "",
+   "deadline_at": "2026-12-29T23:59:00+01:00",
    "first_seen": "2026-12-18T11:46:52Z",
    "title_zh": "保护信息实习生",
    "yoe": "",
    "summary": "作为实习生支持难民署处理混合移民路线数据和分析产品，如路线监测报告、服务地图和仪表板。协助数据清理、验证和质量检查，并整理保护风险与流动趋势信息。",
    "no_jd": false,
    "languages": "英语书面和口头沟通能力优秀（必需）",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670492-1",
@@ -19053,14 +19071,15 @@
    "unit": "3. Operational Delivery > 3.5 Technical Support",
    "posted": "2026-12-16",
    "deadline": "2026-12-30",
-   "deadline_at": "",
+   "deadline_at": "2026-12-30T23:59:00+01:00",
    "first_seen": "2026-12-18T11:46:52Z",
    "title_zh": "助理住所群组协调员",
    "yoe": "至少 3 年（学士）；硕士需 2 年；博士需 1 年",
    "summary": "在索马里领导和协调住所与营地集群，确保国家和地方协调机制有效运作。统一技术标准，并与政府、联合国机构和非政府组织合作。",
    "no_jd": false,
    "languages": "英语流利（必需）；索马里语和/或阿拉伯语工作水平（优先）",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670566-1",
@@ -19072,14 +19091,15 @@
    "unit": "2. International Protection & Solutions > 2.2 Thematic and Operational Support",
    "posted": "2026-12-16",
    "deadline": "2026-12-30",
-   "deadline_at": "",
+   "deadline_at": "2026-12-30T23:59:00+01:00",
    "first_seen": "2026-12-18T11:46:52Z",
    "title_zh": "生计与经济包容官员",
    "yoe": "",
    "summary": "在索马里支持设计、实施、协调和监测生计与经济融入项目。分析劳动力市场证据，并促成与政府、开发机构和私营部门的合作伙伴关系。",
    "no_jd": false,
    "languages": "英语沟通和写作能力优秀（必需）；阿拉伯语（加分）",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670246",
@@ -19091,14 +19111,15 @@
    "unit": "3. Operational Delivery > 3.5 Technical Support",
    "posted": "2026-12-16",
    "deadline": "2026-12-29",
-   "deadline_at": "",
+   "deadline_at": "2026-12-29T23:59:00+01:00",
    "first_seen": "2026-12-18T11:46:52Z",
    "title_zh": "住所助理",
    "yoe": "至少 3 年（高中）；学士或以上需 2 年",
    "summary": "支持住所与基础设施项目的实施，并保持各实施区域做法一致。经常前往项目现场开展监测、技术核查、评估和应急准备工作。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670522-1",
@@ -19110,14 +19131,15 @@
    "unit": "2. International Protection & Solutions > 2.2 Thematic and Operational Support",
    "posted": "2026-12-16",
    "deadline": "2026-12-27",
-   "deadline_at": "",
+   "deadline_at": "2026-12-27T23:59:00+01:00",
    "first_seen": "2026-12-18T11:46:52Z",
    "title_zh": "助理保护官员",
    "yoe": "1 年（本科）；研究生或博士无需经验",
    "summary": "与受关注社区、当局和保护伙伴建立联系，协助开展保护工作。为保护个案处理、监测和倡导提供支持。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670594-2",
@@ -19129,14 +19151,15 @@
    "unit": "1. Executive & Management > 1.1 Global Management",
    "posted": "2026-12-15",
    "deadline": "2026-12-29",
-   "deadline_at": "",
+   "deadline_at": "2026-12-29T23:59:00+01:00",
    "first_seen": "2026-12-18T11:46:52Z",
    "title_zh": "首席风险官",
    "yoe": "至少 12 年（学士）；硕士需 11 年；博士需 10 年",
    "summary": "为难民署提供企业风险管理的整体战略方向，领导风险管理政策和框架的落实。向高级管理层和风险负责人提供建议，并将风险管理融入战略与规划。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670452-2",
@@ -19167,14 +19190,15 @@
    "unit": "3. Operational Delivery > 3.2 Operations",
    "posted": "2026-12-15",
    "deadline": "2026-12-29",
-   "deadline_at": "",
+   "deadline_at": "2026-12-29T23:59:00+01:00",
    "first_seen": "2026-12-18T11:46:52Z",
    "title_zh": "外勤安保官员",
    "yoe": "至少 6 年（学士）；硕士需 5 年；博士需 4 年",
    "summary": "就安全风险管理、危机准备和人员设施安全向管理层提供建议。参与安全风险评估，监督合规情况，并制定安全计划。",
    "no_jd": false,
    "languages": "英语和工作地联合国工作语言（若非英语）等，依岗位类别要求（必需）；阿拉伯语（优先）",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670367-2",
@@ -19186,14 +19210,15 @@
    "unit": "3. Operational Delivery > 3.2 Operations",
    "posted": "2026-12-15",
    "deadline": "2026-12-29",
-   "deadline_at": "",
+   "deadline_at": "2026-12-29T23:59:00+01:00",
    "first_seen": "2026-12-18T11:46:52Z",
    "title_zh": "助理外勤安保官员",
    "yoe": "至少 3 年（学士）；硕士需 2 年；博士需 1 年",
    "summary": "就人员、伙伴、运营和场所的安全管理向代表或办公室负责人提供建议。开展安全风险管理，并协助制定撤离、转移和医疗后送等应急安全计划。",
    "no_jd": false,
    "languages": "英语和工作地联合国工作语言（若非英语）等，依岗位类别要求（必需）",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670373-2",
@@ -19205,14 +19230,15 @@
    "unit": "3. Operational Delivery > 3.2 Operations",
    "posted": "2026-12-15",
    "deadline": "2026-12-29",
-   "deadline_at": "",
+   "deadline_at": "2026-12-29T23:59:00+01:00",
    "first_seen": "2026-12-18T11:46:52Z",
    "title_zh": "助理外勤安保官员",
    "yoe": "至少 3 年（学士）；硕士需 2 年；博士需 1 年",
    "summary": "就人员、伙伴、运营和场所的安全管理向代表或办公室负责人提供建议。开展安全风险管理，并协助制定撤离、转移和医疗后送等应急安全计划。",
    "no_jd": false,
    "languages": "英语和工作地联合国工作语言（若非英语）等，依岗位类别要求（必需）",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670428-1",
@@ -19224,14 +19250,15 @@
    "unit": "6. Supply > 6.1 Supply",
    "posted": "2026-12-15",
    "deadline": "2026-12-20",
-   "deadline_at": "",
+   "deadline_at": "2026-12-20T23:59:00+01:00",
    "first_seen": "2026-12-18T11:46:52Z",
    "title_zh": "供应助理",
    "yoe": "至少 1 年（高中）；学士或以上未另列年限",
    "summary": "在供应链规则下支持物资和服务的及时交付，协助仓库管理和货物清关。同时保存供应活动记录，并回应请求状态和物资可得性的查询。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670457",
@@ -19243,14 +19270,15 @@
    "unit": "4. External Relations > 4.2 Communications",
    "posted": "2026-12-15",
    "deadline": "2026-12-22",
-   "deadline_at": "",
+   "deadline_at": "2026-12-22T23:59:00+01:00",
    "first_seen": "2026-12-18T11:46:52Z",
    "title_zh": "传播官员(PROSPECTS伙伴关系)",
    "yoe": "至少 6 年（学士）；硕士需 5 年；博士需 4 年",
    "summary": "制定并实施国家、局势和专项项目的传播策略，确定主题重点和目标受众。监测新闻与趋势以植入难民署信息，并发展传播伙伴关系。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670280-1",
@@ -19262,14 +19290,15 @@
    "unit": "2. International Protection & Solutions > 2.2 Thematic and Operational Support",
    "posted": "2026-12-15",
    "deadline": "2026-12-21",
-   "deadline_at": "",
+   "deadline_at": "2026-12-21T23:59:00+01:00",
    "first_seen": "2026-12-18T11:46:52Z",
    "title_zh": "高级保护助理",
    "yoe": "至少 2 年（高中）；学士或以上需 1 年",
    "summary": "在洪都拉斯与受关注社区、地方当局和伙伴合作，应对长期国内流离失所者面临的保护风险。为保护工作提供技术支持并推动协调。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670400-2",
@@ -19281,14 +19310,15 @@
    "unit": "2. International Protection & Solutions > 2.2 Thematic and Operational Support",
    "posted": "2026-12-15",
    "deadline": "2026-12-28",
-   "deadline_at": "",
+   "deadline_at": "2026-12-28T23:59:00+01:00",
    "first_seen": "2026-12-18T11:46:52Z",
    "title_zh": "高级保护助理",
    "yoe": "至少 4 年（高中）；学士或以上需 2 年",
    "summary": "负责协调洪都拉斯行动中的防止被迫招募、社区保护、儿童保护、与社区沟通以及性别暴力和性剥削防范等工作。组织并推动相关活动，并与社区、当局和伙伴保持联系。",
    "no_jd": false,
    "languages": "西班牙语和英语（至少B2级，必需）；另依岗位类别要求工作地联合国工作语言（若非英语）",
-   "lang_req": "西班牙语"
+   "lang_req": "西班牙语",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670497",
@@ -19300,14 +19330,15 @@
    "unit": "2. International Protection & Solutions > 2.2 Thematic and Operational Support",
    "posted": "2026-12-15",
    "deadline": "2026-12-29",
-   "deadline_at": "",
+   "deadline_at": "2026-12-29T23:59:00+01:00",
    "first_seen": "2026-12-18T11:46:52Z",
    "title_zh": "伙伴关系助理(难民解决方案)",
    "yoe": "至少 3 年（高中）；学士或以上需 2 年",
    "summary": "协调难民解决方案项目的整体实施，使其符合工作计划、预算和捐助方承诺，并跟踪产出和指标进展。编制年度和培训周期的实施计划。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670498",
@@ -19319,14 +19350,15 @@
    "unit": "2. International Protection & Solutions > 2.2 Thematic and Operational Support",
    "posted": "2026-12-15",
    "deadline": "2026-12-29",
-   "deadline_at": "",
+   "deadline_at": "2026-12-29T23:59:00+01:00",
    "first_seen": "2026-12-18T11:46:52Z",
    "title_zh": "高级伙伴关系助理(难民解决方案)",
    "yoe": "至少 2 年（高中）；学士或以上需 1 年",
    "summary": "每日监测难民在职业与语言课程中的注册、出勤和参与情况，并与培训中心保持联络。跟进缺勤、退出和参与者遇到的困难，维护项目记录。",
    "no_jd": false,
    "languages": "阿拉伯语流利，以及法语或英语之一流利（必需）；另一种语言需具备工作水平（原文在此截断）",
-   "lang_req": "阿拉伯语"
+   "lang_req": "阿拉伯语",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670493-1",
@@ -19338,14 +19370,15 @@
    "unit": "4. External Relations > 4.1 External Relations",
    "posted": "2026-12-15",
    "deadline": "2027-12-23",
-   "deadline_at": "",
+   "deadline_at": "2027-12-23T23:59:00+01:00",
    "first_seen": "2026-12-18T11:46:52Z",
    "title_zh": "助理对外关系官员",
    "yoe": "1 年（本科）；研究生或博士无需经验",
    "summary": "负责实施突尼斯的传播与对外联络活动，维护与捐助方和伙伴的关系。编写报告和信息产品，支持媒体联络、活动宣传和倡导。",
    "no_jd": false,
    "languages": "阿拉伯语、法语和英语流利（口头和书面，必需）",
-   "lang_req": "阿拉伯语和法语"
+   "lang_req": "阿拉伯语和法语",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670436-1",
@@ -19357,14 +19390,15 @@
    "unit": "8. Information Technology > 8.4 IT Support",
    "posted": "2026-12-15",
    "deadline": "2026-12-21",
-   "deadline_at": "",
+   "deadline_at": "2026-12-21T23:59:00+01:00",
    "first_seen": "2026-12-18T11:46:52Z",
    "title_zh": "技术专家(信息热线/呼叫中心)",
    "yoe": "至少 3 年（高中）；学士或以上需 2 年",
    "summary": "负责难民署埃及热线呼叫中心平台的可用性、性能、安全和持续改进，提供日常技术支持与管理。同时与服务商协调处理事件升级，并支持话务员和主管使用平台。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670283-1",
@@ -19376,14 +19410,15 @@
    "unit": "3. Operational Delivery > 3.1 Programme",
    "posted": "2026-12-15",
    "deadline": "2026-12-29",
-   "deadline_at": "",
+   "deadline_at": "2026-12-29T23:59:00+01:00",
    "first_seen": "2026-12-18T11:46:52Z",
    "title_zh": "项目助理",
    "yoe": "至少 6 年（高中）；学士或以上需 3 年（文中另处写作 3 年/2 年）",
    "summary": "支持难民署项目活动与伙伴关系的规划、实施、监测和报告。与国家和外地同事协作收集信息，并参与项目管理周期的各个阶段。",
    "no_jd": false,
    "languages": "英语，以及工作地联合国工作语言（若非英语）等，依岗位类别要求（必需）",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2669250",
@@ -19395,14 +19430,15 @@
    "unit": "4. External Relations > 4.3 Private Sector Partnerships",
    "posted": "2026-12-15",
    "deadline": "2026-12-27",
-   "deadline_at": "",
+   "deadline_at": "2026-12-27T23:59:00+01:00",
    "first_seen": "2026-12-18T11:46:52Z",
    "title_zh": "行政/财务助理",
    "yoe": "至少 1 年（高中）；学士或以上无需经验",
    "summary": "为香港私营部门伙伴关系组提供行政和财务支持，使筹款项目得到及时、准确的财务处理。承担日常财务与行政事务。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670205-1",
@@ -19414,14 +19450,15 @@
    "unit": "4. External Relations > 4.4 Government and Inter-Agency",
    "posted": "2026-12-15",
    "deadline": "2026-12-21",
-   "deadline_at": "",
+   "deadline_at": "2026-12-21T23:59:00+01:00",
    "first_seen": "2026-12-18T11:46:52Z",
    "title_zh": "机构间协调官员",
    "yoe": "至少 6 年（学士）；硕士需 5 年；博士需 4 年",
    "summary": "协助高级管理层制定并传达难民署在机构间事务上的立场，准备简报和发言材料。推动难民署政策融入多边人道与发展进程，并与联合国机构、非政府组织和捐助方协调。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670412-1",
@@ -19433,14 +19470,15 @@
    "unit": "1. Executive & Management > 1.3 Executive Support",
    "posted": "2026-12-15",
    "deadline": "2026-12-28",
-   "deadline_at": "",
+   "deadline_at": "2026-12-28T23:59:00+01:00",
    "first_seen": "2026-12-18T11:46:52Z",
    "title_zh": "管理支持助理",
    "yoe": "至少 3 年（高中）；学士或以上需 2 年",
    "summary": "提供人力资源支持，如招聘后勤、合同与休假监测及人事政策咨询。同时协助预算监测、财务和行政支持，为管理层提供管理支持。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670186-1",
@@ -19490,14 +19528,15 @@
    "unit": "5. Administration & Finance > 5.1 Administration",
    "posted": "2026-12-15",
    "deadline": "2026-12-21",
-   "deadline_at": "",
+   "deadline_at": "2026-12-21T23:59:00+01:00",
    "first_seen": "2026-12-18T11:46:52Z",
    "title_zh": "行政助理",
    "yoe": "至少 3 年（高中）；学士或以上需 2 年",
    "summary": "提供办公室管理、采购与物流协调、差旅安排、档案管理和预算监测等行政运营支持。保证行政流程高效并符合难民署政策，并为会议、研讨和外地活动提供协助。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670188-1",
@@ -19509,14 +19548,15 @@
    "unit": "2. International Protection & Solutions > 2.2 Thematic and Operational Support",
    "posted": "2026-12-15",
    "deadline": "2026-12-21",
-   "deadline_at": "",
+   "deadline_at": "2026-12-21T23:59:00+01:00",
    "first_seen": "2026-12-18T11:46:52Z",
    "title_zh": "助理保护官员",
    "yoe": "1 年（本科）；研究生或博士无需经验",
    "summary": "在项目活动中推进保护、对受影响人群负责、社会包容和冲突敏感方法。在保护监测、评估、分析、倡导和能力建设方面提供技术领导，并推动法律身份和出生登记等工作。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670189-1",
@@ -19528,14 +19568,15 @@
    "unit": "2. International Protection & Solutions > 2.2 Thematic and Operational Support",
    "posted": "2026-12-15",
    "deadline": "2026-12-21",
-   "deadline_at": "",
+   "deadline_at": "2026-12-21T23:59:00+01:00",
    "first_seen": "2026-12-18T11:46:52Z",
    "title_zh": "保护协理",
    "yoe": "至少 3 年（高中）；学士或以上需 2 年",
    "summary": "支持外地活动的实施与监测，通过定期外访、社区参与、信息收集核实和需求评估跟进援助与服务交付。同时负责数据收集、记录维护和保护风险分析。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNICEF:international-health-and-nutrition-consultant-4-months-bissau-remote-travel-596625-readvertisement-guinea-bissau",
@@ -28173,14 +28214,15 @@
    "unit": "6. Supply > 6.1 Supply",
    "posted": "2026-12-14",
    "deadline": "2026-12-27",
-   "deadline_at": "",
+   "deadline_at": "2026-12-27T23:59:00+01:00",
    "first_seen": "2026-12-14T17:40:21Z",
    "title_zh": "高级供应助理",
    "yoe": "2 年（高中学历）；1 年（学士及以上）",
    "summary": "为联合国难民署叙利亚行动提供供应链支持，监督月度对账、季度盘点和年终结账等供应工作。同时向高级管理人员提供相关报告。",
    "no_jd": false,
    "languages": "英语（必需，流利）；阿拉伯语（必需，工作水平）",
-   "lang_req": "阿拉伯语"
+   "lang_req": "阿拉伯语",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670451-1",
@@ -28192,14 +28234,15 @@
    "unit": "5. Administration & Finance > 5.1 Administration",
    "posted": "2026-12-14",
    "deadline": "2026-12-20",
-   "deadline_at": "",
+   "deadline_at": "2026-12-20T23:59:00+01:00",
    "first_seen": "2026-12-14T17:40:21Z",
    "title_zh": "口译助理",
    "yoe": "1 年（高中学历、学士或以上均适用）",
    "summary": "为联合国难民署叙利亚行动提供口译协助，在难民及相关人员的面谈和会议中担任翻译。同时协助办公室的语言沟通工作。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670225-1",
@@ -28211,14 +28254,15 @@
    "unit": "2. International Protection & Solutions > 2.2 Thematic and Operational Support",
    "posted": "2026-12-14",
    "deadline": "2026-12-28",
-   "deadline_at": "",
+   "deadline_at": "2026-12-28T23:59:00+01:00",
    "first_seen": "2026-12-14T17:40:21Z",
    "title_zh": "助理生计与经济包容干事",
    "yoe": "3 年（学士）；2 年（硕士或博士）；1 年（博士，另一档）",
    "summary": "协助联合国难民署推进难民的生计和经济包容工作，参与相关项目的设计与实施。同时与伙伴、政府和私营部门协调，支持难民走向自立。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2669587-2",
@@ -28230,14 +28274,15 @@
    "unit": "",
    "posted": "2026-12-14",
    "deadline": "2026-12-27",
-   "deadline_at": "",
+   "deadline_at": "2026-12-27T23:59:00+01:00",
    "first_seen": "2026-12-14T17:40:21Z",
    "title_zh": "法律助理",
    "yoe": "3 年（高中学历）；2 年（学士及以上）",
    "summary": "作为保护团队成员协助法律官员撰写法律分析，支持对难民及相关人群的及时有效保护。同时参与个案处理和与相关方的联络工作。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNIDO:1380970255",
@@ -39972,14 +40017,15 @@
    "unit": "4. External Relations > 4.3 Private Sector Partnerships",
    "posted": "2026-12-14",
    "deadline": "2027-01-03",
-   "deadline_at": "",
+   "deadline_at": "2027-01-03T23:59:00+01:00",
    "first_seen": "2026-12-14T05:19:41Z",
    "title_zh": "助理IG干事（面对面渠道管理）",
    "yoe": "至少 1 年（与职能相关）",
    "summary": "在海牙担任助理个人捐赠官员，负责日常管理面对面筹款渠道。支持荷比卢地区向个人募集资金的工作。",
    "no_jd": false,
    "languages": "荷兰语读、写、听、说优秀（必需）；英语工作水平（必需）",
-   "lang_req": "荷兰语"
+   "lang_req": "荷兰语",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670402-1",
@@ -39991,14 +40037,15 @@
    "unit": "4. External Relations > 4.3 Private Sector Partnerships",
    "posted": "2026-12-11",
    "deadline": "2027-01-09",
-   "deadline_at": "",
+   "deadline_at": "2027-01-09T23:59:00+01:00",
    "first_seen": "2026-12-14T05:19:41Z",
    "title_zh": "PSP助理（行政）",
    "yoe": "高中需 1 年，学士及以上无需经验（客服、个人捐助者或数字服务相关，属加分项）",
    "summary": "担任私营部门伙伴关系助理（行政），为马来西亚的个人捐助者筹款工作提供行政支持。协助维护捐助者资料及相关流程。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670403-1",
@@ -40010,14 +40057,15 @@
    "unit": "4. External Relations > 4.3 Private Sector Partnerships",
    "posted": "2026-12-11",
    "deadline": "2026-12-27",
-   "deadline_at": "",
+   "deadline_at": "2026-12-27T23:59:00+01:00",
    "first_seen": "2026-12-14T05:19:41Z",
    "title_zh": "PSP筹款实习生（捐助方关系与发展）",
    "yoe": "1–2 年相关工作经验（优先）",
    "summary": "作为筹款实习生，在捐助者关怀与发展方向支持私营部门伙伴关系团队。协助月捐者维护和相关筹款工作。",
    "no_jd": false,
    "languages": "英语B2水平（必需）；其他语言（加分）",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2669696-2",
@@ -40048,14 +40096,15 @@
    "unit": "2. International Protection & Solutions > 2.3 Solutions",
    "posted": "2026-12-11",
    "deadline": "2026-12-20",
-   "deadline_at": "",
+   "deadline_at": "2026-12-20T23:59:00+01:00",
    "first_seen": "2026-12-14T05:19:41Z",
    "title_zh": "解决方案助理（包容与自力更生）",
    "yoe": "",
    "summary": "担任赞比亚多国办事处的解决方案助理，推动难民的包容与自力更生。协调与政府和伙伴的合作，支持难民融入国家体系和发展框架。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670093-1",
@@ -40067,14 +40116,15 @@
    "unit": "2. International Protection & Solutions > 2.3 Solutions",
    "posted": "2026-12-10",
    "deadline": "2026-12-23",
-   "deadline_at": "",
+   "deadline_at": "2026-12-23T23:59:00+01:00",
    "first_seen": "2026-12-14T05:19:41Z",
    "title_zh": "重返社会助理",
    "yoe": "至少 3 年（高中）；学士及以上需 2 年",
    "summary": "担任叙利亚的重返社会助理，关注政治、社会和经济动态并编写简报。协助返回者重返与融入项目的实施。",
    "no_jd": false,
    "languages": "通用语言要求：国际专业职类和外勤职类：英语及工作地点的联合国工作语言（若非英语）（必需）；国家专业职类：另需当地语言（必需）；一般事务职类：英语和/或工作地点的联合国工作语言（若非英语）（必需）",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670243-1",
@@ -40086,14 +40136,15 @@
    "unit": "3. Operational Delivery > 3.5 Technical Support",
    "posted": "2026-12-10",
    "deadline": "2026-12-23",
-   "deadline_at": "",
+   "deadline_at": "2026-12-23T23:59:00+01:00",
    "first_seen": "2026-12-14T05:19:41Z",
    "title_zh": "高级住所助理",
    "yoe": "至少 2 年（高中）；学士及以上需 1 年",
    "summary": "担任叙利亚的高级住所助理，支持住所和基础设施修复项目。协助现金住所援助和社区住所方案，并与地方当局、社区和承包商对接。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670254-2",
@@ -40105,14 +40156,15 @@
    "unit": "3. Operational Delivery > 3.2 Operations",
    "posted": "2026-12-10",
    "deadline": "2026-12-23",
-   "deadline_at": "",
+   "deadline_at": "2026-12-23T23:59:00+01:00",
    "first_seen": "2026-12-14T05:19:41Z",
    "title_zh": "高级外勤安保助理",
    "yoe": "至少 2 年（高中）；学士及以上需 1 年",
    "summary": "担任高级现场安保助理，支持现场行动中的安全管理。监测当地安全形势并撰写事件报告和行动记录。",
    "no_jd": false,
    "languages": "阿拉伯语流利（必需）；英语工作水平（必需）；通用语言要求：国际专业职类和外勤职类：英语及工作地点的联合国工作语言（若非英语）（必需）；国家专业职类：另需当地语言（必需）；一般事务职类：英语和/或工作地点的联合国工作语言（若非英语）（必需）",
-   "lang_req": "阿拉伯语"
+   "lang_req": "阿拉伯语",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670253-1",
@@ -40124,14 +40176,15 @@
    "unit": "3. Operational Delivery > 3.2 Operations",
    "posted": "2026-12-10",
    "deadline": "2026-12-23",
-   "deadline_at": "",
+   "deadline_at": "2026-12-23T23:59:00+01:00",
    "first_seen": "2026-12-14T05:19:41Z",
    "title_zh": "高级外勤安保助理",
    "yoe": "至少 2 年（高中）；学士及以上需 1 年",
    "summary": "担任高级现场安保助理，支持现场行动中的安全管理。监测当地安全形势并撰写事件报告和行动记录。",
    "no_jd": false,
    "languages": "阿拉伯语流利（必需）；英语工作水平（必需）；通用语言要求：国际专业职类和外勤职类：英语及工作地点的联合国工作语言（若非英语）（必需）；国家专业职类：另需当地语言（必需）；一般事务职类：英语和/或工作地点的联合国工作语言（若非英语）（必需）",
-   "lang_req": "阿拉伯语"
+   "lang_req": "阿拉伯语",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670251-1",
@@ -40143,14 +40196,15 @@
    "unit": "2. International Protection & Solutions > 2.2 Thematic and Operational Support",
    "posted": "2026-12-10",
    "deadline": "2026-12-23",
-   "deadline_at": "",
+   "deadline_at": "2026-12-23T23:59:00+01:00",
    "first_seen": "2026-12-14T05:19:41Z",
    "title_zh": "高级生计与经济包容助理",
    "yoe": "至少 2 年（高中）；学士及以上需 1 年",
    "summary": "担任叙利亚的高级生计与经济包容助理，开展实地走访并协助与返回者、流离失所者等的参与式磋商。协助梳理当地市场、雇主和技能培训机构，并与地方当局和商会保持联系。",
    "no_jd": false,
    "languages": "阿拉伯语读写和口语流利（必需）；英语读写和口语良好工作水平（优先）；通用语言要求：国际专业职类和外勤职类：英语及工作地点的联合国工作语言（若非英语）（必需）；国家专业职类：另需当地语言（必需）；一般事务职类：英语和/或工作地点的联合国工作语言（若非英语）（必需）",
-   "lang_req": "阿拉伯语"
+   "lang_req": "阿拉伯语",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670234-1",
@@ -40162,14 +40216,15 @@
    "unit": "3. Operational Delivery > 3.2 Operations",
    "posted": "2026-12-10",
    "deadline": "2026-12-23",
-   "deadline_at": "",
+   "deadline_at": "2026-12-23T23:59:00+01:00",
    "first_seen": "2026-12-14T05:19:41Z",
    "title_zh": "高级外勤安保助理",
    "yoe": "至少 2 年（高中）；学士及以上需 1 年",
    "summary": "担任高级现场安保助理，监测并报告安全信息以支持安全风险管理与行动决策。协助现场行动的安保安排。",
    "no_jd": false,
    "languages": "英语和阿拉伯语读写和口语沟通能力优秀（必需）；通用语言要求：国际专业职类和外勤职类：英语及工作地点的联合国工作语言（若非英语）（必需）；国家专业职类：另需当地语言（必需）；一般事务职类：英语和/或工作地点的联合国工作语言（若非英语）（必需）",
-   "lang_req": "阿拉伯语"
+   "lang_req": "阿拉伯语",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670239-2",
@@ -40181,14 +40236,15 @@
    "unit": "3. Operational Delivery > 3.2 Operations",
    "posted": "2026-12-10",
    "deadline": "2026-12-23",
-   "deadline_at": "",
+   "deadline_at": "2026-12-23T23:59:00+01:00",
    "first_seen": "2026-12-14T05:19:41Z",
    "title_zh": "高级外勤安保助理",
    "yoe": "至少 2 年（高中）；学士及以上需 1 年",
    "summary": "担任高级现场安保助理，监测并报告安全信息以支持安全风险管理与行动决策。协助现场行动的安保安排。",
    "no_jd": false,
    "languages": "英语和阿拉伯语读写和口语沟通能力优秀（必需）；通用语言要求：国际专业职类和外勤职类：英语及工作地点的联合国工作语言（若非英语）（必需）；国家专业职类：另需当地语言（必需）；一般事务职类：英语和/或工作地点的联合国工作语言（若非英语）（必需）",
-   "lang_req": "阿拉伯语"
+   "lang_req": "阿拉伯语",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670383-1",
@@ -40200,14 +40256,15 @@
    "unit": "4. External Relations > 4.2 Communications",
    "posted": "2026-12-10",
    "deadline": "2026-12-23",
-   "deadline_at": "",
+   "deadline_at": "2026-12-23T23:59:00+01:00",
    "first_seen": "2026-12-14T05:19:41Z",
    "title_zh": "高级传播助理",
    "yoe": "至少 2 年（高中）；学士及以上需 1 年",
    "summary": "担任高级传播助理，负责撰写和编辑传播与公共信息内容。管理传播材料档案，并协助媒体与数字传播工作。",
    "no_jd": false,
    "languages": "阿拉伯语流利（必需）；英语工作水平（必需，符合适用的语言要求）；通用语言要求：国际专业职类和外勤职类：英语及工作地点的联合国工作语言（若非英语）（必需）；国家专业职类：另需当地语言（必需）；一般事务职类：英语和/或工作地点的联合国工作语言（若非英语）（必需）",
-   "lang_req": "阿拉伯语"
+   "lang_req": "阿拉伯语",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670247-1",
@@ -40276,14 +40333,15 @@
    "unit": "",
    "posted": "2026-12-10",
    "deadline": "2026-12-23",
-   "deadline_at": "",
+   "deadline_at": "2026-12-23T23:59:00+01:00",
    "first_seen": "2026-12-14T05:19:41Z",
    "title_zh": "高级法律助理",
    "yoe": "至少 2 年（高中）；学士及以上需 1 年",
    "summary": "担任高级法律助理，在大马士革国别办事处法律组支持法律与保护监测、报告和信息管理。协调合作伙伴和外勤团队，跟进影响流离失所人群的法律问题。",
    "no_jd": false,
    "languages": "通用语言要求：国际专业职类和外勤职类：英语及工作地点的联合国工作语言（若非英语）（必需）；国家专业职类：另需当地语言（必需）；一般事务职类：英语和/或工作地点的联合国工作语言（若非英语）（必需）",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670082-1",
@@ -40295,14 +40353,15 @@
    "unit": "2. International Protection & Solutions > 2.2 Thematic and Operational Support",
    "posted": "2026-12-10",
    "deadline": "2026-12-23",
-   "deadline_at": "",
+   "deadline_at": "2026-12-23T23:59:00+01:00",
    "first_seen": "2026-12-14T05:19:41Z",
    "title_zh": "助理生计与经济包容干事",
    "yoe": "至少 3 年（本科）；研究生需 2 年；博士需 1 年",
    "summary": "担任助理生计与经济包容官员，推进叙利亚的生计和经济包容项目。促进多方利益相关者伙伴关系并转化为具体的联合行动。",
    "no_jd": false,
    "languages": "通用语言要求：国际专业职类和外勤职类：英语及工作地点的联合国工作语言（若非英语）（必需）；国家专业职类：另需当地语言（必需）；一般事务职类：英语和/或工作地点的联合国工作语言（若非英语）（必需）",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670168-1",
@@ -40314,14 +40373,15 @@
    "unit": "3. Operational Delivery > 3.2 Operations",
    "posted": "2026-12-10",
    "deadline": "2026-12-23",
-   "deadline_at": "",
+   "deadline_at": "2026-12-23T23:59:00+01:00",
    "first_seen": "2026-12-14T05:19:41Z",
    "title_zh": "高级外勤安保助理",
    "yoe": "至少 2 年（高中）；学士及以上需 1 年",
    "summary": "担任高级现场安保助理，支持现场行动中的安全管理。监测当地安全形势并协助落实安保措施。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670159-1",
@@ -40352,14 +40412,15 @@
    "unit": "2. International Protection & Solutions > 2.3 Solutions",
    "posted": "2026-12-10",
    "deadline": "2026-12-23",
-   "deadline_at": "",
+   "deadline_at": "2026-12-23T23:59:00+01:00",
    "first_seen": "2026-12-14T05:19:41Z",
    "title_zh": "高级持久解决办法助理",
    "yoe": "至少 2 年（高中）；学士及以上需 1 年",
    "summary": "担任代尔祖尔外勤办事处的高级持久解决方案助理，支持流离失所者、返回者和受影响社区的持久解决方案工作。协助相关项目的实施与跟进。",
    "no_jd": false,
    "languages": "阿拉伯语流利（必需）；英语较强工作水平（必需）；通用语言要求：国际专业职类和外勤职类：英语及工作地点的联合国工作语言（若非英语）（必需）；国家专业职类：另需当地语言（必需）；一般事务职类：英语和/或工作地点的联合国工作语言（若非英语）（必需）",
-   "lang_req": "阿拉伯语"
+   "lang_req": "阿拉伯语",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670161-1",
@@ -40409,14 +40470,15 @@
    "unit": "4. External Relations > 4.3 Private Sector Partnerships",
    "posted": "2026-12-09",
    "deadline": "2026-12-22",
-   "deadline_at": "",
+   "deadline_at": "2026-12-22T23:59:00+01:00",
    "first_seen": "2026-12-14T05:19:41Z",
    "title_zh": "高级PSP助理（捐助者关怀）",
    "yoe": "至少 2 年（高中）；学士及以上需 1 年",
    "summary": "担任私营部门伙伴关系高级助理（捐助者关怀），通过邮件、电话和活动等渠道处理捐助者咨询与沟通。每日跟进并更新数据库，协助捐助者发展与留存。",
    "no_jd": false,
    "languages": "英语和马来语（Bahasa Malaysia）读写和口语熟练（必需）；其他语言（加分）",
-   "lang_req": "马来语"
+   "lang_req": "马来语",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2669968-1",
@@ -40428,14 +40490,15 @@
    "unit": "4. External Relations > 4.3 Private Sector Partnerships",
    "posted": "2026-12-09",
    "deadline": "2026-12-23",
-   "deadline_at": "",
+   "deadline_at": "2026-12-23T23:59:00+01:00",
    "first_seen": "2026-12-14T05:19:41Z",
    "title_zh": "捐助方关系助理",
    "yoe": "至少 3 年（高中）；学士及以上需 2 年",
    "summary": "担任捐助者关怀助理，为个人捐助者制定并执行关怀计划，降低流失并提高满意度。制作捐助者留存沟通材料，并改进捐助者服务与沟通。",
    "no_jd": false,
    "languages": "阿拉伯语和英语流利（必需）；通用语言要求：国际专业职类和外勤职类：英语及工作地点的联合国工作语言（若非英语）（必需）；国家专业职类：另需当地语言（必需）；一般事务职类：英语和/或工作地点的联合国工作语言（若非英语）（必需）",
-   "lang_req": "阿拉伯语"
+   "lang_req": "阿拉伯语",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670095-1",
@@ -40447,14 +40510,15 @@
    "unit": "4. External Relations > 4.3 Private Sector Partnerships",
    "posted": "2026-12-09",
    "deadline": "2026-12-23",
-   "deadline_at": "",
+   "deadline_at": "2026-12-23T23:59:00+01:00",
    "first_seen": "2026-12-14T05:19:41Z",
    "title_zh": "私营部门伙伴关系支持官员",
    "yoe": "至少 6 年（筹款、捐助者关系或企业、慈善家与基金会合作）；硕士需 5 年；博士需 4 年",
    "summary": "担任私营部门伙伴关系支持官员，研究并撰写筹款材料，如筹款资料包、项目建议书和宣讲材料。向私营捐助者介绍难民署的方案与优先事项并支持资金动员。",
    "no_jd": false,
    "languages": "英语读写和口语优秀（必需）；英语以外的联合国语言（加分）",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2669630-1",
@@ -40466,14 +40530,15 @@
    "unit": "4. External Relations > 4.1 External Relations",
    "posted": "2026-12-09",
    "deadline": "2026-12-23",
-   "deadline_at": "",
+   "deadline_at": "2026-12-23T23:59:00+01:00",
    "first_seen": "2026-12-14T05:19:41Z",
    "title_zh": "高级对外关系助理",
    "yoe": "至少 4 年（高中）；学士及以上需 2 年",
    "summary": "担任高级对外关系助理，支持媒体关系与宣传工作，并向媒体提供背景简报。跟踪当地难民与无国籍问题动态，为高层应对政治环境提供支持。",
    "no_jd": false,
    "languages": "英语书面写作和编辑能力优秀（必需）；通用语言要求：国际专业职类和外勤职类：英语及工作地点的联合国工作语言（若非英语）（必需）；国家专业职类：另需当地语言（必需）；一般事务职类：英语和/或工作地点的联合国工作语言（若非英语）（必需）",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2669039-2",
@@ -40485,14 +40550,15 @@
    "unit": "2. International Protection & Solutions > 2.2 Thematic and Operational Support",
    "posted": "2026-12-08",
    "deadline": "2026-12-22",
-   "deadline_at": "",
+   "deadline_at": "2026-12-22T23:59:00+01:00",
    "first_seen": "2026-12-14T05:19:41Z",
    "title_zh": "保护协理",
    "yoe": "至少 3 年（高中）；学士及以上需 2 年",
    "summary": "担任斯洛文尼亚卢布尔雅那的保护助理，关注保护环境的政治、社会和经济动态。协助开展保护工作和相关个案跟进。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670158",
@@ -40504,14 +40570,15 @@
    "unit": "4. External Relations > 4.4 Government and Inter-Agency",
    "posted": "2026-12-08",
    "deadline": "2026-12-21",
-   "deadline_at": "",
+   "deadline_at": "2026-12-21T23:59:00+01:00",
    "first_seen": "2026-12-14T05:19:41Z",
    "title_zh": "机构间协调助理",
    "yoe": "至少 3 年（高中）；学士及以上需 2 年",
    "summary": "担任机构间协调助理，协助机构间和各部门协调人员，支持协调机制与战略落地。协助准备各部门的战略、工作计划与预算。",
    "no_jd": false,
    "languages": "英语书面和口语沟通能力强（必需）；通用语言要求：国际专业职类和外勤职类：英语及工作地点的联合国工作语言（若非英语）（必需）；国家专业职类：另需当地语言（必需）；一般事务职类：英语和/或工作地点的联合国工作语言（若非英语）（必需）",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670183-1",
@@ -40523,14 +40590,15 @@
    "unit": "2. International Protection & Solutions > 2.2 Thematic and Operational Support",
    "posted": "2026-12-08",
    "deadline": "2026-12-21",
-   "deadline_at": "",
+   "deadline_at": "2026-12-21T23:59:00+01:00",
    "first_seen": "2026-12-14T05:19:41Z",
    "title_zh": "高级保护助理",
    "yoe": "至少 4 年（高中）；学士及以上需 2 年",
    "summary": "担任高级保护助理，为受关注人群提供保护咨询并联络主管部门办理证件。协助评估难民身份、审查立法草案并开展保护相关工作。",
    "no_jd": false,
    "languages": "通用语言要求：国际专业职类和外勤职类：英语及工作地点的联合国工作语言（若非英语）（必需）；国家专业职类：另需当地语言（必需）；一般事务职类：英语和/或工作地点的联合国工作语言（若非英语）（必需）",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670042-2",
@@ -40542,14 +40610,15 @@
    "unit": "3. Operational Delivery > 3.4 Registration and Identity Management",
    "posted": "2026-12-08",
    "deadline": "2026-12-21",
-   "deadline_at": "",
+   "deadline_at": "2026-12-21T23:59:00+01:00",
    "first_seen": "2026-12-14T05:19:41Z",
    "title_zh": "登记助理",
    "yoe": "至少 3 年（高中）；学士及以上需 2 年",
    "summary": "担任登记助理，协助落实登记策略，开展登记访谈。解答难民和寻求庇护者的疑问，并维护登记个案的记录和数据。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670008-1",
@@ -40561,14 +40630,15 @@
    "unit": "2. International Protection & Solutions > 2.3 Solutions",
    "posted": "2026-12-08",
    "deadline": "2026-12-21",
-   "deadline_at": "",
+   "deadline_at": "2026-12-21T23:59:00+01:00",
    "first_seen": "2026-12-14T05:19:41Z",
    "title_zh": "持久解决方案实习生",
    "yoe": "",
    "summary": "作为实习生，在持久解决方案方向支持融合团队。协助组织培训活动，并支持社区匹配项目等融入工作。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670174-1",
@@ -40580,14 +40650,15 @@
    "unit": "",
    "posted": "2026-12-08",
    "deadline": "2026-12-21",
-   "deadline_at": "",
+   "deadline_at": "2026-12-21T23:59:00+01:00",
    "first_seen": "2026-12-14T05:19:41Z",
    "title_zh": "高级法律助理",
    "yoe": "至少 4 年（高中）；学士及以上需 2 年",
    "summary": "担任高级法律助理，协助准备法律意见和立场文件。跟踪当地法律，就受关注人群相关事务向办公室提供建议，并联络当地主管部门。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670169-2",
@@ -40599,14 +40670,15 @@
    "unit": "3. Operational Delivery > 3.2 Operations",
    "posted": "2026-12-07",
    "deadline": "2026-12-20",
-   "deadline_at": "",
+   "deadline_at": "2026-12-20T23:59:00+01:00",
    "first_seen": "2026-12-14T05:19:41Z",
    "title_zh": "外勤安保助理",
    "yoe": "至少 3 年（高中）；学士及以上需 2 年",
    "summary": "担任突尼斯的外勤安保助理，协助评估风险和现有安保措施。开展外勤安保评估任务，检查合规情况并报告办公场所安保缺陷。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670112",
@@ -40618,14 +40690,15 @@
    "unit": "4. External Relations > 4.1 External Relations",
    "posted": "2026-12-07",
    "deadline": "2026-12-20",
-   "deadline_at": "",
+   "deadline_at": "2026-12-20T23:59:00+01:00",
    "first_seen": "2026-12-14T05:19:41Z",
    "title_zh": "伙伴关系与创新实习生",
    "yoe": "",
    "summary": "作为实习生，在埃塞俄比亚办事处的伙伴关系与创新方向支持工作。协助与私营部门伙伴的协调、进度跟踪、资料整理和数据分析。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670114",
@@ -40637,14 +40710,15 @@
    "unit": "4. External Relations > 4.1 External Relations",
    "posted": "2026-12-07",
    "deadline": "2026-12-20",
-   "deadline_at": "",
+   "deadline_at": "2026-12-20T23:59:00+01:00",
    "first_seen": "2026-12-14T05:19:41Z",
    "title_zh": "伙伴关系与创新实习生",
    "yoe": "",
    "summary": "作为实习生，在埃塞俄比亚办事处的伙伴关系与创新方向支持工作。协助与私营部门伙伴的协调、进度跟踪、资料整理和数据分析。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670121",
@@ -40656,14 +40730,15 @@
    "unit": "4. External Relations > 4.1 External Relations",
    "posted": "2026-12-07",
    "deadline": "2026-12-20",
-   "deadline_at": "",
+   "deadline_at": "2026-12-20T23:59:00+01:00",
    "first_seen": "2026-12-14T05:19:41Z",
    "title_zh": "伙伴关系与创新实习生",
    "yoe": "",
    "summary": "作为实习生，在埃塞俄比亚办事处的伙伴关系与创新方向支持工作。协助与私营部门伙伴的协调、进度跟踪、资料整理和数据分析。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2669550-2",
@@ -40675,14 +40750,15 @@
    "unit": "3. Operational Delivery > 3.3 Information & Data Management",
    "posted": "2026-12-07",
    "deadline": "2026-12-20",
-   "deadline_at": "",
+   "deadline_at": "2026-12-20T23:59:00+01:00",
    "first_seen": "2026-12-14T05:19:41Z",
    "title_zh": "高级信息管理助理",
    "yoe": "至少 2 年（高中）；学士及以上需 1 年",
    "summary": "担任高级信息管理助理，协助落实国别数据标准并与伙伴推广。汇总信息、制作标准化信息产品，并开展数据质量把关和分析。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670103",
@@ -40694,14 +40770,15 @@
    "unit": "4. External Relations > 4.1 External Relations",
    "posted": "2026-12-07",
    "deadline": "2026-12-19",
-   "deadline_at": "",
+   "deadline_at": "2026-12-19T23:59:00+01:00",
    "first_seen": "2026-12-14T05:19:41Z",
    "title_zh": "伙伴关系与创新实习生",
    "yoe": "",
    "summary": "作为实习生，在埃塞俄比亚办事处的伙伴关系与创新方向支持工作。协助与私营部门伙伴的协调、进度跟踪、资料整理和数据分析。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670111",
@@ -40713,14 +40790,15 @@
    "unit": "4. External Relations > 4.1 External Relations",
    "posted": "2026-12-07",
    "deadline": "2026-12-19",
-   "deadline_at": "",
+   "deadline_at": "2026-12-19T23:59:00+01:00",
    "first_seen": "2026-12-14T05:19:41Z",
    "title_zh": "伙伴关系与创新实习生",
    "yoe": "",
    "summary": "作为实习生，在埃塞俄比亚办事处的伙伴关系与创新方向支持工作。协助与私营部门伙伴的协调、进度跟踪、资料整理和数据分析。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670116",
@@ -40732,14 +40810,15 @@
    "unit": "4. External Relations > 4.1 External Relations",
    "posted": "2026-12-07",
    "deadline": "2026-12-19",
-   "deadline_at": "",
+   "deadline_at": "2026-12-19T23:59:00+01:00",
    "first_seen": "2026-12-14T05:19:41Z",
    "title_zh": "伙伴关系与创新实习生",
    "yoe": "",
    "summary": "作为实习生，在埃塞俄比亚办事处的伙伴关系与创新方向支持工作。协助与私营部门伙伴的协调、进度跟踪、资料整理和数据分析。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670118",
@@ -40751,14 +40830,15 @@
    "unit": "4. External Relations > 4.1 External Relations",
    "posted": "2026-12-07",
    "deadline": "2026-12-19",
-   "deadline_at": "",
+   "deadline_at": "2026-12-19T23:59:00+01:00",
    "first_seen": "2026-12-14T05:19:41Z",
    "title_zh": "伙伴关系与创新实习生",
    "yoe": "",
    "summary": "作为实习生，在埃塞俄比亚办事处的伙伴关系与创新方向支持工作。协助与私营部门伙伴的协调、进度跟踪、资料整理和数据分析。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670119",
@@ -40770,14 +40850,15 @@
    "unit": "4. External Relations > 4.1 External Relations",
    "posted": "2026-12-07",
    "deadline": "2026-12-19",
-   "deadline_at": "",
+   "deadline_at": "2026-12-19T23:59:00+01:00",
    "first_seen": "2026-12-14T05:19:41Z",
    "title_zh": "伙伴关系与创新实习生",
    "yoe": "",
    "summary": "作为实习生，在埃塞俄比亚办事处的伙伴关系与创新方向支持工作。协助与私营部门伙伴的协调、进度跟踪、资料整理和数据分析。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNHCR:JR2670120",
@@ -40789,14 +40870,15 @@
    "unit": "4. External Relations > 4.1 External Relations",
    "posted": "2026-12-07",
    "deadline": "2026-12-19",
-   "deadline_at": "",
+   "deadline_at": "2026-12-19T23:59:00+01:00",
    "first_seen": "2026-12-14T05:19:41Z",
    "title_zh": "伙伴关系与创新实习生",
    "yoe": "",
    "summary": "作为实习生，在埃塞俄比亚办事处的伙伴关系与创新方向支持工作。协助与私营部门伙伴的协调、进度跟踪、资料整理和数据分析。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "deadline_assumed": true
   },
   {
    "id": "UNICEF:national-consultant-face-to-face-f2f-fundraiser-for-croatia-country-office-m-f-zagreb-croatia-for-croatian-nationals-only-croatia",

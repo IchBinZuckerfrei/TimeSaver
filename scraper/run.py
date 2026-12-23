@@ -16,7 +16,7 @@ from pathlib import Path
 
 from aijobs.roles import india_only  # same rule on both tabs (re only, no other imports)
 from scraper import details, sources, translate
-from scraper.common import get, html_text, job
+from scraper.common import get, html_text, job, local_instant
 
 RETRY_PAUSE = 90  # seconds
 CLOSED_KEEP = timedelta(days=7)  # closed postings stay this long (the site's 隐藏已截止 hides them), then go
@@ -50,6 +50,16 @@ def extras() -> list:
     return out
 
 
+def zone_deadline(j: dict) -> None:
+    """A date-only deadline of an org whose module sets DEADLINE_TZ (the user's rule for orgs that
+    state no closing time, e.g. UNHCR: Geneva) closes at 23:59 on that day in that zone. Also used
+    for a deadline Claude read from the JD. deadline_assumed tells the site the time isn't stated."""
+    tz = ZONES.get(j.get("org"))
+    if tz and j.get("deadline") and not j.get("deadline_at"):
+        j["deadline_at"] = local_instant(j["deadline"], "23:59", tz)
+        j["deadline_assumed"] = bool(j["deadline_at"])
+
+
 def closed_long_ago(j: dict, now: datetime) -> bool:
     """The deadline passed more than CLOSED_KEEP ago (as on the site: a date-only deadline counts as
     open until that day is over everywhere, UTC-12). Such postings are dropped from jobs.json, so the
@@ -68,6 +78,7 @@ def closed_long_ago(j: dict, now: datetime) -> bool:
 
 
 DESCRIBERS = {}  # org -> the source module's describe(job), if it has one
+ZONES = {}      # org -> the source module's DEADLINE_TZ, if it has one (see zone_deadline)
 MODS = {}       # module name -> module, or (ORG, error) when it does not import
 
 
@@ -89,6 +100,8 @@ def run_source(name):
     if isinstance(mod, tuple):
         return name, mod[0], [], mod[1]
     DESCRIBERS[mod.ORG] = getattr(mod, "describe", None)
+    if getattr(mod, "DEADLINE_TZ", ""):
+        ZONES[mod.ORG] = mod.DEADLINE_TZ
     try:
         jobs = mod.fetch()
         return name, mod.ORG, jobs, None
@@ -150,6 +163,8 @@ def main(argv):
     # long closed by the scraped deadline: dropped before Claude sees them, and from the caches too
     t = datetime.now(timezone.utc)
     n = len(jobs)
+    for j in jobs:
+        zone_deadline(j)
     jobs = [j for j in jobs if not closed_long_ago(j, t)]
     jobs.sort(key=lambda j: j["first_seen"], reverse=True)
     DATA.parent.mkdir(parents=True, exist_ok=True)
@@ -158,6 +173,7 @@ def main(argv):
     for j in jobs:
         j["title_zh"] = zh.get(j["title"], "")
         details.merge(j, extra.get(j["id"], {}))
+        zone_deadline(j)
     # closed, or only in India, by what only the JD states: their cache entries stay, so they aren't read again
     jobs = [j for j in jobs if not closed_long_ago(j, t) and wanted(j)]
     print(f"{n - len(jobs)} postings closed more than {CLOSED_KEEP.days} days ago dropped")

@@ -5,7 +5,8 @@ the www.unhcr.org careers pages are behind a Cloudflare challenge, Workday is no
 Ago"; grade comes from re-querying each value of the site's Grade facet.
 Closing dates are only in the posting details (/wday/cxs/unhcr/External/job/...), whose
 description has a "Deadline for Applications  December 23, 2026" row (the posting's
-endDate is the day after). No closing time or zone is stated, so deadline_at stays blank.
+endDate is the day after). No closing time or zone is stated; the user asked to read such a date as
+the end of that day in Geneva (HQ), so DEADLINE_TZ makes run.py set deadline_at to 23:59 there.
 """
 import re
 from datetime import datetime, timedelta, timezone
@@ -21,6 +22,7 @@ PUBLIC = "https://unhcr.wd3.myworkdayjobs.com/en-US/External"
 GRADE_FACET = "CF_LRV_Job_requisitions__grade_Extended"
 UNIT_FACET = "jobFamilyGroup"
 TYPE_FACET = "workerSubType"  # contract type, used as grade when a posting has no grade
+DEADLINE_TZ = "Europe/Zurich"  # Geneva: a date-only deadline closes at 23:59 here (run.zone_deadline)
 
 
 def _posted(text):

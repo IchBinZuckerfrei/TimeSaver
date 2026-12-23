@@ -147,7 +147,9 @@ function deadlineHtml(j) {
     const d = new Date(j.deadline + "T00:00:00Z");
     when = `${fUtcMonthDay.format(d)} <span class="wk">${fUtcWeekday.format(d)}</span>`;
   }
-  const tip = j.deadline_at
+  const tip = j.deadline_assumed
+    ? `截止日期 ${j.deadline}，机构未注明时刻，按总部所在地当天 23:59 计（${fmtOrgLocal(j.deadline_at)}）；这里按你的时区（${TZ}）显示`
+    : j.deadline_at
     ? `机构公布的截止时间：${fmtOrgLocal(j.deadline_at)}；这里按你的时区（${TZ}）显示`
     : `截止日期 ${j.deadline}（机构未注明具体时刻和时区）`;
   return `<div class="due ${cls}" title="${esc(tip)}"><span class="left">${leftText(ms)}</span>` +
