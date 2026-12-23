@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>知识库 · AI Safety</title>
+<link rel="stylesheet" href="../ai/style.css">
+<link rel="stylesheet" href="kb.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+  <symbol id="i-sort" viewBox="0 0 24 24"><path d="M7 4v16M3 16l4 4 4-4M17 20V4M13 8l4-4 4 4"/></symbol>
+  <symbol id="i-top" viewBox="0 0 24 24"><path d="m6 15 6-6 6 6"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3.6 2.6 5.3 5.8.85-4.2 4.1 1 5.8L12 16.9l-5.2 2.75 1-5.8-4.2-4.1 5.8-.85z"/></symbol>
+  <symbol id="i-cap" viewBox="0 0 24 24"><path d="M2.5 9.5 12 5l9.5 4.5L12 14z"/><path d="M6.5 11.5V16c1.5 1.5 3.5 2.2 5.5 2.2s4-.7 5.5-2.2v-4.5M21.5 9.5V15"/></symbol>
+  <symbol id="i-pay" viewBox="0 0 24 24"><rect x="2.5" y="6" width="19" height="12" rx="2"/><circle cx="12" cy="12" r="2.6"/><path d="M6 9.5v5M18 9.5v5"/></symbol>
+  <symbol id="i-brief" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8.5 7V5.5a1.5 1.5 0 0 1 1.5-1.5h4a1.5 1.5 0 0 1 1.5 1.5V7M3 12.5h18"/></symbol>
+</svg>
+
+<header class="band">
+  <svg class="globe" viewBox="0 0 200 200" aria-hidden="true">
+    <path d="M40 60 100 30 160 60M40 60 100 100 160 60M40 60 40 140M160 60 160 140M40 140 100 100 160 140M40 140 100 170 160 140M100 30 100 100 100 170M40 100h120"/>
+    <circle cx="100" cy="30" r="7"/><circle cx="40" cy="60" r="7"/><circle cx="160" cy="60" r="7"/><circle cx="100" cy="100" r="9"/>
+    <circle cx="40" cy="140" r="7"/><circle cx="160" cy="140" r="7"/><circle cx="100" cy="170" r="7"/><circle cx="40" cy="100" r="5"/><circle cx="160" cy="100" r="5"/>
+  </svg>
+  <div class="wrap">
+    <nav class="sites" aria-label="岗位类别"><a href="../">国际组织</a><a href="../ai/">Private Sector</a><a href="./" aria-current="page">知识库</a></nav>
+    <div class="top">
+      <div>
+        <h1>知识库 · AI Safety</h1>
+        <div class="status"><span class="dot"></span><span id="refreshed">加载中…</span><span id="ago"></span></div>
+      </div>
+    </div>
+    <div class="stats" id="views">
+      <button class="stat" type="button" data-v="info" aria-pressed="true"><b id="n-info">–</b><span>信息</span></button>
+      <button class="stat" type="button" data-v="know" aria-pressed="false"><b id="n-know">–</b><span>知识</span></button>
+      <button class="stat recent" type="button" data-v="courses" aria-pressed="false"><b id="n-courses">–</b><span>课程</span></button>
+      <button class="stat soon" type="button" data-v="apply" aria-pressed="false"><b id="n-apply">–</b><span>申请</span></button>
+      <div class="stat static"><b id="n-open">–</b><span>个正在开放申请</span></div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+<!-- ===================== 信息 ===================== -->
+<section class="view" id="v-info">
+  <div class="panel doc">
+    <nav class="toc" id="toc-info"></nav>
+
+    <h2 id="news">新闻与报告</h2>
+    <ul class="links" id="news-list"></ul>
+
+    <h2 id="people">AI 安全研究者（按方向）</h2>
+    <table class="kv">
+      <tr><th>对齐科学与训练</th><td>Jan Leike；Sam Bowman；Evan Hubinger；Roger Grosse；Pavel Izmailov；Daniel Ziegler</td></tr>
+      <tr><th>可解释性</th><td>Chris Olah；Jack Lindsey；Trenton Bricken；Emmanuel Ameisen；Samuel Marks；Arthur Conmy</td></tr>
+      <tr><th>红队与安全防护</th><td>Ben Hawkes；Ethan Perez；Logan Graham；Jon Bottarini；Chris Rohlf；Jerry Wei</td></tr>
+      <tr><th>控制 / 监控与审计评测</th><td>Stephen McAleer；Drake Thomas；Neev Parikh；Rowan Wang；John (Yueh-Han) Chen；Scott Emmons</td></tr>
+      <tr><th>联创与安全统筹</th><td>Dario Amodei；Sam McCandlish；Ben Mann；Nicholas Joseph；Nitarshan Rajkumar</td></tr>
+      <tr><th>价值观 / 宪法与哲学</th><td>Amanda Askell；Joe Carlsmith；Harvey Lederman；Taylor Sorensen；Ben Levinstein</td></tr>
+    </table>
+
+    <h2 id="companies">公司版图</h2>
+    <table class="kv">
+      <tr><th>Frontier Model</th><td>Cohere / OAI / Mistral AI / TML</td></tr>
+      <tr><th>Physical &amp; Defense</th><td>Waymo；Skild AI</td></tr>
+      <tr><th>Infra</th><td>VAST Data；Fireworks</td></tr>
+      <tr><th>Neocloud</th><td>Crusoe / Fluidstack / Nscale</td></tr>
+    </table>
+    <p class="quote">Mercor as the Evaluation Management System enterprises rely on to organize human intelligence, evaluate models, and allocate inference spend.</p>
+
+    <h2 id="labs">研究机构</h2>
+    <ul class="links" id="labs-list"></ul>
+
+    <h2 id="roadmap">AI Safety Opportunities｜AI 安全资源与项目路线图</h2>
+    <p class="lead">按照原图 Stage 0–3 的顺序整理，保留英文名称及中文介绍，优先链接至官方网站、课程页面和项目申请入口。带状态标记的项目，资格与申请情况见「课程」「申请」两个分区。</p>
+    <div id="roadmap-body"></div>
+
+    <h2 id="dirs">Additional Resource Directories｜补充资源汇总平台</h2>
+    <p class="lead">以下不在原图中，是适合长期查找 AI 安全和治理机会的资源。</p>
+    <ul class="links" id="dirs-list"></ul>
+
+    <h2 id="verify">核实说明</h2>
+    <p>绝大多数具名项目已匹配官网或官方项目页面。Navigators Incubator 未找到可靠的对应链接；BASE 治理方向和 SE-Asia gov fellowship 使用相关机构入口，尚未确认完全对应。部分项目已经结束当期招生，链接可用于了解项目及关注下一轮申请。</p>
+    <p id="verify-extra"></p>
+  </div>
+</section>
+
+<!-- ===================== 知识 ===================== -->
+<section class="view" id="v-know" hidden>
+  <div class="panel doc">
+    <nav class="toc" id="toc-know"></nav>
+
+    <h2 id="terms">术语与零散笔记</h2>
+    <ul>
+      <li><b>SOTA model</b> = state of the art。</li>
+      <li><b>RLHF &amp; RLCD</b>：RLCD = Reinforcement Learning from Contrastive Distillation。</li>
+      <li><b>不同的储存格式</b>：JSON / JSONL vs. <code>.idx</code> + <code>.bin</code>。</li>
+      <li><b>AGI 分级</b><span class="todo">待补充</span></li>
+    </ul>
+
+    <h2 id="papers">论文</h2>
+    <ol class="papers">
+      <li><a href="https://arxiv.org/abs/1603.02754" target="_blank" rel="noopener">XGBoost</a><span>XGBoost: A Scalable Tree Boosting System（Chen &amp; Guestrin, 2016）</span></li>
+      <li><a href="https://arxiv.org/abs/1409.0575" target="_blank" rel="noopener">ImageNet</a><span>ImageNet Large Scale Visual Recognition Challenge（Russakovsky et al., 2015）；数据集原文 ImageNet: A Large-Scale Hierarchical Image Database（Deng et al., 2009）</span></li>
+      <li><a href="https://papers.nips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html" target="_blank" rel="noopener">AlexNet</a><span>ImageNet Classification with Deep Convolutional Neural Networks（Krizhevsky, Sutskever &amp; Hinton, 2012）</span></li>
+      <li><a href="https://www.nature.com/articles/nature14539" target="_blank" rel="noopener">Deep Learning</a><span>Deep learning（LeCun, Bengio &amp; Hinton, Nature 2015）</span></li>
+      <li><a href="https://arxiv.org/abs/1409.1556" target="_blank" rel="noopener">VGG</a><span>Very Deep Convolutional Networks for Large-Scale Image Recognition（Simonyan &amp; Zisserman, 2014）</span></li>
+      <li><a href="https://arxiv.org/abs/1706.03762" target="_blank" rel="noopener">Transformer</a><span>Attention Is All You Need（Vaswani et al., 2017）</span></li>
+      <li><a href="https://doi.org/10.1162/neco.1997.9.8.1735" target="_blank" rel="noopener">LSTM</a><span>Long Short-Term Memory（Hochreiter &amp; Schmidhuber, 1997）</span></li>
+      <li><a href="https://arxiv.org/abs/1412.6980" target="_blank" rel="noopener">Adam</a><span>Adam: A Method for Stochastic Optimization（Kingma &amp; Ba, 2014）</span></li>
+      <li><a href="https://doi.org/10.1023/A:1010933404324" target="_blank" rel="noopener">Random Forests</a><span>Random Forests（Breiman, 2001）</span></li>
+      <li><a href="https://arxiv.org/abs/1512.03385" target="_blank" rel="noopener">ResNet</a><span>Deep Residual Learning for Image Recognition（He et al., 2015）</span></li>
+    </ol>
+
+    <h2 id="data">训练数据三要素：轨迹 · 奖励 · 环境</h2>
+    <p><b>轨迹</b>指 Traces，是任务分布、格式、风格、长度与成功率分布，多用于做 SFT 训练；<b>奖励</b>指的奖励数据或叫做奖励信号，作为 ground truth annotation 使用在 RL 训练中；<b>环境</b>指 Environment，包含沙盒或模拟系统、任务、判分程序，多用在 RL 中。</p>
+
+    <h3>轨迹</h3>
+    <p>按照来源，Traces 由模型生成和真人操作构成。</p>
+    <ul>
+      <li><b>模型生成</b>的 traces 数据就是广为人知的所谓“蒸馏”主要使用的数据，能够让目标模型通过拟合 SOTA 模型的推理轨迹、思维链、Agent 轨迹，低成本、高速度地提升表现。</li>
+      <li><b>真人操作</b>的轨迹数据则是人工轨迹、操作轨迹、示范数据，通常为真人在真实软件里完成任务的操作记录，要求真实的办公场景和真实从业者发生的数据，广泛存在于各大生活、办公类 app 中。该数据难以通过模型合成，获取难度也较高。</li>
+    </ul>
+    <p>但是按照这个方法训练出来的模型也有一个弊端，即难以完全收获与被学习模型同一级别的表现。蒸馏的关键在于两点，第一是如何获得包含完整推理过程的数据；第二是问什么题（覆盖哪些能力、难度怎么分布）、怎么筛选输出（判分程序的设计，即奖励）、不同来源的数据怎么配比、选哪个模型当老师。</p>
+    <p>此外，今天合格的训练数据，半年后可能只有一成还有用。轨迹类数据贬值尤其快，这也是模型厂下半年从买轨迹转向买环境的原因之一。</p>
+
+    <h3>奖励</h3>
+    <p>按形态，奖励数据主要有三种：</p>
+    <ul>
+      <li><b>参考答案（ground truth）</b>：题目对应的标准答案，模型的输出和它比对，判断对错。</li>
+      <li><b>评分细则（rubric）</b>：把答案拆成多条可判断的检查项并逐条打分。适用于没有唯一答案的任务，例如写作场景。</li>
+      <li><b>偏好对比</b>：同一问题的两个回答，标注哪个更好，多用于训练奖励模型（RLHF、RLCD 等）。</li>
+    </ul>
+    <p>按能否自动验证，奖励数据的生产难度差别很大。数学、代码这类领域的答案可以用程序校验，成本较低。法律、金融、医疗、写作这类领域没有唯一答案，参考答案和评分细则需要行业专家来写，有的任务细则可拆出四五十条甚至上百条，每一条是否合理都要专家判断。</p>
+    <p>奖励也可以由模型生成，即 LLM as judge，但在专家领域效果有差距。Scale 的研究人员发现，用专家和强模型写的参考答案搭出的检查清单式细则，训出的模型明显好于纯 AI 生成的细则。</p>
+    <p>奖励数据的门槛主要在两处。一是<b>出题</b>，题目要落在模型时对时错的区间，全对或全错的题提供不了训练信号，业内一般要求模型的通过率至少约 2%–3%，或 64 到 128 次尝试里至少成功一次。二是<b>质检</b>，同一份细则交给不同专家打分，结果要能对得上，出现分歧就要修改标准；有数据公司创始人表示，找专家不难，难在管理专家和做质检。细则写得粗糙，模型还会钻规则的空子拿到高分，却没有真正学会。</p>
+    <p>国内新一代数商所说的“专家数据”业务大部分落在这一类。国内专家的时薪约为美国同类的 30%，这是国内数商在这类业务上的一项实际优势。</p>
+
+    <h3>环境</h3>
+    <p>环境可以理解为给模型准备的练习场。一套环境由三部分组成：一件模型要完成的任务；一套供它操作的系统，即沙盒或模拟系统；以及判断它做得怎样的判分程序。沙盒与真实业务隔离，能反复试错，每次练习后恢复到初始状态，还能多批任务并行。</p>
+    <p>环境和轨迹的区别在于能否交互，环境是动态的，而轨迹是静态的。按模拟的对象，环境大致分为编程环境、网站与应用的复刻（UI gyms）和企业软件的仿真。</p>
+    <p>环境的价格跨度很大。据 Epoch AI，单个任务多数在 200 到 2000 美元，复杂的软件工程任务可到约 2 万美元；一个网站复刻约 2 万美元，Slack 这类产品的高保真复刻可到约 30 万美元。</p>
+    <p>做好一个环境的难点主要有三处：</p>
+    <ul>
+      <li><b>防止模型钻空子</b>：受访者普遍把“防止奖励作弊”（reward hacking）列为首要的质量标准，即模型找到绕过判分规则拿高分的捷径。</li>
+      <li><b>判分程序难写对</b>：很多解法都能通过单元测试，但工程质量高低不同。但市面上不少网站复刻 bug 很多，存在大量没用的劣质环境。</li>
+      <li><b>要有真实数据打底</b>：纯合成的环境会生成前后对不上账的数据，需要先采购真实企业的脱敏数据作为种子。</li>
+    </ul>
+    <p>环境的供给方有三类：</p>
+    <ul>
+      <li><b>模型厂自建。</b>近期模型厂自建明显增多，原因包括省掉供应商的利润、对训练重点保密，以及自身在部分领域有专长。</li>
+      <li><b>国内的新一代训练环境公司</b>也在这条线上。和轨迹相比，单个环境交付的是代码，生产方法几乎透明，容易被买方看懂和复刻；真正难复制的，是真实种子数据、防作弊的迭代经验，以及在旧环境被模型做穿后持续推出新环境的速度。</li>
+      <li><b>新一代数商</b>收入增长迅猛，一个重要原因是满足了模型厂的这些需求：专家网络和质检体系难以复制，成本低于内部自建，更新速度快于买方自建，能持续交付足量的数据。</li>
+    </ul>
+
+    <h2 id="map">AI 研究方向速览（吐槽版）</h2>
+    <h3>算力与训练层面</h3>
+    <dl class="gloss">
+      <dt>Scaling</dt><dd>从堆参数变成堆显卡、堆算力，“卷到世界尽头全凭钞能力够不够顶”</dd>
+      <dt>后训练</dt><dd>奖励函数写得好叫智能涌现，写得不好叫模型精准钻漏洞</dd>
+      <dt>小模型、蒸馏、量化</dt><dd>论文不够性感，但真正大规模挣钱的可能恰恰是这帮研究怎么省钱的人</dd>
+    </dl>
+    <h3>模型能力与架构</h3>
+    <dl class="gloss">
+      <dt>Reasoning</dt><dd>很多论文的核心创新，就是让模型多说几千字</dd>
+      <dt>多模态</dt><dd>终于不只会识字了，能看见图了，至于能不能看懂不好说</dd>
+      <dt>具身智能</dt><dd>PPT 里已经通用机器人了，实验室里还在跟一个销钉死磕</dd>
+      <dt>Transformer 替代架构</dt><dd>年年都有 Transformer 杀手，Transformer 每年都活得很好</dd>
+    </dl>
+    <h3>应用与系统层面</h3>
+    <dl class="gloss">
+      <dt>Agent</dt><dd>上限是数字员工，下限就是调了个 API</dd>
+      <dt>Multi-agent</dt><dd>一个模型会胡说八道怎么办？找五个模型一起胡说八道</dd>
+      <dt>RAG</dt><dd>2026 年了还在研究怎么切 Chunk，多少有点时代的眼泪了</dd>
+      <dt>GraphRAG</dt><dd>接了 Neo4j，所以我们有知识了，开智了</dd>
+      <dt>Long Context</dt><dd>把图书馆搬进考场，等于我已经看过了</dd>
+      <dt>Memory</dt><dd>研究了半天 Agent，最后发现数据库还是挺好用，行，那数据库就改名叫长期记忆</dd>
+      <dt>World Model</dt><dd>开局一个筐，啥都往里装，装啥了你别管，就问齐不齐全</dd>
+      <dt>合成数据</dt><dd>AI 出题、AI 答题、AI 判卷，只要裁判没跟着一起犯错，就是闭环</dd>
+      <dt>MoE</dt><dd>大模型终于学会了现代企业管理，养一堆专家，每次只让少数人干活</dd>
+    </dl>
+
+    <h2 id="frontier">AI Safety 前沿</h2>
+    <p>AI safety 现在已知攻击规则拦截、固定特征检测的工作已经很难了。前沿的是：</p>
+    <ol>
+      <li><b>物理对抗样本泛化防御</b>，平衡防御强度和正常模型性能</li>
+      <li><b>大模型越狱后门检测</b>，通过激活异常分析定位恶意输入与隐藏后门</li>
+      <li><b>自适应动态安全免疫</b>，自主归纳新型攻击特征，动态迭代防御</li>
+    </ol>
+    <ul class="links" id="arxiv-list"></ul>
+
+    <h2 id="areas">研究方向</h2>
+    <h3>治理与政策</h3>
+    <ul>
+      <li>AI infra and compute governance</li>
+      <li>Technology Sovereignty &amp; Transnational AI Governance</li>
+      <li>LLM Eval &amp; Sociotechnical Auditing</li>
+    </ul>
+    <h3>Research areas</h3>
+    <ul>
+      <li>Safety Evaluation and benchmark development for frontier model and agent safety</li>
+      <li>Alignment Training for frontier model capabilities</li>
+      <li>Automated Red Teaming</li>
+      <li>Monitorability of model capabilities and behavior</li>
+      <li>Interpretability of model behavior</li>
+      <li>Safety and alignment data synthesis and agent environment development</li>
+      <li>Preparedness for future model risks</li>
+    </ul>
+
+    <h2 id="bench">基准测试与评估</h2>
+    <p><b>Benchmarks</b>：</p>
+    <ul class="links" id="bench-list"></ul>
+    <p><b>现在的基准测试不够公平。</b>常见的模型排行榜只给一个分数，却没说明模型花了多少时间、用了多少 token 或成本。Noam 认为，应该在相同预算下比较模型，或者展示“算力投入增加时，表现如何变化”。<span class="src">来源：AI 播客索引</span></p>
+    <p><b>这也影响安全评估。</b>模型在更大的推理预算下，可能更擅长完成复杂任务，包括有风险的任务。因此，安全测试需要说明给了模型多少时间和算力，不能只测一次就下结论。</p>
+  </div>
+</section>
+
+<!-- ===================== 课程 / 申请 ===================== -->
+<section class="view" id="v-list" hidden>
+  <div class="panel">
+    <div class="bar">
+      <label class="search"><svg class="i"><use href="#i-search"/></svg>
+        <input type="search" id="q" placeholder="搜索项目、机构、地点、资格，中英文均可" autocomplete="off"></label>
+      <label class="select" title="排序"><svg class="i"><use href="#i-sort"/></svg>
+        <select id="sort">
+          <option value="deadline">截止时间最近</option>
+          <option value="stage">按阶段</option>
+          <option value="name">按名称</option>
+        </select></label>
+    </div>
+    <div class="bar2 tracks">
+      <div class="seg" id="track" role="group" aria-label="方向">
+        <button type="button" data-v="all" aria-pressed="true">全部方向</button>
+        <button type="button" data-v="tech" aria-pressed="false">技术研究</button>
+        <button type="button" data-v="policy" aria-pressed="false">政策与治理</button>
+        <button type="button" data-v="general" aria-pressed="false">综合·运营·传播</button>
+        <button type="button" data-v="founding" aria-pressed="false">创业·资助</button>
+      </div>
+    </div>
+    <div class="bar2">
+      <div class="seg" id="stage" role="group" aria-label="阶段"></div>
+      <div class="seg" id="avail" role="group" aria-label="申请状态">
+        <button type="button" data-v="all" aria-pressed="true">全部状态</button>
+        <button type="button" data-v="open" aria-pressed="false" title="正在开放申请、滚动申请或随时可学">可申请</button>
+        <button type="button" data-v="starred" aria-pressed="false">星标</button>
+      </div>
+    </div>
+  </div>
+  <div class="count"><span><span id="count"></span><span class="phd-note" id="phd-note"></span></span><span id="checked"></span></div>
+  <div class="list" id="list"><div class="empty">正在加载…</div></div>
+</section>
+
+</main>
+
+<button class="to-top" id="to-top" type="button" title="回到顶部" aria-label="回到顶部"><svg class="i"><use href="#i-top"/></svg></button>
+<script src="app.js"></script>
+</body>
+</html>
