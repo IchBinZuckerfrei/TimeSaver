@@ -18,7 +18,8 @@ Labs and Ndea read their own server-rendered careers pages, doubleAI its site's 
 (`roles.BIG_TECH`) keeps only postings naming AI; every watch-list company, AI or not, keeps all
 its postings (user's rule, 2026-12-22). New companies go in `GROUPS` (and, if renamed, `ORG_ZH`)
 in `docs/ai/app.js`. Board slugs are often not the company name ("Gray Swan
-AI", "mistral.ai", "skildai-careers"): start from the company's careers page. Renamed or merged:
+AI", "mistral.ai", "skildai-careers", Nscale's "nscaleoperationsukltd"): start from the company's
+careers page. Renamed or merged:
 Magic is Longrun, AAI is doubleAI, EvolutionaryScale hires through Biohub (AI departments only),
 Subquadratic is SubQ, Grammarly is Superhuman. Boards added while empty: SSI (its one posting is
 unlisted), Isara, Erebor, Emulate, Arcee AI, OpenEvidence (2026-12-22; its site answers 403).

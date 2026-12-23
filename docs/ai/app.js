@@ -37,8 +37,9 @@ const GROUPS = [
   ["科技大厂（只收 AI 岗位）", ["Google", "Microsoft", "Amazon", "Apple", "ByteDance", "TikTok", "Tencent"]],
   ["其他科技公司", [
     "Anduril", "Applied Intuition", "Baba", "Canva", "ClickHouse", "Crusoe", "Databricks", "Deel",
-    "Discord", "Erebor", "LatchBio", "Merge Labs", "NewLimit", "Notion", "Panthalassa", "Ramp",
-    "Ripple", "Rippling", "Rystad Energy", "Stripe", "Superhuman", "TensorWave", "Verda", "Waymo"
+    "Discord", "Erebor", "Fluidstack", "LatchBio", "Merge Labs", "NewLimit", "Notion", "Nscale",
+    "Panthalassa", "Ramp", "Ripple", "Rippling", "Rystad Energy", "Stripe", "Superhuman",
+    "TensorWave", "VAST Data", "Verda", "Waymo"
   ]],
 ];
 // tracks are assigned by scraper/roles.py; software-engineering titles are not in the data at all
