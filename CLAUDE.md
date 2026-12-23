@@ -16,9 +16,8 @@ touched by the daily run: 信息 / 知识 are static HTML in `docs/kb/index.html
 rendered by `docs/kb/app.js` from `docs/kb/data/kb.json` (`programs`: stage 0–3, track, section
 `courses` / `apply`, status `open|rolling|upcoming|closed|ended|unknown|self`, `deadline`, eligibility,
 `degree`, `phd_required`; `resources`: plain links keyed by name; `people`: the researchers,
-shown as one card with X's own live timeline embed, switched left / right, and an optional `x_list`
-(an X List URL) for a first slide with everybody merged — handles only when a homepage or employer
-page links them, never guessed from the name, and no scraping of X or LinkedIn). 申请 is the first and
+cards by direction with current role, earlier roles and education, only as a homepage, employer page
+or similar source states, doubts in `bio_note`; handles never guessed from the name). 申请 is the first and
 default view. The roadmap (Stage 0–3 × track) and
 the link lists are `ROADMAP` / `LISTS` in `app.js`, matched to `kb.json` by name. Same rules as the
 job tabs: eligibility, degree and dates **only as stated on the official page**, "" otherwise, with

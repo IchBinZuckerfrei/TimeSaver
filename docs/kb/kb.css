@@ -43,27 +43,20 @@
 .gloss dt { font-weight: 600; color: var(--text); }
 .gloss dd { margin: 0; }
 
-/* ---- researchers: one card with X's live timeline, switched left / right ---- */
-.feed { width: min(460px, 100%); margin: 12px 0 10px; border: 1px solid var(--line-2); border-radius: 14px; background: var(--panel);
-  box-shadow: var(--shadow); overflow: hidden; }
-.feed-head { display: flex; align-items: center; gap: 8px; padding: 10px; border-bottom: 1px solid var(--line); }
-.feed-nav { flex: none; width: 36px; height: 36px; border: 1px solid var(--line-2); border-radius: 10px; background: var(--field);
-  color: var(--text-2); font-size: 22px; line-height: 1; cursor: pointer; }
-.feed-nav:hover { border-color: var(--accent); background: var(--accent-soft); color: var(--accent-strong); }
-.feed-who { flex: 1; min-width: 0; line-height: 1.35; }
-.feed-who b { display: block; font-size: 15px; color: var(--text); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.feed-who span { display: block; font-size: 12.5px; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.feed-n { flex: none; font-size: 12.5px; color: var(--faint); font-variant-numeric: tabular-nums; }
-.feed-body { height: 440px; overflow-y: auto; padding: 0 10px; font-size: 13.5px; color: var(--muted); }
-.feed-body .hint { margin: 0; padding: 14px 6px; max-width: none; }
-.feed-links { display: flex; flex-wrap: wrap; gap: 6px 14px; padding: 8px 14px; border-top: 1px solid var(--line); font-size: 13px; }
-.pgroup { margin: 12px 0 5px; font-size: 13.5px; font-weight: 600; color: var(--accent-strong); }
-.pchips { display: flex; flex-wrap: wrap; gap: 6px; }
-.pchip { padding: 3px 11px; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); color: var(--text);
-  font-size: 13.5px; cursor: pointer; text-decoration: none; }
-button.pchip:hover, a.pchip:hover { border-color: var(--accent); color: var(--accent-strong); text-decoration: none; }
-.pchip[aria-pressed=true] { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
-.pchip.none { background: var(--field); color: var(--faint); cursor: default; }
+/* ---- researchers: background cards by direction ---- */
+.pgroup { margin: 18px 0 8px; font-size: 14px; font-weight: 600; color: var(--accent-strong); }
+.pcards { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 10px; }
+.pcard { min-width: 0; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel);
+  font-size: 13.5px; line-height: 1.6; }
+.pcard .pn { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
+.pcard .pn b { font-size: 15.5px; color: var(--text); }
+.pcard .pn a { font-size: 12.5px; font-weight: 400; }
+.pcard .now { margin: 2px 0 0; color: var(--text); }
+.pcard .for { margin: 4px 0 0; color: var(--muted); font-size: 13px; }
+.pcard h5 { margin: 8px 0 1px; font-size: 12px; font-weight: 600; color: var(--faint); }
+.pcard ul { margin: 0; padding-left: 17px; max-width: none; }
+.pcard li { margin: 1px 0; }
+.pcard .caveat { margin: 7px 0 0; color: var(--amber); font-size: 12.5px; }
 
 /* ---- roadmap: Stage 0–3 × track ---- */
 .stage { margin: 16px 0 0; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }

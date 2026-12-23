@@ -1716,7 +1716,20 @@
    "x": "janleike",
    "linkedin": "",
    "site": "https://jan.leike.name",
-   "note": "X 账号链接自本人主页 jan.leike.name；未找到 LinkedIn（主页未列）。"
+   "note": "X 账号链接自本人主页 jan.leike.name；未找到 LinkedIn（主页未列）。",
+   "now": "Anthropic 研究员，2026年初前领导对齐团队，现在 Anthropic 做新项目",
+   "past": [
+    "OpenAI Superalignment 团队联合负责人",
+    "DeepMind 对齐研究员（原型化 RLHF）"
+   ],
+   "education": [
+    "澳大利亚国立大学 强化学习理论博士（导师 Marcus Hutter，论文 Nonparametric General Reinforcement Learning，2016）"
+   ],
+   "known_for": "推动大模型与人类意图对齐，涉及 scalable oversight、character training、constitutional classifiers；入选 TIME 2023、2024 年 AI 最具影响力 100 人。",
+   "bio_note": "来自本人主页；主页未给出各职位起止年份。",
+   "bio_source": [
+    "https://jan.leike.name/"
+   ]
   },
   {
    "name": "Sam Bowman",
@@ -1726,7 +1739,20 @@
    "x": "sleepinyourhat",
    "linkedin": "",
    "site": "https://sleepinyourhat.github.io/",
-   "note": "X 账号链接自本人主页；未找到 LinkedIn。"
+   "note": "X 账号链接自本人主页；未找到 LinkedIn。",
+   "now": "Anthropic 从事 AI 安全研究（具体起始年份未写明）；同时是纽约大学数据科学与计算机科学副教授（长期休假）",
+   "past": [
+    "纽约大学 Alignment Research Group 负责人（2022–2024）",
+    "纽约大学 数据科学与计算机科学副教授（ML² Group、CILVR Lab）"
+   ],
+   "education": [
+    "斯坦福大学 博士（2016，Stanford NLP Group / 语言学系，导师 Chris Potts 与 Chris Manning）"
+   ],
+   "known_for": "早期文本神经网络模型研究，后转向 AI 安全与对齐。",
+   "bio_note": "仅来自本人主页；本科等学历、NYU 任教起始年份主页未写。",
+   "bio_source": [
+    "https://sleepinyourhat.github.io/"
+   ]
   },
   {
    "name": "Evan Hubinger",
@@ -1736,7 +1762,19 @@
    "x": "EvanHub",
    "linkedin": "",
    "site": "https://www.alignmentforum.org/users/evhub",
-   "note": "X 句柄仅来自第三方（Wikidata/LongtermWiki），未能打开 X 本人页面；其主页 evhub.github.io 仅跳转到 Alignment Forum，无社交链接。未找到 LinkedIn。"
+   "note": "X 句柄仅来自第三方（Wikidata/LongtermWiki），未能打开 X 本人页面；其主页 evhub.github.io 仅跳转到 Alignment Forum，无社交链接。未找到 LinkedIn。",
+   "now": "Anthropic 研究科学家，对齐压力测试（Alignment Stress-Testing）团队负责人",
+   "past": [
+    "MIRI 研究员（theoretical alignment）",
+    "OpenAI（EA Forum 个人资料列为曾任职，具体职位与年份未核实）"
+   ],
+   "education": [],
+   "known_for": "Risks from Learned Optimization（论文，MIRI 期间）、Sleeper Agents、Sycophancy to Subterfuge 等 model organisms of misalignment 研究。",
+   "bio_note": "来自搜索结果摘要，未直接打开 EA Forum 页面（429）；教育背景、各职位年份未找到可靠来源。",
+   "bio_source": [
+    "https://www.far.ai/events/sessions/evan-hubinger-alignment-stress-testing-at-anthropic",
+    "https://axrp.net/episode/2024/12/01/episode-39-evan-hubinger-model-organisms-misalignment.html"
+   ]
   },
   {
    "name": "Roger Grosse",
@@ -1746,7 +1784,23 @@
    "x": "",
    "linkedin": "",
    "site": "https://www.cs.toronto.edu/~rgrosse/",
-   "note": "主页无任何社交链接；CIFAR 页面出现 rogergrosse 但未标明平台，故未采用。"
+   "note": "主页无任何社交链接；CIFAR 页面出现 rogergrosse 但未标明平台，故未采用。",
+   "now": "多伦多大学计算机科学副教授（Schwartz Reisman Chair，Canada CIFAR AI Chair，Vector Institute 创始成员）；Anthropic 对齐科学团队技术人员（训练数据归因）",
+   "past": [
+    "多伦多大学 博士后（Vector Institute 简介；2015 年获 NSERC Banting 博士后奖学金）"
+   ],
+   "education": [
+    "MIT 计算机科学博士（2014，据 IAS 简介；Vector 简介称师从 Bill Freeman 与 Josh Tenenbaum）",
+    "斯坦福大学 计算机科学硕士",
+    "斯坦福大学 符号系统（Symbolic Systems）学士"
+   ],
+   "known_for": "神经网络训练动力学（二阶优化、超参数调优、不确定性估计），近年转向 AI 对齐，包括用训练数据归因追溯模型行为。",
+   "bio_note": "MIT 博士年份与导师来自搜索结果摘要（IAS、Vector），未直接打开；Anthropic 任职起始年份未找到。",
+   "bio_source": [
+    "https://www.cs.toronto.edu/~rgrosse/",
+    "https://cifar.ca/bios/roger-grosse/",
+    "https://vectorinstitute.ai/team/roger-grosse/"
+   ]
   },
   {
    "name": "Pavel Izmailov",
@@ -1756,7 +1810,27 @@
    "x": "Pavel_Izmailov",
    "linkedin": "",
    "site": "https://izmailovpavel.github.io",
-   "note": "X 链接自本人主页；主页未列 LinkedIn，搜索也未找到可靠的。"
+   "note": "X 链接自本人主页；主页未列 LinkedIn，搜索也未找到可靠的。",
+   "now": "Anthropic 研究员；纽约大学 Tandon 计算机科学与工程系助理教授（Courant CS 兼职）",
+   "past": [
+    "xAI（短期，年份未写明）",
+    "OpenAI（推理与 superalignment 团队；参与 o1 与 weak-to-strong generalization，年份未写明）",
+    "Google Brain（2022 夏，实习）",
+    "Google（2021年6月–2022年2月，研究实习/学生研究员）",
+    "Google AI（2020 夏，实习）",
+    "Amazon AWS Palo Alto（2019 夏，研究实习）"
+   ],
+   "education": [
+    "纽约大学 计算机科学博士（2023 答辩，导师 Andrew Gordon Wilson）",
+    "康奈尔大学 运筹学与信息工程博士生（2017–2019，获硕士后转入 NYU）",
+    "莫斯科国立大学（Lomonosov）应用数学与计算机科学学士（Bayesian Methods Research Group，年份未写明）"
+   ],
+   "known_for": "weak-to-strong generalization（2023）、Stochastic Weight Averaging / SWAG / mode connectivity、ICML 2022 Outstanding Paper（Bayesian model selection）。",
+   "bio_note": "来自本人主页与 bio 页；OpenAI、xAI、Anthropic 各段年份未写明，先后顺序未确认。",
+   "bio_source": [
+    "https://izmailovpavel.github.io/",
+    "https://izmailovpavel.github.io/bio.html"
+   ]
   },
   {
    "name": "Daniel Ziegler",
@@ -1766,7 +1840,16 @@
    "x": "",
    "linkedin": "",
    "site": "",
-   "note": "未核实。聚合站 me.sh 显示 Anthropic 技术人员（前 OpenAI、Redwood），并列出两个 LinkedIn 候选（linkedin.com/in/daniel-ziegler-b4b61882 与 /in/daniel-m-ziegler），无法确认，故留空；未找到 X 与主页。"
+   "note": "未核实。聚合站 me.sh 显示 Anthropic 技术人员（前 OpenAI、Redwood），并列出两个 LinkedIn 候选（linkedin.com/in/daniel-ziegler-b4b61882 与 /in/daniel-m-ziegler），无法确认，故留空；未找到 X 与主页。",
+   "now": "",
+   "past": [],
+   "education": [],
+   "known_for": "",
+   "bio_note": "未核实。me.sh 聚合页仅称其为 OpenAI Alignment 团队 ML 工程师、就读 MIT（无学位/年份），且内容含大量套话；未找到 Anthropic 或 Redwood Research 的直接来源。因此 now/past/education 留空。",
+   "bio_source": [
+    "https://arxiv.org/abs/1909.08593",
+    "https://me.sh/profile/daniel-ziegler-d410d913"
+   ]
   },
   {
    "name": "Chris Olah",
@@ -1776,7 +1859,23 @@
    "x": "ch402",
    "linkedin": "",
    "site": "https://colah.github.io",
-   "note": "X 链接自本人主页 colah.github.io；主页无 LinkedIn。"
+   "note": "X 链接自本人主页 colah.github.io；主页无 LinkedIn。",
+   "now": "Anthropic 联合创始人，可解释性研究负责人",
+   "past": [
+    "OpenAI 可解释性团队负责人（2018–2020）",
+    "Distill 联合创始人（2017）",
+    "Google Brain 实习生起、后任研究科学家（2015–2018）"
+   ],
+   "education": [
+    "多伦多大学 数学（读了一年后离开）",
+    "Thiel Fellowship（2012）"
+   ],
+   "known_for": "神经网络可解释性：DeepDream（与 Alexander Mordvintsev）、Feature Visualization、Circuits、Distill；博客 Understanding LSTM Networks。",
+   "bio_note": "生平来自维基百科；Anthropic 2021 年联合创立。",
+   "bio_source": [
+    "https://en.wikipedia.org/wiki/Chris_Olah",
+    "https://colah.github.io"
+   ]
   },
   {
    "name": "Jack Lindsey",
@@ -1786,7 +1885,19 @@
    "x": "Jack_W_Lindsey",
    "linkedin": "",
    "site": "",
-   "note": "X 句柄仅来自搜索结果中的 Digg 镜像帖子，未能直接验证，可信度中等；未找到个人主页或 LinkedIn。"
+   "note": "X 句柄仅来自搜索结果中的 Digg 镜像帖子，未能直接验证，可信度中等；未找到个人主页或 LinkedIn。",
+   "now": "Anthropic 可解释性团队下 Model Psych 团队负责人（约 2024 年加入）",
+   "past": [],
+   "education": [
+    "哥伦比亚大学 Center for Theoretical Neuroscience 博士（计算神经科学）"
+   ],
+   "known_for": "Persona vectors、sparse crosscoders / model diffing，Open Problems in Mechanistic Interpretability 共同作者，研究模型内省与情绪表征。",
+   "bio_note": "均来自搜索结果摘要与第三方简介，未打开原页面；加入 Anthropic 之前的经历未找到。",
+   "bio_source": [
+    "https://www.niskanencenter.org/ai-psychology-with-jack-lindsey/",
+    "https://www.alphaxiv.org/@jack-lindsey",
+    "https://matsprogram.org/mentor/lindsey"
+   ]
   },
   {
    "name": "Trenton Bricken",
@@ -1796,7 +1907,22 @@
    "x": "TrentonBricken",
    "linkedin": "",
    "site": "http://www.trentonbricken.com/",
-   "note": "X 与主页均来自本人网站；其主页未列 LinkedIn。"
+   "note": "X 与主页均来自本人网站；其主页未列 LinkedIn。",
+   "now": "Anthropic Alignment Science 团队技术人员（Member of Technical Staff），研究让 Claude 自动审计并检测错位",
+   "past": [
+    "哈佛医学院 Debora Marks 实验室（深度学习用于蛋白质设计；参与 IARPA Fun GCAT 与 DARPA Biostasis）",
+    "杜克大学 Michael Lynch 实验室（用机器学习设计 CRISPR 向导 RNA，一年）",
+    "加州大学伯克利 Redwood Center for Theoretical Neuroscience 访问研究员"
+   ],
+   "education": [
+    "哈佛大学 系统生物学博士（Kreiman Lab，NSF 研究生奖学金，2025年3月答辩）",
+    "杜克大学 本科（自主设计专业 Minds and Machines，2020年5月毕业，Robertson Scholar）"
+   ],
+   "known_for": "sparse distributed memory、dictionary learning / monosemanticity、model diffing 与对齐审计。",
+   "bio_note": "来自本人主页；各段实验室经历年份未写明。",
+   "bio_source": [
+    "http://www.trentonbricken.com/"
+   ]
   },
   {
    "name": "Emmanuel Ameisen",
@@ -1806,7 +1932,20 @@
    "x": "mlpowered",
    "linkedin": "https://www.linkedin.com/in/ameisen",
    "site": "",
-   "note": "X 与 LinkedIn 来自 Lenny's Newsletter 播客页面的嘉宾链接（搜索结果摘要），未直接打开个人页面；X 句柄 mlpowered 也与其书名吻合。未找到个人主页。"
+   "note": "X 与 LinkedIn 来自 Lenny's Newsletter 播客页面的嘉宾链接（搜索结果摘要），未直接打开个人页面；X 句柄 mlpowered 也与其书名吻合。未找到个人主页。",
+   "now": "Anthropic 可解释性研究（电路追踪 circuit tracing 的主要作者）",
+   "past": [
+    "Anthropic 早期做模型微调（训练 Claude 的编程与工具使用能力）",
+    "Stripe 资深机器学习工程师（Staff Machine Learning Engineer）",
+    "Insight Data Science AI 项目负责人（指导 100 多个机器学习项目）"
+   ],
+   "education": [],
+   "known_for": "Circuit Tracing: Revealing Computational Graphs in Language Models（2025，第一核心贡献者）与 On the Biology of a Large Language Model；著有 O'Reilly《Building Machine Learning Powered Applications》。",
+   "bio_note": "来自搜索结果摘要（O'Reilly 作者页等），未打开原页面；年份与教育背景未找到。",
+   "bio_source": [
+    "https://www.oreilly.com/people/emmanuel-ameisen/",
+    "https://www.latent.space/p/circuit-tracing"
+   ]
   },
   {
    "name": "Samuel Marks",
@@ -1816,7 +1955,22 @@
    "x": "saprmarks",
    "linkedin": "https://www.linkedin.com/in/samuel-marks-3211b134a",
    "site": "https://scholar.google.com/citations?user=fW7yK10AAAAJ&hl=en",
-   "note": "X、LinkedIn、Scholar 均来自 MATS 导师页面 matsprogram.org/mentor/marks；未见独立个人主页。"
+   "note": "X、LinkedIn、Scholar 均来自 MATS 导师页面 matsprogram.org/mentor/marks；未见独立个人主页。",
+   "now": "Anthropic Alignment Science 团队 Cognitive Oversight 子团队负责人（Member of Technical Staff）",
+   "past": [
+    "Northeastern University 博士后（与 David Bau 合作，机制可解释性）",
+    "Thinking Machines（仅见 X 镜像页称曾任职，未核实）"
+   ],
+   "education": [
+    "哈佛大学 数学博士（2023年5月，导师 Mark Kisin，p-adic Hodge theory 与 prismatic cohomology）"
+   ],
+   "known_for": "AI control 与监控、misalignment science、LLM 可解释性（据 MATS 导师页）。",
+   "bio_note": "具体代表论文未核实，known_for 仅概括研究方向；Thinking Machines 一项来自第三方镜像；搜索到的 LinkedIn（Google 工程师）是同名他人，勿用。",
+   "bio_source": [
+    "https://people.math.harvard.edu/~smarks",
+    "https://www.matsprogram.org/mentor/marks",
+    "https://www.matsprogram.org/alumni/sam-marks"
+   ]
   },
   {
    "name": "Arthur Conmy",
@@ -1826,7 +1980,22 @@
    "x": "ArthurConmy",
    "linkedin": "",
    "site": "https://arthurconmy.github.io/",
-   "note": "X 与 Scholar 来自本人主页；主页与 alphaXiv 均未列 LinkedIn。"
+   "note": "X 与 Scholar 来自本人主页；主页与 alphaXiv 均未列 LinkedIn。",
+   "now": "Anthropic 技术人员（Member of Technical Staff），负责对齐训练中的新模型（2026 年加入）",
+   "past": [
+    "Google DeepMind 高级研究工程师（2023–2026；Gemini 后训练、probes、sparse autoencoders、Gemma Scope）",
+    "Redwood Research（2022–2023，早期机制可解释性：IOI in GPT-2 Small、ACDC）",
+    "Meta 软件工程实习（2021）",
+    "MATS 导师（自 MATS 6.0 起）"
+   ],
+   "education": [
+    "剑桥大学 Trinity College 数学（一等荣誉）"
+   ],
+   "known_for": "机制可解释性：GPT-2 Small 中的 IOI 电路、ACDC 自动电路发现、Gemma Scope。",
+   "bio_note": "来自本人主页。",
+   "bio_source": [
+    "https://arthurconmy.github.io/"
+   ]
   },
   {
    "name": "Ben Hawkes",
@@ -1836,7 +2005,19 @@
    "x": "benhawkes",
    "linkedin": "",
    "site": "",
-   "note": "X 仅来自搜索结果称维基百科 Ben Hawkes 条目外链 x.com/benhawkes，未打开 X 验证；媒体报道称其加入 Anthropic 前沿红队。blog.isosceles.com 为其前公司站点，未采用。未找到 LinkedIn。"
+   "note": "X 仅来自搜索结果称维基百科 Ben Hawkes 条目外链 x.com/benhawkes，未打开 X 验证；媒体报道称其加入 Anthropic 前沿红队。blog.isosceles.com 为其前公司站点，未采用。未找到 LinkedIn。",
+   "now": "Anthropic 前沿红队（Frontier Red Team）网络安全方向负责人（2026 年加入）",
+   "past": [
+    "Google 安全研究员（超过 12 年，其中近 7 年为 Project Zero 负责人/经理）",
+    "Google 产品发布安全团队"
+   ],
+   "education": [],
+   "known_for": "Google Project Zero 负责人，发现 Adobe Flash、Microsoft Office、iOS、Linux 内核等大量漏洞（2019 年报告 iPhone 麦克风相关漏洞）。",
+   "bio_note": "教育背景未找到；加入 Anthropic 的信息来自媒体报道（搜索摘要）。",
+   "bio_source": [
+    "https://en.wikipedia.org/wiki/Ben_Hawkes",
+    "https://www.benzinga.com/node/62087283"
+   ]
   },
   {
    "name": "Ethan Perez",
@@ -1846,7 +2027,23 @@
    "x": "EthanJPerez",
    "linkedin": "https://www.linkedin.com/in/ethanjperez/",
    "site": "https://ethanperez.net",
-   "note": "X、LinkedIn、Scholar 均链接自本人主页 ethanperez.net。"
+   "note": "X、LinkedIn、Scholar 均链接自本人主页 ethanperez.net。",
+   "now": "Anthropic 对齐团队负责人（Head of Alignment）",
+   "past": [
+    "DeepMind",
+    "Facebook AI Research（Meta AI Research）",
+    "蒙特利尔大学",
+    "Uber",
+    "Google"
+   ],
+   "education": [
+    "纽约大学 博士（导师 Kyunghyun Cho 与 Douwe Kiela，NSF 与 Open Philanthropy 资助）"
+   ],
+   "known_for": "带队开发 Constitutional Classifiers；参与 Retrieval-Augmented Generation（RAG）并提出 Automated Red Teaming；ICML 2024 最佳论文（debate 相关）；Forbes 30 Under 30（AI）。",
+   "bio_note": "来自本人主页；以上过往雇主主页未写年份与顺序，故按原样列出。",
+   "bio_source": [
+    "https://ethanperez.net"
+   ]
   },
   {
    "name": "Logan Graham",
@@ -1856,7 +2053,23 @@
    "x": "logangraham",
    "linkedin": "https://linkedin.com/in/logangraham",
    "site": "https://logangraham.xyz",
-   "note": "X 与 LinkedIn 均链接自本人主页 logangraham.xyz。"
+   "note": "X 与 LinkedIn 均链接自本人主页 logangraham.xyz。",
+   "now": "Anthropic 前沿红队负责人（据国会听证简介，自 2022年11月起）",
+   "past": [
+    "英国首相科技特别顾问（仅 alphaxiv 页称，且该页标注未验证；本人主页也列出）",
+    "Google X（本人主页称参与一个 moonshot 项目；第三方称 2019 年初 AI Resident）"
+   ],
+   "education": [
+    "牛津大学 D.Phil（2015–2020，国会简介称工程科学，其他来源称机器学习）",
+    "罗德奖学金（2015）"
+   ],
+   "known_for": "创建并领导 Anthropic Frontier Red Team，研究网络安全、生物安全与模型自主性风险。",
+   "bio_note": "政府顾问与 Google X 经历仅见本人主页和第三方页面，国会简介未提；各来源学位专业不一致。",
+   "bio_source": [
+    "https://logangraham.xyz",
+    "https://www.congress.gov/119/meeting/house/118723/witnesses/HHRG-119-HM08-Bio-GrahamPhDL-20251217.pdf",
+    "https://www.alphaxiv.org/@logan-graham"
+   ]
   },
   {
    "name": "Jon Bottarini",
@@ -1866,7 +2079,15 @@
    "x": "",
    "linkedin": "",
    "site": "",
-   "note": "未核实：多次搜索没有找到与 Anthropic 或 AI 安全相关的任何结果，无法确认此人，也未猜测账号。"
+   "note": "未核实：多次搜索没有找到与 Anthropic 或 AI 安全相关的任何结果，无法确认此人，也未猜测账号。",
+   "now": "",
+   "past": [],
+   "education": [],
+   "known_for": "",
+   "bio_note": "未核实。仅找到 infocondb 讲者简介称同名者为 Google 项目经理（Android 安全）、曾在 HackerOne 负责联邦政府赏金项目（Hack the Pentagon）；无法确认与 Anthropic / AI 安全名单中的是否为同一人，故不填。",
+   "bio_source": [
+    "https://infocondb.org/presenter/jon-bottarini"
+   ]
   },
   {
    "name": "Chris Rohlf",
@@ -1876,7 +2097,23 @@
    "x": "chrisrohlf",
    "linkedin": "https://www.linkedin.com/in/chrisrohlf",
    "site": "https://secure.dev/",
-   "note": "X、LinkedIn 链接自本人博客 secure.dev（署名 Chris Rohlf，博客名 Root Cause by struct）；页面未写明现任雇主，故 org 留空，是否在 Anthropic 需另行确认。"
+   "note": "X、LinkedIn 链接自本人博客 secure.dev（署名 Chris Rohlf，博客名 Root Cause by struct）；页面未写明现任雇主，故 org 留空，是否在 Anthropic 需另行确认。",
+   "now": "某前沿 AI 实验室研究员，专注网络安全（本人简历页未写公司名；是否为 Anthropic 未确认）",
+   "past": [
+    "Meta 安全工程师（据 2025 年播客简介）",
+    "乔治城大学 CSET 非驻校研究员（CyberAI 项目）",
+    "美国国防部（本人简历页，职位与年份未写）",
+    "自己创办并出售一家公司（名称未写）",
+    "Black Hat 评审委员会成员（2012–2021）"
+   ],
+   "education": [],
+   "known_for": "2003 年起从事网络安全（漏洞研究、利用与软件工程）；研究 AI 与网络安全、模型权重安全；文章 Memory Safety: An Explainer（CSET，2023）。",
+   "bio_note": "Meta 一项来自搜索结果摘要；教育背景未找到；当前雇主未直接验证。",
+   "bio_source": [
+    "https://secure.dev/",
+    "https://secure.dev/resume.html",
+    "https://cset.georgetown.edu/staff/chris-rohlf/"
+   ]
   },
   {
    "name": "Jerry Wei",
@@ -1886,7 +2123,21 @@
    "x": "JerryWeiAI",
    "linkedin": "https://www.linkedin.com/in/jerryweiai/",
    "site": "https://www.jerrywei.net",
-   "note": "X、LinkedIn、Scholar 均链接自本人主页 jerrywei.net。"
+   "note": "X、LinkedIn、Scholar 均链接自本人主页 jerrywei.net。",
+   "now": "Anthropic 部署稳健性（deployment-robustness）团队负责人，构建保护 Claude 免遭滥用的生产安全系统",
+   "past": [
+    "Google DeepMind 研究工程师",
+    "Google Brain 学生研究员",
+    "Meta 软件工程实习（2022）"
+   ],
+   "education": [
+    "斯坦福大学 本科（方向 AI）"
+   ],
+   "known_for": "Constitutional Classifiers（防御通用越狱）、long-form factuality、减少 sycophancy 的简单合成数据、symbol tuning。",
+   "bio_note": "来自本人主页；各职位年份未写明（除 Meta 2022）。",
+   "bio_source": [
+    "https://www.jerrywei.net"
+   ]
   },
   {
    "name": "Stephen McAleer",
@@ -1896,7 +2147,22 @@
    "x": "McaleerStephen",
    "linkedin": "https://www.linkedin.com/in/stephen-mcaleer",
    "site": "https://scholar.google.com/citations?hl=en&user=iEFL4-YAAAAJ",
-   "note": "X、LinkedIn、Scholar 均来自 MATS 导师页面（matsprogram.org/mentor/mcaleer）；未找到个人主页，site 用 Google Scholar。"
+   "note": "X、LinkedIn、Scholar 均来自 MATS 导师页面（matsprogram.org/mentor/mcaleer）；未找到个人主页，site 用 Google Scholar。",
+   "now": "Anthropic 技术团队成员（Member of Technical Staff），研究如何对齐和控制超级智能",
+   "past": [
+    "OpenAI 研究员",
+    "卡内基梅隆大学博士后（合作导师 Tuomas Sandholm）",
+    "博士期间在 Intel Labs 与 DeepMind 做研究科学家实习"
+   ],
+   "education": [
+    "加州大学尔湾分校 计算机科学博士（导师 Pierre Baldi）",
+    "亚利桑那州立大学 数学与经济学学士（2017）"
+   ],
+   "known_for": "MATS 导师页列出的研究方向为 AI control 与监控、对抗鲁棒性与 safeguards、misalignment science。",
+   "bio_note": "信息仅来自 MATS 导师页（自述性质）；未列具体年份与代表论文。",
+   "bio_source": [
+    "https://matsprogram.org/mentor/mcaleer"
+   ]
   },
   {
    "name": "Drake Thomas",
@@ -1906,7 +2172,18 @@
    "x": "",
    "linkedin": "",
    "site": "https://www.lesswrong.com/users/drake-thomas",
-   "note": "未找到可确认的 X / LinkedIn；LessWrong 简介无外链，仅确认其在 Anthropic 预训练团队。site 为 LessWrong 主页。"
+   "note": "未找到可确认的 X / LinkedIn；LessWrong 简介无外链，仅确认其在 Anthropic 预训练团队。site 为 LessWrong 主页。",
+   "now": "Anthropic 预训练团队（据 LessWrong 简介，自 2024 年 10 月起）",
+   "past": [
+    "独立对齐研究（Anthropic 之前）",
+    "量化金融行业工作（Anthropic 之前）"
+   ],
+   "education": [],
+   "known_for": "",
+   "bio_note": "只有 LessWrong 自述简介；未找到教育背景与个人主页，无法确认其他经历。未核实该 LessWrong 账号的最新状态。",
+   "bio_source": [
+    "https://greaterwrong.com/users/drake-thomas"
+   ]
   },
   {
    "name": "Neev Parikh",
@@ -1916,7 +2193,21 @@
    "x": "",
    "linkedin": "",
    "site": "https://www.schmidtsciences.org/grantee/neev-parikh/",
-   "note": "仅找到 Schmidt Sciences 资助页，显示隶属 METR（非 Anthropic，可能是同名者或已变动，需人工确认）；页面无 X/LinkedIn。"
+   "note": "仅找到 Schmidt Sciences 资助页，显示隶属 METR（非 Anthropic，可能是同名者或已变动，需人工确认）；页面无 X/LinkedIn。",
+   "now": "METR 技术团队成员（Member of Technical Staff），负责 deceptive capabilities 工作线，研究 AI control、监控与能力评估",
+   "past": [
+    "Stripe（MATS 页面仅提及，无职位和年份）",
+    "CSM（MATS 页面仅提及，无详情）"
+   ],
+   "education": [
+    "布朗大学 计算机科学学士与硕士（同时攻读）"
+   ],
+   "known_for": "参与 METR 的 RE-Bench、MALT 数据集以及让模型在问答场景中欺骗监控器的研究。",
+   "bio_note": "来源为 MATS 导师页与搜索摘要；Stripe/CSM 经历无年份。",
+   "bio_source": [
+    "https://matsprogram.org/mentor/parikh",
+    "https://www.schmidtsciences.org/grantee/neev-parikh/"
+   ]
   },
   {
    "name": "Rowan Wang",
@@ -1926,7 +2217,18 @@
    "x": "",
    "linkedin": "",
    "site": "https://scholar.google.com/citations?user=Y4bU0bwAAAAJ",
-   "note": "alphaXiv 个人页（标注经历未验证）称其在 Anthropic 做对齐审计，并给出 Google Scholar；未找到 X/LinkedIn。"
+   "note": "alphaXiv 个人页（标注经历未验证）称其在 Anthropic 做对齐审计，并给出 Google Scholar；未找到 X/LinkedIn。",
+   "now": "Anthropic 研究员，做对齐审计（alignment auditing），2025 年起（据 alphaXiv，标注为未验证）",
+   "past": [],
+   "education": [
+    "哈佛大学 本科在读（2023 起，据 alphaXiv，标注为未验证）"
+   ],
+   "known_for": "共同作者之一：AuditBench（2026）与 Anthropic Alignment Science Blog 上的自动审计 agent 文章；alphaXiv 称其研究通过合成文档训练改变模型信念。",
+   "bio_note": "alphaXiv 页面的经历标注“未验证”；alphaXiv 另列 Redwood Research、Gray Swan AI 为关联机构，具体角色不明。当前是否已毕业未核实。",
+   "bio_source": [
+    "https://www.alphaxiv.org/@rowan-wang",
+    "https://arxiv.org/html/2602.22755"
+   ]
   },
   {
    "name": "John (Yueh-Han) Chen",
@@ -1936,17 +2238,43 @@
    "x": "jcyhc_ai",
    "linkedin": "https://www.linkedin.com/in/yueh-han-chen",
    "site": "http://www.john-chen.cc/",
-   "note": "X、LinkedIn、主页均来自 alphaXiv 个人页；主页 john-chen.cc 同时见于其 Hugging Face/Bluesky，但本人主页未能打开核实。"
+   "note": "X、LinkedIn、主页均来自 alphaXiv 个人页；主页 john-chen.cc 同时见于其 Hugging Face/Bluesky，但本人主页未能打开核实。",
+   "now": "Anthropic 技术团队成员（Member of Technical Staff），做对齐训练",
+   "past": [
+    "MATS 学者（导师 Tomek Korbak）"
+   ],
+   "education": [
+    "纽约大学 硕士（全额奖学金，合作导师 He He、Brenden M. Lake）",
+    "加州大学伯克利分校 本科"
+   ],
+   "known_for": "2026 年论文涉及 automated alignment researchers 通过后训练缓解已知的对齐失败。",
+   "bio_note": "仅来自 alphaXiv 个人页（搜索摘要，未能直接打开 john-chen.cc 核实）；其论文署名也用 Chen Yueh-Han。学位专业与年份未说明。",
+   "bio_source": [
+    "https://www.alphaxiv.org/@yueh-han-chen"
+   ]
   },
   {
    "name": "Scott Emmons",
    "group": "控制 / 监控与审计评测",
-   "org": "Google DeepMind",
+   "org": "Anthropic",
    "role": "研究科学家，AI 安全与对齐；FAR.AI 联合创始人",
    "x": "emmons_scott",
    "linkedin": "https://www.linkedin.com/in/scott-emmons-5258005b/",
    "site": "http://scottemmons.com",
-   "note": "X、LinkedIn、主页均来自 FAR.AI 个人页；X 另与 MATS 页面一致。"
+   "note": "X、LinkedIn、主页均来自 FAR.AI 个人页；X 另与 MATS 页面一致。",
+   "now": "Anthropic，AI 安全与对齐研究（据其个人主页）",
+   "past": [
+    "Google DeepMind 研究科学家",
+    "FAR.AI 联合创始人"
+   ],
+   "education": [
+    "加州大学伯克利分校 Center for Human-Compatible AI 博士（导师 Stuart Russell）"
+   ],
+   "known_for": "chain-of-thought 监控、obfuscated activations 绕过潜空间防御的研究，以及 jailbreak 基准 StrongREJECT。",
+   "bio_note": "个人主页称其现在 Anthropic，与此前资料（Google DeepMind）不一致，请以主页为准；年份与本科学历未列出。",
+   "bio_source": [
+    "http://scottemmons.com"
+   ]
   },
   {
    "name": "Dario Amodei",
@@ -1956,7 +2284,25 @@
    "x": "",
    "linkedin": "",
    "site": "https://darioamodei.com",
-   "note": "其个人站无 X/LinkedIn 链接，搜索未得到可靠的本人账号，故留空。"
+   "note": "其个人站无 X/LinkedIn 链接，搜索未得到可靠的本人账号，故留空。",
+   "now": "Anthropic 联合创始人兼 CEO（2021 年创立）",
+   "past": [
+    "OpenAI 研究副总裁（VP of Research，2016–2020），参与 GPT-2、GPT-3 工作",
+    "Google Brain 高级研究科学家（2015 起）",
+    "百度研究（2014 年 11 月–2015 年 10 月）",
+    "斯坦福大学医学院博士后"
+   ],
+   "education": [
+    "普林斯顿大学 博士（专业 Wikipedia 写物理，WEF 写生物物理；博士工作涉及神经回路的统计力学模型）",
+    "斯坦福大学 本科（据搜索摘要；也有来源称先在 Caltech 就读）"
+   ],
+   "known_for": "共同创立 Anthropic，并在 OpenAI 期间领导 GPT-2、GPT-3 研究。",
+   "bio_note": "来自搜索摘要；博士专业各来源不一致；本科院校说法不一（Caltech/斯坦福），未逐条核实。",
+   "bio_source": [
+    "https://en.wikipedia.org/wiki/Dario_Amodei",
+    "https://hertzfoundation.org/?p=3965",
+    "https://businessroundtable.org/members/dario-amodei"
+   ]
   },
   {
    "name": "Sam McCandlish",
@@ -1966,7 +2312,20 @@
    "x": "",
    "linkedin": "",
    "site": "",
-   "note": "仅有低可靠第三方传记站称 X 为 samsamoa，未能交叉验证，故未采用；未找到 LinkedIn 与主页。"
+   "note": "仅有低可靠第三方传记站称 X 为 samsamoa，未能交叉验证，故未采用；未找到 LinkedIn 与主页。",
+   "now": "Anthropic 联合创始人、首席架构师（据此前资料）",
+   "past": [
+    "OpenAI 研究员，参与 scaling laws 研究（据 iq.wiki 等第三方）"
+   ],
+   "education": [
+    "斯坦福大学 理论物理博士（The Week 与 iq.wiki 一致）"
+   ],
+   "known_for": "据第三方传记，参与 OpenAI 的神经语言模型 scaling laws 与大批量训练研究。",
+   "bio_note": "仅有第三方来源（iq.wiki、The Week），无官方简历；iq.wiki 称其本硕为 Brandeis 数学与物理，未采用。",
+   "bio_source": [
+    "https://iq.wiki/en/wiki/sam-mccandlish",
+    "https://theweek.com/uk/tech/the-new-anthropic-multibillionaires"
+   ]
   },
   {
    "name": "Ben Mann",
@@ -1976,7 +2335,22 @@
    "x": "8enmann",
    "linkedin": "https://www.linkedin.com/in/benjamin-mann/",
    "site": "https://benjmann.net/",
-   "note": "X、LinkedIn、主页均列于 Lenny's Newsletter 对他的访谈页。"
+   "note": "X、LinkedIn、主页均列于 Lenny's Newsletter 对他的访谈页。",
+   "now": "Anthropic 联合创始人，2026 年 1 月起与 Mike Krieger 共同领导 Anthropic Labs（据第三方报道）",
+   "past": [
+    "OpenAI 技术团队成员，做基础设施、效率与安全，GPT-3 论文三位共同第一作者之一",
+    "Google 高级软件工程师（据第三方，参与 Waze Carpool）"
+   ],
+   "education": [
+    "哥伦比亚大学（Columbia Engineering）计算机科学学士（仅 Crunchbase 列出）"
+   ],
+   "known_for": "GPT-3 论文共同第一作者，后与同事离开 OpenAI 共同创立 Anthropic。",
+   "bio_note": "教育与 Google 经历仅来自 Crunchbase/聚合站，较弱；个人主页无信息。SF Standard 报道其被 S-1 的创始人名单遗漏，Anthropic 发言人称仍可称联合创始人。",
+   "bio_source": [
+    "https://www.lennysnewsletter.com/p/anthropic-co-founder-benjamin-mann",
+    "https://crunchbase.com/person/benjamin-mann-3572",
+    "https://sfstandard.com/2026/10/26/anthropic-cofounder-mystery-ben-mann/"
+   ]
   },
   {
    "name": "Nicholas Joseph",
@@ -1986,7 +2360,22 @@
    "x": "",
    "linkedin": "",
    "site": "",
-   "note": "仅在 Digg 摘要中见 @nickevanjoseph，无法确认为本人，故留空；未找到可验证的 LinkedIn。"
+   "note": "仅在 Digg 摘要中见 @nickevanjoseph，无法确认为本人，故留空；未找到可验证的 LinkedIn。",
+   "now": "Anthropic 联合创始人之一，负责预训练/训练（Head of Pretraining，据报道）",
+   "past": [
+    "OpenAI 技术团队成员，安全方向（据第三方，2020 年 5 月–2021 年 1 月）",
+    "Vicarious AI 研究工程师（据第三方，2017 年 12 月–2020 年 5 月）",
+    "Google Brain、Google Research、DeepMind 实习（据其网站，经 VentureBeat 转述）"
+   ],
+   "education": [
+    "哈佛大学 计算机科学学士（仅第三方来源）"
+   ],
+   "known_for": "80,000 Hours 播客讨论 Anthropic 的 Responsible Scaling Policy；领导预训练团队。",
+   "bio_note": "OpenAI/Vicarious/哈佛信息来自 theorg 类第三方站，未交叉验证；无官方简历。",
+   "bio_source": [
+    "https://80000hours.org/podcast/episodes/nick-joseph-anthropic-safety-approach-responsible-scaling/",
+    "https://techcrunch.com/2026/05/19/openai-co-founder-andrej-karpathy-joins-anthropics-pre-training-team/"
+   ]
   },
   {
    "name": "Nitarshan Rajkumar",
@@ -1996,7 +2385,26 @@
    "x": "",
    "linkedin": "",
    "site": "https://nitarshan.com",
-   "note": "主页 nitarshan.com 列有 GitHub/Scholar，无自己的 X/LinkedIn 链接；当前雇主页面未说明，故 org 留空。"
+   "note": "主页 nitarshan.com 列有 GitHub/Scholar，无自己的 X/LinkedIn 链接；当前雇主页面未说明，故 org 留空。",
+   "now": "剑桥大学 AI 博士候选人；牛津 Oxford Martin AI Governance Initiative 访问学者；欧盟通用 AI 行为准则（General-Purpose AI Code of Practice）起草副主席",
+   "past": [
+    "英国科学、创新与技术大臣高级政策顾问，联合创建 UK AI Security Institute、AI Safety Summit（2024 年离开公务员系统）",
+    "Mila（蒙特利尔）AI 研究员",
+    "旧金山创业公司软件工程师"
+   ],
+   "education": [
+    "剑桥大学 AI 博士在读（导师 Ferenc Huszár、David Krueger，Twitter 奖学金）",
+    "蒙特利尔大学 人工智能硕士",
+    "滑铁卢大学 计算机科学学士"
+   ],
+   "known_for": "英国 AI Security Institute 的联合创建者之一；发表 AI 治理与技术治理方面论文。",
+   "bio_note": "均为机构页面；各段经历年份基本未列，博士是否已毕业未核实。",
+   "bio_source": [
+    "https://aigi.ox.ac.uk/?p=372",
+    "https://cbl.eng.cam.ac.uk/people/nr500/",
+    "https://nitarshan.com",
+    "https://www.uktech.news/ai/ai-safety-institute-co-creator-leaves-civil-service-20240805/"
+   ]
   },
   {
    "name": "Amanda Askell",
@@ -2006,7 +2414,21 @@
    "x": "AmandaAskell",
    "linkedin": "https://www.linkedin.com/in/amanda-askell",
    "site": "https://askell.io",
-   "note": "X 和 LinkedIn 均直接链接自其个人主页 askell.io。"
+   "note": "X 和 LinkedIn 均直接链接自其个人主页 askell.io。",
+   "now": "Anthropic 哲学家，负责微调与 AI 对齐（训练模型诚实、有良好品格）",
+   "past": [
+    "OpenAI 政策团队研究科学家，做 AI safety via debate 与 AI 表现的人类基线"
+   ],
+   "education": [
+    "纽约大学 哲学博士（论文主题 infinite ethics）",
+    "牛津大学 BPhil 哲学",
+    "邓迪大学 哲学本科（起初就读 Duncan of Jordanstone 艺术学院）"
+   ],
+   "known_for": "在 OpenAI 参与 AI safety via debate，在 Anthropic 负责模型的品格与微调。",
+   "bio_note": "来自本人主页，未列年份。",
+   "bio_source": [
+    "https://askell.io"
+   ]
   },
   {
    "name": "Joe Carlsmith",
@@ -2016,7 +2438,22 @@
    "x": "jkcarlsmith",
    "linkedin": "",
    "site": "https://joecarlsmith.com",
-   "note": "X 链接自个人主页；主页未列 LinkedIn，未找到可靠的。"
+   "note": "X 链接自个人主页；主页未列 LinkedIn，未找到可靠的。",
+   "now": "Anthropic，负责 Claude 的 constitution（官方职位名称与入职日期未核实）",
+   "past": [
+    "Open Philanthropy（现 Coefficient Giving）高级研究分析师（2018 年加入），后为 senior advisor，研究 AI 生存风险",
+    "独立撰写哲学与未来学文章"
+   ],
+   "education": [
+    "牛津大学 哲学博士（DPhil）",
+    "耶鲁大学 哲学学士"
+   ],
+   "known_for": "撰写关于 power-seeking AI 生存风险与 AI 伪装对齐（scheming）的报告，系列随笔 Otherness and control in the age of AGI。",
+   "bio_note": "个人主页的 about 页面 404，来自 Forethought 与 Open Philanthropy 页面。",
+   "bio_source": [
+    "https://www.forethought.org/people/joe-carlsmith",
+    "https://www.openphilanthropy.org/about/team/joseph-carlsmith"
+   ]
   },
   {
    "name": "Harvey Lederman",
@@ -2026,7 +2463,19 @@
    "x": "LedermanHarvey",
    "linkedin": "",
    "site": "https://www.harveylederman.com/",
-   "note": "X 与主页来自其个人主页；主页称2026年7月加入 NYU，需留意；未找到 LinkedIn。非 Anthropic 员工。"
+   "note": "X 与主页来自其个人主页；主页称2026年7月加入 NYU，需留意；未找到 LinkedIn。非 Anthropic 员工。",
+   "now": "纽约大学哲学教授（2026–27 学年起，据 Leiter Reports 与其主页；其主页文本称 2026 年 7 月加入）",
+   "past": [
+    "德克萨斯大学奥斯汀分校哲学教授（2023 年起；共同领导 AI and Human Objectives Initiative）",
+    "普林斯顿大学哲学助理教授、教授（至 2023）"
+   ],
+   "education": [],
+   "known_for": "不完全偏好的决策论论文 Of marbles and matchsticks（2023 Sanders Prize in Epistemology）；研究 AI 心智与 AI 对人生意义的影响。",
+   "bio_note": "未找到学位信息（UT Austin 简介称其最初受古典学训练）；非 Anthropic 员工；NYU 任职已发生与否按日期推断，未见 NYU 页面核实。",
+   "bio_source": [
+    "https://www.harveylederman.com/",
+    "https://leiterreports.com/2025/06/02/lederman-from-texas-to-nyu/"
+   ]
   },
   {
    "name": "Taylor Sorensen",
@@ -2036,7 +2485,22 @@
    "x": "ma_tay_",
    "linkedin": "https://www.linkedin.com/in/sorensen-taylor",
    "site": "https://tsor13.github.io",
-   "note": "X、LinkedIn 均链接自个人主页 tsor13.github.io，主页标注 Research @ Anthropic。"
+   "note": "X、LinkedIn 均链接自个人主页 tsor13.github.io，主页标注 Research @ Anthropic。",
+   "now": "Anthropic Societal Impacts 团队研究员（2026 年 6 月起）",
+   "past": [
+    "humans&（其博客 2026 年 1 月称加入）",
+    "Google DeepMind 伦敦实习（2024 年 7 月）",
+    "Allen Institute for AI (AI2) 西雅图实习（2023 年 6 月）",
+    "斯坦福 NLP 访问学生（博士期间）"
+   ],
+   "education": [
+    "华盛顿大学 计算机科学博士（2022 年 9 月入学，2025 年 12 月毕业，导师 Yejin Choi）"
+   ],
+   "known_for": "多元化对齐（pluralistic alignment）研究：ICML 2024 立场论文 A Roadmap to Pluralistic Alignment、AAAI 2024 的 Value Kaleidoscope、Spectrum Tuning（ICLR 2026）。",
+   "bio_note": "来自本人主页；humans& 的任职时间与角色未写清。",
+   "bio_source": [
+    "https://tsor13.github.io"
+   ]
   },
   {
    "name": "Ben Levinstein",
@@ -2046,7 +2510,23 @@
    "x": "ben_levinstein",
    "linkedin": "",
    "site": "https://levinstein.org",
-   "note": "X 链接自个人主页 levinstein.org；主页无 LinkedIn，未找到。"
+   "note": "X 链接自个人主页 levinstein.org；主页无 LinkedIn，未找到。",
+   "now": "Anthropic 技术团队成员（Member of Technical Staff）、对齐研究员；原伊利诺伊大学厄巴纳-香槟分校哲学副教授",
+   "past": [
+    "伊利诺伊大学厄巴纳-香槟分校哲学副教授（Leiter Reports 称 2026 年秋离开）",
+    "牛津大学、布里斯托大学、罗格斯大学博士后（据其主页）"
+   ],
+   "education": [
+    "罗格斯大学（New Brunswick）哲学博士（2013，PhilPeople）",
+    "芝加哥大学 学士（据一份简介）"
+   ],
+   "known_for": "研究语言模型是否有信念（Standards for Belief Representations in LLMs）；与 Jason Konek 合著认知效用理论一书、与 Daniel Herrmann 合著 AI 可解释性一书（剑桥大学出版社，待出版）。",
+   "bio_note": "入职 Anthropic 时间各来源说法不一（Medium 称 2025 年末，Leiter 称 2026 年秋离开伊利诺伊）；教育信息来自搜索摘要。",
+   "bio_source": [
+    "https://levinstein.org",
+    "https://philpeople.org/profiles/ben-levinstein",
+    "https://leiterreports.com/2026/03/16/levinstein-from-illinois-urbana-to-anthropic/"
+   ]
   }
  ]
 }

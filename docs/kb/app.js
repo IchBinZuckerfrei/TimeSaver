@@ -134,61 +134,18 @@ function renderRoadmap() {
     }</div>`).join("")}</div></div>`).join("");
 }
 
-// ---- researchers: one card showing X's own live timeline embed, one person at a time ----
-// (an X List URL in kb.json "x_list" adds a first slide with everybody's posts merged)
+// ---- researchers: background (current role, earlier roles, education) by direction ----
 const PGROUPS = ["对齐科学与训练", "可解释性", "红队与安全防护", "控制 / 监控与审计评测", "联创与安全统筹", "价值观 / 宪法与哲学"];
-const feed = { slides: [], i: 0 };
 function renderPeople() {
-  $("people-body").innerHTML = PGROUPS.map(g => `<div class="pgroup">${esc(g)}</div><div class="pchips">${
-    state.people.filter(p => p.group === g).map(p => {
-      const i = feed.slides.findIndex(s => s.name === p.name), alt = p.linkedin || p.site;
-      const tip = esc([p.org, p.role, i < 0 ? p.note : ""].filter(Boolean).join(" · "));
-      return i >= 0 ? `<button class="pchip" type="button" data-i="${i}" aria-pressed="${i === feed.i}" title="${tip}">${esc(p.name)}</button>`
-        : alt ? `<a class="pchip none" href="${esc(alt)}" target="_blank" rel="noopener" title="${tip}">${esc(p.name)} ↗</a>`
-        : `<span class="pchip none" title="${tip}">${esc(p.name)}</span>`;
-    }).join("")}</div>`).join("");
+  const a = (url, t) => url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${t}</a>` : "";
+  const ul = (h, xs) => xs && xs.length ? `<h5>${h}</h5><ul>${xs.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : "";
+  $("people-body").innerHTML = PGROUPS.map(g => `<div class="pgroup">${esc(g)}</div><div class="pcards">${
+    state.people.filter(p => p.group === g).map(p => `<div class="pcard">
+      <div class="pn"><b>${esc(p.name)}</b>${a(p.x && "https://x.com/" + p.x, "X")}${a(p.linkedin, "LinkedIn")}${a(p.site, "主页")}</div>
+      <p class="now">${esc(p.now || [p.org, p.role].filter(Boolean).join(" · ") || "现任职务未能核实")}</p>
+      ${p.known_for ? `<p class="for">${esc(p.known_for)}</p>` : ""}${ul("过往经历", p.past)}${ul("教育", p.education)}
+      ${p.bio_note ? `<p class="caveat">${esc(p.bio_note)}</p>` : ""}</div>`).join("")}</div>`).join("");
 }
-function loadX() {
-  if (window.twttr && twttr.widgets) return twttr.widgets.load($("feed-body"));
-  if (document.getElementById("x-wjs")) return;  // still loading: it scans the page when it arrives
-  const s = document.createElement("script");
-  s.id = "x-wjs"; s.async = true; s.src = "https://platform.twitter.com/widgets.js";
-  document.head.appendChild(s);
-}
-function showSlide(i) {
-  const n = feed.slides.length;
-  if (!n) { $("feed").hidden = true; return; }
-  feed.i = (i % n + n) % n;
-  const s = feed.slides[feed.i];
-  try { localStorage.setItem(NS + "feed", s.name); } catch (e) { /* private mode */ }
-  $("feed-name").textContent = s.name + (s.x ? "  @" + s.x : "");
-  $("feed-role").textContent = [s.org, s.role].filter(Boolean).join(" · ");
-  $("feed-n").textContent = `${feed.i + 1} / ${n}`;
-  const a = (url, t) => `<a href="${esc(url)}" target="_blank" rel="noopener">${t} ↗</a>`;
-  $("feed-links").innerHTML = a(s.url, "在 X 打开") +
-    (s.linkedin ? a(s.linkedin.replace(/\/?$/, "/") + "recent-activity/all/", "LinkedIn 动态") : "") + (s.site ? a(s.site, "主页") : "");
-  $("feed-body").innerHTML = `<a class="twitter-timeline" data-height="440" data-chrome="noheader nofooter noborders transparent" data-dnt="true" href="${esc(s.url)}"></a>
-    <p class="hint">正在加载最新帖子… 一直不出来的话，是 X 的嵌入时间线对未登录或开了内容拦截的浏览器不可用，点下面「在 X 打开」。</p>`;
-  $("feed-body").scrollTop = 0;
-  loadX();
-  renderPeople();
-}
-function initFeed(d) {
-  feed.slides = (d.x_list ? [{ name: "全部研究者", role: "X 列表：所有人的最新帖子", url: d.x_list }] : [])
-    .concat(state.people.filter(p => p.x).map(p => ({ ...p, url: "https://twitter.com/" + p.x })));
-  let last = null;
-  try { last = localStorage.getItem(NS + "feed"); } catch (e) { /* private mode */ }
-  feed.i = Math.max(0, feed.slides.findIndex(s => s.name === last));
-  $("feed").hidden = !feed.slides.length;
-  renderPeople();  // the timeline itself loads when 信息 is first shown (show())
-}
-$("feed-prev").addEventListener("click", () => showSlide(feed.i - 1));
-$("feed-next").addEventListener("click", () => showSlide(feed.i + 1));
-$("feed").addEventListener("keydown", e => {
-  if (e.key === "ArrowLeft") showSlide(feed.i - 1); else if (e.key === "ArrowRight") showSlide(feed.i + 1); });
-$("people-body").addEventListener("click", e => {
-  const b = e.target.closest("[data-i]"); if (!b) return;
-  showSlide(+b.dataset.i); $("feed").scrollIntoView({ block: "nearest" }); });
 
 function renderToc() {
   for (const v of ["info", "know"]) {
@@ -261,7 +218,6 @@ function show(view, anchor) {
   $("v-list").hidden = view !== "courses" && view !== "apply";
   for (const b of $("views").querySelectorAll("button")) b.setAttribute("aria-pressed", b.dataset.v === view);
   if (!$("v-list").hidden) renderList();
-  if (view === "info" && feed.slides.length && !feed.on) { feed.on = true; showSlide(feed.i); }
   const el = anchor && $(anchor);
   if (el) el.scrollIntoView();
 }
@@ -301,5 +257,5 @@ fetch("data/kb.json", { cache: "no-cache" }).then(r => r.json()).then(d => {
   $("ago").textContent = "· 手动整理，不随每日抓取更新";
   $("checked").textContent = "资格与日期只按官网原文整理，以官网为准";
   $("verify-extra").textContent = d.verify || "";
-  renderLists(); initFeed(d); renderRoadmap(); renderToc(); route();
+  renderLists(); renderPeople(); renderRoadmap(); renderToc(); route();
 }).catch(() => { $("refreshed").textContent = "数据加载失败"; });
