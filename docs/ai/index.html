@@ -15,6 +15,7 @@
   <symbol id="i-chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
   <symbol id="i-top" viewBox="0 0 24 24"><path d="m6 15 6-6 6 6"/></symbol>
   <symbol id="i-warn" viewBox="0 0 24 24"><path d="M12 4 2.5 20h19z"/><path d="M12 10v4M12 17h.01"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3.6 2.6 5.3 5.8.85-4.2 4.1 1 5.8L12 16.9l-5.2 2.75 1-5.8-4.2-4.1 5.8-.85z"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
   <symbol id="i-archive" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="4.5" rx="1"/><path d="M5 8.5V19a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8.5M10 12.5h4"/></symbol>
   <symbol id="i-undo" viewBox="0 0 24 24"><path d="M9 7 4.5 11.5 9 16"/><path d="M4.5 11.5H15a4.5 4.5 0 0 1 0 9h-2"/></symbol>
@@ -40,7 +41,7 @@
         </div>
       </div>
       <div class="head-actions">
-        <a class="hbtn" id="saved-link" href="saved.html" title="查看已申请和已归档的岗位"></a>
+        <a class="hbtn" id="saved-link" href="saved.html" title="查看星标、已申请和已归档的岗位"></a>
       </div>
     </div>
     <div class="stats" id="stats">
@@ -48,6 +49,7 @@
       <button class="stat" type="button" data-v="new" aria-pressed="false" title="只看上次访问之后新出现的岗位"><b>–</b><span>新增</span></button>
       <button class="stat recent" type="button" data-v="recent" aria-pressed="false" title="只看 7 天内发布的岗位"><b>–</b><span>7 天内发布</span></button>
       <button class="stat soon" type="button" data-v="soon" aria-pressed="false" title="只看 7 天内截止的岗位（大多数科技公司不写截止日期）"><b>–</b><span>7 天内截止</span></button>
+      <button class="stat starred" type="button" data-v="starred" aria-pressed="false" title="只看加了星标的岗位（在岗位右侧点「星标」）"><b>–</b><span>星标</span></button>
       <div class="stat static"><b id="stat-orgs">–</b><span>家公司</span></div>
     </div>
   </div>

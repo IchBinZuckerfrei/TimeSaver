@@ -1,4 +1,4 @@
-// Shared by index.html (all open jobs) and saved.html (applied / archived), see <body data-view>.
+// Shared by index.html (all open jobs) and saved.html (starred / applied / archived), see <body data-view>.
 const $ = id => document.getElementById(id);
 const VIEW = document.body.dataset.view || "main";
 const ORG_ZH = {
@@ -45,6 +45,7 @@ const GROUPS = [
 const TRACK_ZH = { research: "研究", eng: "ML·研究工程", solutions: "解决方案", product: "产品·项目",
   policy: "政策·安全", data: "数据", business: "商务·运营", other: "其他" };
 const STATUS_ZH = { applied: "已申请", archived: "已归档" };
+const TAB_ZH = { starred: "星标", ...STATUS_ZH };  // tabs of saved.html
 const KINDS = ["all", "full", "program"];  // internships are not in the data (aijobs/roles.py)
 const kindOf = j => j.kind === "program" ? "program" : "full";
 // localStorage is shared by every page on the same github.io origin (e.g. the job-tracker site), so keys are prefixed
@@ -52,7 +53,7 @@ const NS = "ai:";
 const PAGE = 150;
 const DAY = 864e5;
 const state = { jobs: [], live: new Set(), orgs: new Set(), newSince: null, rows: [], shown: 0,
-  kind: "all", track: "all", tab: "applied", quick: "" };
+  kind: "all", track: "all", tab: "applied", quick: "", starred: {} };
 const TZ = Intl.DateTimeFormat().resolvedOptions().timeZone;
 const fmt = o => new Intl.DateTimeFormat("zh-CN", o);
 const fMonthDay = fmt({ month: "long", day: "numeric" });
@@ -87,6 +88,22 @@ const marks = {
     this.save(m);
   },
 };
+
+// Stars live in this browser too: {jobId: {at, job: snapshot}}. A star is independent of the marks:
+// a starred job stays in the main list (quick filter 「星标」) and is listed on saved.html#starred,
+// also after it is applied for, archived or taken down.
+const stars = {
+  all() { try { return JSON.parse(store.get("jobStars") || "{}"); } catch { return {}; } },
+  save(m) { store.set("jobStars", JSON.stringify(m)); },
+  toggle(job) {
+    const m = this.all();
+    if (m[job.id]) delete m[job.id];
+    else m[job.id] = { at: new Date().toISOString(), job };
+    this.save(m);
+    return !!m[job.id];
+  },
+};
+const snapshot = j => { const { mark, star, ...job } = j; return job; };
 
 function esc(s) {
   return String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -140,14 +157,19 @@ function postedText(p) {
   return (p.slice(0, 4) === String(new Date().getFullYear()) ? fUtcMonthDay : fUtcFull).format(d) + "发布";
 }
 
-// Rows for the current view: open jobs without a mark (main), or marked jobs of the current tab (saved).
+// Rows for the current view: open jobs without a mark (main), or the jobs of the current tab (saved):
+// marked ones, or starred ones (with their mark, if any).
 function source() {
   const m = marks.all();
   if (VIEW === "main") return state.jobs.filter(j => !m[j.id]);
   const byId = new Map(state.jobs.map(j => [j.id, j]));
+  if (state.tab === "starred") return Object.entries(state.starred)
+    .map(([id, v]) => Object.assign({}, v.job, byId.get(id) || {}, { mark: m[id], star: v }));
   return Object.entries(m).filter(([, v]) => v.status === state.tab)
     .map(([id, v]) => Object.assign({}, v.job, byId.get(id) || {}, { mark: v }));
 }
+// when the job was put on the current saved.html tab (sort 「最近标记」)
+const savedAt = j => (state.tab === "starred" ? j.star?.at : j.mark?.at) || "";
 
 const query = () => ($("q")?.value || "").trim().toLowerCase();
 const filtersActive = () => !!(query() || state.kind !== "all" || state.track !== "all" || region() !== "all" ||
@@ -155,12 +177,14 @@ const filtersActive = () => !!(query() || state.kind !== "all" || state.track !=
 
 // keep: re-render at least as many rows as are on screen now (after marking a job deep in the list)
 function render(keep) {
+  state.starred = stars.all();
   const q = query();
   const now = Date.now();
   const openOnly = $("open")?.checked;
   let rows = source().filter(j =>
     (!openOnly || isOpen(j, now)) &&
     (state.quick !== "new" || isNew(j)) &&
+    (state.quick !== "starred" || state.starred[j.id]) &&
     (state.quick !== "recent" || isRecent(j, now)) &&
     (state.quick !== "soon" || closesSoon(j, now)) &&
     (state.kind === "all" || kindOf(j) === state.kind) &&
@@ -173,7 +197,7 @@ function render(keep) {
   const sort = $("sort")?.value || "marked";
   if (sort === "deadline") rows.sort((a, b) => (closesAt(a) ?? Infinity) - (closesAt(b) ?? Infinity));
   else if (sort === "org") rows.sort((a, b) => a.org.localeCompare(b.org) || b.first_seen.localeCompare(a.first_seen));
-  else if (sort === "marked") rows.sort((a, b) => b.mark.at.localeCompare(a.mark.at));
+  else if (sort === "marked") rows.sort((a, b) => savedAt(b).localeCompare(savedAt(a)));
   else rows.sort((a, b) => postedAt(b) - postedAt(a) || b.first_seen.localeCompare(a.first_seen));  // "posted"
 
   const want = keep ? Math.max(state.shown, PAGE) : PAGE;
@@ -189,7 +213,8 @@ function render(keep) {
 function emptyHtml() {
   const clear = filtersActive() ? '<br><button class="link-btn" type="button" data-clear>清除筛选条件</button>' : "";
   if (VIEW === "main") return `<div class="empty">没有符合条件的岗位${clear}</div>`;
-  return `<div class="empty">${query() ? "没有符合搜索的岗位" : `还没有${STATUS_ZH[state.tab]}的岗位。在主页的岗位上点「${state.tab === "applied" ? "已申请" : "归档"}」即可移到这里。`}${clear}</div>`;
+  const how = state.tab === "starred" ? "点「星标」即可加到这里" : `点「${state.tab === "applied" ? "已申请" : "归档"}」即可移到这里`;
+  return `<div class="empty">${query() ? "没有符合搜索的岗位" : `还没有${TAB_ZH[state.tab]}的岗位。在主页的岗位上${how}。`}${clear}</div>`;
 }
 
 function hue(s) {
@@ -212,9 +237,12 @@ function actionsHtml(j) {
   const s = j.mark?.status;
   const btn = (act, icon, label, tip) =>
     `<button type="button" class="act" data-act="${act}" title="${tip}"><svg class="i"><use href="#i-${icon}"/></svg>${label}</button>`;
-  if (!s) return `<div class="acts">${btn("applied", "check", "已申请", "标记为已申请，移到「已申请」页")}` +
+  const on = !!state.starred[j.id];
+  const star = `<button type="button" class="act star" data-act="star" aria-pressed="${on}" title="${on
+    ? "取消星标" : "加星标：岗位留在主页列表里，可用上方的「星标」筛选，也会列在「星标」页"}"><svg class="i"><use href="#i-star"/></svg>${on ? "已星标" : "星标"}</button>`;
+  if (!s) return `<div class="acts">${star}${btn("applied", "check", "已申请", "标记为已申请，移到「已申请」页")}` +
     `${btn("archived", "archive", "归档", "不再关注，移到「已归档」页")}</div>`;
-  return `<div class="acts">${s === "archived" ? btn("applied", "check", "改为已申请", "移到「已申请」") : btn("archived", "archive", "归档", "移到「已归档」")}` +
+  return `<div class="acts">${star}${s === "archived" ? btn("applied", "check", "改为已申请", "移到「已申请」") : btn("archived", "archive", "归档", "移到「已归档」")}` +
     `${btn("restore", "undo", "移回主页", "取消标记，回到主页列表")}</div>`;
 }
 
@@ -231,7 +259,7 @@ function cardHtml(j) {
   const metaParts = [j.grade, j.location, j.unit].filter(Boolean);
   const meta = metaParts.map(esc).join('<span class="sep">·</span>');
   const zh = j.title_zh && j.title_zh !== j.title ? `<div class="zh">${esc(j.title_zh)}</div>` : "";
-  const gone = j.mark && !state.live.has(j.id) ? '<span class="gone">已从招聘网站下线</span>' : "";
+  const gone = VIEW === "saved" && !state.live.has(j.id) ? '<span class="gone">已从招聘网站下线</span>' : "";
   const marked = j.mark ? `<span class="marked ${j.mark.status}">${STATUS_ZH[j.mark.status]} ${esc(fMark.format(new Date(j.mark.at)))}</span>` : "";
   const posted = postedText(j.posted);
   return `<article class="job" data-id="${esc(j.id)}">
@@ -265,10 +293,10 @@ function showMore(n = PAGE) {
 }
 
 function updateSavedCounts() {
-  const n = { applied: 0, archived: 0 };
+  const n = { starred: Object.keys(state.starred).length, applied: 0, archived: 0 };
   Object.values(marks.all()).forEach(v => n[v.status]++);
   if ($("saved-link")) $("saved-link").innerHTML =
-    `<svg class="i"><use href="#i-archive"/></svg>已申请 <b>${n.applied}</b><span class="sep">·</span>已归档 <b>${n.archived}</b>`;
+    `<svg class="i"><use href="#i-archive"/></svg>星标 <b>${n.starred}</b><span class="sep">·</span>已申请 <b>${n.applied}</b><span class="sep">·</span>已归档 <b>${n.archived}</b>`;
   document.querySelectorAll("#tabs button").forEach(b => {
     b.querySelector(".n").textContent = n[b.dataset.v];
   });
@@ -280,7 +308,7 @@ function updateStats() {
   const now = Date.now(), m = marks.all();
   const open = state.jobs.filter(j => !m[j.id] && isOpen(j, now));
   const n = { all: open.length, new: open.filter(isNew).length, recent: open.filter(j => isRecent(j, now)).length,
-    soon: open.filter(j => closesSoon(j, now)).length };
+    soon: open.filter(j => closesSoon(j, now)).length, starred: open.filter(j => state.starred[j.id]).length };
   $("stats").querySelectorAll("button[data-v]").forEach(b => {
     const v = b.dataset.v;
     b.querySelector("b").textContent = num(n[v]);
@@ -296,11 +324,15 @@ function onListClick(e) {
   const card = act.closest(".job");
   const job = state.rows.find(j => j.id === card.dataset.id);
   if (!job) return;
-  const { mark, ...snapshot } = job;
+  if (act.dataset.act === "star") return toggleStar(job, card);
   const before = marks.all()[job.id] || null;
   const to = act.dataset.act === "restore" ? null : act.dataset.act;
-  marks.set(snapshot, to);
+  marks.set(snapshot(job), to);
   const msg = to ? `已移到「${STATUS_ZH[to]}」` : "已移回主页";
+  if (VIEW === "saved" && state.tab === "starred") {  // a starred job stays on this tab
+    render(true);
+    return toast(msg);
+  }
   card.classList.add("leaving");
   setTimeout(() => {
     render(true);
@@ -310,6 +342,25 @@ function onListClick(e) {
       marks.save(m);
       render(true);
     });
+  }, reduceMotion() ? 0 : 180);
+}
+
+// A star never moves the card, unless the list shows only starred jobs and the star is taken off.
+function toggleStar(job, card) {
+  const on = stars.toggle(snapshot(job));
+  state.starred = stars.all();
+  const leaves = !on && (state.quick === "starred" || (VIEW === "saved" && state.tab === "starred"));
+  const msg = on ? "已加星标" : "已取消星标";
+  if (!leaves) {
+    card.outerHTML = cardHtml(job);
+    updateSavedCounts();
+    updateStats();
+    return toast(msg);
+  }
+  card.classList.add("leaving");
+  setTimeout(() => {
+    render(true);
+    toast(msg, () => { stars.toggle(snapshot(job)); render(true); });
   }, reduceMotion() ? 0 : 180);
 }
 
@@ -434,7 +485,8 @@ function setupStats() {
 function setupBackup() {
   if (!$("export")) return;
   $("export").addEventListener("click", () => {
-    const blob = new Blob([JSON.stringify(marks.all(), null, 1)], { type: "application/json" });
+    const blob = new Blob([JSON.stringify({ marks: marks.all(), stars: stars.all() }, null, 1)],
+      { type: "application/json" });
     const a = document.createElement("a");
     a.href = URL.createObjectURL(blob);
     a.download = `ai-jobs-marks-${new Date().toISOString().slice(0, 10)}.json`;
@@ -445,13 +497,20 @@ function setupBackup() {
     const f = e.target.files[0]; if (!f) return;
     try {
       const incoming = JSON.parse(await f.text());
-      const m = marks.all();
+      // {marks, stars}; files exported before stars existed hold the marks alone
+      const both = "marks" in incoming || "stars" in incoming;
+      const m = marks.all(), st = stars.all();
       let n = 0;
-      for (const [id, v] of Object.entries(incoming)) {
+      for (const [id, v] of Object.entries(both ? incoming.marks || {} : incoming)) {
         if (!v || !STATUS_ZH[v.status] || !v.job) continue;
         if (!m[id] || m[id].at < v.at) { m[id] = v; n++; }
       }
+      for (const [id, v] of Object.entries(both ? incoming.stars || {} : {})) {
+        if (!v || !v.at || !v.job || st[id]) continue;
+        st[id] = v; n++;
+      }
       marks.save(m);
+      stars.save(st);
       render();
       toast(`已导入 ${n} 条记录`);
     } catch {
@@ -535,9 +594,10 @@ async function init() {
   setupStats();
   setupBackup();
   setupScrolling();
-  if (VIEW === "saved" && location.hash === "#archived") {
-    state.tab = "archived";
-    pressOnly($("tabs"), "archived");
+  const tab = location.hash.slice(1);
+  if (VIEW === "saved" && TAB_ZH[tab]) {
+    state.tab = tab;
+    pressOnly($("tabs"), tab);
   }
   render();
   if (VIEW === "main") store.set("lastVisit", new Date().toISOString());
