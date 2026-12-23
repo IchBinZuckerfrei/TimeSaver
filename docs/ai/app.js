@@ -28,10 +28,10 @@ const GROUPS = [
   ]],
   ["AI 创业公司", [
     "Aaru", "AGI Inc", "Baseten", "Bolt", "Cognition", "ElevenLabs", "fal", "Fireworks AI", "Forus",
-    "Gradium", "Gray Swan AI", "Harvey", "Higgsfield", "Legora", "Mercor", "Midjourney", "Modal",
-    "Modular", "OpenArt", "Outset", "Peec AI", "Perplexity", "Pika", "Rogo", "Runway", "Scale AI",
-    "Serval", "Sierra", "Simile", "Suno", "Surge AI", "Taste Labs", "Tessera Labs", "Together AI",
-    "Tripo AI", "Typesafe", "Unconventional AI", "Wispr Flow"
+    "Genspark", "Gradium", "Gray Swan AI", "Harvey", "Higgsfield", "Legora", "Mercor", "Midjourney",
+    "Modal", "Modular", "OpenArt", "Outset", "Peec AI", "Perplexity", "Pika", "Rogo", "Runway",
+    "Scale AI", "Serval", "Sierra", "Simile", "Suno", "Surge AI", "Taste Labs", "Tessera Labs",
+    "Together AI", "Tripo AI", "Typesafe", "Unconventional AI", "Wispr Flow"
   ]],
   ["科技大厂", ["Google", "Microsoft", "Amazon", "Apple", "ByteDance", "TikTok", "Tencent"]],
   ["其他科技公司（只收 AI 岗位）", [
