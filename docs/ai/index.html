@@ -75,13 +75,11 @@
           <option value="apac">亚太其他</option>
           <option value="other">其他地区</option>
         </select></label>
-      <label class="select" title="经验要求：按岗位写明的最低年限（范围取下限，「优先」的也算）；没写年限或还没读过的岗位归入「未注明年限」"><svg class="i"><use href="#i-brief"/></svg>
+      <label class="select" title="经验要求：按岗位写明的最低年限（范围取下限，「优先」的也算；正好 5 年算「5 年及以上」）；没写年限或还没读过的岗位归入「未注明年限」"><svg class="i"><use href="#i-brief"/></svg>
         <select id="yoe">
           <option value="all">全部年限</option>
-          <option value="1">1 年以内</option>
-          <option value="3">3 年以内</option>
-          <option value="5">5 年以内</option>
-          <option value="8">8 年以内</option>
+          <option value="lt5">5 年以下</option>
+          <option value="ge5">5 年及以上</option>
           <option value="none">未注明年限</option>
         </select></label>
       <input type="checkbox" id="open" checked hidden>

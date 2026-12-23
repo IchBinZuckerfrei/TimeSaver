@@ -78,7 +78,7 @@ keep their snapshot in the browser.
 preferred), and `location` / `deadline` / `salary` from the JD (only where the board left them
 empty); `aijobs/translate.py` writes Chinese titles (titles already in Chinese are skipped). yoe
 and degree **only as stated in the text**, "" otherwise. At most 400 postings per run. The site's
-experience filter (「N 年以内」 / 「未注明年限」) reads the years from the yoe text in the browser
+experience filter (「5 年以下」 / 「5 年及以上」 / 「未注明年限」, user's choice) reads the years from the yoe text in the browser
 (`yoeYears()` in `docs/ai/app.js`: the first "N 年", the lower end of a range).
 
 ## Scheduled run
