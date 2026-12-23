@@ -9,14 +9,15 @@ Claude Code (or a person) writes them, this module moves the data in and out.
     Write results next to them, then:
     python -m scraper.pending apply
         Merges every out_*.json ({id: {"yoe", "summary", "grade", "location", "deadline",
-        "languages", "lang_req"}}) and
+        "languages", "lang_req", "duration"}}) and
         zh_*.json ({title: "中文"}) into details.json / zh.json and updates jobs.json in place.
 
 The daily run (scraper.daily) does all of this through the local `claude` CLI; this module is the
 manual fallback. Rules for out_*.json are details.PROMPT's: yoe only as stated in the text, else "";
 summary = two short Simplified Chinese sentences on what the role mainly does; grade / location /
 deadline (YYYY-MM-DD) / languages (Chinese, required vs. desirable) as the posting states them, else "";
-lang_req = the required languages other than English (e.g. "法语"), else "".
+lang_req = the required languages other than English (e.g. "法语"), else "";
+duration = the contract length as stated (e.g. "1 年（可续）", "6 个月"), else "".
 """
 import importlib
 import json

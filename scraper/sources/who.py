@@ -24,7 +24,7 @@ from datetime import datetime, timedelta, timezone
 from urllib.parse import unquote
 from zoneinfo import ZoneInfo
 
-from scraper.common import TIMEOUT, job, local_date, session
+from scraper.common import TIMEOUT, duration_zh, job, local_date, session
 
 ORG = "WHO"
 HOST = "careers.who.int"
@@ -188,7 +188,8 @@ def _details(args):
     # the description sections are the tokens marked '!*!' (HTML)
     desc = "\n".join(x[3:] for x in t[i:] if x.startswith("!*!"))
     return {"grade": grade, "deadline": local_date(at, "Europe/Zurich") or taleo_date(t[i + 9]),
-            "unit": unit, "deadline_at": at, "description": desc}
+            "unit": unit, "deadline_at": at, "description": desc,
+            "duration": duration_zh(t[i + 5])}  # e.g. "12 MONTHS"
 
 
 def _crawl():
@@ -209,7 +210,7 @@ def _crawl():
                         posted=taleo_date(col[2] if len(col) > 2 else ""),
                         grade=d.get("grade", ""), unit=d.get("unit", ""),
                         deadline=d.get("deadline", ""), deadline_at=d.get("deadline_at", ""),
-                        description=d.get("description", "")))
+                        description=d.get("description", ""), duration=d.get("duration", "")))
     return out
 
 

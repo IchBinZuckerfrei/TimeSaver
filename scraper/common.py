@@ -37,12 +37,15 @@ session.mount("http://", adapter)
 
 def job(org: str, id: str, title: str, url: str,
         location: str = "", grade: str = "", posted: str = "",
-        deadline: str = "", unit: str = "", deadline_at: str = "", description: str = "") -> dict:
+        deadline: str = "", unit: str = "", deadline_at: str = "", description: str = "",
+        duration: str = "") -> dict:
     """posted / deadline: ISO date 'YYYY-MM-DD' when known, else ''.
     deadline_at: exact closing instant as ISO 8601 with offset (see instant() / local_instant()),
     only when the source states a time (or a fixed documented time); deadline is then its local date.
     description: full job description (text or HTML) when the source returns it anyway; it feeds
-    scraper/details.py and is not written to jobs.json. Otherwise a module may define describe(job)."""
+    scraper/details.py and is not written to jobs.json. Otherwise a module may define describe(job).
+    duration: contract length in Chinese (duration_zh()) when the source lists it; only set when known,
+    else details.py reads it from the description."""
     d = {
         "id": f"{org}:{id}",
         "org": org,
@@ -55,9 +58,23 @@ def job(org: str, id: str, title: str, url: str,
         "deadline": deadline,
         "deadline_at": deadline_at,
     }
+    if duration:
+        d["duration"] = duration
     if description:
         d["description"] = description
     return d
+
+
+def duration_zh(text: str) -> str:
+    """A listed contract length -> Chinese: '12 MONTHS' -> '12 个月', '2 years' -> '2 年';
+    other wording is kept as it is, '' / '0' -> ''."""
+    t = " ".join((text or "").split())
+    m = re.fullmatch(r"(\d+(?:\.\d+)?)\s*(months?|years?|weeks?|days?)", t, re.I)
+    if not m:
+        return "" if t in ("", "0") else t
+    if float(m.group(1)) == 0:
+        return ""
+    return m.group(1) + " " + {"m": "个月", "y": "年", "w": "周", "d": "天"}[m.group(2)[0].lower()]
 
 
 def html_text(html: str) -> str:

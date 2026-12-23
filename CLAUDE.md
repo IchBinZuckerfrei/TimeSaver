@@ -46,8 +46,9 @@ hub for the three tabs: it reads their data files and this browser's marks (`job
   `scraper/llm.py`: `details.py` writes experience (`yoe`), two-sentence Chinese `summary`, and
   `grade` / `location` / `deadline` from the JD (used only where the scraper left them empty), and
   required `languages` (Chinese, required vs. desirable, e.g. "英语（必需）；法语（优先）") and
-  `lang_req` (only the required languages other than English, e.g. "法语"; shown next to yoe);
-  `translate.py` writes Chinese titles for every listed posting. Rules: yoe and languages **only as
+  `lang_req` (only the required languages other than English, e.g. "法语"; shown next to yoe), and the
+  contract length `duration` (e.g. "1 年（可续）"; WHO and IAEA list it, so their scrapers set it);
+  `translate.py` writes Chinese titles for every listed posting. Rules: yoe, languages and duration **only as
   stated in the text**, never inferred from grade, title, duty station or outside sources; "" when
   the text states no number of years / no language requirement. The site shows all of these on
   each card, so every posting should have them.
@@ -60,7 +61,7 @@ hub for the three tabs: it reads their data files and this browser's marks (`job
 ## 「处理新岗位」 (manual fallback)
 
 The scheduled run normally does this. If asked anyway: `python3 -m scraper.pending export` → write
-`.cache/pending/out_NN.json` (`{id: {yoe, summary, grade, location, deadline, languages, lang_req}}`, rules as in
+`.cache/pending/out_NN.json` (`{id: {yoe, summary, grade, location, deadline, languages, lang_req, duration}}`, rules as in
 `details.PROMPT`) and `zh_00.json` (`{title: "中文"}`, keep grade codes and acronyms) → `python3 -m
 scraper.pending apply` → commit the three data files and ask the user to push.
 

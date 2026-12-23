@@ -187,11 +187,12 @@ h1 { margin: 0; font-size: clamp(25px, 3.4vw, 34px); line-height: 1.12; font-wei
 .title a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
 .zh { margin-top: 1px; font-size: 14px; color: var(--muted); }
 .facts { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
-.yoe, .lang { display: inline-flex; align-items: center; gap: 6px; min-width: 0; padding: 2px 9px; border-radius: 7px;
+.yoe, .dur, .lang { display: inline-flex; align-items: center; gap: 6px; min-width: 0; padding: 2px 9px; border-radius: 7px;
   font-size: 13px; line-height: 1.5; }
 .yoe { background: var(--accent-soft); color: var(--accent-strong); }
+.dur { background: var(--field); color: var(--text-2); }
 .lang { background: var(--green-soft); color: var(--green); }
-.yoe svg.i, .lang svg.i { width: 14px; height: 14px; }
+.yoe svg.i, .dur svg.i, .lang svg.i { width: 14px; height: 14px; }
 .yoe .sep { color: var(--faint); }
 .yoe b { font-weight: 600; }
 .summary { max-width: 72ch; margin: 7px 0 0; font-size: 14px; line-height: 1.65; color: var(--text-2); }

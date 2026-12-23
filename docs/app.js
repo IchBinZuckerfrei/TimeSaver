@@ -192,7 +192,7 @@ function render(keep) {
     (state.quick !== "soon" || closesSoon(j, now)) &&
     (state.kind === "all" || kindOf(j) === state.kind) &&
     (state.orgs.size === 0 || state.orgs.has(j.org)) &&
-    (!q || [j.title, j.title_zh, j.location, j.grade, j.unit, j.org, ORG_ZH[j.org], j.summary, j.yoe, j.languages].join(" ").toLowerCase().includes(q)));
+    (!q || [j.title, j.title_zh, j.location, j.grade, j.unit, j.org, ORG_ZH[j.org], j.summary, j.yoe, j.duration, j.languages].join(" ").toLowerCase().includes(q)));
 
   const sort = $("sort")?.value || "marked";
   if (sort === "deadline") rows.sort((a, b) => (closesAt(a) ?? Infinity) - (closesAt(b) ?? Infinity));
@@ -246,7 +246,8 @@ function actionsHtml(j) {
     `${btn("restore", "undo", "移回主页", "取消标记，回到主页列表")}</div>`;
 }
 
-// experience and language requirements as stated in the job description (filled in by the daily run).
+// experience, contract length and language requirements as stated in the job description (filled in
+// by the daily run; WHO / IAEA list the length themselves).
 // Required languages other than English (lang_req) go next to the years; a 语言 chip that would only
 // say English is left out.
 const onlyEnglish = (s, req) => !req && s.startsWith("英语") && !/[；;]/.test(s) &&
@@ -257,7 +258,8 @@ function factsHtml(j) {
   const need = j.lang_req ? `<b>须会${esc(j.lang_req)}</b>` : "";
   const yoe = [j.yoe ? esc(j.yoe) : "", need].filter(Boolean).join('<span class="sep">·</span>');
   const lang = j.languages && !onlyEnglish(j.languages, j.lang_req) ? esc(j.languages) : "";
-  const html = chip("yoe", "brief", j.yoe ? "经验要求" : "语言要求", yoe) + chip("lang", "lang", "语言", lang);
+  const html = chip("yoe", "brief", j.yoe ? "经验要求" : "语言要求", yoe) +
+    chip("dur", "clock", "合同时长", j.duration ? esc(j.duration) : "") + chip("lang", "lang", "语言", lang);
   return html ? `<div class="facts">${html}</div>` : "";
 }
 

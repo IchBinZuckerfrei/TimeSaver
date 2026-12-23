@@ -3,9 +3,10 @@
               "grade": ..., "location": ..., "deadline": ...,   # as stated in the JD, else ''
               "languages": "英语（必需）；法语（优先）",          # as stated in the JD, else ''
               "lang_req": "法语",   # required languages other than English (shown with yoe), else ''
-              "v": 3}}
+              "duration": "1 年（可续）",   # contract length as stated in the JD, else ''
+              "v": 4}}
 
-grade / location / deadline only fill fields the scraper left empty (see merge()). Each posting is
+grade / location / deadline / duration only fill fields the scraper left empty (see merge()). Each posting is
 read once: entries from an older VERSION keep the fields they have (to save the user's Claude
 usage). Postings whose description can't be fetched get {"na": True} after MAX_TRIES runs. When
 the run's token budget is spent or Claude is unavailable (llm.Stopped), the rest waits for the next
@@ -24,8 +25,8 @@ from scraper import llm
 from scraper.common import html_text, page_describe
 
 CACHE = Path(__file__).resolve().parent.parent / "docs" / "data" / "details.json"
-VERSION = 3
-FILL = ("grade", "location", "deadline")  # used only where the scraper left the job's field empty
+VERSION = 4
+FILL = ("grade", "location", "deadline", "duration")  # used only where the scraper left the job's field empty
 READ = FILL + ("languages", "lang_req")  # read from the JD besides yoe / summary
 MAX_PER_RUN = 2000    # postings per run; the rest waits for the next run
 MAX_TRIES = 3         # runs that may fail on a posting before it is given up
@@ -58,6 +59,11 @@ the organization or general knowledge.
 desirable, an advantage or an asset), in short Simplified Chinese, e.g. "法语", "法语和阿拉伯语", \
 "法语或西班牙语", "另一种联合国正式语言". Return "" if the posting requires no language besides \
 English, also when English alone meets the requirement (e.g. "English or French" → "").
+- duration: how long the contract or assignment lasts, in short Simplified Chinese, exactly as the \
+posting states it, with renewal or extension only if the posting says so, e.g. "1 年（可续）", \
+"6 个月", "最长 11 个月", "364 天", "2 年（可延长）", "长期". Do not infer a length from the contract \
+type, the grade or the title ("Fixed-term" or "Temporary" alone gives no length); if the posting \
+states no length, return "".
 
 Every field must come only from that posting's own text.
 
@@ -111,7 +117,7 @@ def clean(d: dict) -> dict:
 
 
 def merge(job: dict, entry: dict) -> None:
-    """Copy a cache entry onto a job; scraped grade/location/deadline win over the JD's."""
+    """Copy a cache entry onto a job; scraped grade/location/deadline/duration win over the JD's."""
     job["yoe"] = entry.get("yoe", "")
     job["summary"] = entry.get("summary", "")
     job["no_jd"] = bool(entry.get("na"))

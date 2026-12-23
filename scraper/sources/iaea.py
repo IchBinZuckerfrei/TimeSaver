@@ -15,7 +15,7 @@ from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import unquote
 from zoneinfo import ZoneInfo
 
-from scraper.common import TIMEOUT, _hhmm, job, local_date, local_instant, session
+from scraper.common import TIMEOUT, _hhmm, duration_zh, job, local_date, local_instant, session
 
 ORG = "IAEA"
 HOST = "iaea.taleo.net"
@@ -162,6 +162,8 @@ def _details(args):
     # deadline x2, duration x2, contract type x2, ...
     return {"unit": t[i + 1], "posted": taleo_date(t[i + 7]),
             "deadline": taleo_date(t[i + 9]), "contract": t[i + 13],
+            # duration is a number of months, e.g. "24"
+            "duration": duration_zh(t[i + 11] + " months" if t[i + 11].isdigit() else t[i + 11]),
             "description": taleo_description(t)}
 
 
@@ -196,5 +198,6 @@ def fetch():
                        # deadline is that instant's calendar day in Vienna (HQ)
                        deadline=(local_date(at, TZ) if at else taleo_date(col[2] if len(col) > 2 else ""))
                        or d.get("deadline", ""),
-                       deadline_at=at, description=d.get("description", "")))
+                       deadline_at=at, description=d.get("description", ""),
+                       duration=d.get("duration", "")))
     return out
