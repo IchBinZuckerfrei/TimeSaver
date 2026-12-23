@@ -34,10 +34,10 @@
       </div>
     </div>
     <div class="stats" id="views">
-      <button class="stat" type="button" data-v="info" aria-pressed="true"><b id="n-info">–</b><span>信息</span></button>
-      <button class="stat" type="button" data-v="know" aria-pressed="false"><b id="n-know">–</b><span>知识</span></button>
+      <button class="stat soon" type="button" data-v="apply" aria-pressed="true"><b id="n-apply">–</b><span>申请</span></button>
       <button class="stat recent" type="button" data-v="courses" aria-pressed="false"><b id="n-courses">–</b><span>课程</span></button>
-      <button class="stat soon" type="button" data-v="apply" aria-pressed="false"><b id="n-apply">–</b><span>申请</span></button>
+      <button class="stat" type="button" data-v="info" aria-pressed="false"><b id="n-info">–</b><span>信息</span></button>
+      <button class="stat" type="button" data-v="know" aria-pressed="false"><b id="n-know">–</b><span>知识</span></button>
       <div class="stat static"><b id="n-open">–</b><span>个正在开放申请</span></div>
     </div>
   </div>
@@ -45,8 +45,43 @@
 
 <main class="wrap">
 
+<!-- ===================== 课程 / 申请 ===================== -->
+<section class="view" id="v-list">
+  <div class="panel">
+    <div class="bar">
+      <label class="search"><svg class="i"><use href="#i-search"/></svg>
+        <input type="search" id="q" placeholder="搜索项目、机构、地点、资格，中英文均可" autocomplete="off"></label>
+      <label class="select" title="排序"><svg class="i"><use href="#i-sort"/></svg>
+        <select id="sort">
+          <option value="deadline">截止时间最近</option>
+          <option value="stage">按阶段</option>
+          <option value="name">按名称</option>
+        </select></label>
+    </div>
+    <div class="bar2 tracks">
+      <div class="seg" id="track" role="group" aria-label="方向">
+        <button type="button" data-v="all" aria-pressed="true">全部方向</button>
+        <button type="button" data-v="tech" aria-pressed="false">技术研究</button>
+        <button type="button" data-v="policy" aria-pressed="false">政策与治理</button>
+        <button type="button" data-v="general" aria-pressed="false">综合·运营·传播</button>
+        <button type="button" data-v="founding" aria-pressed="false">创业·资助</button>
+      </div>
+    </div>
+    <div class="bar2">
+      <div class="seg" id="stage" role="group" aria-label="阶段"></div>
+      <div class="seg" id="avail" role="group" aria-label="申请状态">
+        <button type="button" data-v="all" aria-pressed="true">全部状态</button>
+        <button type="button" data-v="open" aria-pressed="false" title="正在开放申请、滚动申请或随时可学">可申请</button>
+        <button type="button" data-v="starred" aria-pressed="false">星标</button>
+      </div>
+    </div>
+  </div>
+  <div class="count"><span><span id="count"></span><span class="phd-note" id="phd-note"></span></span><span id="checked"></span></div>
+  <div class="list" id="list"><div class="empty">正在加载…</div></div>
+</section>
+
 <!-- ===================== 信息 ===================== -->
-<section class="view" id="v-info">
+<section class="view" id="v-info" hidden>
   <div class="panel doc">
     <nav class="toc" id="toc-info"></nav>
 
@@ -54,7 +89,17 @@
     <ul class="links" id="news-list"></ul>
 
     <h2 id="people">AI 安全研究者（按方向）</h2>
-    <p class="lead">点卡片打开小窗口，看这个人在 X 上的最新帖子；LinkedIn 不提供嵌入，窗口里给出动态页入口。卡片右上角显示你上次查看的时间。</p>
+    <div class="feed" id="feed">
+      <div class="feed-head">
+        <button class="feed-nav" id="feed-prev" type="button" aria-label="上一位">‹</button>
+        <div class="feed-who"><b id="feed-name"></b><span id="feed-role"></span></div>
+        <span class="feed-n" id="feed-n"></span>
+        <button class="feed-nav" id="feed-next" type="button" aria-label="下一位">›</button>
+      </div>
+      <div class="feed-body" id="feed-body"></div>
+      <div class="feed-links" id="feed-links"></div>
+    </div>
+    <p class="lead">卡片里是 X 官方嵌入的实时时间线，左右切换（或点下面的名字）换人；灰色名字没有找到可确认的 X 账号。</p>
     <div id="people-body"></div>
 
     <h2 id="labs">研究机构</h2>
@@ -205,49 +250,7 @@
   </div>
 </section>
 
-<!-- ===================== 课程 / 申请 ===================== -->
-<section class="view" id="v-list" hidden>
-  <div class="panel">
-    <div class="bar">
-      <label class="search"><svg class="i"><use href="#i-search"/></svg>
-        <input type="search" id="q" placeholder="搜索项目、机构、地点、资格，中英文均可" autocomplete="off"></label>
-      <label class="select" title="排序"><svg class="i"><use href="#i-sort"/></svg>
-        <select id="sort">
-          <option value="deadline">截止时间最近</option>
-          <option value="stage">按阶段</option>
-          <option value="name">按名称</option>
-        </select></label>
-    </div>
-    <div class="bar2 tracks">
-      <div class="seg" id="track" role="group" aria-label="方向">
-        <button type="button" data-v="all" aria-pressed="true">全部方向</button>
-        <button type="button" data-v="tech" aria-pressed="false">技术研究</button>
-        <button type="button" data-v="policy" aria-pressed="false">政策与治理</button>
-        <button type="button" data-v="general" aria-pressed="false">综合·运营·传播</button>
-        <button type="button" data-v="founding" aria-pressed="false">创业·资助</button>
-      </div>
-    </div>
-    <div class="bar2">
-      <div class="seg" id="stage" role="group" aria-label="阶段"></div>
-      <div class="seg" id="avail" role="group" aria-label="申请状态">
-        <button type="button" data-v="all" aria-pressed="true">全部状态</button>
-        <button type="button" data-v="open" aria-pressed="false" title="正在开放申请、滚动申请或随时可学">可申请</button>
-        <button type="button" data-v="starred" aria-pressed="false">星标</button>
-      </div>
-    </div>
-  </div>
-  <div class="count"><span><span id="count"></span><span class="phd-note" id="phd-note"></span></span><span id="checked"></span></div>
-  <div class="list" id="list"><div class="empty">正在加载…</div></div>
-</section>
-
 </main>
-
-<dialog class="pwin" id="pwin" aria-labelledby="pwin-name">
-  <div class="pwin-head"><div><b id="pwin-name"></b><span id="pwin-role"></span></div>
-    <button class="pwin-x" id="pwin-close" type="button" aria-label="关闭">×</button></div>
-  <div class="pwin-links" id="pwin-links"></div>
-  <div class="pwin-feed" id="pwin-feed"></div>
-</dialog>
 
 <button class="to-top" id="to-top" type="button" title="回到顶部" aria-label="回到顶部"><svg class="i"><use href="#i-top"/></svg></button>
 <script src="app.js"></script>
