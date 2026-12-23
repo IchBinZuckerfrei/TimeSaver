@@ -25,6 +25,10 @@ anything taken from search snippets or third parties said so in `note`; programs
 stay in the file with `phd_required: true` and the page leaves them out (and names them). 「更新知识库
 申请情况」: re-check the official pages, edit `kb.json` (and its `updated` date), commit and push.
 
+「个人工作台」 (`docs/home/index.html`, one self-contained page, first in every page's `.sites` nav) is the
+hub for the three tabs: it reads their data files and this browser's marks (`jobMarks` / `jobStars`,
+`ai:` and `kb:` prefixes) for the figures and the 近期截止 list. The site root is still 国际组织.
+
 ## Local scheduled run
 
 - The repo lives in `~/job-tracker`; `~/Desktop/job-tracker` is only a symlink (macOS blocks launchd

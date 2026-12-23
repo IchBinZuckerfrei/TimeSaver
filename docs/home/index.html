@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>个人工作台</title>
+<link rel="stylesheet" href="../ai/style.css">
+<style>
+/* 个人工作台 (docs/home/): the hub page for the three tabs; additions to ../ai/style.css */
+.band { padding-bottom: 40px; }
+main.wrap { padding-top: 22px; }
+.hubs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.hub { display: flex; flex-direction: column; min-width: 0; padding: 18px 18px 16px; border: 1px solid var(--line);
+  border-radius: 16px; background: var(--panel); box-shadow: var(--shadow); color: var(--text); text-decoration: none;
+  transition: border-color .15s, transform .15s; }
+.hub:hover { border-color: var(--accent); transform: translateY(-2px); }
+.hub h2 { margin: 0; font-size: 19px; color: #0f2747; }
+.hub p { margin: 4px 0 0; font-size: 13.5px; line-height: 1.55; color: var(--muted); }
+.figs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin: 14px 0 12px; }
+.fig { padding: 8px 12px 9px; border-radius: 11px; background: var(--field); }
+.fig b { display: block; font-size: 23px; line-height: 1.15; font-weight: 700; font-variant-numeric: tabular-nums; color: #0f2747; }
+.fig span { font-size: 12.5px; color: var(--muted); }
+.fig.g b { color: var(--green); } .fig.o b { color: var(--orange); } .fig.a b { color: var(--amber); }
+.hub .foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: auto; font-size: 12.5px;
+  color: var(--faint); }
+.hub .go { color: var(--accent); font-size: 14px; font-weight: 600; white-space: nowrap; }
+.sec { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px; margin: 26px 4px 10px; }
+.sec h2 { margin: 0; font-size: 17px; color: #0f2747; }
+.sec span { font-size: 13px; color: var(--faint); }
+.due-row { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 4px 14px; padding: 11px 18px;
+  border-top: 1px solid var(--line); color: var(--text); text-decoration: none; }
+.due-row:first-child { border-top: 0; }
+.due-row:hover { background: var(--hover); }
+.due-row .src { padding: 1px 8px; border-radius: 6px; background: var(--accent-soft); color: var(--accent-strong); font-size: 12px;
+  font-weight: 600; white-space: nowrap; }
+.due-row .src.kb { background: var(--violet-soft); color: var(--violet); }
+.due-row .src.ai { background: var(--green-soft); color: var(--green); }
+.due-row .t { min-width: 0; font-size: 14.5px; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.due-row .t small { margin-left: 8px; font-size: 12.5px; font-weight: 400; color: var(--muted); }
+.due-row .left { font-size: 12.5px; }
+.shortcuts { display: flex; flex-wrap: wrap; gap: 8px; }
+@media (max-width: 860px) { .hubs { grid-template-columns: 1fr; } }
+@media (max-width: 700px) {
+  .due-row { grid-template-columns: minmax(0, 1fr) auto; padding: 10px 14px; }
+  .due-row .src { grid-column: 1 / -1; justify-self: start; }
+}
+</style>
+</head>
+<body>
+<header class="band">
+  <svg class="globe" viewBox="0 0 200 200" aria-hidden="true">
+    <path d="M40 60 100 30 160 60M40 60 100 100 160 60M40 60 40 140M160 60 160 140M40 140 100 100 160 140M40 140 100 170 160 140M100 30 100 100 100 170M40 100h120"/>
+    <circle cx="100" cy="30" r="7"/><circle cx="40" cy="60" r="7"/><circle cx="160" cy="60" r="7"/><circle cx="100" cy="100" r="9"/>
+    <circle cx="40" cy="140" r="7"/><circle cx="160" cy="140" r="7"/><circle cx="100" cy="170" r="7"/><circle cx="40" cy="100" r="5"/><circle cx="160" cy="100" r="5"/>
+  </svg>
+  <div class="wrap">
+    <nav class="sites" aria-label="岗位类别"><a href="./" aria-current="page">工作台</a><a href="../">国际组织</a><a href="../ai/">Private Sector</a><a href="../kb/">知识库</a></nav>
+    <h1>个人工作台</h1>
+    <div class="status"><span class="dot"></span><span id="today"></span></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hubs">
+    <a class="hub" href="../">
+      <h2>国际组织</h2>
+      <p>联合国系统和其他国际组织的在招岗位，每天 4 点更新。</p>
+      <div class="figs">
+        <div class="fig"><b id="io-open">–</b><span>在招岗位</span></div>
+        <div class="fig g"><b id="io-recent">–</b><span>7 天内发布</span></div>
+        <div class="fig o"><b id="io-soon">–</b><span>7 天内截止</span></div>
+        <div class="fig a"><b id="io-mine">–</b><span>星标 · 已申请</span></div>
+      </div>
+      <div class="foot"><span id="io-upd">加载中…</span><span class="go">进入 →</span></div>
+    </a>
+    <a class="hub" href="../ai/">
+      <h2>Private Sector</h2>
+      <p>AI 实验室、AI 创业公司和科技大厂的 AI 岗位，不含软件工程。</p>
+      <div class="figs">
+        <div class="fig"><b id="ai-open">–</b><span>在招岗位</span></div>
+        <div class="fig g"><b id="ai-recent">–</b><span>7 天内发布</span></div>
+        <div class="fig o"><b id="ai-soon">–</b><span>7 天内截止</span></div>
+        <div class="fig a"><b id="ai-mine">–</b><span>星标 · 已申请</span></div>
+      </div>
+      <div class="foot"><span id="ai-upd">加载中…</span><span class="go">进入 →</span></div>
+    </a>
+    <a class="hub" href="../kb/">
+      <h2>知识库</h2>
+      <p>AI Safety 的申请项目、课程、信息和知识笔记，手动整理。</p>
+      <div class="figs">
+        <div class="fig g"><b id="kb-open">–</b><span>正在开放申请</span></div>
+        <div class="fig o"><b id="kb-soon">–</b><span>30 天内截止</span></div>
+        <div class="fig"><b id="kb-all">–</b><span>申请 · 课程</span></div>
+        <div class="fig a"><b id="kb-mine">–</b><span>星标</span></div>
+      </div>
+      <div class="foot"><span id="kb-upd">加载中…</span><span class="go">进入 →</span></div>
+    </a>
+  </div>
+
+  <div class="sec"><h2>近期截止</h2><span>知识库里开放中的申请，加上两个岗位 tab 里你星标的岗位</span></div>
+  <div class="list" id="due"><div class="empty">正在加载…</div></div>
+
+  <div class="sec"><h2>快捷入口</h2></div>
+  <div class="shortcuts">
+    <a class="hbtn" href="../saved.html">国际组织 · 星标与已申请</a>
+    <a class="hbtn" href="../ai/saved.html">Private Sector · 星标与已申请</a>
+    <a class="hbtn" href="../kb/#apply">知识库 · 申请</a>
+    <a class="hbtn" href="../kb/#courses">知识库 · 课程</a>
+    <a class="hbtn" href="../kb/#info">知识库 · 信息</a>
+    <a class="hbtn" href="../kb/#know">知识库 · 知识</a>
+  </div>
+</main>
+
+<script>
+// Reads the three tabs' data files and this browser's marks (same localStorage keys as their app.js).
+const $ = id => document.getElementById(id);
+const DAY = 864e5, now = Date.now();
+const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const num = n => n.toLocaleString("zh-CN");
+const ls = k => { try { return JSON.parse(localStorage.getItem(k) || "{}") || {}; } catch (e) { return {}; } };
+// same rule as the job tabs: a date-only deadline stays open until the day is over everywhere (UTC-12)
+const closesAt = j => j.deadline_at ? Date.parse(j.deadline_at) : j.deadline ? Date.parse(j.deadline + "T23:59:59-12:00") : null;
+const ago = iso => { const h = Math.round((now - Date.parse(iso)) / 36e5);
+  return h < 1 ? "刚刚更新" : h < 48 ? `${h} 小时前更新` : `${Math.round(h / 24)} 天前更新`; };
+const due = [];  // {t: closing ms, date: "YYYY-MM-DD" for date-only deadlines, src, cls, title, sub, url}
+let pending = 3;
+function renderDue() {
+  if (--pending > 0) return;
+  due.sort((a, b) => a.t - b.t);
+  $("due").innerHTML = due.length ? due.slice(0, 15).map(d => {
+    // a date-only deadline counts calendar days, as the tabs do
+    const t0 = new Date(); t0.setHours(0, 0, 0, 0);
+    const n = Math.max(0, d.date ? Math.round((new Date(d.date + "T00:00:00") - t0) / DAY) : Math.ceil((d.t - now) / DAY));
+    return `<a class="due-row${n <= 7 ? " urgent" : ""}" href="${esc(d.url)}" target="_blank" rel="noopener">
+      <span class="src ${d.cls}">${d.src}</span><span class="t">${esc(d.title)}<small>${esc(d.sub || "")}</small></span>
+      <span class="left">${n ? `还剩 ${n} 天` : "今天截止"}</span></a>`;
+  }).join("") : '<div class="empty">没有带截止日期的开放申请或星标岗位</div>';
+}
+function jobs(pre, url, ns, src, cls) {
+  fetch(url, { cache: "no-cache" }).then(r => r.json()).then(d => {
+    const marks = ls(ns + "jobMarks"), stars = ls(ns + "jobStars");
+    const open = d.jobs.filter(j => { const c = closesAt(j); return !marks[j.id] && (c === null || c > now); });
+    $(pre + "-open").textContent = num(open.length);
+    $(pre + "-recent").textContent = num(open.filter(j => j.posted && now - Date.parse(j.posted) <= 7 * DAY).length);
+    $(pre + "-soon").textContent = num(open.filter(j => { const c = closesAt(j); return c !== null && c - now <= 7 * DAY; }).length);
+    $(pre + "-mine").textContent = `${Object.keys(stars).length} · ${Object.values(marks).filter(m => m && m.status === "applied").length}`;
+    $(pre + "-upd").textContent = `${ago(d.updated)} · ${Object.keys(d.sources).length} 个来源`;
+    for (const j of open) { const c = closesAt(j);
+      if (stars[j.id] && c !== null) due.push({ t: c, date: j.deadline_at ? "" : j.deadline, src, cls, title: j.title_zh || j.title, sub: j.org, url: j.url }); }
+  }).catch(() => { $(pre + "-upd").textContent = "数据加载失败"; }).then(renderDue);
+}
+$("today").textContent = new Intl.DateTimeFormat("zh-CN", { dateStyle: "full" }).format(new Date());
+jobs("io", "../data/jobs.json", "", "国际组织", "");
+jobs("ai", "../ai/data/jobs.json", "ai:", "Private Sector", "ai");
+fetch("../kb/data/kb.json", { cache: "no-cache" }).then(r => r.json()).then(d => {
+  const live = d.programs.filter(p => !p.phd_required), stars = ls("kb:starred");
+  const end = p => p.deadline ? Date.parse(p.deadline + "T23:59:59-12:00") : null;
+  const open = live.filter(p => p.status === "rolling" || p.status === "open" && (end(p) === null || end(p) > now));
+  $("kb-open").textContent = open.length;
+  $("kb-soon").textContent = open.filter(p => end(p) !== null && end(p) - now <= 30 * DAY).length;
+  $("kb-all").textContent = `${live.filter(p => p.section === "apply").length} · ${live.filter(p => p.section === "courses").length}`;
+  $("kb-mine").textContent = Object.keys(stars).length;
+  $("kb-upd").textContent = `申请情况核查于 ${d.updated}`;
+  for (const p of open) if (end(p) !== null)
+    due.push({ t: end(p), date: p.deadline, src: stars[p.name] ? "知识库 ★" : "知识库", cls: "kb", title: p.name, sub: p.zh, url: p.apply_url || p.url });
+}).catch(() => { $("kb-upd").textContent = "数据加载失败"; }).then(renderDue);
+</script>
+</body>
+</html>
