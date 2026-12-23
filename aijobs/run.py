@@ -11,13 +11,30 @@ import sys
 import time
 import traceback
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from aijobs import details, roles, sources, translate
 
 RETRY_PAUSE = 90  # seconds
 DATA = Path(__file__).resolve().parent.parent / "docs" / "ai" / "data" / "jobs.json"
+# Postings closed longer than this are removed from the data (user's rule), so jobs.json and the
+# caches don't grow with postings that boards leave up after the deadline; within it, the site
+# still hides them (「隐藏已截止」). Marked and starred jobs keep a snapshot in the browser.
+CLOSED_KEEP = timedelta(days=7)
+
+
+def closed_long_ago(j: dict, now: datetime) -> bool:
+    """Deadline more than CLOSED_KEEP ago. A date-only deadline lasts until that day ends in
+    UTC-12, as on the site (docs/ai/app.js closesAt)."""
+    at = j.get("deadline_at") or (j["deadline"] + "T23:59:59-12:00" if j.get("deadline") else "")
+    try:
+        closes = datetime.fromisoformat(at.replace("Z", "+00:00"))
+    except ValueError:
+        return False
+    if closes.tzinfo is None:
+        closes = closes.replace(tzinfo=timezone.utc)
+    return closes < now - CLOSED_KEEP
 
 
 DESCRIBERS = {}  # org -> the source module's describe(job), if it has one
@@ -80,6 +97,11 @@ def main(argv):
             jobs.append(j)
 
     jobs.sort(key=lambda j: j["first_seen"], reverse=True)
+    # long-closed postings with the board's own deadline are dropped before Claude reads them;
+    # those whose deadline comes from the JD (details) after the merge below
+    t = datetime.now(timezone.utc)
+    closed = sum(1 for j in jobs if closed_long_ago(j, t))
+    jobs = [j for j in jobs if not closed_long_ago(j, t)]
     DATA.parent.mkdir(parents=True, exist_ok=True)
     zh = translate.update(j["title"] for j in jobs)
     extra = details.update(jobs, DESCRIBERS)
@@ -88,13 +110,16 @@ def main(argv):
         details.merge(j, extra.get(j["id"], {}))
     # postings whose JD requires a PhD are left out (the caches above keep them, so they are not read
     # again); a posting not read yet stays until its degree requirement is known
+    closed += sum(1 for j in jobs if closed_long_ago(j, t))
+    jobs = [j for j in jobs if not closed_long_ago(j, t)]
     phd = [j for j in jobs if roles.phd_required(j.get("degree", ""))]
     jobs = [j for j in jobs if not roles.phd_required(j.get("degree", ""))]
     for org, s in status.items():
         s["phd"] = sum(1 for j in phd if j["org"] == org)
     DATA.write_text(json.dumps({"updated": now, "sources": status, "jobs": jobs},
                                ensure_ascii=False, indent=1))
-    print(f"{len(jobs)} jobs ({len(phd)} requiring a PhD left out); "
+    print(f"{len(jobs)} jobs ({len(phd)} requiring a PhD left out, {closed} closed more than "
+          f"{CLOSED_KEEP.days} days ago removed); "
           f"failing: {[o for o, s in status.items() if not s['ok']]}")
 
 

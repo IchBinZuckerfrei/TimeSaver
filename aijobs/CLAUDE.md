@@ -59,7 +59,10 @@ Postings whose JD **requires a PhD** (or being a PhD student) with no alternativ
 postdoc are not a PhD). `run.py` applies it after the details merge, so the caches keep those
 postings (no re-reads) and a posting not read yet stays until its degree is known; per-source
 counts go to `sources[org]["phd"]`, shown on the site. Deadlines: most tech boards state none;
-the site shows 「未注明截止日期」 then.
+the site shows 「未注明截止日期」 then. Postings **closed more than 7 days** ago are removed from the
+data (user's rule, `run.CLOSED_KEEP`; boards often leave them up), before Claude reads them when
+the board gives the deadline; within those 7 days the site hides them. Marked and starred jobs
+keep their snapshot in the browser.
 
 ## Claude extras
 
