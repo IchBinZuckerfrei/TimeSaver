@@ -28,23 +28,8 @@ main.wrap { padding-top: 22px; }
 .sec { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px; margin: 26px 4px 10px; }
 .sec h2 { margin: 0; font-size: 17px; color: #0f2747; }
 .sec span { font-size: 13px; color: var(--faint); }
-.due-row { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 4px 14px; padding: 11px 18px;
-  border-top: 1px solid var(--line); color: var(--text); text-decoration: none; }
-.due-row:first-child { border-top: 0; }
-.due-row:hover { background: var(--hover); }
-.due-row .src { padding: 1px 8px; border-radius: 6px; background: var(--accent-soft); color: var(--accent-strong); font-size: 12px;
-  font-weight: 600; white-space: nowrap; }
-.due-row .src.kb { background: var(--violet-soft); color: var(--violet); }
-.due-row .src.ai { background: var(--green-soft); color: var(--green); }
-.due-row .t { min-width: 0; font-size: 14.5px; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.due-row .t small { margin-left: 8px; font-size: 12.5px; font-weight: 400; color: var(--muted); }
-.due-row .left { font-size: 12.5px; }
 .shortcuts { display: flex; flex-wrap: wrap; gap: 8px; }
 @media (max-width: 860px) { .hubs { grid-template-columns: 1fr; } }
-@media (max-width: 700px) {
-  .due-row { grid-template-columns: minmax(0, 1fr) auto; padding: 10px 14px; }
-  .due-row .src { grid-column: 1 / -1; justify-self: start; }
-}
 </style>
 </head>
 <body>
@@ -98,9 +83,6 @@ main.wrap { padding-top: 22px; }
     </a>
   </div>
 
-  <div class="sec"><h2>近期截止</h2><span>知识库里开放中的申请，加上两个岗位 tab 里你星标的岗位</span></div>
-  <div class="list" id="due"><div class="empty">正在加载…</div></div>
-
   <div class="sec"><h2>快捷入口</h2></div>
   <div class="shortcuts">
     <a class="hbtn" href="../saved.html">国际组织 · 星标与已申请</a>
@@ -116,28 +98,13 @@ main.wrap { padding-top: 22px; }
 // Reads the three tabs' data files and this browser's marks (same localStorage keys as their app.js).
 const $ = id => document.getElementById(id);
 const DAY = 864e5, now = Date.now();
-const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const num = n => n.toLocaleString("zh-CN");
 const ls = k => { try { return JSON.parse(localStorage.getItem(k) || "{}") || {}; } catch (e) { return {}; } };
 // same rule as the job tabs: a date-only deadline stays open until the day is over everywhere (UTC-12)
 const closesAt = j => j.deadline_at ? Date.parse(j.deadline_at) : j.deadline ? Date.parse(j.deadline + "T23:59:59-12:00") : null;
 const ago = iso => { const h = Math.round((now - Date.parse(iso)) / 36e5);
   return h < 1 ? "刚刚更新" : h < 48 ? `${h} 小时前更新` : `${Math.round(h / 24)} 天前更新`; };
-const due = [];  // {t: closing ms, date: "YYYY-MM-DD" for date-only deadlines, src, cls, title, sub, url}
-let pending = 3;
-function renderDue() {
-  if (--pending > 0) return;
-  due.sort((a, b) => a.t - b.t);
-  $("due").innerHTML = due.length ? due.slice(0, 15).map(d => {
-    // a date-only deadline counts calendar days, as the tabs do
-    const t0 = new Date(); t0.setHours(0, 0, 0, 0);
-    const n = Math.max(0, d.date ? Math.round((new Date(d.date + "T00:00:00") - t0) / DAY) : Math.ceil((d.t - now) / DAY));
-    return `<a class="due-row${n <= 7 ? " urgent" : ""}" href="${esc(d.url)}" target="_blank" rel="noopener">
-      <span class="src ${d.cls}">${d.src}</span><span class="t">${esc(d.title)}<small>${esc(d.sub || "")}</small></span>
-      <span class="left">${n ? `还剩 ${n} 天` : "今天截止"}</span></a>`;
-  }).join("") : '<div class="empty">没有带截止日期的开放申请或星标岗位</div>';
-}
-function jobs(pre, url, ns, src, cls) {
+function jobs(pre, url, ns) {
   fetch(url, { cache: "no-cache" }).then(r => r.json()).then(d => {
     const marks = ls(ns + "jobMarks"), stars = ls(ns + "jobStars");
     const open = d.jobs.filter(j => { const c = closesAt(j); return !marks[j.id] && (c === null || c > now); });
@@ -146,13 +113,11 @@ function jobs(pre, url, ns, src, cls) {
     $(pre + "-soon").textContent = num(open.filter(j => { const c = closesAt(j); return c !== null && c - now <= 7 * DAY; }).length);
     $(pre + "-mine").textContent = `${Object.keys(stars).length} · ${Object.values(marks).filter(m => m && m.status === "applied").length}`;
     $(pre + "-upd").textContent = `${ago(d.updated)} · ${Object.keys(d.sources).length} 个来源`;
-    for (const j of open) { const c = closesAt(j);
-      if (stars[j.id] && c !== null) due.push({ t: c, date: j.deadline_at ? "" : j.deadline, src, cls, title: j.title_zh || j.title, sub: j.org, url: j.url }); }
-  }).catch(() => { $(pre + "-upd").textContent = "数据加载失败"; }).then(renderDue);
+  }).catch(() => { $(pre + "-upd").textContent = "数据加载失败"; });
 }
 $("today").textContent = new Intl.DateTimeFormat("zh-CN", { dateStyle: "full" }).format(new Date());
-jobs("io", "../data/jobs.json", "", "国际组织", "");
-jobs("ai", "../ai/data/jobs.json", "ai:", "Private Sector", "ai");
+jobs("io", "../data/jobs.json", "");
+jobs("ai", "../ai/data/jobs.json", "ai:");
 fetch("../kb/data/kb.json", { cache: "no-cache" }).then(r => r.json()).then(d => {
   const live = d.programs.filter(p => !p.phd_required), stars = ls("kb:starred");
   const end = p => p.deadline ? Date.parse(p.deadline + "T23:59:59-12:00") : null;
@@ -162,9 +127,7 @@ fetch("../kb/data/kb.json", { cache: "no-cache" }).then(r => r.json()).then(d =>
   $("kb-all").textContent = `${live.filter(p => p.section === "apply").length} · ${live.filter(p => p.section === "courses").length}`;
   $("kb-mine").textContent = Object.keys(stars).length;
   $("kb-upd").textContent = `申请情况核查于 ${d.updated}`;
-  for (const p of open) if (end(p) !== null)
-    due.push({ t: end(p), date: p.deadline, src: stars[p.name] ? "知识库 ★" : "知识库", cls: "kb", title: p.name, sub: p.zh, url: p.apply_url || p.url });
-}).catch(() => { $("kb-upd").textContent = "数据加载失败"; }).then(renderDue);
+}).catch(() => { $("kb-upd").textContent = "数据加载失败"; });
 </script>
 </body>
 </html>

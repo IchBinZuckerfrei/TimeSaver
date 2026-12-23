@@ -31,7 +31,7 @@ stay in the file with `phd_required: true` and the page leaves them out (and nam
 
 「个人工作台」 (`docs/home/index.html`, one self-contained page, first in every page's `.sites` nav) is the
 hub for the three tabs: it reads their data files and this browser's marks (`jobMarks` / `jobStars`,
-`ai:` and `kb:` prefixes) for the figures and the 近期截止 list. The site root is still 国际组织.
+`ai:` and `kb:` prefixes) for the figures. The site root is still 国际组织.
 
 ## Local scheduled run
 
