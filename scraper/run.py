@@ -11,12 +11,13 @@ import sys
 import time
 import traceback
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from scraper import details, sources, translate
 
 RETRY_PAUSE = 90  # seconds
+CLOSED_KEEP = timedelta(days=7)  # closed postings stay this long (the site's 隐藏已截止 hides them), then go
 DATA = Path(__file__).resolve().parent.parent / "docs" / "data" / "jobs.json"
 # postings the user doesn't want listed (by title): drivers, incl. Driver/Clerk and Spanish/French/Portuguese
 UNWANTED = re.compile(r"(?i)\bdrivers?\b(?! of\b)|\bchofer|\bmotorista|\bconduct(or|ora|or\(a\)) vehicular|"
@@ -25,6 +26,23 @@ UNWANTED = re.compile(r"(?i)\bdrivers?\b(?! of\b)|\bchofer|\bmotorista|\bconduct
 
 def wanted(j: dict) -> bool:
     return not UNWANTED.search(j.get("title") or "")
+
+
+def closed_long_ago(j: dict, now: datetime) -> bool:
+    """The deadline passed more than CLOSED_KEEP ago (as on the site: a date-only deadline counts as
+    open until that day is over everywhere, UTC-12). Such postings are dropped from jobs.json, so the
+    data and the details/zh caches don't keep growing; saved.html keeps its own copy of starred and
+    marked ones. Same rule as aijobs/run.py."""
+    at = j.get("deadline_at") or (j["deadline"] + "T23:59:59-12:00" if j.get("deadline") else "")
+    if not at:
+        return False
+    try:
+        t = datetime.fromisoformat(at.replace("Z", "+00:00"))
+    except ValueError:
+        return False
+    if t.tzinfo is None:
+        t = t.replace(tzinfo=timezone.utc)
+    return t + CLOSED_KEEP < now
 
 
 DESCRIBERS = {}  # org -> the source module's describe(job), if it has one
@@ -102,6 +120,10 @@ def main(argv):
             j["first_seen"] = seen_before.get("first_seen", now)
             jobs.append(j)
 
+    # long closed by the scraped deadline: dropped before Claude sees them, and from the caches too
+    t = datetime.now(timezone.utc)
+    n = len(jobs)
+    jobs = [j for j in jobs if not closed_long_ago(j, t)]
     jobs.sort(key=lambda j: j["first_seen"], reverse=True)
     DATA.parent.mkdir(parents=True, exist_ok=True)
     zh = translate.update(j["title"] for j in jobs)
@@ -109,6 +131,9 @@ def main(argv):
     for j in jobs:
         j["title_zh"] = zh.get(j["title"], "")
         details.merge(j, extra.get(j["id"], {}))
+    # closed by a deadline only the JD states: their cache entries stay, so they aren't read again
+    jobs = [j for j in jobs if not closed_long_ago(j, t)]
+    print(f"{n - len(jobs)} postings closed more than {CLOSED_KEEP.days} days ago dropped")
     DATA.write_text(json.dumps({"updated": now, "sources": status, "jobs": jobs},
                                ensure_ascii=False, indent=1))
     print(f"{len(jobs)} jobs; failing: {[o for o, s in status.items() if not s['ok']]}")

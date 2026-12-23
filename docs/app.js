@@ -264,7 +264,8 @@ function cardHtml(j) {
   const metaParts = [j.grade, j.location, j.unit].filter(Boolean);
   const meta = metaParts.map(esc).join('<span class="sep">·</span>');
   const zh = j.title_zh && j.title_zh !== j.title ? `<div class="zh">${esc(j.title_zh)}</div>` : "";
-  const gone = VIEW === "saved" && !state.live.has(j.id) ? '<span class="gone">已从招聘网站下线</span>' : "";
+  // postings closed over 7 days ago leave jobs.json too (scraper/run.py); their deadline column says 已截止
+  const gone = VIEW === "saved" && !state.live.has(j.id) && isOpen(j, Date.now()) ? '<span class="gone">已从招聘网站下线</span>' : "";
   const marked = j.mark ? `<span class="marked ${j.mark.status}">${STATUS_ZH[j.mark.status]} ${esc(fMark.format(new Date(j.mark.at)))}</span>` : "";
   const posted = postedText(j.posted);
   return `<article class="job" data-id="${esc(j.id)}">
