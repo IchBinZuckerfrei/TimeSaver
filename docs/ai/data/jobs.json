@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-23T06:36:25Z",
+ "updated": "2026-12-23T06:46:13Z",
  "sources": {
   "Aaru": {
    "ok": true,
    "error": null,
    "count": 26,
    "fetched": 38,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Adaption Labs": {
@@ -15,8 +15,8 @@
    "error": null,
    "count": 6,
    "fetched": 10,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "AfterQuery": {
@@ -24,8 +24,8 @@
    "error": null,
    "count": 26,
    "fetched": 41,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 2
   },
   "AGI Inc": {
@@ -33,8 +33,8 @@
    "error": null,
    "count": 3,
    "fetched": 5,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "AI21 Labs": {
@@ -42,8 +42,8 @@
    "error": null,
    "count": 3,
    "fetched": 3,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Aire": {
@@ -51,17 +51,17 @@
    "error": null,
    "count": 0,
    "fetched": 1,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Amazon": {
    "ok": true,
    "error": null,
    "count": 736,
-   "fetched": 6704,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "fetched": 6703,
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 48
   },
   "AMI Labs": {
@@ -69,8 +69,8 @@
    "error": null,
    "count": 5,
    "fetched": 9,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Anduril": {
@@ -78,8 +78,8 @@
    "error": null,
    "count": 715,
    "fetched": 2651,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 7
   },
   "Anthropic": {
@@ -87,8 +87,8 @@
    "error": null,
    "count": 449,
    "fetched": 735,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 10
   },
   "Apple": {
@@ -96,8 +96,8 @@
    "error": null,
    "count": 67,
    "fetched": 255,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 1
   },
   "Applied Compute": {
@@ -105,8 +105,8 @@
    "error": null,
    "count": 22,
    "fetched": 29,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Applied Intuition": {
@@ -114,8 +114,8 @@
    "error": null,
    "count": 83,
    "fetched": 240,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 2
   },
   "Arcee AI": {
@@ -123,8 +123,8 @@
    "error": null,
    "count": 0,
    "fetched": 0,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Axiom Math": {
@@ -132,8 +132,8 @@
    "error": null,
    "count": 0,
    "fetched": 3,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Baba": {
@@ -141,8 +141,8 @@
    "error": null,
    "count": 11,
    "fetched": 15,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Basecamp Research": {
@@ -150,8 +150,8 @@
    "error": null,
    "count": 6,
    "fetched": 10,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Baseten": {
@@ -159,8 +159,8 @@
    "error": null,
    "count": 62,
    "fetched": 115,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Bolt": {
@@ -168,17 +168,17 @@
    "error": null,
    "count": 2,
    "fetched": 2,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "ByteDance": {
    "ok": true,
    "error": null,
    "count": 1566,
-   "fetched": 10674,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "fetched": 10680,
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 74
   },
   "Canva": {
@@ -186,8 +186,8 @@
    "error": null,
    "count": 32,
    "fetched": 36,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Cartesia": {
@@ -195,8 +195,8 @@
    "error": null,
    "count": 14,
    "fetched": 22,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 1
   },
   "Chai Discovery": {
@@ -204,8 +204,8 @@
    "error": null,
    "count": 16,
    "fetched": 24,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "ClickHouse": {
@@ -213,8 +213,8 @@
    "error": null,
    "count": 102,
    "fetched": 229,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Cognition": {
@@ -222,8 +222,8 @@
    "error": null,
    "count": 142,
    "fetched": 187,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 1
   },
   "Cohere": {
@@ -231,8 +231,8 @@
    "error": null,
    "count": 102,
    "fetched": 137,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Crusoe": {
@@ -240,8 +240,8 @@
    "error": null,
    "count": 79,
    "fetched": 241,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "CuspAI": {
@@ -249,8 +249,8 @@
    "error": null,
    "count": 19,
    "fetched": 25,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 1
   },
   "Databricks": {
@@ -258,8 +258,8 @@
    "error": null,
    "count": 496,
    "fetched": 727,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 3
   },
   "Deel": {
@@ -267,8 +267,8 @@
    "error": null,
    "count": 148,
    "fetched": 220,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 2
   },
   "Google DeepMind": {
@@ -276,8 +276,8 @@
    "error": null,
    "count": 102,
    "fetched": 127,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Discord": {
@@ -285,8 +285,8 @@
    "error": null,
    "count": 14,
    "fetched": 27,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "DiscoveryLoop": {
@@ -294,8 +294,8 @@
    "error": null,
    "count": 0,
    "fetched": 1,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "doubleAI": {
@@ -303,8 +303,8 @@
    "error": null,
    "count": 2,
    "fetched": 4,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Dream Labs": {
@@ -312,8 +312,8 @@
    "error": null,
    "count": 4,
    "fetched": 9,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Edison Scientific": {
@@ -321,8 +321,8 @@
    "error": null,
    "count": 13,
    "fetched": 28,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 1
   },
   "Eka Robotics": {
@@ -330,8 +330,8 @@
    "error": null,
    "count": 4,
    "fetched": 14,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "ElevenLabs": {
@@ -339,8 +339,8 @@
    "error": null,
    "count": 41,
    "fetched": 74,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Elorian": {
@@ -348,8 +348,8 @@
    "error": null,
    "count": 5,
    "fetched": 10,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 1
   },
   "Embo": {
@@ -357,8 +357,8 @@
    "error": null,
    "count": 4,
    "fetched": 8,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Emulate": {
@@ -366,8 +366,8 @@
    "error": null,
    "count": 0,
    "fetched": 0,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Engram": {
@@ -375,8 +375,8 @@
    "error": null,
    "count": 1,
    "fetched": 6,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Erebor": {
@@ -384,8 +384,8 @@
    "error": null,
    "count": 0,
    "fetched": 0,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "EvolutionaryScale": {
@@ -393,8 +393,8 @@
    "error": null,
    "count": 4,
    "fetched": 7,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "fal": {
@@ -402,8 +402,8 @@
    "error": null,
    "count": 34,
    "fetched": 55,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 1
   },
   "Fireworks AI": {
@@ -411,8 +411,8 @@
    "error": null,
    "count": 59,
    "fetched": 100,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 1
   },
   "Fluidstack": {
@@ -420,8 +420,8 @@
    "error": null,
    "count": 71,
    "fetched": 219,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Forus": {
@@ -429,8 +429,8 @@
    "error": null,
    "count": 34,
    "fetched": 53,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 1
   },
   "Fundamental": {
@@ -438,8 +438,8 @@
    "error": null,
    "count": 13,
    "fetched": 18,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Fundamental Research Labs": {
@@ -447,8 +447,8 @@
    "error": null,
    "count": 6,
    "fetched": 6,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "General Intuition": {
@@ -456,8 +456,8 @@
    "error": null,
    "count": 1,
    "fetched": 6,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Generalist AI": {
@@ -465,8 +465,8 @@
    "error": null,
    "count": 16,
    "fetched": 35,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 2
   },
   "Genesis AI": {
@@ -474,8 +474,8 @@
    "error": null,
    "count": 23,
    "fetched": 66,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Genspark": {
@@ -483,8 +483,8 @@
    "error": null,
    "count": 8,
    "fetched": 9,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Goodfire": {
@@ -492,17 +492,17 @@
    "error": null,
    "count": 10,
    "fetched": 16,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Google": {
    "ok": true,
    "error": null,
-   "count": 260,
-   "fetched": 2403,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "count": 259,
+   "fetched": 2402,
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 2
   },
   "Gradium": {
@@ -510,8 +510,8 @@
    "error": null,
    "count": 4,
    "fetched": 6,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Gray Swan AI": {
@@ -519,8 +519,8 @@
    "error": null,
    "count": 9,
    "fetched": 17,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "H Company": {
@@ -528,8 +528,8 @@
    "error": null,
    "count": 20,
    "fetched": 25,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Hark": {
@@ -537,8 +537,8 @@
    "error": null,
    "count": 32,
    "fetched": 76,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Harmonic": {
@@ -546,8 +546,8 @@
    "error": null,
    "count": 5,
    "fetched": 13,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Harvey": {
@@ -555,8 +555,8 @@
    "error": null,
    "count": 167,
    "fetched": 322,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 1
   },
   "Higgsfield": {
@@ -564,8 +564,8 @@
    "error": null,
    "count": 63,
    "fetched": 100,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 1
   },
   "Humans&": {
@@ -573,8 +573,8 @@
    "error": null,
    "count": 0,
    "fetched": 2,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Imbue": {
@@ -582,8 +582,8 @@
    "error": null,
    "count": 2,
    "fetched": 3,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Inception Labs": {
@@ -591,8 +591,8 @@
    "error": null,
    "count": 5,
    "fetched": 8,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Ineffable Intelligence": {
@@ -600,8 +600,8 @@
    "error": null,
    "count": 1,
    "fetched": 4,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Inflection AI": {
@@ -609,8 +609,8 @@
    "error": null,
    "count": 2,
    "fetched": 4,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Inherent": {
@@ -618,8 +618,8 @@
    "error": null,
    "count": 0,
    "fetched": 0,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Isara": {
@@ -627,8 +627,8 @@
    "error": null,
    "count": 0,
    "fetched": 0,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Isomorphic Labs": {
@@ -636,8 +636,8 @@
    "error": null,
    "count": 27,
    "fetched": 37,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 2
   },
   "Kyutai": {
@@ -645,8 +645,8 @@
    "error": null,
    "count": 1,
    "fetched": 1,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "LatchBio": {
@@ -654,8 +654,8 @@
    "error": null,
    "count": 24,
    "fetched": 53,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 4
   },
   "Legora": {
@@ -663,8 +663,8 @@
    "error": null,
    "count": 175,
    "fetched": 315,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 1
   },
   "Lila Sciences": {
@@ -672,8 +672,8 @@
    "error": null,
    "count": 54,
    "fetched": 94,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 5
   },
   "Liquid AI": {
@@ -681,8 +681,8 @@
    "error": null,
    "count": 14,
    "fetched": 21,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Longrun": {
@@ -690,8 +690,8 @@
    "error": null,
    "count": 4,
    "fetched": 6,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Luma AI": {
@@ -699,8 +699,8 @@
    "error": null,
    "count": 9,
    "fetched": 11,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Mercor": {
@@ -708,8 +708,8 @@
    "error": null,
    "count": 43,
    "fetched": 96,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Merge Labs": {
@@ -717,17 +717,17 @@
    "error": null,
    "count": 22,
    "fetched": 31,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 2
   },
   "Microsoft": {
    "ok": true,
    "error": null,
    "count": 216,
-   "fetched": 1986,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "fetched": 1995,
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 1
   },
   "Midjourney": {
@@ -735,8 +735,8 @@
    "error": null,
    "count": 4,
    "fetched": 10,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Mind Robotics": {
@@ -744,8 +744,8 @@
    "error": null,
    "count": 12,
    "fetched": 34,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Mirendil": {
@@ -753,8 +753,8 @@
    "error": null,
    "count": 8,
    "fetched": 19,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Mistral AI": {
@@ -762,8 +762,8 @@
    "error": null,
    "count": 199,
    "fetched": 288,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 3
   },
   "Modal": {
@@ -771,8 +771,8 @@
    "error": null,
    "count": 38,
    "fetched": 71,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 1
   },
   "Modular": {
@@ -780,8 +780,8 @@
    "error": null,
    "count": 8,
    "fetched": 19,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Ndea": {
@@ -789,8 +789,8 @@
    "error": null,
    "count": 1,
    "fetched": 2,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "NewLimit": {
@@ -798,8 +798,8 @@
    "error": null,
    "count": 12,
    "fetched": 13,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Notion": {
@@ -807,8 +807,8 @@
    "error": null,
    "count": 105,
    "fetched": 174,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Nous Research": {
@@ -816,8 +816,8 @@
    "error": null,
    "count": 5,
    "fetched": 12,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 1
   },
   "Nscale": {
@@ -825,8 +825,8 @@
    "error": null,
    "count": 93,
    "fetched": 177,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 2
   },
   "Odyssey": {
@@ -834,8 +834,8 @@
    "error": null,
    "count": 13,
    "fetched": 26,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "OpenAI": {
@@ -843,8 +843,8 @@
    "error": null,
    "count": 522,
    "fetched": 892,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "OpenArt": {
@@ -852,8 +852,8 @@
    "error": null,
    "count": 23,
    "fetched": 33,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "OpenEvidence": {
@@ -861,8 +861,8 @@
    "error": null,
    "count": 0,
    "fetched": 0,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Outset": {
@@ -870,8 +870,8 @@
    "error": null,
    "count": 25,
    "fetched": 31,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Panthalassa": {
@@ -879,8 +879,8 @@
    "error": null,
    "count": 13,
    "fetched": 55,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 1
   },
   "Peec AI": {
@@ -888,8 +888,8 @@
    "error": null,
    "count": 20,
    "fetched": 35,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Periodic Labs": {
@@ -897,8 +897,8 @@
    "error": null,
    "count": 11,
    "fetched": 27,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 2
   },
   "Perplexity": {
@@ -906,8 +906,8 @@
    "error": null,
    "count": 67,
    "fetched": 148,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Physical Intelligence": {
@@ -915,8 +915,8 @@
    "error": null,
    "count": 11,
    "fetched": 40,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Physical Superintelligence": {
@@ -924,8 +924,8 @@
    "error": null,
    "count": 5,
    "fetched": 8,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Pika": {
@@ -933,8 +933,8 @@
    "error": null,
    "count": 5,
    "fetched": 12,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Poetiq": {
@@ -942,8 +942,8 @@
    "error": null,
    "count": 1,
    "fetched": 2,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Poolside": {
@@ -951,8 +951,8 @@
    "error": null,
    "count": 1,
    "fetched": 3,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Prime Intellect": {
@@ -960,8 +960,8 @@
    "error": null,
    "count": 21,
    "fetched": 33,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Radical Numerics": {
@@ -969,8 +969,8 @@
    "error": null,
    "count": 8,
    "fetched": 18,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Ramp": {
@@ -978,8 +978,8 @@
    "error": null,
    "count": 124,
    "fetched": 180,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Recursive Superintelligence": {
@@ -987,8 +987,8 @@
    "error": null,
    "count": 4,
    "fetched": 7,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Reflection AI": {
@@ -996,8 +996,8 @@
    "error": null,
    "count": 23,
    "fetched": 40,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 1
   },
   "Reka": {
@@ -1005,8 +1005,8 @@
    "error": null,
    "count": 3,
    "fetched": 3,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Retell AI": {
@@ -1014,8 +1014,8 @@
    "error": null,
    "count": 3,
    "fetched": 5,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Rhoda AI": {
@@ -1023,8 +1023,8 @@
    "error": null,
    "count": 18,
    "fetched": 44,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Ripple": {
@@ -1032,8 +1032,8 @@
    "error": null,
    "count": 40,
    "fetched": 95,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Rippling": {
@@ -1041,8 +1041,8 @@
    "error": null,
    "count": 195,
    "fetched": 429,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "River AI": {
@@ -1050,8 +1050,8 @@
    "error": null,
    "count": 8,
    "fetched": 22,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Rogo": {
@@ -1059,17 +1059,17 @@
    "error": null,
    "count": 73,
    "fetched": 97,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
-   "phd": 0
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
+   "phd": 1
   },
   "Runway": {
    "ok": true,
    "error": null,
    "count": 19,
    "fetched": 23,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Rystad Energy": {
@@ -1077,8 +1077,8 @@
    "error": null,
    "count": 4,
    "fetched": 6,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Sakana AI": {
@@ -1086,8 +1086,8 @@
    "error": null,
    "count": 49,
    "fetched": 72,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Sarvam AI": {
@@ -1095,8 +1095,8 @@
    "error": null,
    "count": 1,
    "fetched": 47,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Scale AI": {
@@ -1104,8 +1104,8 @@
    "error": null,
    "count": 85,
    "fetched": 151,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 2
   },
   "Scaled Cognition": {
@@ -1113,8 +1113,8 @@
    "error": null,
    "count": 3,
    "fetched": 5,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Serval": {
@@ -1122,8 +1122,8 @@
    "error": null,
    "count": 51,
    "fetched": 78,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Sierra": {
@@ -1131,8 +1131,8 @@
    "error": null,
    "count": 122,
    "fetched": 194,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Simile": {
@@ -1140,8 +1140,8 @@
    "error": null,
    "count": 11,
    "fetched": 18,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Skild AI": {
@@ -1149,8 +1149,8 @@
    "error": null,
    "count": 14,
    "fetched": 56,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "SSI": {
@@ -1158,8 +1158,8 @@
    "error": null,
    "count": 0,
    "fetched": 0,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Stability AI": {
@@ -1167,8 +1167,8 @@
    "error": null,
    "count": 1,
    "fetched": 5,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Stripe": {
@@ -1176,8 +1176,8 @@
    "error": null,
    "count": 484,
    "fetched": 727,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Subquadratic": {
@@ -1185,8 +1185,8 @@
    "error": null,
    "count": 2,
    "fetched": 4,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Suno": {
@@ -1194,8 +1194,8 @@
    "error": null,
    "count": 18,
    "fetched": 44,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Superhuman": {
@@ -1203,8 +1203,8 @@
    "error": null,
    "count": 34,
    "fetched": 69,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 2
   },
   "Surge AI": {
@@ -1212,8 +1212,8 @@
    "error": null,
    "count": 22,
    "fetched": 35,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Taste Labs": {
@@ -1221,8 +1221,8 @@
    "error": null,
    "count": 3,
    "fetched": 5,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Tencent": {
@@ -1230,8 +1230,8 @@
    "error": null,
    "count": 323,
    "fetched": 1924,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 16
   },
   "TensorWave": {
@@ -1239,8 +1239,8 @@
    "error": null,
    "count": 12,
    "fetched": 47,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Tessera Labs": {
@@ -1248,8 +1248,8 @@
    "error": null,
    "count": 16,
    "fetched": 31,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Thinking Machines Lab": {
@@ -1257,8 +1257,8 @@
    "error": null,
    "count": 27,
    "fetched": 54,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "TikTok": {
@@ -1266,8 +1266,8 @@
    "error": null,
    "count": 251,
    "fetched": 3522,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 54
   },
   "Together AI": {
@@ -1275,17 +1275,17 @@
    "error": null,
    "count": 38,
    "fetched": 81,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
-   "phd": 0
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
+   "phd": 1
   },
   "Tripo AI": {
    "ok": true,
    "error": null,
    "count": 14,
    "fetched": 20,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Typesafe": {
@@ -1293,8 +1293,8 @@
    "error": null,
    "count": 13,
    "fetched": 19,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Unconventional AI": {
@@ -1302,8 +1302,8 @@
    "error": null,
    "count": 6,
    "fetched": 32,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "VAST Data": {
@@ -1311,8 +1311,8 @@
    "error": null,
    "count": 150,
    "fetched": 270,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Veeda AI": {
@@ -1320,8 +1320,8 @@
    "error": null,
    "count": 5,
    "fetched": 15,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Verda": {
@@ -1329,8 +1329,8 @@
    "error": null,
    "count": 17,
    "fetched": 37,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Warp Sciences": {
@@ -1338,35 +1338,35 @@
    "error": null,
    "count": 8,
    "fetched": 15,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
-   "phd": 0
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
+   "phd": 1
   },
   "Waymo": {
    "ok": true,
    "error": null,
    "count": 120,
    "fetched": 309,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
-   "phd": 2
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
+   "phd": 3
   },
   "Wispr Flow": {
    "ok": true,
    "error": null,
    "count": 9,
    "fetched": 32,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
-   "phd": 0
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
+   "phd": 1
   },
   "World Labs": {
    "ok": true,
    "error": null,
    "count": 0,
    "fetched": 0,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   },
   "Xaira Therapeutics": {
@@ -1374,21 +1374,45 @@
    "error": null,
    "count": 7,
    "fetched": 7,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
-   "phd": 0
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
+   "phd": 4
   },
   "Zyphra": {
    "ok": true,
    "error": null,
    "count": 10,
    "fetched": 16,
-   "checked": "2026-12-23T06:36:25Z",
-   "last_ok": "2026-12-23T06:36:25Z",
+   "checked": "2026-12-23T06:46:13Z",
+   "last_ok": "2026-12-23T06:46:13Z",
    "phd": 0
   }
  },
  "jobs": [
+  {
+   "id": "Microsoft:1970393557096870",
+   "org": "Microsoft",
+   "title": "Solution Engineer - Cloud & AI Applications",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557096870",
+   "location": "United States, Multiple Locations, Multiple Locations",
+   "grade": "",
+   "unit": "Solution Engineering",
+   "posted": "2026-12-18",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "solutions",
+   "kind": "",
+   "regions": [
+    "us"
+   ],
+   "salary": "USD $86,100–$169,800/年（IC3，美国典型范围）；USD $106,400–$203,600/年（IC4，美国典型范围）；湾区及纽约都会区范围不同",
+   "first_seen": "2026-12-23T06:46:13Z",
+   "title_zh": "解决方案工程师 - 云与AI应用",
+   "yoe": "学士需 2 年以上技术售前或技术咨询经验；硕士需 1 年以上；3 年以上技术售前或技术咨询经验；或同等经验（必需）。优先：6 年以上技术售前、技术咨询或技术交付相关经验，或同等经验",
+   "summary": "该岗位主要面向企业客户的技术销售，通过演示和概念验证（PoC）影响方案设计并推动生产部署。负责组织黑客松、共创会议和架构工作坊，帮助客户采用 AI Foundry、Azure AI 等开发工具与云平台，并协助解决技术障碍。",
+   "no_jd": false,
+   "degree": "计算机、信息技术或相关专业学士（必需），或同领域硕士（必需），或同等经验（必需）"
+  },
   {
    "id": "ByteDance:7719427003054541061",
    "org": "ByteDance",
@@ -5857,6 +5881,54 @@
    "degree": ""
   },
   {
+   "id": "Rystad Energy:a956b572-d886-47ed-b994-8e06c8cf68bb",
+   "org": "Rystad Energy",
+   "title": "Market Analyst, Oil & Gas",
+   "url": "https://rystadenergy.scalis.ai/job/a956b572-d886-47ed-b994-8e06c8cf68bb",
+   "location": "Kuala Lumpur, Malaysia",
+   "grade": "Full-time",
+   "unit": "Product",
+   "posted": "2026-12-21",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "data",
+   "kind": "",
+   "regions": [
+    "apac"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-23T03:30:43Z",
+   "title_zh": "市场分析师，石油与天然气",
+   "yoe": "2–5 年相关工作经验",
+   "summary": "负责分析东南亚油气数据并同步至 Rystad 数据库，跟踪重点勘探与生产公司，并对油气资产进行建模与估值。 撰写行业趋势报告，支持外部客户与商业团队，并通过会议和行业活动与运营商、服务公司及政府机构建立联系。",
+   "no_jd": false,
+   "degree": "数学、工程、经济学或油气等数据驱动领域的大学学位（必需）"
+  },
+  {
+   "id": "Rystad Energy:ba55723f-12ae-4630-b2b5-681922742319",
+   "org": "Rystad Energy",
+   "title": "Graduate Management Consultant - Summer 2027",
+   "url": "https://rystadenergy.scalis.ai/job/ba55723f-12ae-4630-b2b5-681922742319",
+   "location": "Singapore",
+   "grade": "Full-time",
+   "unit": "Advisory",
+   "posted": "2026-12-21",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "business",
+   "kind": "",
+   "regions": [
+    "apac"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-23T03:30:43Z",
+   "title_zh": "研究生管理咨询顾问——2027年夏季",
+   "yoe": "",
+   "summary": "作为项目团队成员，承担定量与定性分析工作，形成洞见并支撑结论。 与客户密切合作，协助其制定决策与战略，并根据需要前往客户现场。",
+   "no_jd": false,
+   "degree": "硕士或学士学位（来自知名院校）"
+  },
+  {
    "id": "Rystad Energy:f3078c78-af41-4504-a977-d0f20831aabd",
    "org": "Rystad Energy",
    "title": "Graduate Analyst - Summer 2027",
@@ -5903,54 +5975,6 @@
    "summary": "作为项目团队成员，承担定量与定性分析工作，形成洞见并支撑结论。 与客户密切合作，协助其制定决策与战略，并根据需要前往客户现场。",
    "no_jd": false,
    "degree": "硕士或学士学位（来自知名院校）"
-  },
-  {
-   "id": "Rystad Energy:ba55723f-12ae-4630-b2b5-681922742319",
-   "org": "Rystad Energy",
-   "title": "Graduate Management Consultant - Summer 2027",
-   "url": "https://rystadenergy.scalis.ai/job/ba55723f-12ae-4630-b2b5-681922742319",
-   "location": "Singapore",
-   "grade": "Full-time",
-   "unit": "Advisory",
-   "posted": "2026-12-21",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-23T03:30:43Z",
-   "title_zh": "研究生管理咨询顾问——2027年夏季",
-   "yoe": "",
-   "summary": "作为项目团队成员，承担定量与定性分析工作，形成洞见并支撑结论。 与客户密切合作，协助其制定决策与战略，并根据需要前往客户现场。",
-   "no_jd": false,
-   "degree": "硕士或学士学位（来自知名院校）"
-  },
-  {
-   "id": "Rystad Energy:a956b572-d886-47ed-b994-8e06c8cf68bb",
-   "org": "Rystad Energy",
-   "title": "Market Analyst, Oil & Gas",
-   "url": "https://rystadenergy.scalis.ai/job/a956b572-d886-47ed-b994-8e06c8cf68bb",
-   "location": "Kuala Lumpur, Malaysia",
-   "grade": "Full-time",
-   "unit": "Product",
-   "posted": "2026-12-21",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "data",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-23T03:30:43Z",
-   "title_zh": "市场分析师，石油与天然气",
-   "yoe": "2–5 年相关工作经验",
-   "summary": "负责分析东南亚油气数据并同步至 Rystad 数据库，跟踪重点勘探与生产公司，并对油气资产进行建模与估值。 撰写行业趋势报告，支持外部客户与商业团队，并通过会议和行业活动与运营商、服务公司及政府机构建立联系。",
-   "no_jd": false,
-   "degree": "数学、工程、经济学或油气等数据驱动领域的大学学位（必需）"
   },
   {
    "id": "VAST Data:6D.76F",
@@ -128947,30 +128971,6 @@
    "degree": ""
   },
   {
-   "id": "Tencent:2074414767455518720",
-   "org": "Tencent",
-   "title": "大模型推理引擎研发工程师（深圳/北京/上海/杭州）",
-   "url": "https://careers.tencent.com/jobdesc.html?postId=2074414767455518720",
-   "location": "北京, 中国",
-   "grade": "",
-   "unit": "TEG · 技术 · 公共",
-   "posted": "2026-12-09",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "eng",
-   "kind": "",
-   "regions": [
-    "china"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-21T03:16:23Z",
-   "title_zh": "",
-   "yoe": "一年以上工作经验",
-   "summary": "负责研发与优化大模型推理引擎及PD分离推理调度系统，支持主流GPU和异构AI芯片。主要通过优化推理性能来打造极致的性能与成本优势。",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
    "id": "Tencent:1984422348790587392",
    "org": "Tencent",
    "title": "QQ游戏大厅-AI产品策划-新星引力计划",
@@ -128993,6 +128993,30 @@
    "summary": "负责QQ游戏大厅的产品规划与功能迭代，主导产品AI化升级并输出可落地的AI产品方案。同时构建AI产品研发管线，通过数据分析挖掘用户需求，协同多方团队推进项目落地与效果闭环。",
    "no_jd": false,
    "degree": "本科及以上学历（必需）"
+  },
+  {
+   "id": "Tencent:2074414767455518720",
+   "org": "Tencent",
+   "title": "大模型推理引擎研发工程师（深圳/北京/上海/杭州）",
+   "url": "https://careers.tencent.com/jobdesc.html?postId=2074414767455518720",
+   "location": "北京, 中国",
+   "grade": "",
+   "unit": "TEG · 技术 · 公共",
+   "posted": "2026-12-09",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "eng",
+   "kind": "",
+   "regions": [
+    "china"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-21T03:16:23Z",
+   "title_zh": "",
+   "yoe": "一年以上工作经验",
+   "summary": "负责研发与优化大模型推理引擎及PD分离推理调度系统，支持主流GPU和异构AI芯片。主要通过优化推理性能来打造极致的性能与成本优势。",
+   "no_jd": false,
+   "degree": ""
   },
   {
    "id": "Tencent:2130569037707657216",
@@ -130603,6 +130627,30 @@
    "degree": ""
   },
   {
+   "id": "Tencent:2070404306368118784",
+   "org": "Tencent",
+   "title": "微信安全-大模型安全工程师",
+   "url": "https://careers.tencent.com/jobdesc.html?postId=2070404306368118784",
+   "location": "广州, 中国",
+   "grade": "",
+   "unit": "WXG · WXG公共",
+   "posted": "2026-11-25",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "eng",
+   "kind": "",
+   "regions": [
+    "china"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-21T03:16:23Z",
+   "title_zh": "",
+   "yoe": "两年以上工作经验",
+   "summary": "参与大模型内容安全风控策略的研发、调优与上线运营，并研究提示词注入、数据投毒等攻防手段。同时参与自动化红队评测体系建设，以及 Agent 调用链路安全等方案落地。",
+   "no_jd": false,
+   "degree": "计算机科学、人工智能、信息安全、网络空间安全、数学等相关专业本科及以上学历（必需）"
+  },
+  {
    "id": "Tencent:2070404304531013632",
    "org": "Tencent",
    "title": "微信安全-大模型安全工程师",
@@ -130649,30 +130697,6 @@
    "summary": "主导大模型内容安全风控的整体策略规划与安全体系建设，制定模型安全准入规范与基线标准。同时负责安全攻防能力建设、大模型架构安全方案设计，以及策略从验证到全量上线的全生命周期管理。",
    "no_jd": false,
    "degree": "计算机科学、人工智能、信息安全、网络空间安全、数学等相关专业硕士及以上学历（必需）"
-  },
-  {
-   "id": "Tencent:2070404306368118784",
-   "org": "Tencent",
-   "title": "微信安全-大模型安全工程师",
-   "url": "https://careers.tencent.com/jobdesc.html?postId=2070404306368118784",
-   "location": "广州, 中国",
-   "grade": "",
-   "unit": "WXG · WXG公共",
-   "posted": "2026-11-25",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "eng",
-   "kind": "",
-   "regions": [
-    "china"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-21T03:16:23Z",
-   "title_zh": "",
-   "yoe": "两年以上工作经验",
-   "summary": "参与大模型内容安全风控策略的研发、调优与上线运营，并研究提示词注入、数据投毒等攻防手段。同时参与自动化红队评测体系建设，以及 Agent 调用链路安全等方案落地。",
-   "no_jd": false,
-   "degree": "计算机科学、人工智能、信息安全、网络空间安全、数学等相关专业本科及以上学历（必需）"
   },
   {
    "id": "Tencent:2092893584964628480",
@@ -130987,30 +131011,6 @@
    "degree": "本科及以上学历，计算机相关专业（必需）"
   },
   {
-   "id": "Tencent:2080544639538081792",
-   "org": "Tencent",
-   "title": "AI大模型架构师",
-   "url": "https://careers.tencent.com/jobdesc.html?postId=2080544639538081792",
-   "location": "深圳, 中国",
-   "grade": "",
-   "unit": "TEG · 技术 · AI",
-   "posted": "2026-11-23",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "eng",
-   "kind": "",
-   "regions": [
-    "china"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-21T03:16:23Z",
-   "title_zh": "",
-   "yoe": "五年以上工作经验",
-   "summary": "负责公司大模型（LLM/VLM/MoE等）的整体技术架构规划，优化千亿、万亿参数模型的分布式训练与推理全流程。同时规划AI基础设施（芯片、存储、通信）及大模型训练、推理的全流程方案。",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
    "id": "Tencent:2080545048625332224",
    "org": "Tencent",
    "title": "AI搜索引擎研发专家/工程师（上海/深圳/北京）",
@@ -131033,6 +131033,30 @@
    "summary": "负责云存储多模态数据检索与漏斗系统的设计研发，包括索引结构、查询性能优化及离线到在线索引的同步机制。同时构建高可用搜索框架，完善监控告警、全链路追踪与容灾备份能力。",
    "no_jd": false,
    "degree": "本科及以上学历（必需）"
+  },
+  {
+   "id": "Tencent:2080544639538081792",
+   "org": "Tencent",
+   "title": "AI大模型架构师",
+   "url": "https://careers.tencent.com/jobdesc.html?postId=2080544639538081792",
+   "location": "深圳, 中国",
+   "grade": "",
+   "unit": "TEG · 技术 · AI",
+   "posted": "2026-11-23",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "eng",
+   "kind": "",
+   "regions": [
+    "china"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-21T03:16:23Z",
+   "title_zh": "",
+   "yoe": "五年以上工作经验",
+   "summary": "负责公司大模型（LLM/VLM/MoE等）的整体技术架构规划，优化千亿、万亿参数模型的分布式训练与推理全流程。同时规划AI基础设施（芯片、存储、通信）及大模型训练、推理的全流程方案。",
+   "no_jd": false,
+   "degree": ""
   },
   {
    "id": "Tencent:2092149612814184448",
@@ -168482,7 +168506,7 @@
    "title_zh": "综合意向",
    "yoe": "",
    "summary": "",
-   "no_jd": false,
+   "no_jd": true,
    "degree": ""
   },
   {
@@ -174373,7 +174397,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "业务拓展负责人",
    "yoe": "",
-   "summary": "",
+   "summary": "该岗位负责制药、诊断和合成生物学领域的业务拓展，把科学合作机会转化为可签约的合作项目。主要工作包括筛选客户、制定融资路径、设计交易结构并负责谈判与签约。",
    "no_jd": false,
    "degree": ""
   },
@@ -174397,7 +174421,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "技术人员，生物安全AI工程",
    "yoe": "",
-   "summary": "",
+   "summary": "该岗位负责设计、微调和部署多模态基因组语言模型，重点服务于生物安全与生物防御场景。主要工作包括构建后训练流程、领域适配方法和评估框架，并把模型能力转化为预警、序列筛查等可落地的系统。",
    "no_jd": false,
    "degree": ""
   },
@@ -176542,7 +176566,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "总监，内容与数据合作",
    "yoe": "",
-   "summary": "",
+   "summary": "该岗位负责制定 Rogo 全球内容与数据合作战略，并与金融数据提供商谈判合同。主要工作还包括设计适用于 AI 时代的内容授权和商业化模式，并与产品、销售和法务团队协作推进落地。",
    "no_jd": false,
    "degree": ""
   },
@@ -176565,8 +176589,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "销售经理，企业客户",
-   "yoe": "",
-   "summary": "",
+   "yoe": "7 年以上企业 SaaS 销售经验，其中 3 年以上直接管理有销售配额的 AE 团队",
+   "summary": "该岗位负责组建并带领面向全球银行、私募和资产管理公司的企业销售团队，并对新增客户和扩展 ARR 指标负责。主要工作还包括招聘与辅导销售人员，建立 MEDDPICC 等销售方法论，并参与重要交易。",
    "no_jd": false,
    "degree": ""
   },
@@ -176589,8 +176613,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "企业客户战略（APAC）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "投行、私募或对冲基金前台工作 2 年以上（优选）；或 3 年以上客户相关岗位经验（如客户成功、客户管理或账户管理）",
+   "summary": "该岗位负责管理分配的企业客户账户，推动客户采用、价值实现、续约和扩展。主要工作包括规划季度业务回顾、制定客户成功计划，并及时预警和防范流失风险。",
    "no_jd": false,
    "degree": ""
   },
@@ -176614,31 +176638,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "GRC 分析师，APAC",
    "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "Rogo:136ade3d-2e59-45a3-a8c3-5fb9757b58ed",
-   "org": "Rogo",
-   "title": "Commercial Counsel, EMEA",
-   "url": "https://jobs.ashbyhq.com/Rogo/136ade3d-2e59-45a3-a8c3-5fb9757b58ed",
-   "location": "London",
-   "grade": "Full-time",
-   "unit": "Legal",
-   "posted": "2026-08-24",
-   "deadline": "",
-   "deadline_at": "",
-   "salary": "",
-   "track": "policy",
-   "kind": "",
-   "regions": [
-    "europe"
-   ],
-   "first_seen": "2026-12-21T02:48:54Z",
-   "title_zh": "商务法务，EMEA",
-   "yoe": "",
-   "summary": "",
+   "summary": "该岗位负责支持客户安全审查和风险评估，撰写和维护安全文档与回复材料。主要工作还包括协助 SOC 2、ISO 27001、GDPR 等合规框架的证据收集与审计准备。",
    "no_jd": false,
    "degree": ""
   },
@@ -176661,8 +176661,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "Forward Deployed, Asset Management 前沿部署（资产管理）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "大型资产管理公司前台工作 3 年以上（必需）",
+   "summary": "该岗位面向资产管理及金融机构客户，帮助其将 AI 应用于日常投研与投资工作流程。主要工作包括主导全周期客户合作、定制产品演示、展示 Rogo 的价值，并把客户反馈传递给销售和产品团队。",
    "no_jd": false,
    "degree": ""
   },
@@ -176685,8 +176685,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "Forward Deployed, Consultant 前沿部署顾问",
-   "yoe": "",
-   "summary": "",
+   "yoe": "在 Deloitte、PwC、EY、KPMG、Accenture 等战略合作伙伴的交易服务、并购、估值或金融咨询业务中工作 3 年以上（必需）",
+   "summary": "该岗位负责主导面向银行和投资机构的全周期客户合作，结合金融业务场景进行定制化产品演示。主要工作还包括把 Rogo 的 AI 能力转化为实际业务价值，收集客户反馈，并帮助销售团队制定策略。",
    "no_jd": false,
    "degree": ""
   },
@@ -176710,7 +176710,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "GRC 分析师，EMEA",
    "yoe": "",
-   "summary": "",
+   "summary": "负责协助客户信任、安全保障和合规工作，包括回复客户安全咨询和风险评估，并作为客户安全审查的主要联系人。需维护安全文档，并协助 SOC 2、ISO 27001、EU AI Act、GDPR 等框架的证据收集与审计准备。",
    "no_jd": false,
    "degree": ""
   },
@@ -185052,7 +185052,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "高级增长与生命周期营销负责人",
    "yoe": "",
-   "summary": "",
+   "summary": "负责贡献者workforce的全生命周期营销，涵盖从入门激活到留存与再激活的策略与执行。主要主导邮件营销、实验与细分优化，并与产品营销协作推进定位和市场推广。",
    "no_jd": false,
    "degree": ""
   },
@@ -185075,8 +185075,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究工程师，代码评测与训练数据",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3–6+ 年专业软件工程经验",
+   "summary": "负责编码类训练数据项目的端到端执行，设计编码任务、强化学习环境和评估方案，贴近真实软件工程工作。同时定义评分标准与奖励信号，并负责编码工作者的资质评估流程。",
    "no_jd": false,
    "degree": ""
   },
@@ -185100,9 +185100,9 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "商务拓展经理",
    "yoe": "",
-   "summary": "",
+   "summary": "负责与企业级 AI/ML 公司建立并推进战略合作机会，制定业务发展策略。主要职责是维护关键决策者关系并谈判复杂交易。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士（必需）；MBA 或更高学位（优先）"
   },
   {
    "id": "Surge AI:bd0c8739-5e66-4046-93de-0e4fe6421e57",
@@ -185124,7 +185124,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "战略合作经理",
    "yoe": "",
-   "summary": "",
+   "summary": "担任关键客户的主要联系人，管理客户关系并确保客户满意。主要负责监督数据项目以达成 SLA 和目标，并协调工程与运营团队。",
    "no_jd": false,
    "degree": ""
   },
@@ -185148,7 +185148,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "数据科学家",
    "yoe": "",
-   "summary": "",
+   "summary": "利用数据分析欺诈与滥用、增长驱动因素及客户数据质量等问题。主要通过 SQL 和 Python 开发指标、仪表板及自动化工作流，帮助团队发现问题并采取行动。",
    "no_jd": false,
    "degree": ""
   },
@@ -185172,7 +185172,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "Forward Deployed Researcher 前沿部署研究员",
    "yoe": "",
-   "summary": "",
+   "summary": "嵌入头部 AI 实验室，评估模型在真实场景中的行为与失败模式。主要设计评估方案，并构建数据管道、微调工作流或干预措施以改进模型输出。",
    "no_jd": false,
    "degree": ""
   },
@@ -185196,7 +185196,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究科学家",
    "yoe": "",
-   "summary": "",
+   "summary": "专注于数据研究，设计塑造前沿模型行为的数据集，并探索数据收集策略。主要评估数据质量与多样性，研究标注者行为及奖励信号可靠性。",
    "no_jd": false,
    "degree": ""
   },
@@ -185219,8 +185219,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "项目经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2+ 年项目管理或相关岗位经验（高绩效产品公司）",
+   "summary": "主导跨团队项目，负责执行、协调多团队交付并确保按时推进。主要建立可扩展的流程与系统，并向利益相关方提供清晰的进展更新。",
    "no_jd": false,
    "degree": ""
   },
@@ -185244,7 +185244,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "技术项目经理",
    "yoe": "",
-   "summary": "",
+   "summary": "推动多个并行的跨职能项目执行，设定时间线并带领团队按期交付。主要与工程团队协作实现客户支持相关功能，并与技术和非技术干系人沟通。",
    "no_jd": false,
    "degree": ""
   },
@@ -185268,7 +185268,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "生成式 AI - 通才",
    "yoe": "",
-   "summary": "",
+   "summary": "负责端到端的产品运营流程，确保功能、改进和面向客户的解决方案及时、高效地交付。同时与产品和工程团队协作对齐运营流程，并通过数据洞察优化运营策略和关键绩效指标。",
    "no_jd": false,
    "degree": ""
   },
@@ -185292,9 +185292,9 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "AI运营工程师",
    "yoe": "",
-   "summary": "",
+   "summary": "设计和构建数据处理流水线、自动化工作流及 AI 质检工具等可扩展系统，并主导面向前沿 AI 实验室的数据采集项目全流程。同时与多方协作，统筹多个跨职能项目的时间线并推动落地。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、工程或其他定量领域背景（优先）"
   },
   {
    "id": "Surge AI:105fdf18-e839-4d33-8d9e-7ab1d4330dcd",
@@ -185316,7 +185316,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "战略项目负责人",
    "yoe": "",
-   "summary": "",
+   "summary": "负责数据采集、处理与交付的端到端运营，确保数据高效、准确，并建立和监控数据质量指标。同时与产品和工程团队合作优化数据管道，找出工作流低效环节并提出改进方案。",
    "no_jd": false,
    "degree": ""
   },
@@ -185340,7 +185340,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "AI项目分析师",
    "yoe": "",
-   "summary": "",
+   "summary": "推动多个同时进行的跨职能项目和计划，设定时间表并带领团队按期交付。同时负责建立和扩展系统与流程以提升客户支持和价值交付，并与工程团队协调功能实现。",
    "no_jd": false,
    "degree": ""
   },
@@ -185364,7 +185364,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "战略产品经理",
    "yoe": "",
-   "summary": "",
+   "summary": "以客户为中心推动产品开发，深入了解客户痛点并交付解决方案，同时负责项目执行和客户账户管理。另外通过数据洞察改进客户模型表现，并与工程团队协作落地所需功能。",
    "no_jd": false,
    "degree": ""
   },
@@ -185388,7 +185388,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "数据运营经理",
    "yoe": "",
-   "summary": "",
+   "summary": "负责端到端的产品运营周期，确保功能、改进和面向客户的解决方案及时、高效地交付，并协调产品与工程团队对齐运营流程。同时通过数据洞察优化运营策略，追踪关键绩效指标并推动持续改进。",
    "no_jd": false,
    "degree": ""
   },
@@ -185412,7 +185412,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "产品运营经理",
    "yoe": "",
-   "summary": "",
+   "summary": "负责端到端的产品运营周期，确保功能、改进和面向客户的解决方案及时、高效地交付，并协调产品与工程团队对齐运营流程。同时通过数据洞察优化运营策略，追踪关键绩效指标并推动持续改进。",
    "no_jd": false,
    "degree": ""
   },
@@ -185435,8 +185435,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "Field Marketing Lead 现场市场营销负责人",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上（字段营销、活动营销或相近 B2B 岗位经验）",
+   "summary": "从零搭建 Surge 的现场营销职能，制定营销策略和活动日历，并负责 NeurIPS、ICML、ICLR 等旗舰 AI 会议的现场存在感。同时策划并端到端执行研究员晚宴、见面会、招待会和工作坊等活动，管理预算、供应商和场地，并围绕商务拓展跟进活动效果。",
    "no_jd": false,
    "degree": ""
   },
@@ -185459,8 +185459,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "知识产权与数据隐私法律顾问",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5–10 年（律师经验）",
+   "summary": "担任公司内部数据隐私与知识产权法律专家，负责搭建和维护隐私合规项目，并处理隐私备案及监管、客户和贡献者的咨询。同时就版权、商标等 AI 数据相关 IP 问题提供法律意见，跟踪 AI、数据和 IP 领域的诉讼与立法。",
    "no_jd": false,
    "degree": ""
   },
@@ -185483,8 +185483,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "公司法律顾问",
-   "yoe": "",
-   "summary": "",
+   "yoe": "4 年以上（商业合同方向律师经验）",
+   "summary": "负责管理标准客户和供应商商业合同并维护合同模板，对收到的合同进行第一轮审阅评论。同时与商务拓展和增长团队合作落地新业务，并逐步独立承担合同谈判。",
    "no_jd": false,
    "degree": ""
   },
@@ -185507,8 +185507,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "劳动法律顾问",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5-10 年劳动与雇佣法经验（律所或企业内部）",
+   "summary": "负责公司劳动与雇佣法事务，包括员工与独立承包商的身份分类、工资工时、休假、解雇等合规建议，以及制定和更新政策与流程。 同时处理索赔、律师函、政府机构投诉和纠纷，与外部律师协作应对诉讼，并协助 HR 处理员工关系问题。",
    "no_jd": false,
    "degree": ""
   },
@@ -185532,7 +185532,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究工程师",
    "yoe": "",
-   "summary": "",
+   "summary": "负责全流程机器学习实验、训练运行、基础设施、数据与评测管线，为设计、写作、视觉风格等主观领域训练奖励模型、分类器、评审模型和验证器。 同时开发前沿评测与基准，在开源模型上进行后训练实验，与 AI 实验室合作设计试点，并发表博客与白皮书。",
    "no_jd": false,
    "degree": ""
   },
@@ -185555,8 +185555,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "高级设计师",
-   "yoe": "",
-   "summary": "",
+   "yoe": "6 年以上（在注重品牌的公司从事设计）",
+   "summary": "负责将对“好设计”的判断转化为界面、评测设计和产品打造，与工程和研究团队共同交付产品。 需要具备扎实的设计基本功、鲜明的设计观点，并能与工程师密切协作。",
    "no_jd": false,
    "degree": ""
   },
@@ -185580,7 +185580,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "AI工程师，RL与评测",
    "yoe": "",
-   "summary": "",
+   "summary": "负责研究不同的评分方法与评分标准，设计能够捕捉“品味”与设计能力的任务，并构建智能体框架、上下文层与可扩展的强化学习基础设施。 同时与内部研究团队合作改进训练流程，并与前沿实验室共同设计环境以提升模型能力。",
    "no_jd": false,
    "degree": ""
   },
@@ -185603,8 +185603,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "Forward-Deployed Engineer 前沿部署工程师",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 年以上（高自主性、面向客户的软件开发经验）",
+   "summary": "深入客户现场梳理复杂的跨系统问题，将其拆解为明确的方案，并搭建轻量原型以展示 Tessera 智能体在企业场景中的应用。 同时与销售团队协作编写技术材料与工作说明书，推动项目从试点走向全面上线，并将现场反馈带回产品与工程团队。",
    "no_jd": false,
    "degree": ""
   },
@@ -185627,8 +185627,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "高级产品设计师",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上（产品设计，企业级产品或开发者工具经验）",
+   "summary": "负责为企业多智能体 AI 系统设计端到端的交互体验，包括智能体工作流、治理与审计界面，让人类能够审阅、干预或覆盖智能体的行为。 同时开展用户研究、维护设计系统，并与产品、工程团队协作交付高质量界面。",
    "no_jd": false,
    "degree": ""
   },
@@ -185651,8 +185651,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "部署策略师",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 年以上（高自主性、面向客户的岗位）",
+   "summary": "负责深入客户现场梳理复杂、模糊的跨系统问题，判断真正值得解决的需求，并推动方案在 Tessera 平台上交付。 同时与销售协作编写技术材料，推动项目从试点到全面上线，并将现场反馈带回产品与工程团队。",
    "no_jd": false,
    "degree": ""
   },
@@ -185675,8 +185675,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "AI工程师",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上（构建并运营生产级软件，近期需有 LLM 系统经验）",
+   "summary": "负责端到端构建企业智能体，包括其运行框架、工具调用、上下文管理、安全护栏和评测体系，使其能安全地完成流程、数据与代码的变更。 同时搭建企业文档的检索层，在合适的场景使用经典机器学习模型，并确保每次运行的全过程可追溯、可审计。",
    "no_jd": false,
    "degree": ""
   },
@@ -185700,9 +185700,9 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究工程师",
    "yoe": "",
-   "summary": "",
+   "summary": "负责构建并扩展后训练技术栈，包括 SFT、偏好优化以及面向长程工具使用的强化学习，并搭建 RL 环境与可验证的评分框架。 同时构建离线评测工具，设计并运行实验，优化训练与推理吞吐，并将研究成果推进到线上服务。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、机器学习、数学、物理或相关定量领域的高级学位，或同等的行业研究经验（加分项，非必需）"
   },
   {
    "id": "Tessera Labs:311051b8-2af1-4f80-ad5b-be2b854305d7",
@@ -185724,9 +185724,9 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究科学家",
    "yoe": "",
-   "summary": "",
+   "summary": "负责制定长程智能体在真实企业环境中可靠性的研究议程，设计后训练与强化学习方法，包括验证不完整时的奖励设计。 同时研究智能体记忆机制、评测方法和企业系统的知识表示，并与研究工程团队合作，将成果转化为产品。",
    "no_jd": false,
-   "degree": ""
+   "degree": "硕士或博士（CS、ML、统计、数学、物理或相关领域）；或同等深度的研究经验（属于“可能适合”的条件）"
   },
   {
    "id": "Tessera Labs:7bdf25c8-1f54-4077-bafb-08519bab9ebc",
@@ -185747,8 +185747,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "AI基础设施工程师【高级】",
-   "yoe": "",
-   "summary": "",
+   "yoe": "10–15+ 年（云基础设施工程师经验）",
+   "summary": "负责设计、建设并维护支持多云 AI 智能体的生产级基础设施，重点是 Azure 或 Oracle Cloud 版本，同时支持 GCP 和 AWS。工作内容涵盖 Kubernetes、Terraform、可观测性、安全及 CI/CD 自动化。",
    "no_jd": false,
    "degree": ""
   },
@@ -185771,8 +185771,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "ORMB数据转换顾问（Oracle收入管理与计费）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5+ 年（ORMB 经验）",
+   "summary": "负责 ORMB 数据转换与迁移全流程，包括映射、加载、多轮模拟转换中的错误排查，以及与遗留系统的对账。需要与财务利益相关方协作，并使用 SQL 验证数据。",
    "no_jd": false,
    "degree": ""
   },
@@ -185795,8 +185795,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "Oracle E-Business Suite解决方案架构师 — 差距分析发现负责人",
-   "yoe": "",
-   "summary": "",
+   "yoe": "15+ 年",
+   "summary": "主要负责与客户开展发现与差距分析（fit-gap），规划从遗留 ERP 迁移到 Oracle E-Business Suite 的方案。同时参与平台赋能、售前支持和产品反馈。",
    "no_jd": false,
    "degree": ""
   },
@@ -185819,10 +185819,10 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "SAP 首席售前与交付架构师",
-   "yoe": "",
-   "summary": "",
+   "yoe": "15+ 年（企业转型，且具备 SAP 基础）",
+   "summary": "在多个并行的 SAP 项目中把握解决方案方向，统筹各类工作流，并参与售前沟通以确定方案范围与风险。同时推动客户团队在交付后采用 Tessera 平台，并把现场反馈转化为产品需求。",
    "no_jd": false,
-   "degree": ""
+   "degree": "相关专业学士学位或同等实践经验（必需）"
   },
   {
    "id": "Tessera Labs:7c355433-9df8-4b2b-8738-37f396e38b7e",
@@ -185843,8 +185843,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "高级技术项目经理（基础设施、安全与合规）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5–8 年（技术项目管理、技术客户管理或面向客户交付岗位）",
+   "summary": "负责统筹基础设施、安全与合规相关的内部跨团队项目，从范围界定到完成全程跟进排期、依赖与风险。同时作为客户沟通接口，解释平台架构与安全合规态势，并协助完成安全审查。",
    "no_jd": false,
    "degree": ""
   },
@@ -185867,10 +185867,10 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "SAP MM 顾问",
-   "yoe": "",
-   "summary": "",
+   "yoe": "10+ 年（SAP MM 配置，且近 2–3 年使用）",
+   "summary": "负责 SAP MM 物料管理的数据迁移全流程，包括对象范围、字段映射、模拟加载、对账及割接。同时主导与客户数据负责人的研讨并推动问题签收，并验证 AI 智能体的输出。",
    "no_jd": false,
-   "degree": ""
+   "degree": "相关专业学士学位或同等实践经验（必需）"
   },
   {
    "id": "Tessera Labs:87c609f3-876d-4e01-8d9d-b8470cb0b670",
@@ -185891,8 +185891,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "高级解决方案架构师（基础设施、安全与合规）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "20+ 年（技术领域，其中包括大量面向客户的架构岗位经验）",
+   "summary": "作为战略客户的高级架构师，负责向客户的技术与高管团队阐明基础设施、安全及合规方案，推动从技术会议到部署审批的进程。同时统一承接客户的安全问卷与合规请求，协调内部团队并跟进至关闭。",
    "no_jd": false,
    "degree": ""
   },
@@ -185915,8 +185915,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "交付卓越能力负责人",
-   "yoe": "",
-   "summary": "",
+   "yoe": "15+ 年",
+   "summary": "负责 Tessera 的交付方法论，包括阶段、关口、角色和治理规则，并定义客户价值与跨项目 KPI。同时搭建员工入职、培训与认证体系，并领导 TPM 团队和中央运营。",
    "no_jd": false,
    "degree": ""
   },
@@ -185939,8 +185939,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "交付财务与运营经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5–8 年（项目控制、交付运营、项目会计或 FP&A 等相关经验）",
+   "summary": "负责为每个项目建立工作分解结构和工时追踪，将人力、承包商及差旅成本分摊至项目并核算毛利。同时预测成本与毛利、PoC 转化和交付产能，为管理层提供数据与仪表盘。",
    "no_jd": false,
    "degree": ""
   },
@@ -185963,10 +185963,10 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "SAP 技术项目经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5+ 年（SAP 交付，其中至少 3 年担任工作流或项目日常负责人）",
+   "summary": "负责客户 SAP 项目的日常计划与进度，指挥不向本人汇报的 SME、数据工程师和 FDE。同时对阻塞问题进行首轮分诊，判断问题属于功能设计、客户数据还是平台，并负责测试、对账和签收等交付物的验收记录。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学位或同等实践经验（必需）"
   },
   {
    "id": "Thinking Machines Lab:885f32cc-5b1c-465c-af5a-e88634065bc6",
@@ -185988,9 +185988,9 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究员，通用智能体",
    "yoe": "",
-   "summary": "",
+   "summary": "负责推进模型的智能体能力，全程负责从数据到训练的完整开发周期。主要工作包括搭建团队通用的合成数据框架、设计工具使用和长程任务等训练环境，并通过受控消融实验验证数据与训练方案的改进。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、机器学习、物理、数学或相关专业学士或同等经验（必需）；同领域博士或同等行业研究经验（优先）"
   },
   {
    "id": "Thinking Machines Lab:93855db2-9a80-421d-9e80-ace9eca24650",
@@ -186003,7 +186003,7 @@
    "posted": "2026-08-04",
    "deadline": "",
    "deadline_at": "",
-   "salary": "",
+   "salary": "$400,000–$500,000/年",
    "track": "eng",
    "kind": "",
    "regions": [
@@ -186012,9 +186012,9 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究工程师，基础设施，数值计算",
    "yoe": "",
-   "summary": "",
+   "summary": "负责设计与构建大规模模型训练的基础设施，重点优化分布式训练栈的数值计算基础。主要工作包括实现和评估BF16、MXFP8、NVFP4等低精度数值格式，开发底层内核与通信原语，并对并行策略进行原型设计与基准测试。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、电子工程、统计、机器学习、物理、机器人等相关专业学士或同等经验（必需）"
   },
   {
    "id": "Thinking Machines Lab:4087e0f6-4295-419a-ba02-08e95a74ceea",
@@ -186027,7 +186027,7 @@
    "posted": "2026-08-04",
    "deadline": "",
    "deadline_at": "",
-   "salary": "",
+   "salary": "$400,000–$500,000/年",
    "track": "eng",
    "kind": "",
    "regions": [
@@ -186036,9 +186036,9 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究工程师，基础设施，推理",
    "yoe": "",
-   "summary": "",
+   "summary": "负责设计、优化并扩展支撑大模型的推理系统，提升推理速度、吞吐量与成本效率。主要工作包括为新架构提供高性能推理支持、优化GPU集群的算力利用率，并建立推理栈在可靠性、可观测性与可复现性方面的标准。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、工程或相近专业学士或同等经验（必需）"
   },
   {
    "id": "Thinking Machines Lab:24f4c1e0-12bc-4f6c-ae7a-637ecd6bd56c",
@@ -186051,7 +186051,7 @@
    "posted": "2026-08-04",
    "deadline": "",
    "deadline_at": "",
-   "salary": "",
+   "salary": "$400,000–$500,000/年",
    "track": "research",
    "kind": "",
    "regions": [
@@ -186060,9 +186060,9 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究员，音频专业方向",
    "yoe": "",
-   "summary": "",
+   "summary": "负责推进音频能力研究，涵盖音频训练、低延迟推理与对话响应性。主要工作包括设计原生支持音频输入输出的大规模模型、研究数据与算力等规模扩展规律，并搭建音频训练与评估的数据处理管线。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、机器学习、物理、数学或相关专业学士或同等经验（必需）；同领域博士或同等行业研究经验（优先）"
   },
   {
    "id": "Thinking Machines Lab:9dabecde-1bdb-47c6-b943-ff7b0526657c",
@@ -186075,7 +186075,7 @@
    "posted": "2026-08-04",
    "deadline": "",
    "deadline_at": "",
-   "salary": "",
+   "salary": "$400,000–$500,000/年",
    "track": "eng",
    "kind": "",
    "regions": [
@@ -186084,9 +186084,9 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究工程师，基础设施，训练系统",
    "yoe": "",
-   "summary": "",
+   "summary": "负责构建与优化可在数千块GPU和多节点上运行的大规模模型训练基础设施，提升训练吞吐量与加速器利用率。主要工作包括开发分布式训练框架与并行策略、优化通信系统，以及提升长时间训练任务的容错、检查点与故障恢复能力。",
    "no_jd": false,
-   "degree": ""
+   "degree": "相关技术专业学士或同等实践经验（必需）"
   },
   {
    "id": "Thinking Machines Lab:2d7a9e99-836a-475b-9ae3-b6b1df8baa6d",
@@ -186099,7 +186099,7 @@
    "posted": "2026-08-04",
    "deadline": "",
    "deadline_at": "",
-   "salary": "",
+   "salary": "$400,000–$500,000/年",
    "track": "eng",
    "kind": "",
    "regions": [
@@ -186108,9 +186108,9 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究工程师，基础设施，内核",
    "yoe": "",
-   "summary": "",
+   "summary": "负责设计与维护大规模语言模型训练的计算底层，使用CUDA、CuTe、Triton等开发高性能ML内核。主要工作包括为注意力、矩阵乘法、门控与归一化等核心操作实现优化内核，并维护可复用的内核库与性能基准。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、电子工程、统计、机器学习、物理、机器人等相关专业学士或同等经验（必需）"
   },
   {
    "id": "Thinking Machines Lab:27ec4240-9f70-4ebe-abc0-a7336358a9a4",
@@ -186123,7 +186123,7 @@
    "posted": "2026-08-04",
    "deadline": "",
    "deadline_at": "",
-   "salary": "",
+   "salary": "$400,000–$500,000/年",
    "track": "research",
    "kind": "",
    "regions": [
@@ -186132,9 +186132,9 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究员，预训练数据",
    "yoe": "",
-   "summary": "",
+   "summary": "负责设计并实现大规模文本、代码和多模态数据的筛选、整理与分析方法，服务于预训练。主要工作包括建立数据质量与多样性评估指标、扩展数据处理系统，并评估数据集改进对模型学习效果的影响，同时应对隐私、安全与许可风险。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、机器学习、物理、数学或相关专业学士或同等经验（必需）；同领域博士或同等行业研究经验（优先）"
   },
   {
    "id": "Thinking Machines Lab:079f3334-43ae-4ee7-9671-1dbad75dd8df",
@@ -186147,7 +186147,7 @@
    "posted": "2026-08-04",
    "deadline": "",
    "deadline_at": "",
-   "salary": "",
+   "salary": "$350,000–$400,000/年",
    "track": "product",
    "kind": "",
    "regions": [
@@ -186156,7 +186156,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "产品经理",
    "yoe": "",
-   "summary": "",
+   "summary": "负责为模型定制平台、模型系列或从实验到生产部署的路径设定产品方向、优先级与成功指标。主要工作包括直接对接开发者、研究人员与企业用户，将用户需求转化为具体的产品决策，并推动产品从探索到规模化采用的全过程。",
    "no_jd": false,
    "degree": ""
   },
@@ -186171,7 +186171,7 @@
    "posted": "2026-11-25",
    "deadline": "",
    "deadline_at": "",
-   "salary": "",
+   "salary": "$400,000–$500,000/年",
    "track": "eng",
    "kind": "",
    "regions": [
@@ -186180,9 +186180,9 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究工程师，基础设施，RL基础设施/系统",
    "yoe": "",
-   "summary": "",
+   "summary": "负责设计并构建支撑大模型强化学习与后训练的基础设施，提升RL训练流水线的可靠性、可扩展性与吞吐量。主要工作包括开发监控与可观测性工具、将算法想法转化为生产级训练流程，以及搭建评估与基准测试基础设施。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、电子工程、统计、机器学习、物理、机器人等相关专业学士或同等经验（必需）"
   },
   {
    "id": "Thinking Machines Lab:2d72cec2-bad2-4d70-9b55-ee1dd73dc3d4",
@@ -186195,7 +186195,7 @@
    "posted": "2026-08-04",
    "deadline": "",
    "deadline_at": "",
-   "salary": "",
+   "salary": "$400,000–$500,000/年",
    "track": "research",
    "kind": "",
    "regions": [
@@ -186204,9 +186204,9 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究员，视觉专业方向",
    "yoe": "",
-   "summary": "",
+   "summary": "负责在前沿模型中推进视觉能力，参与架构、预训练数据、评估、后训练数据及产品等环节。主要工作包括开展改进视觉能力的实验、构建数据集与评测以指导训练，并搭建视觉语言模型的大规模训练、评估与部署基础设施。",
    "no_jd": false,
-   "degree": ""
+   "degree": "相关领域学士或同等经验（必需）；计算机、机器学习、物理、数学等相关领域博士或同等行业研究经验（优先）"
   },
   {
    "id": "Thinking Machines Lab:162cac0f-7861-413f-8ffb-2df1823be067",
@@ -186219,7 +186219,7 @@
    "posted": "2026-08-04",
    "deadline": "",
    "deadline_at": "",
-   "salary": "",
+   "salary": "$225,000–$350,000/年",
    "track": "policy",
    "kind": "",
    "regions": [
@@ -186227,8 +186227,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "治理、风险与合规负责人",
-   "yoe": "",
-   "summary": "",
+   "yoe": "7 年以上相关经验（技术和网络安全 GRC 领域）",
+   "summary": "负责主导 SOC 2、ISO 27001、FedRAMP 等认证的全流程推进，包括范围界定、控制体系建设、证据收集并直接与审计师沟通。同时管理日常合规流程（控制测试、风险登记、政策确认），并规划 GRC 职能的多季度路线图。",
    "no_jd": false,
    "degree": ""
   },
@@ -186243,7 +186243,7 @@
    "posted": "2026-08-24",
    "deadline": "",
    "deadline_at": "",
-   "salary": "",
+   "salary": "$400,000–$500,000/年（美元）",
    "track": "policy",
    "kind": "",
    "regions": [
@@ -186252,9 +186252,9 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究员，安全",
    "yoe": "",
-   "summary": "",
+   "summary": "研究如何让模型安全地处理有害或双重用途请求，包括预训练数据过滤、后训练中的安全微调与拒答边界设计。同时设计、维护安全评估并进行红队测试，以在部署前发现并缓解失效模式。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、机器学习、物理、数学或相关专业学士或同等经验（必需）；计算机、机器学习、物理、数学或相关专业博士或同等行业研究经验（优先）"
   },
   {
    "id": "Thinking Machines Lab:0871bc29-7ca0-4906-a674-7b32527617ab",
@@ -186267,7 +186267,7 @@
    "posted": "2026-08-21",
    "deadline": "",
    "deadline_at": "",
-   "salary": "",
+   "salary": "$400,000–$500,000/年（美元）",
    "track": "research",
    "kind": "",
    "regions": [
@@ -186276,9 +186276,9 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究员，RL 扩展",
    "yoe": "",
-   "summary": "",
+   "summary": "负责设计并推进大规模强化学习的训练方案与系统协同优化，重点是异步 RL、推理生成效率与训练稳定性。同时执行前沿规模的 RL 训练运行并进行严谨的消融与扩展性实验。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、机器学习、物理、数学或相关专业学士或同等经验（必需）；同领域博士或同等行业研究经验（优先）"
   },
   {
    "id": "Thinking Machines Lab:28e2d71f-dabd-4745-9903-9b363979f0aa",
@@ -186291,7 +186291,7 @@
    "posted": "2026-08-25",
    "deadline": "",
    "deadline_at": "",
-   "salary": "",
+   "salary": "$300,000–$350,000/年（美元）",
    "track": "business",
    "kind": "",
    "regions": [
@@ -186300,7 +186300,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "数据合作负责人",
    "yoe": "",
-   "summary": "",
+   "summary": "与研究人员沟通以明确数据需求，负责从供应商筛选、数据来源到质量审核与交付的全流程。同时管理国际数据供应商关系，并建立可重复、可扩展的数据流程与工具。",
    "no_jd": false,
    "degree": ""
   },
@@ -186315,7 +186315,7 @@
    "posted": "2026-08-27",
    "deadline": "",
    "deadline_at": "",
-   "salary": "",
+   "salary": "$400,000–$500,000/年（美元）",
    "track": "research",
    "kind": "",
    "regions": [
@@ -186324,9 +186324,9 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究员，后训练评测",
    "yoe": "",
-   "summary": "",
+   "summary": "开发用于研究信号的内部模型评估，包括可用性评估、评估稳健性改进与基准审计方法。同时构建智能体评估环境与用户模拟器，并评估模型在偏好、价值观等细微行为上的表现。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、机器学习、物理、数学或相关专业学士或同等经验（必需）；同领域博士或同等行业研究经验（优先）"
   },
   {
    "id": "Thinking Machines Lab:71c91050-688e-45e9-b98e-891b82d693e8",
@@ -186339,7 +186339,7 @@
    "posted": "2026-08-27",
    "deadline": "",
    "deadline_at": "",
-   "salary": "",
+   "salary": "$400,000–$500,000/年（美元）",
    "track": "research",
    "kind": "",
    "regions": [
@@ -186348,9 +186348,9 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究员，编程智能体",
    "yoe": "",
-   "summary": "",
+   "summary": "设计并运行面向智能体编程能力的强化学习训练任务，构建沙箱编程环境、奖励信号与合成编程数据管线。同时设计衡量真实编程可用性的评估，并排查大规模 RL 运行中的奖励作弊等失效模式。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、机器学习、物理、数学或相关专业学士或同等经验（必需）；同领域博士或同等行业研究经验（优先）"
   },
   {
    "id": "Thinking Machines Lab:0a71cb88-068b-4ac6-9912-e498c49b1343",
@@ -186363,7 +186363,7 @@
    "posted": "2026-09-16",
    "deadline": "",
    "deadline_at": "",
-   "salary": "",
+   "salary": "$400,000–$500,000/年（美元）",
    "track": "research",
    "kind": "",
    "regions": [
@@ -186372,9 +186372,9 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究员，微调科学",
    "yoe": "",
-   "summary": "",
+   "summary": "推进微调与前沿后训练技术的研究，重点是 LoRA 等参数高效微调方法及其与 RL 的交互。将研究成果落地到 Tinker 的训练默认设置、API 与开源 Tinker Cookbook 中。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、机器学习、物理、数学或相关专业学士或同等经验（必需）；同领域博士或同等行业研究经验（优先）"
   },
   {
    "id": "Thinking Machines Lab:f1367c17-63b2-41db-9e71-b9d44df9c558",
@@ -186387,7 +186387,7 @@
    "posted": "2026-09-18",
    "deadline": "",
    "deadline_at": "",
-   "salary": "",
+   "salary": "$300,000–$360,000/年（美元）",
    "track": "product",
    "kind": "",
    "regions": [
@@ -186395,8 +186395,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "产品政策",
-   "yoe": "",
-   "summary": "",
+   "yoe": "10 年以上产品政策、信任与安全、内容政策或相关领域经验（最低要求）",
+   "summary": "制定产品政策战略，包括使用政策、内容与平台政策以及新模型能力和发布的政策，并建立新功能上线前的政策风险评审流程。同时组建并领导产品政策团队，协调研究、产品、信任与安全、法务等部门。",
    "no_jd": false,
    "degree": ""
   },
@@ -186411,7 +186411,7 @@
    "posted": "2026-10-19",
    "deadline": "",
    "deadline_at": "",
-   "salary": "",
+   "salary": "$400,000–$500,000/年（美元）",
    "track": "research",
    "kind": "",
    "regions": [
@@ -186420,9 +186420,9 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究员，Tinker、RL 系统",
    "yoe": "",
-   "summary": "",
+   "summary": "负责构建 Tinker 的训练系统，包括 RL 系统、数值计算与内核等，以打造业内领先的后训练引擎。同时与使用 Tinker 的研究人员和公司直接合作，调试其在实际场景中的 RL 运行并优化后训练流程。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、机器学习、物理、数学或相关专业学士或同等经验（必需）；同领域博士或同等行业研究经验（优先）"
   },
   {
    "id": "Thinking Machines Lab:f9c03f58-c968-492c-b40c-fbc46a38ce05",
@@ -186435,7 +186435,7 @@
    "posted": "2026-09-21",
    "deadline": "",
    "deadline_at": "",
-   "salary": "",
+   "salary": "$400,000–$500,000/年（美元）",
    "track": "research",
    "kind": "",
    "regions": [
@@ -186444,9 +186444,9 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究员，中期训练",
    "yoe": "",
-   "summary": "",
+   "summary": "负责预训练与后训练之间的中期训练阶段，包括合成数据策略、数据配比、质量提升与上下文扩展等。同时设计质量过滤管线、迭代中期训练配方并改进评估，以提升模型的基础推理与知识能力。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、机器学习、物理、数学或相关专业学士或同等经验（必需）"
   },
   {
    "id": "Thinking Machines Lab:325bd679-8b8b-4ba4-9155-73f3ed66401b",
@@ -186459,7 +186459,7 @@
    "posted": "2026-09-30",
    "deadline": "",
    "deadline_at": "",
-   "salary": "",
+   "salary": "$300,000–$400,000/年",
    "track": "product",
    "kind": "",
    "regions": [
@@ -186468,7 +186468,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "模型设计师",
    "yoe": "",
-   "summary": "",
+   "summary": "与研究人员合作，设计模型的行为方式，包括如何理解用户意图、何时主动行动、何时提问，并将设计判断转化为训练数据、评估和模型改进。同时与研究、产品、设计和工程团队协作，开发拓宽人与模型交互渠道的界面，并定义以人的判断为中心的良好表现标准。",
    "no_jd": false,
    "degree": ""
   },
@@ -186483,7 +186483,7 @@
    "posted": "2026-09-30",
    "deadline": "",
    "deadline_at": "",
-   "salary": "",
+   "salary": "$200,000–$240,000/年",
    "track": "business",
    "kind": "",
    "regions": [
@@ -186491,8 +186491,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "运营商务合作伙伴（高管）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 6 年（高管或行政支持经验）",
+   "summary": "为 2–3 位领导管理日程、安排会议并协调差旅，同时协调法务、运营和传播等事务。作为领导与全公司之间的主要联络人，并支持招聘协调、公司活动及领导交办的项目，确保各类待办事项不被遗漏。",
    "no_jd": false,
    "degree": ""
   },
@@ -186507,7 +186507,7 @@
    "posted": "2026-11-16",
    "deadline": "",
    "deadline_at": "",
-   "salary": "",
+   "salary": "$350,000–$450,000",
    "track": "product",
    "kind": "",
    "regions": [
@@ -186516,7 +186516,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "技术项目经理",
    "yoe": "",
-   "summary": "",
+   "summary": "与预训练技术负责人紧密合作，了解各项研究进展，帮助研究人员协调工作、识别阻碍并明确责任归属。负责排定实验顺序、管理共享依赖，并与基础设施、超算和数据团队对接，使研究需求与可用资源保持一致。",
    "no_jd": false,
    "degree": ""
   },
@@ -186531,7 +186531,7 @@
    "posted": "2026-11-11",
    "deadline": "",
    "deadline_at": "",
-   "salary": "",
+   "salary": "$240,000–$360,000/年",
    "track": "research",
    "kind": "",
    "regions": [
@@ -186540,9 +186540,9 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "政策研究员",
    "yoe": "",
-   "summary": "",
+   "summary": "制定政策研究议程，重点关注开源权重模型、模型定制和人机协作，并分析现有 AI 政策提案以找出可填补的空白。产出内部及公开的政策研究，提出新框架，并与智库、政策机构和学术治理社群建立合作关系。",
    "no_jd": false,
-   "degree": ""
+   "degree": "历史、政治学、经济学、国际事务、人工智能或相关学科学位（必需）"
   },
   {
    "id": "Thinking Machines Lab:8d9a8793-f914-4327-9393-7851ec18cc66",
@@ -186555,7 +186555,7 @@
    "posted": "2026-11-24",
    "deadline": "",
    "deadline_at": "",
-   "salary": "",
+   "salary": "$400,000–$500,000/年",
    "track": "research",
    "kind": "",
    "regions": [
@@ -186564,9 +186564,9 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究员，模型行为",
    "yoe": "",
-   "summary": "",
+   "summary": "发现、测量并塑造模型行为，包括设计方法以识别、分类和追踪意外行为，并研究模型性格特质在训练中的保留与强化。将研究成果应用于训练流程，并开发、发布开源工具与公开评估，提升公众对模型行为的理解与透明度。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士或同等经验（计算机科学、机器学习、物理、数学或相关学科，必需）；博士（优先）"
   },
   {
    "id": "Thinking Machines Lab:65ee79a4-1657-4c10-a0f0-d8c3d5be3ede",
@@ -186579,7 +186579,7 @@
    "posted": "2026-12-03",
    "deadline": "",
    "deadline_at": "",
-   "salary": "",
+   "salary": "$280,000–$360,000/年",
    "track": "product",
    "kind": "",
    "regions": [
@@ -186587,10 +186587,10 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "产品与研究法务顾问",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 6 年相关法律经验",
+   "summary": "就模型训练、微调、基准测试、发布和监控全流程中出现的新型法律问题，为研究、工程和产品团队提供建议。同时构建 AI 与隐私治理的合规框架，跟踪全球相关法规动态并转化为内部指引，协助完成模型文档与安全评估等合规工作。",
    "no_jd": false,
-   "degree": ""
+   "degree": "法学学位（JD、LLB 或同等学位），并有资格以加州内部法律顾问身份执业（必需）"
   },
   {
    "id": "Together AI:5138540007",
@@ -186608,11 +186608,11 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$190,000–$270,000 + 股权及福利（美国基本工资）",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "AI基础设施系统工程师",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上（构建分布式系统、基础设施平台或大规模后端软件）",
+   "summary": "设计并构建自动化系统，以最少人工干预完成 GPU 集群的配置、验证、部署、升级、修复和退役，并开发 AI 基础设施代理与硬件健康监控平台以预测故障。负责提升 GPU 的可用性、利用率和可靠性，并为 GPU、InfiniBand/RoCE 网络、NVLink/NVSwitch 和存储建立自动化验证系统。",
    "no_jd": false,
    "degree": ""
   },
@@ -186635,8 +186635,8 @@
    "salary": "",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "AI基础设施系统工程师",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上（构建分布式系统、基础设施平台或大规模后端软件）",
+   "summary": "设计并构建自动化系统，以最少人工干预完成 GPU 集群的配置、验证、部署、升级、修复和退役，并开发 AI 基础设施代理与硬件健康监控平台以预测故障。负责提升 GPU 的可用性、利用率和可靠性，并为 GPU、InfiniBand/RoCE 网络、NVLink/NVSwitch 和存储建立自动化验证系统。",
    "no_jd": false,
    "degree": ""
   },
@@ -186656,13 +186656,13 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$200,000–$230,000 + 股权及福利（美国基本工资）",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "商务法务",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 5 年（商业及技术交易，包括在基础设施公司的大量内部法务经验）",
+   "summary": "作为销售、合作伙伴和产品团队的法律联络人，负责企业客户主协议、订单表、数据处理条款及 NDA 等商业合同的谈判与风险把控。同时构建合同模板、谈判手册和合作伙伴标准条款，使销售与合作交易可复制且快速推进。",
    "no_jd": false,
-   "degree": ""
+   "degree": "法学博士（JD）及有效的律师执业执照（必需）"
   },
   {
    "id": "Together AI:5326799007",
@@ -186680,11 +186680,11 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$140,000–$180,000 + 股权及福利（美国基本工资）",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "CX运营技术专员",
    "yoe": "",
-   "summary": "",
+   "summary": "构建并维护客户健康度视图，包括预警与预测，并跟踪客户满意度（CSAT）、长期问题及 RCA 的影响范围，推动工程团队兑现补救承诺。同时搭建续约管线与预测流程，并使用 BI 工具、脚本和 AI 代理完成报告与自动化，确保数据准确可信。",
    "no_jd": false,
    "degree": ""
   },
@@ -186704,11 +186704,11 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$140,000–$180,000/年（另含股权及福利）",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "CX运营专员",
    "yoe": "",
-   "summary": "",
+   "summary": "主要负责客户计费与账户支持，包括处理退款、争议扣费、支付问题、信用额度问题以及 SSO 配置，并按月出具客户信用申请与续约报告。同时构建自动化代理技能，将退款请求分诊等重复性计费流程固化为可自动执行的工作流，并与商务、财务团队协作改进支持端流程。",
    "no_jd": false,
    "degree": ""
   },
@@ -186728,11 +186728,11 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$120,000–$150,000/年（另含股权及福利）",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "活动与线下市场专员",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上（活动营销、现场营销、展会管理或相关 B2B 营销经验）",
+   "summary": "负责执行主要行业会议与展会的工作，包括赞助交付、展台物流、供应商、人员安排与现场运营。同时支持旗舰活动、体验式营销及赞助商管理，并跟踪活动后的跟进与效果报告。",
    "no_jd": false,
    "degree": ""
   },
@@ -186752,11 +186752,11 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$170,000–$195,000/年（另含股权及福利）",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "Field Marketing & Community Manager 现场市场与社区经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5–7 年以上（现场营销、活动营销、ABM 或相关 B2B 技术营销经验）",
+   "summary": "负责制定并执行面向优先客户账户的 ABM 现场活动与面向技术人群的社区活动，涵盖客户筛选、活动概念、场地、供应商与参会体验的全流程。同时与销售团队协作推进商机，并以账户参与度、管道影响等业务指标衡量项目效果。",
    "no_jd": false,
    "degree": ""
   },
@@ -186776,11 +186776,11 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$270,000–$300,000/年（OTE，另含股权及福利）",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "Forward Deployed Engineer, Post-Training 前沿部署工程师（后训练）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上（ML 工程、Applied AI、Forward Deployed Engineering 或 Solutions Architect 等技术岗位，且近期有 LLM 后训练实操经验）",
+   "summary": "作为后训练领域的深度专家，协助重点客户制定数据策略、选择算法、设计实验与评估框架，并评估 RL 与微调所需的算力规模。同时担任战略客户的主要后训练技术联系人，推动项目从需求范围到生产上线，并将现场反馈用于产品与研究路线图。",
    "no_jd": false,
    "degree": ""
   },
@@ -186800,11 +186800,11 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$270,000–$300,000/年（OTE，另含股权及福利）",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "Forward Deployed Engineer, Strategic Inference 前沿部署工程师（战略推理）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上（技术岗位，并以系统优化为重点，近期有推理系统及开源 LLM 部署经验）",
+   "summary": "作为推理优化领域的深度专家，为战略客户选择、配置和调优推理引擎，包括 KV 缓存、投机解码、张量并行及量化策略，以达成吞吐量与延迟目标。同时负责战略客户的入门配置与持续优化，并将现场洞察反馈给软件与模型路线图。",
    "no_jd": false,
    "degree": ""
   },
@@ -186824,11 +186824,11 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$250,000–$280,000/年（另含股权及福利）",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "销售赋能负责人",
-   "yoe": "",
-   "summary": "",
+   "yoe": "7 年以上（销售赋能、销售、解决方案工程或产品营销，且须有从零搭建赋能职能并支持 100 人以上销售团队的经验）",
+   "summary": "负责定义销售、SDR、解决方案架构师和 FDE 等角色的“就绪”标准及衡量方式，并搭建从入职到可上手客户的分角色培训体系，包括面向非 AI 背景人员的技术基础课程。同时负责每次产品发布的准备工作，将 PMM 内容转化为真实客户对话所用材料，并持续组织培训与赢单丢单复盘。",
    "no_jd": false,
    "degree": ""
   },
@@ -186848,11 +186848,11 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$200,000–$300,000+/年（另含股权及福利）",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "基础设施安全负责人",
    "yoe": "",
-   "summary": "",
+   "summary": "负责加固全球分布的 Linux 主机、云账户与网络配置，并将修复措施固化为基础设施即代码。同时构建安全工具、部署主机与运行时遥测及 SIEM 检测规则、推进authenticated 漏洞扫描与修复，并评估 GPU 集群与推理端点的安全性。",
    "no_jd": false,
    "degree": ""
   },
@@ -186875,10 +186875,10 @@
    "salary": "",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "首席/经理 AI 基础设施系统工程团队",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 7 年（专业 SRE 或相关经验）；其中 Lead SRE 至少 2 年",
+   "summary": "领导阿姆斯特丹的 AI 基础设施系统工程（SRE）团队，负责保障所有面向用户的服务与生产系统稳定运行，并参与值班应急响应。同时管理并指导团队，使用 Ansible、Terraform 与 Kubernetes 构建和运维基础设施，并规划平台扩展与部署、升级等运维流程。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机或相关专业学士学位，或同等工作经验（必需）"
   },
   {
    "id": "Together AI:5062829007",
@@ -186896,11 +186896,11 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$200,000–$240,000/年（另含股权及福利）",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "首席产品设计师",
-   "yoe": "",
-   "summary": "",
+   "yoe": "7 年以上（专业软件产品环境）",
+   "summary": "负责 AI 开发工具的用户体验与交互设计，包括用户流程、高保真原型及新功能上线，并参与设计系统的组件与标准建设。同时开展用户研究，与工程、产品团队紧密协作保证实现质量，并建立可扩展的设计流程以支持团队成长。",
    "no_jd": false,
    "degree": ""
   },
@@ -186920,11 +186920,11 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$190,000–$220,000/年（另含股权及福利）",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "国际云外包经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上（云采购、战略采购或基础设施商务相关岗位）",
+   "summary": "负责管理国际云算力供应商的合同全周期，包括 RFP、签约与续约，并与基础设施工程、财务及 GTM 团队协作以较优经济条件获取产能。同时建立全球 GPU 云市场的定价基准与情报，推动降低总拥有成本（TCO），并定期开展供应商绩效评估（QBR）。",
    "no_jd": false,
    "degree": ""
   },
@@ -186944,11 +186944,11 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$300K–$325K/年（OTE，美国）",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "解决方案架构经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "8 年以上面向客户的技术岗位经验，其中售前 4 年以上，管理售前或现场工程团队 2 年以上",
+   "summary": "带领解决方案架构师团队，负责招聘、培养和指导成员，并与销售领导协作推进收入目标。同时亲自参与最复杂的交易与部署，支持 POC、性能调优和技术问题排查。",
    "no_jd": false,
    "degree": ""
   },
@@ -186968,11 +186968,11 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$180K–$260K/年（美国）",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "合作伙伴解决方案架构师",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上面向客户的技术岗位经验，其中售前至少 2 年",
+   "summary": "作为开源模型合作伙伴的技术负责人，负责新模型上线前后的技术对接、架构与性能验证，以及发布准备。同时为合作伙伴模型提供技术支持、培训销售团队，并制作发布与推广的技术内容。",
    "no_jd": false,
    "degree": ""
   },
@@ -186992,11 +186992,11 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$190K–$220K/年（美国基本薪资）",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "项目经理，容量规划",
-   "yoe": "",
-   "summary": "",
+   "yoe": "4 年以上交付技术产品、内部工具或跨职能技术项目的经验",
+   "summary": "负责管理 GPU 等算力资源的分配请求，协调各团队完成分配变更并跟踪落实。同时负责容量规划系统的路线图，收集需求、排定优先级，并推动工程与数据团队实现自动化改进。",
    "no_jd": false,
    "degree": ""
   },
@@ -187016,11 +187016,11 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$180K–$220K/年（美国基本薪资）",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "项目经理，算力交付",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上项目管理、TPM、BizOps 或运营经验",
+   "summary": "负责新基础设施容量从承诺到投产的端到端交付计划，协调多个并行项目的里程碑、依赖关系与风险。同时与外部基础设施合作伙伴保持日常对接以推动履约，并搭建借助智能体与自动化的报告和跟踪流程。",
    "no_jd": false,
    "degree": ""
   },
@@ -187040,11 +187040,11 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$200,000–$290,000/年（美国）",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究工程师，大规模训练",
    "yoe": "",
-   "summary": "",
+   "summary": "负责优化大规模模型训练基础设施，分析分布式训练中的计算、内存与通信瓶颈，并落地前沿训练技术。同时快速支持新发布的开源基础模型在微调平台上高效、可靠地训练，并与研究科学家合作搭建实验基础设施。",
    "no_jd": false,
    "degree": ""
   },
@@ -187064,11 +187064,11 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$90K–$150K/年（OTE，美国）",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "销售开发工程师",
-   "yoe": "",
-   "summary": "",
+   "yoe": "1–2 年技术经验，或具备教育背景及面向客户岗位的兴趣",
+   "summary": "负责通过多渠道挖掘、筛选并转化潜在客户，涵盖 GPU 销售与 API 平台业务。与客户经理协作将询盘与平台用户转化为商业合同，并在 CRM 中管理新业务管道。",
    "no_jd": false,
    "degree": ""
   },
@@ -187088,35 +187088,11 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$300K–$370K/年（OTE，美国）",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "高级客户经理，AI原生",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "Together AI:5271692007",
-   "org": "Together AI",
-   "title": "Senior Counsel - Product & Privacy",
-   "url": "https://job-boards.greenhouse.io/togetherai/jobs/5271692007",
-   "location": "San Francisco",
-   "grade": "",
-   "unit": "Legal",
-   "posted": "2026-10-22",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "product",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-21T02:48:54Z",
-   "title_zh": "高级法务顾问 - 产品与隐私",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上 B2B 科技销售经验",
+   "summary": "负责管理一批高增长 AI 原生企业客户，推动从首次沟通、首个生产负载到多产品扩展的全周期成交与增收。同时管理技术性较强的销售周期，并与解决方案、工程和研究团队共同在客户真实负载上验证价值。",
    "no_jd": false,
    "degree": ""
   },
@@ -187136,11 +187112,11 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$160K–$200K/年（美国）",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "高级数字营销经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "6 年以上 B2B 付费媒体、数字营销或效果营销经验",
+   "summary": "负责 B2B 付费媒体的整体策略与投放效果，涵盖搜索、社交、再营销与展示广告，并统筹媒体预算与分配。同时通过持续实验优化受众、创意、出价与渠道组合，衡量付费投放对获客、销售管道与收入的贡献。",
    "no_jd": false,
    "degree": ""
   },
@@ -187160,11 +187136,11 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$160,000–$280,000/年（美国）",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "（高级/初级）AI推理可靠性工程师，计算基础设施",
    "yoe": "",
-   "summary": "",
+   "summary": "负责 GPU 推理集群控制平面的生产可靠性，包括裸机生命周期流程的故障排查、InfiniBand/RDMA 问题诊断以及自动化自愈系统的扩展。同时负责推理服务的 SLO 与错误预算，主导事故响应，并将复盘结论转化为控制器与自动化的实际改进。",
    "no_jd": false,
    "degree": ""
   },
@@ -187184,11 +187160,11 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$250,000–$300,000/年（美国基本薪资，不含股权和福利）",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "高级产品经理，推理",
    "yoe": "",
-   "summary": "",
+   "summary": "负责规划 Together 推理产品组合的策略，覆盖租户、容量、性能和模态等客户需求，并持续改进 API、SDK 与开发者体验。与推理平台工程师和研究人员协作，把基础设施与模型能力转化为面向客户的产品，并结合使用量与单位经济效益决定投入方向。",
    "no_jd": false,
    "degree": ""
   },
@@ -187208,11 +187184,11 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$180,000–$200,000/年（美国基本薪资，不含股权和福利）",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "高级网站与入站增长经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5–7+ 年（B2B SaaS 公司的网站增长或 CRO 经验）",
+   "summary": "负责官网的转化表现，推动访客转化为注册、销售咨询和商机，并主导 CRO 与实验计划。同时优化高意向页面和投放落地页，与销售、产品营销和网站团队合作，衡量并推广有效的增长策略。",
    "no_jd": false,
    "degree": ""
   },
@@ -187232,11 +187208,11 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$250,000–$300,000/年（OTE，不含股权和福利，美国）",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "解决方案架构师，东部",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 5 年（面向客户的技术岗位），其中至少 2 年售前经验",
+   "summary": "作为客户的技术顾问，帮助其基于 Together 上的开源模型构思和开发生成式 AI 应用，并运行复杂的演示与 POC。与销售协作筛选和支持潜在客户，同时把客户反馈传递给产品、工程和研究团队。",
    "no_jd": false,
    "degree": ""
   },
@@ -187259,8 +187235,8 @@
    "salary": "",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "解决方案架构师（推理）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 7 年（面向客户的技术岗位），其中至少 2 年售前经验",
+   "summary": "作为战略客户的技术顾问，深入协助其基于 Together 上的开源模型构建推理相关应用，并运行复杂的演示与 POC。与销售协作识别和支持潜在客户，将客户需求反馈给产品、工程与研究团队，并制作教育内容与工具。",
    "no_jd": false,
    "degree": ""
   },
@@ -187280,11 +187256,11 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$250,000–$300,000/年（OTE，不含股权和福利，美国）",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "解决方案架构师，西部",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 5 年（面向客户的技术岗位），其中至少 2 年售前经验",
+   "summary": "作为战略客户的技术顾问，深入协助其基于 Together 上的开源模型开发生成式 AI 应用，并运行复杂的演示与 POC。与销售协作筛选和支持潜在客户，同时把客户反馈传递给产品、工程和研究团队。",
    "no_jd": false,
    "degree": ""
   },
@@ -187304,11 +187280,11 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$190,000–$225,000/年（美国基本薪资，不含股权和福利）",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "高级现场市场营销与社区经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "6–8+ 年（现场营销、活动营销、ABM 或 B2B 技术营销）",
+   "summary": "负责策划和执行面向优先客户的 ABM 活动（如晚宴、圆桌会议），与销售协作确定目标账户并衡量转化与商机影响。同时搭建开发者社区活动（如 meetup、技术研讨会），从策略、预算、场地到现场执行与后续跟进全程负责。",
    "no_jd": false,
    "degree": ""
   },
@@ -187331,8 +187307,8 @@
    "salary": "",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "高级现场市场营销与社区经理，EMEA",
-   "yoe": "",
-   "summary": "",
+   "yoe": "8+ 年（现场营销、ABM 或 B2B 技术营销，其中包括在 EMEA 地区的大量经验）",
+   "summary": "负责制定并执行 EMEA 地区的现场营销与 GTM 策略，管理区域预算与营销日历，并与销售领导对齐账户目标。同时打造高管体验、ABM 项目、技术 meetup 与生态合作等活动，并衡量其对管线和客户增长的影响。",
    "no_jd": false,
    "degree": ""
   },
@@ -187352,11 +187328,11 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$260,000–$300,000/年（美国基本薪资，不含股权和福利）",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "资深产品经理，AI基础设施（车队管理）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5+ 年（产品管理经验，需交付基础设施或平台产品）",
+   "summary": "负责 GPU 机群管理的路线图与执行，包括配置、预检验证、健康监控、修复和退役，并跟踪可售容量、上线速度与利用率等指标。同时推动计算标准化、多芯片平台策略与基础设施智能体，并逐步扩展到推理计算平台（自动扩缩容、装箱等）。",
    "no_jd": false,
    "degree": ""
   },
@@ -187376,11 +187352,11 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$250,000–$320,000/年（美国基本薪资，不含股权和福利）",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "（Staff / 高级Staff）AI推理可靠性工程师，计算基础设施",
    "yoe": "",
-   "summary": "",
+   "summary": "负责 Kubernetes 控制平面与 GPU 推理集群的生产可靠性，包括供应流水线的运行、自愈系统的扩展以及 SLO 与错误预算的管理。主要排查 InfiniBand/RDMA、LoRA 服务等故障，并把事故复盘转化为控制器和自动化的永久修复。",
    "no_jd": false,
    "degree": ""
   },
@@ -187400,11 +187376,11 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$300,000–$370,000/年（OTE，不含股权和福利，美国）",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "战略客户经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "7+ 年（B2B 技术销售经验）",
+   "summary": "负责一组高优先级 AI 原生和企业客户的完整销售周期，包括拓展管线、成交新业务与扩展现有客户。与解决方案、工程和研究团队合作开展 POC，并把客户需求反馈给产品以优化定位。",
    "no_jd": false,
    "degree": ""
   },
@@ -187424,13 +187400,13 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$200,000–$300,000（美国基本工资范围，未注明周期，另加股权和福利）",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "系统研究工程师，GPU编程",
    "yoe": "",
-   "summary": "",
+   "summary": "主要负责开发和优化用于 ML/AI 应用的 GPU 加速内核与算法，并与建模算法团队协同设计 GPU 内核和模型架构。 同时与硬件和软件团队合作，参与高效 GPU 架构与编程模型的协同设计，并跟进 GPU 编程的最新技术进展。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机科学、电气工程等专业的学士、硕士或博士学位，或同等实践经验（必需）"
   },
   {
    "id": "Together AI:5202015007",
@@ -187448,11 +187424,11 @@
    "regions": [
     "other"
    ],
-   "salary": "",
+   "salary": "$160K–$230K（美国基本工资范围，未注明周期，另加股权和福利）",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "技术支持工程师（GPU集群）- 美国周末班",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 3 年（面向客户的技术岗位，其中至少 1 年为 AI 服务支持或 SaaS 关键 API 支持经验）",
+   "summary": "作为面向客户的 SRE，解决 Kubernetes GPU 集群的复杂技术问题，监控集群健康并主动向客户通报硬件故障及修复步骤。 同时负责生产基础设施的运维以及存储和网络问题的排查，并将支持案例中的规律反馈给工程与产品团队以完善路线图。",
    "no_jd": false,
    "degree": ""
   },
@@ -187472,11 +187448,11 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$160K–$230K（美国基本工资范围，未注明周期，另加股权和福利）",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "技术支持工程师（推理）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 5 年（面向客户的技术岗位、SRE、DevOps 或基础设施工程经验，其中至少 1 年为 AI 服务支持岗位经验）",
+   "summary": "直接响应客户的复杂技术问题，并作为面向客户的 SRE 保障推理端点（运行于 Kubernetes 上）的健康、稳定与性能。 同时负责事故和服务降级期间的客户沟通，协助硬件与平台迁移，并通过基础设施即代码提交模型部署和容量调整变更。",
    "no_jd": false,
    "degree": ""
   },
@@ -187496,11 +187472,11 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$160K–$230K（美国基本工资范围，未注明周期，另加股权和福利）",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "技术支持工程师（推理）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 5 年（面向客户的技术岗位、SRE、DevOps 或基础设施工程经验，其中至少 1 年为 AI 服务支持岗位经验）",
+   "summary": "直接响应客户的复杂技术问题，并作为面向客户的 SRE 保障推理端点（运行于 Kubernetes 上）的健康、稳定与性能。 同时负责事故和服务降级期间的客户沟通，协助硬件与平台迁移，并通过基础设施即代码提交模型部署和容量调整变更。",
    "no_jd": false,
    "degree": ""
   },
@@ -187524,7 +187500,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "模型能力工程师",
    "yoe": "",
-   "summary": "",
+   "summary": "开发数据工具、数据集和用户界面，并搭建内部数据检查与评估界面，以提升模型能力并便于模型开发中的调试与分析。 同时负责设计和维护质量、可靠性评估框架，分析数据与训练选择对模型行为的影响，并与产品经理和客户合作落实改进。",
    "no_jd": false,
    "degree": ""
   },
@@ -187547,8 +187523,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "开发者布道师",
-   "yoe": "",
-   "summary": "",
+   "yoe": "超过 3 年（软件工程师或开发者布道师经验）",
+   "summary": "代表公司在大会演讲、工作坊、播客、直播和黑客松等场合进行公开布道，向开发者展示平台能力。 同时制作可演示的项目，并在 Discord、社交渠道和线下活动中与开发者互动，将反馈带回产品、工程和营销团队。",
    "no_jd": false,
    "degree": ""
   },
@@ -187571,8 +187547,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "通才",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上专业经验（高绩效团队，含不确定环境）",
+   "summary": "角色尚未明确定义，寻找在销售、营销、设计等任一领域具有突出能力的创业型通才。 需要从战略层面设定目标并独立推动执行，同时理解 AI 行业以及当前 LLM 的能力与局限。",
    "no_jd": false,
    "degree": ""
   },
@@ -187596,7 +187572,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "GTM 通才",
    "yoe": "",
-   "summary": "",
+   "summary": "负责搭建并优化从首次接触、试用、合同签署到售后支持的销售与客户成功流程，并直接管理客户关系与成果。 同时构建 playbook、工作流和自动化工具以提升 GTM 团队效率，并将客户反馈带回产品与 GTM 决策中。",
    "no_jd": false,
    "degree": ""
   },
@@ -187619,8 +187595,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "企业产品设计师",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上（UX 设计师经验）",
+   "summary": "负责开发者控制台中企业功能（如工作区、团队管理、权限、用量和计费）的设计，以及营销网站与控制台的设计工作流。 同时设计易于理解的技术工作流、新手引导和 Playground 等体验，并建立可复用的组件与设计系统。",
    "no_jd": false,
    "degree": ""
   },
@@ -187644,7 +187620,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "安全 Jevroni（合同制，6 周）",
    "yoe": "",
-   "summary": "",
+   "summary": "这是一个为期 6 週的合同安全研究员岗位，主要工作是构建评估（evals）并调查令人担忧的模型行为。 同时需要以书面形式表达对模型行为的顾虑，并维护记录相关观察的文档。",
    "no_jd": false,
    "degree": ""
   },
@@ -187667,8 +187643,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "创始产品经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上产品管理经验（希望具备）",
+   "summary": "负责定义 Jev 及后续产品的方向与用户体验，把快速演进的模型能力转化为面向企业和开发者的产品。需要与 CEO 和工程团队紧密合作，从用户反馈和使用数据中确定优先级并推动产品从构思到上线迭代。",
    "no_jd": false,
    "degree": ""
   },
@@ -187692,7 +187668,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "数据专家",
    "yoe": "",
-   "summary": "",
+   "summary": "开发快速交付的数据工具与评估界面（如评测、调试、数据检查），并负责搭建和维护评估框架以衡量模型质量与可靠性。通过数据分析与实验研究数据和训练选择如何影响模型行为，并与产品经理和客户合作将真实需求转化为模型改进。",
    "no_jd": false,
    "degree": ""
   },
@@ -187715,8 +187691,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "创始法务",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 6–8 年相关法律经验",
+   "summary": "负责客户与合作伙伴的商业合同谈判（包括企业协议、数据处理协议、供应商合同等），并为产品设计、数据使用与隐私问题提供法律咨询。同时搭建合同流程、模板与自助工具，并跟踪 AI 相关法规动态，为公司法务体系打基础。",
    "no_jd": false,
    "degree": ""
   },
@@ -187739,8 +187715,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "视觉设计师",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上专业经验",
+   "summary": "打造 TypeSafe 统一的视觉识别系统，涵盖配色、图像、数据可视化、动效与叙事，并主要在 Framer 中负责官网等对外门面。为销售、产品、市场等团队提供演示文稿、图形素材、通讯与周边等视觉物料，确保所有内容风格一致。",
    "no_jd": false,
    "degree": ""
   },
@@ -187764,7 +187740,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "综合运营专员",
    "yoe": "",
-   "summary": "",
+   "summary": "负责财务、采购与人事运营等公司经营事务，包括供应商谈判、支出与续约管理、财务与人员预测。同时改进员工入职等人事流程，并利用软件与 AI 自动化重复性工作、解决没有明确负责人的运营瓶颈。",
    "no_jd": false,
    "degree": ""
   },
@@ -187788,7 +187764,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "前线部署工程师",
    "yoe": "",
-   "summary": "",
+   "summary": "作为客户的主要技术伙伴，帮助其发现 Jev 的应用场景，并协助将想法快速落地为生产级软件，包括原型演示与评估脚本编写。同时负责开发者教育内容（如教程、文档、示例代码、案例研究），并进行技术演示与演讲，支持销售完成技术沟通。",
    "no_jd": false,
    "degree": ""
   },
@@ -187811,8 +187787,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "Founding Account Executive 创始客户经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 4 年成交型销售岗位经验（希望具备）",
+   "summary": "负责从需求挖掘、产品评估到商务谈判和签约的完整销售周期，推动重要客户成交。同时参与搭建销售流程与方法论，并与 FDE 合作深化战略客户的部署、扩展与续约。",
    "no_jd": false,
    "degree": ""
   },
@@ -187836,9 +187812,9 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "业务拓展与合作伙伴负责人",
    "yoe": "",
-   "summary": "",
+   "summary": "负责制定市场进入策略与合作伙伴关系，推动试点合作转化为多年期平台合同。主导端到端谈判（包括定价、API 用量条款、数据权利与知识产权），并组建与领导商务拓展团队，同时支持融资工作。",
    "no_jd": false,
-   "degree": ""
+   "degree": "工程或其他技术领域学位（加分项，非必需）"
   },
   {
    "id": "Veeda AI:8943a078-21b6-4857-9048-a4b9449e663b",
@@ -187859,8 +187835,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "技术产品经理 – AI数据平台",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上技术产品管理、平台产品管理或相关产品技术岗位经验",
+   "summary": "统一 AI 数据平台相关的多个应用，制定产品愿景、路线图与应用边界，并协调研究、工程与业务团队的优先级。同时将研究原型转化为可复用、可投入生产的产品能力，推动跨应用的互操作性与标准化。",
    "no_jd": false,
    "degree": ""
   },
@@ -187875,7 +187851,7 @@
    "posted": "2026-12-13",
    "deadline": "",
    "deadline_at": "",
-   "salary": "",
+   "salary": "CAD $45,000–$55,000/年",
    "track": "other",
    "kind": "",
    "regions": [
@@ -187884,7 +187860,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "办公室协调员",
    "yoe": "",
-   "summary": "",
+   "summary": "负责多伦多办公室的日常运营，包括前台接待、访客与会议室安排、办公用品、设备及门禁卡管理。同时协调物业与供应商，组织团队活动，并支持面试安排与新员工入职等行政与人事工作。",
    "no_jd": false,
    "degree": ""
   },
@@ -187907,10 +187883,10 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "化学科学家",
-   "yoe": "",
-   "summary": "",
+   "yoe": "0–3 年相关合成有机化学经验（含工业、CRO 或研究生科研经验；实习或合作经历可供初级候选人考虑）",
+   "summary": "负责设计并执行多步有机合成，评估合成路线并优化反应条件，为客户的药物发现项目生成高质量化合物与数据。同时产出结构化的实验数据用于机器学习训练，并与AI科学家和机器人团队合作，将合成方法转化为自动化实验流程。",
    "no_jd": false,
-   "degree": ""
+   "degree": "化学、有机化学、药物化学或相关专业的学士或硕士（必需）"
   },
   {
    "id": "Warp Sciences:e35eb0f7-ca27-4368-b6f8-cae4ce555804",
@@ -187932,7 +187908,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "机器人操作员（外包）",
    "yoe": "",
-   "summary": "",
+   "summary": "操作机器人及遥操作系统，采集化学实验与操作任务的高质量示教数据。负责设置和重置机器人工作区与实验设备，审查采集的数据并找出失败或质量不佳的样本。",
    "no_jd": false,
    "degree": ""
   },
@@ -187956,7 +187932,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "财务负责人",
    "yoe": "",
-   "summary": "",
+   "summary": "全面负责公司账目、月末结账、会计运营与财务控制体系，并统筹年度预算、滚动预测（FP&A）、资金管理与融资准备。同时搭建整合的长期财务模型，将研发进展与招聘、设备投资和资金跑道联系起来，并推动以AI驱动的财务与运营流程自动化。",
    "no_jd": false,
    "degree": ""
   },
@@ -187980,31 +187956,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "企业安全与IT负责人",
    "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "Warp Sciences:3c6a63c9-c3e7-47e4-b584-192835441f0c",
-   "org": "Warp Sciences",
-   "title": "Head of Biology",
-   "url": "https://jobs.ashbyhq.com/warp-sciences/3c6a63c9-c3e7-47e4-b584-192835441f0c",
-   "location": "South San Francisco",
-   "grade": "Full-time",
-   "unit": "Science",
-   "posted": "2026-11-25",
-   "deadline": "",
-   "deadline_at": "",
-   "salary": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "first_seen": "2026-12-21T02:48:54Z",
-   "title_zh": "生物学负责人",
-   "yoe": "",
-   "summary": "",
+   "summary": "负责员工技术设备的全生命周期管理、身份与网络体系、办公技术以及实验室和机器人相关IT环境，并实施安全控制与事件响应。同时推进SOC 2认证工作，部署AI工具，并通过自动化与自助服务减少重复性IT工作。",
    "no_jd": false,
    "degree": ""
   },
@@ -188024,13 +187976,13 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$200,000–$247,000/年",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "AI赋能负责人",
-   "yoe": "",
-   "summary": "",
+   "yoe": "8–10 年专业经验（数据科学、数据工程与商业智能领域），其中 3 年以上为 AI/ML 产品的技术经验",
+   "summary": "作为G&A领域的AI权威，指导团队成员、制定技术标准，并就AI投资与路线图优先级向领导层提供建议。负责搭建概念验证原型（基于大语言模型、智能体框架与工作流编排），审查代码与提示词，并与财务、人力、销售等业务部门合作，用AI自动化复杂流程。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机科学或相关技术领域学士，或同等实际经验（必需）"
   },
   {
    "id": "Waymo:7762871",
@@ -188048,11 +188000,11 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$241,000–$297,000/年",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "集团产品经理，DevAI与智能体工作流",
    "yoe": "",
-   "summary": "",
+   "summary": "为Waymo的DevAI平台制定愿景，推动内部软件开发流程转向AI优先，并严格排定投资优先级。负责面向全体工程师的AI辅助开发工具教育与开发者生产力调查，并建立衡量DevAI投资回报的指标框架（如DX、SPACE），同时与工程和安全团队设计安全的数据接入层。",
    "no_jd": false,
    "degree": ""
   },
@@ -188072,13 +188024,13 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$175,000–$215,000/年",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "机器学习工程师 / 应用科学家，预测与规划",
    "yoe": "",
-   "summary": "",
+   "summary": "设计、实现并评估用于自动驾驶规划与行为预测的先进生成式模型，并将开放性的真实驾驶问题转化为明确的机器学习问题。同时编写可扩展、经过充分测试的生产级代码，并与研究人员和产品经理合作，使车辆的规划行为安全且平稳。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机科学、机器学习、机器人或相关技术领域博士，或同等实践经验"
   },
   {
    "id": "Waymo:8180692",
@@ -188096,13 +188048,13 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$213,000–$263,000/年",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究科学家，地图可扩展性",
-   "yoe": "",
-   "summary": "",
+   "yoe": "1–3+ 年相关领域经验",
+   "summary": "开展基于视觉语言模型（VLM）、生成式建模和大规模三维重建的基础与应用研究，以理解驾驶场景中的世界。负责用Waymo内部驾驶数据快速验证研究想法，并与工程团队合作将解决方案规模化并投入生产。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机科学、人工智能、机器学习、深度学习或相近学科的硕士或博士（必需）"
   },
   {
    "id": "Waymo:8165872",
@@ -188120,13 +188072,13 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$204,000–$259,000/年",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究科学家，自主规划与世界建模的强化学习",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上行业或博士后研究经验（强化学习或基础模型方向）",
+   "summary": "参与Waymo基础世界模型的后训练与评估，研究用于自动驾驶轨迹规划的前沿强化学习与蒸馏技术。负责将外部研究整合进内部RL基础设施并开展严谨的消融实验，同时与各团队分享训练方法与后训练最佳实践。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机科学、机器学习、机器人或相近技术领域博士或硕士（必需）"
   },
   {
    "id": "Waymo:8469964",
@@ -188144,13 +188096,13 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$175,000–$215,000 USD/年",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究科学家，世界动作模型",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上（深度学习与生成模型经验）",
+   "summary": "负责设计和实现生成式世界动作模型，用于模拟未来世界状态并为自动驾驶等具身智能体生成策略。同时构建可扩展的数据管线，设计模型评估策略，并开展缩放规律与架构消融等研究。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机或相近专业博士，或同等深度学习研究经验（必需）"
   },
   {
    "id": "Waymo:8157298",
@@ -188168,11 +188120,11 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$213,000–$263,000 USD/年",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "高级机器学习工程师，车辆交互与行为策略 ML",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2–5 年以上（在自动驾驶、机器人或复杂空间 AI 中训练和发布 ML 模型的经验）",
+   "summary": "负责训练、评估并发布用于复杂行驶与让行场景的学习型驾驶策略，连接感知与规划两个环节。推动模型在闭环仿真中通过安全指标基准测试并上线生产，逐步用数据驱动的策略替代基于规则的启发式方法。",
    "no_jd": false,
    "degree": ""
   },
@@ -188192,13 +188144,13 @@
    "regions": [
     "europe"
    ],
-   "salary": "",
+   "salary": "£123,000–£129,000 GBP/年",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "高级研究科学家，AI 基础方案",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上（现代深度学习框架：JAX、TensorFlow/PyTorch）",
+   "summary": "与基础模型训练团队合作，确定最优数据混合、训练课程和目标函数等设计选择。设计全球规模的数据流程与数据选择算法，并通过实证研究将预训练数据构成与后训练表现的关系转化为生产训练方案。",
    "no_jd": false,
-   "degree": ""
+   "degree": "机器学习或相关 AI/计算机专业博士，或具有强学术发表记录的硕士（必需）"
   },
   {
    "id": "Waymo:8407414",
@@ -188216,13 +188168,13 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$213,000–$263,000 USD/年",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "高级研究科学家，基础模型方案",
-   "yoe": "",
-   "summary": "",
+   "yoe": "1 年以上（工业界或博士后研究经验，数据中心 AI、强化学习或基础模型方向）",
+   "summary": "负责 Waymo 基础模型预训练与后训练的数据配方，主导聚类、过滤、去重和长尾数据挖掘等最佳实践的研究。整合领域前沿成果进行严谨消融实验，为预训练缩放阶梯、数据混合和后训练偏好强化学习配方提供支撑。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、机器学习、机器人或相近技术领域博士或硕士（必需）"
   },
   {
    "id": "Waymo:8003626",
@@ -188240,37 +188192,13 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$213,000–$263,000 USD/年",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "高级研究科学家，感知",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 年以上（工业界或博士后研究经验，强化学习或基础模型方向）",
+   "summary": "研究并开发多模态大语言模型与世界模型，利用摄像头、激光雷达和雷达数据完成 3D 感知。设计感知模型的评估框架和可扩展的训练与评估数据管线，并分析模型缩放与架构消融等行为。",
    "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "Waymo:7891021",
-   "org": "Waymo",
-   "title": "Senior Safety Researcher, Computational Behavior Modeling",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=7891021",
-   "location": "London, England, United Kingdom",
-   "grade": "",
-   "unit": "Safety (7GB)",
-   "posted": "2026-05-13",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "europe"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-21T02:48:54Z",
-   "title_zh": "高级安全研究员，计算行为建模",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
+   "degree": "博士（优先）；计算机、机器学习、机器人或相近技术领域博士或硕士（必需）"
   },
   {
    "id": "Waymo:8052746",
@@ -188288,13 +188216,13 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$251,000–$310,000 USD/年",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "资深 Staff 工程师，Agentic AI 工程",
-   "yoe": "",
-   "summary": "",
+   "yoe": "7 年以上（通常，软件工程经验）",
+   "summary": "设计、构建并部署面向复杂开放式评估问题的生产级智能体 AI 系统。开发自动化评估框架和客观指标，持续衡量非确定性 AI 智能体的准确性、安全性和可靠性，并自动化构建和扩展最困难的评估问题。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机或相关技术领域学士或同等实践经验（必需）；计算机或相关领域博士（优先）"
   },
   {
    "id": "Waymo:8301900",
@@ -188312,13 +188240,13 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$251,000–$310,000 USD/年",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "资深机器学习加速器架构师",
-   "yoe": "",
-   "summary": "",
+   "yoe": "10 年以上（设计和架构复杂高性能架构，包括 CPU、GPU 和/或 ML 加速器，行业或博士研究经验）；3 年以上（机器学习架构、加速与模型优化经验）",
+   "summary": "分析推理工作负载并将其高效映射到硬件，提出硬件友好的实现方案并预测性能。与编译器和模型开发者协作，构建性能建模与评估工具，并为自动驾驶模型设计新型硬件架构。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机科学或计算机工程硕士，或同等实践经验（必需）"
   },
   {
    "id": "Waymo:8075587",
@@ -188336,13 +188264,13 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$251,000–$310,000 USD/年",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "资深研究科学家，基础模型训练配方",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上（工业界或博士后研究经验，数据中心 AI、强化学习或基础模型方向）",
+   "summary": "负责 Waymo 基础模型预训练与后训练的数据配方，主导聚类、过滤、去重和长尾数据挖掘等最佳实践的研究。带领研究工程师团队构建数据飞轮，从海量驾驶数据中持续产出训练数据，并通过严谨消融实验优化数据混合与强化学习配方。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、机器学习、机器人或相近技术领域博士或硕士（必需）"
   },
   {
    "id": "Waymo:8142863",
@@ -188360,11 +188288,11 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$251,000–$310,000 USD/年",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "资深技术主管，ML数据基础设施与推理平台",
-   "yoe": "",
-   "summary": "",
+   "yoe": "6 年以上（软件工程专业经验）",
+   "summary": "带领团队构建并维护 Waymo 的机器学习数据基础设施与推理平台，包括全局特征存储、特征提取框架以及批量和在线推理服务。与车载和离线基础模型团队紧密合作，理解其数据需求与质量，并将其接入统一数据平台以推动 ML 飞轮规模化。",
    "no_jd": false,
    "degree": ""
   },
@@ -188384,13 +188312,13 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$298,000–$378,000/年（美元）",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "技术主管经理（ML优化）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 10 年软件工程经验，其中至少 5 年机器学习基础设施经验",
+   "summary": "负责提升大规模机器学习模型在不同平台上的运行效率，并与硬件和模型团队协同设计模型与系统。同时通过 roofline 等性能分析找出瓶颈并推动优化落地，还需带领约 10 人的团队。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机科学、工程或相关领域硕士或博士（优先）"
   },
   {
    "id": "Waymo:7460470",
@@ -188408,37 +188336,13 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$238,000–$302,000/年（美元）",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "技术主管经理，机器学习，Maneuvering Tech",
-   "yoe": "",
-   "summary": "",
+   "yoe": "4 年以上同等实践经验（可替代 MS/PhD 学位）；优先 8 年以上软件工程经验；另需 1 年以上管理经验（至少 5 名下属）",
+   "summary": "负责车载运动规划系统的技术领导，重点改善车辆低速操纵表现。同时通过日志分析排查驾驶行为问题、完善评估能力，并指导初级工程师。",
    "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "Wispr Flow:ea87a981-d2f1-4150-9572-d62af2ed34d0",
-   "org": "Wispr Flow",
-   "title": "ML Scientist",
-   "url": "https://jobs.ashbyhq.com/wispr-flow/ea87a981-d2f1-4150-9572-d62af2ed34d0",
-   "location": "San Francisco",
-   "grade": "Full-time",
-   "unit": "AI Lab",
-   "posted": "2025-08-04",
-   "deadline": "",
-   "deadline_at": "",
-   "salary": "$250K - $400K",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "first_seen": "2026-12-21T02:48:54Z",
-   "title_zh": "ML 科学家",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
+   "degree": "计算机科学、机器学习、机器人或相近技术领域硕士或博士（必需）；或 4 年以上同等实践经验可替代"
   },
   {
    "id": "Wispr Flow:c45eb438-a872-4dc0-9b81-9d76560f33df",
@@ -188461,7 +188365,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "技术支持工程师",
    "yoe": "",
-   "summary": "",
+   "summary": "负责处理用户工单，涵盖账单、账户、产品和技术问题，并为用户提供高质量体验。同时排查和记录 bug，把客户反馈和问题趋势反馈给产品与工程团队。",
    "no_jd": false,
    "degree": ""
   },
@@ -188484,8 +188388,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "客户经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3–7+ 年（B2B SaaS 全周期 AE 经验）",
+   "summary": "负责搭建早期收入增长流程，把高意向用户转化为企业合同，并独立完成从需求发现到成交的全部销售环节。同时需要深入掌握产品，为技术型买家提供专业支持。",
    "no_jd": false,
    "degree": ""
   },
@@ -188509,7 +188413,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "AI工程师，内部系统",
    "yoe": "",
-   "summary": "",
+   "summary": "负责搭建验证和评估体系，让内部 AI 智能体能够判断自己的工作是否真正完成。同时构建测试环境，把失败案例和人工反馈转化为评估信号，并改进提供给智能体的上下文和记忆。",
    "no_jd": false,
    "degree": ""
   },
@@ -188533,7 +188437,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "创意负责人（视频），产品营销",
    "yoe": "",
-   "summary": "",
+   "summary": "负责产品营销视频的创意主导，为重大发布和日常功能更新构思视频概念并推动落地。需要从创意、脚本、分镜到拍摄和剪辑全程把控，并带领编辑、动画师等创作团队。",
    "no_jd": false,
    "degree": ""
   },
@@ -188557,7 +188461,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "产品营销负责人，消费者与准专业用户",
    "yoe": "",
-   "summary": "",
+   "summary": "负责面向消费者和专业用户的重要产品发布，从用户洞察、定位、信息传达到执行和发布后效果追踪全程主导。同时协调产品、增长、社交等团队，确保发布计划和信息统一。",
    "no_jd": false,
    "degree": ""
   },
@@ -188581,7 +188485,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "合作伙伴市场营销负责人",
    "yoe": "",
-   "summary": "",
+   "summary": "负责制定合作伙伴的用户激活流程，从签约到用户完成首次使用的每个环节都要落实。同时主导每个合作项目的营销发布、优惠设计、效果衡量和合作方的日常执行推进。",
    "no_jd": false,
    "degree": ""
   },
@@ -188604,56 +188508,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "规模化客户成功经理",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "Xaira Therapeutics:4957313007",
-   "org": "Xaira Therapeutics",
-   "title": "AI Scientist, Computational Protein Design",
-   "url": "https://job-boards.greenhouse.io/xairatherapeutics/jobs/4957313007",
-   "location": "South San Francisco, California, United States",
-   "grade": "",
-   "unit": "Computational Protein Design",
-   "posted": "2025-10-24",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-21T02:48:54Z",
-   "title_zh": "AI 科学家，计算蛋白质设计",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "Xaira Therapeutics:5261510007",
-   "org": "Xaira Therapeutics",
-   "title": "Principal Scientist, Target Discovery & Portfolio Strategy",
-   "url": "https://job-boards.greenhouse.io/xairatherapeutics/jobs/5261510007",
-   "location": "South San Francisco, California, United States",
-   "grade": "",
-   "unit": "Biology & Pharmacology",
-   "posted": "2026-10-13",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-21T02:48:54Z",
-   "title_zh": "首席科学家，靶点发现与组合策略",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3–5 年面向客户岗位经验（如客户成功、客户营销、客户管理或咨询）",
+   "summary": "负责大量快速增长企业客户的全生命周期管理，通过线上方式推动激活、使用、续约和扩展。同时在关键节点开展高强度干预，并管理续约风险与收入留存指标（GRR、NRR）。",
    "no_jd": false,
    "degree": ""
   },
@@ -188673,37 +188529,13 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$95,000–$105,000/年（基本工资）",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "资深研究助理，蛋白质工程",
-   "yoe": "",
-   "summary": "",
+   "yoe": "学士需 2 年以上相关实验室经验；硕士需 0 年以上",
+   "summary": "通过流式细胞术、结合力分析和哺乳动物细胞培养，对设计的抗体和蛋白进行表征，支持候选分子的筛选与优化。负责细胞系维护、BLI/SPR 生物传感器分析及实验记录，工作为现场实验室岗位。",
    "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "Xaira Therapeutics:5238009007",
-   "org": "Xaira Therapeutics",
-   "title": "Scientist II, High Throughput Biology",
-   "url": "https://job-boards.greenhouse.io/xairatherapeutics/jobs/5238009007",
-   "location": "South San Francisco, California, United States",
-   "grade": "",
-   "unit": "High Throughput Biology",
-   "posted": "2026-09-14",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-21T02:48:54Z",
-   "title_zh": "科学家 II，高通量生物学",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
+   "degree": "生物、免疫学、生物化学、生物工程或相关专业学士（必需），或硕士；有行业经验者优先"
   },
   {
    "id": "Xaira Therapeutics:5308779007",
@@ -188721,13 +188553,13 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$101,000–$126,000/年（基本工资）",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "高级助理科学家，显示技术",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上相关行业经验（学士或硕士）",
+   "summary": "执行基于噬菌体展示的高通量平板筛选，针对多种抗原对 VHH 和 Fv 文库进行淘选，并将命中分子转入克隆筛选。负责抗原制备、结果质控、流程自动化及 ELN 记录，为抗体设计团队提供可用于模型的数据。",
    "no_jd": false,
-   "degree": ""
+   "degree": "分子生物学、生物化学、免疫学或相关领域学士或硕士（必需）"
   },
   {
    "id": "Xaira Therapeutics:5330253007",
@@ -188745,37 +188577,13 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$105,000–$120,000/年（基本工资）",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "高级研究助理，体外药理学",
-   "yoe": "",
-   "summary": "",
+   "yoe": "学士（生命科学相关专业）需 4 年以上相关实操研究经验",
+   "summary": "生成、筛选和表征工程化哺乳动物细胞系（如稳定过表达或敲除模型），并维护可追溯的细胞系库存。与项目科学家共同开发和优化基于细胞的检测方法，执行流式细胞术结合实验和报告基因功能实验并分析记录结果。",
    "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "Xaira Therapeutics:5271881007",
-   "org": "Xaira Therapeutics",
-   "title": "Senior Scientist Single Cell Assay and Technology Development",
-   "url": "https://job-boards.greenhouse.io/xairatherapeutics/jobs/5271881007",
-   "location": "South San Francisco, California, United States",
-   "grade": "",
-   "unit": "High Throughput Biology",
-   "posted": "2026-10-21",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-21T02:48:54Z",
-   "title_zh": "高级科学家，单细胞检测与技术开发",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
+   "degree": "生命科学相关专业学士"
   },
   {
    "id": "Zyphra:14b951a0-9c49-4550-887d-491e5170e20f",
@@ -188797,7 +188605,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "AI工程师",
    "yoe": "",
-   "summary": "",
+   "summary": "构建具备浏览器、操作系统和文件系统交互能力的下一代桌面与浏览器自主智能体，涵盖前端界面、安全沙箱和 LLM 及视觉模型集成。同时负责大规模结构化与非结构化数据的搜索检索流水线，以及智能体执行所需的后端服务和安全虚拟化运行环境。",
    "no_jd": false,
    "degree": ""
   },
@@ -188821,9 +188629,9 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究工程师 - 音频与语音模型",
    "yoe": "",
-   "summary": "",
+   "summary": "在音频团队中参与训练下一代开源自编码器、ASR、TTS、SSL 及语音到语音模型，涵盖从数据收集处理到架构设计的全流程。负责大规模音频训练任务、训练栈性能优化及音频数据集的处理与评估，并开展架构和训练方法的消融实验与改进。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、EE/EECS、数学、物理或机器学习等科学学科研究生学位（列于附加资质中）"
   },
   {
    "id": "Zyphra:470057a3-171e-49e6-b236-25941e356bf1",
@@ -188845,9 +188653,9 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究工程师 - 智能体与推理",
    "yoe": "",
-   "summary": "",
+   "summary": "开展强化学习、后训练和人类偏好学习方面的新研究，并将想法大规模应用于下一代语言模型。工作涉及 DPO、simPO 等偏好学习方法、上下文长度扩展、数据工程与合成数据生成，并通过迭代微调修正模型行为。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、EE/EECS、数学或物理等科学学科研究生学位（列于附加资质中）"
   },
   {
    "id": "Zyphra:e509d439-ac21-4740-9989-38f385a37da4",
@@ -188869,9 +188677,9 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究工程师 - 模型架构",
    "yoe": "",
-   "summary": "",
+   "summary": "负责设计并严格测试新型模型架构与训练方法，重点提升核心建模能力（如每 FLOP 损失、每参数损失），并解决当代模型的根本瓶颈。同时与预训练团队紧密合作，将研究成果整合进下一代模型。",
    "no_jd": false,
-   "degree": ""
+   "degree": "理工科研究生学位（计算机、EE/EECS、数学或物理）（列于资格/加分项中，未明确为必需）"
   },
   {
    "id": "Zyphra:3d3620c0-430b-4608-b804-4555459de720",
@@ -188893,9 +188701,9 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究工程师 - 语言模型预训练",
    "yoe": "",
-   "summary": "",
+   "summary": "负责大规模语言模型的端到端预训练开发，包括大规模训练运行、模型并行化及预训练技术栈的性能优化。同时负责数据集收集与处理、架构与方法研究（含优化器消融实验），并与预训练团队紧密合作。",
    "no_jd": false,
-   "degree": ""
+   "degree": "理工科研究生学位（计算机、EE/EECS、数学或物理）（列于资格/加分项中，未明确为必需）"
   },
   {
    "id": "Zyphra:721f4487-6e5c-44f6-a039-480c104a630f",
@@ -188917,7 +188725,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究工程师 - 脑机接口模型",
    "yoe": "",
-   "summary": "",
+   "summary": "负责构建新一代开源 EEG 与脑机接口模型，覆盖从数据采集预处理到新型架构与训练方法设计的全生命周期。工作还包括大规模 EEG 模型训练与评估、训练技术栈优化，以及将模型集成到实际脑机接口应用中。",
    "no_jd": false,
    "degree": ""
   },
@@ -188941,9 +188749,9 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究工程师 - AI 性能与内核优化",
    "yoe": "",
-   "summary": "",
+   "summary": "负责优化大规模语言模型训练与推理技术栈的性能，与预训练和推理团队合作定位瓶颈，并设计实现高度优化的 GPU 内核。工作还包括在 NVIDIA 以外的加速器（如 AMD MI300x/MI355x）上实现可移植性与性能优化，以及优化大规模 MoE 模型的分布式训练与推理系统。",
    "no_jd": false,
-   "degree": ""
+   "degree": "具备物理、数学、理论计算机科学、计算机科学或电气工程等高技术领域背景（列于资格中，未明确学位要求）"
   },
   {
    "id": "Zyphra:2432117b-dfa8-4438-8564-589d8f28d28b",
@@ -188964,8 +188772,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "开发者关系负责人",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3–6 年（开发者关系、开发者布道、开源社区管理或相近技术岗位经验，需来自 AI、ML 或开发者工具公司）",
+   "summary": "负责围绕 Zyphra 的开源模型和 AI 智能体 Maia 建立并运营开发者社区，统筹 Discord、GitHub、Hugging Face 等公开渠道，并代表公司参加会议与活动。同时推动 GitHub 等社区活跃度与 API 使用量增长，并将开发者反馈传递给研究与产品团队。",
    "no_jd": false,
    "degree": ""
   },
@@ -188989,9 +188797,9 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "首席解决方案架构师",
    "yoe": "",
-   "summary": "",
+   "summary": "作为合作伙伴与客户面向的首席技术权威，负责阐述 Zyphra 各模型与智能体系统的技术价值与差异化，并指导客户从评估到成功集成。同时负责技术发现、战略合作拓展与商业转化，并将客户与合作伙伴情报反馈给研究与产品路线图。",
    "no_jd": false,
-   "degree": ""
+   "degree": "博士（机器学习、计算机科学、神经科学或相近领域，强烈优先）；拥有硕士学位且研究经验深厚的卓越候选人亦会被考虑"
   },
   {
    "id": "Zyphra:fc254772-f78d-41f1-a406-cbc1bfc69cc8",
@@ -189013,9 +188821,9 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究工程师 - 视觉与视觉-语言模型",
    "yoe": "",
-   "summary": "",
+   "summary": "作为视觉团队核心成员，负责构建用于图像理解、计算机使用及其他智能体视觉任务的新一代视觉语言模型。工作涵盖从数据获取生成到预训练、后训练、强化学习和评估的全流程，并负责训练与数据处理技术栈的性能优化。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、EE/EECS、数学、物理或机器学习等理工科研究生学习经历（列为加分项，招聘方更看重实际能力与成长轨迹而非学历）"
   },
   {
    "id": "Amazon:10633825",
@@ -221116,30 +220924,6 @@
    "degree": "电子工程或相关技术专业学士学位，或同等实践经验（必需）"
   },
   {
-   "id": "Google:138246863986795206",
-   "org": "Google",
-   "title": "Agentic Data Cloud Customer Engineer, Google Cloud",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/138246863986795206",
-   "location": "Singapore",
-   "grade": "Advanced",
-   "unit": "",
-   "posted": "2026-12-07",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "solutions",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "智能体数据云客户工程师，Google Cloud",
-   "yoe": "至少 10 年面向客户或支持岗位的云原生架构经验",
-   "summary": "作为售前技术专家，与销售合作赢得数据分析类工作负载的技术选型，梳理客户的遗留数据资产，并推动其迁移到 GCP。设计、编写并部署端到端的数据与 AI 管道，做总拥有成本分析，并把客户反馈传达给产品团队。",
-   "no_jd": false,
-   "degree": "学士学位或同等实践经验（必需）"
-  },
-  {
    "id": "Google:79460486965273286",
    "org": "Google",
    "title": "AI Sales Specialist III, Financial Services, Google Cloud",
@@ -224330,30 +224114,6 @@
    "summary": "带领面向美国联邦民事机构客户的 AI 业务解决方案团队，推动 Copilot、Copilot Studio、Power Platform 等产品的端到端落地和使用。负责团队辅导与技能培养，并以 MAU 和收入等指标衡量和推动运营成效。",
    "no_jd": false,
    "degree": "计算机科学、信息技术、工程、商科、文科或相关专业学士，或同等经验（必需）"
-  },
-  {
-   "id": "Microsoft:1970393557050614",
-   "org": "Microsoft",
-   "title": "Sr Product Marketing Manager - Agentic Security Narrative",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557050614",
-   "location": "United States, Washington, Redmond",
-   "grade": "",
-   "unit": "Product Marketing",
-   "posted": "2026-12-18",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "product",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "$106,400–$203,600/年（旧金山湾区和纽约都会区不同）",
-   "first_seen": "2026-12-20T21:51:36Z",
-   "title_zh": "高级产品营销经理 - 智能体安全叙事",
-   "yoe": "硕士需 3 年以上；学士需 5 年以上商业经验，或同等经验；优先硕士 6 年以上或学士 8 年以上",
-   "summary": "负责“智能体安全”方向的解决方案叙事和信息传播策略，覆盖 Defender、Entra、Intune、Purview 等产品，把复杂的技术能力转化为清晰的客户价值。与工程和市场团队合作，在产品发布、活动等节点落地相关叙事，并推动各方协同和高管参与。",
-   "no_jd": false,
-   "degree": "市场营销、计算机科学、商科或相关专业的硕士或学士（必需，年限要求不同），或同等经验"
   },
   {
    "id": "Microsoft:1970393557078634",
