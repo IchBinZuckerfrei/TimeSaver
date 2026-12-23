@@ -6,9 +6,10 @@ aijobs/run.py calls select(org, jobs) on every source's fetch() result. A postin
     the title or team (AI), and
   - it is not software engineering (is_swe): titles saying Software / SDE / SWE / Developer /
     Programmer, or another engineering role, except ML / AI / research engineering (ML_ENG) and
-    customer-facing technical roles (SOLUTIONS_ENG), which get their own tracks, and
-  - it is not a corporate support function (SUPPORT: finance, HR, recruiting, facilities,
-    data-center build-out, IT ...), which AI labs post in large numbers, nor hardware (HARDWARE),
+    customer-facing technical roles (SOLUTIONS_ENG), which get their own tracks; machine-learning
+    and algorithm engineers (ML_ENGINEER, ZH_ML_ENGINEER) count as engineering, and
+  - it is not a corporate support function (SUPPORT: finance, HR and people teams, recruiting,
+    facilities, data-center build-out, IT ...), which AI labs post in large numbers, nor hardware,
   - it is not an internship (INTERN),
   - and it is not based only in India (india_only).
 Each kept posting gets track (see TRACKS), kind ("program" for fellowships, residencies and
@@ -53,6 +54,12 @@ ML_ENG = re.compile(r"(?i)\b(machine learning|ML|AI|research|applied AI|deep lea
 SOLUTIONS_ENG = re.compile(r"(?i)\b(solutions?|sales|forward[- ]deployed|customer|field|"
                            r"deployment|partner|support|specialist|SA)\b" + _ENG_END +
                            r"|\b(specialist )?SA\b|solutions? architect|\bFDE\b|applied AI architect")
+# ... except machine-learning and algorithm engineers (user's rule, 2026-12-23): "Machine Learning
+# Engineer", "ML Systems Engineer", "Radar Algorithms Engineer", 算法工程师; research engineers and
+# titles that also name a scientist or researcher role stay
+ML_ENGINEER = re.compile(r"(?i)\b(machine[- ]learning|ML|MLE|algorithms?)\b[\w ,/&()+-]{0,30}"
+                         r"\bengineer(s|ing)?\b|\bMLE\b")
+ZH_ML_ENGINEER = re.compile(r"(机器学习|算法)[^-–]{0,8}工程师")
 # a non-engineering role named in an engineering title, e.g. "Software Engineer (AI Product Manager)"
 OTHER_ROLE = re.compile(r"(?i)\b(product manager|program manager|scientist|researcher|"
                         r"policy|counsel|designer|analyst)\b")
@@ -86,7 +93,7 @@ SWE_UNIT = re.compile(r"(研发|R&D) · (后端|前端|客户端|测试|运维|B
                       r"DevOps)$")
 ZH_HARDWARE = re.compile(r"硬件|芯片|电路|射频|嵌入式|固件|光学|机械|结构(设计|工程)|减速|电机|传感器|"
                          r"模组|封装|量产|制造|PCB|SoC|服务器|网络设备")
-ZH_SUPPORT = re.compile(r"招聘|HRBP|人力资源|薪酬|福利|财务|会计|税务|审计|内审|内控|采购|行政|前台|"
+ZH_SUPPORT = re.compile(r"招聘|HRBP|(?<![A-Za-z])HR(?![A-Za-z])|人力资源|人才发展|组织发展|员工关系|薪酬|福利|财务|会计|税务|审计|内审|内控|采购|行政|前台|"
                         r"IT支持|桌面支持|供应链|物流|仓储|投资者关系|秘书|出纳|司库|数据中心|机房|IDC")
 ZH_SUPPORT_UNIT = re.compile(r"(研发|R&D) · (硬件|Hardware)$|职能 / 支持 · (人力|财务|采购|IT支持|内审|"
                              r"行政|内控)$|Corporate Function / Support · (HR|Finance|Procurement|"
@@ -94,11 +101,13 @@ ZH_SUPPORT_UNIT = re.compile(r"(研发|R&D) · (硬件|Hardware)$|职能 / 支�
 
 SUPPORT = re.compile(
     r"(?i)\b((?!recruitment program)recruit\w*|sourcer|"
-    r"talent (acquisition|partner|sourcing|coordinator|operations)|strategic finance|"
+    r"talent (acquisition|partner|sourcing|coordinator|operations|lead|strategy|management|"
+    r"marketplace)|head of talent|^talent$|strategic finance|"
     r"billing (manager|operations|specialist)|"
-    r"people (partner|operations|business)|HRBP|HR|human resources|total rewards|benefits|payroll|"
-    r"compensation|"
-    r"employee relations|accounting|accountant|accounts (payable|receivable)|tax|treasury|"
+    r"people|HRBP|HRIS|HR|human resources|total rewards|benefits|payroll|compensation|"
+    r"learning (and|&) development|L&D|employee (relations|experience)|internal mobility|"
+    r"global mobility (lead|manager|partner|specialist)|immigration (specialist|partner|manager|lead)|"
+    r"accounting|accountant|accounts (payable|receivable)|tax|treasury|"
     r"controller\w*|audit|FP&A|procurement|sourcing lead|order[- ]to[- ]cash|"
     r"revenue (accounting|operations)|facilities|workplace|real estate|office manager|"
     r"executive assistant|administrative|receptionist|data ?cent(er|re)|construction|electrician|"
@@ -236,12 +245,14 @@ def is_swe(title: str, unit: str = "") -> bool:
         r = role(title)
         if ZH_OTHER_ROLE.search(bare(r)):
             return False  # "客户端产品经理", "AI应用交付架构师"
-        return bool(ZH_SOFTWARE.search(r) or SWE_UNIT.search(unit)
+        return bool(ZH_SOFTWARE.search(r) or SWE_UNIT.search(unit) or ZH_ML_ENGINEER.search(r)
                     or ZH_ENGINEER.search(r) and not ZH_ML.search(r))
     title = as_engineer(title)
     if OTHER_ROLE.search(title) and not re.search(r"(?i)(engineering|software) manager", title):
         return False  # "Software Engineer (AI Solutions Product Manager)"
     if SOFTWARE.search(title) or SWE_UNIT.search(unit):
+        return True
+    if ML_ENGINEER.search(title) and not re.search(r"(?i)\bresearch engineer", title):
         return True
     return bool(ENGINEER.search(title)) and not (ML_ENG.search(title) or SOLUTIONS_ENG.search(title))
 

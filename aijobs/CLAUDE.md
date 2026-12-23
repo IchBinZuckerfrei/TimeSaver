@@ -43,7 +43,11 @@ team, drops software engineering (titles saying Software / SDE / SWE / Developer
 engineering except ML / research / applied-AI engineering and customer-facing solutions roles;
 "Member of Technical Staff, Post-Training" is judged by its specialty like "Post-Training
 Engineer", `roles.as_engineer()`, and a bare "Member of Technical Staff" is engineering),
-corporate support functions and hardware. Chinese titles (ByteDance China, Tencent) have their own
+corporate support functions (finance, HR and people teams, recruiting, …) and hardware.
+Machine-learning and algorithm engineers count as engineering and are dropped too (user's rule,
+2026-12-23, `roles.ML_ENGINEER`: "Machine Learning Engineer", "ML Systems Engineer", "Radar
+Algorithms Engineer", 算法工程师 / 机器学习工程师); research engineers, applied-AI / AI engineers,
+算法专家 and 算法研究员 stay, as do titles that also name a scientist role. Chinese titles (ByteDance China, Tencent) have their own
 `ZH_*` patterns, applied to the role part of the title without the team names around it
 (`roles.role()`: "微信搜索-AI Infra 工程师-大模型推理方向" → "AI Infra 工程师"); ByteDance's own job categories (研发 ·
 后端/前端/客户端/测试/运维) count as software engineering (`SWE_UNIT`). Each job gets `track` (research, eng,
