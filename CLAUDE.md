@@ -4,7 +4,9 @@ Scrapers for international-organization job boards → `docs/data/jobs.json` →
 Everything runs on the user's Mac; GitHub only hosts the results (no Actions workflow).
 Sources: one module per organization in `scraper/sources/` (`ORG` + `fetch()`, optional
 `describe(job)`; shared adapters in `scraper/common.py`); `python3 -m scraper.run who unicef` tests a
-few modules without writing files.
+few modules without writing files. Postings the user finds outside those career sites (e.g. a call on
+an organization's own page) go by hand into `scraper/extra.json`. Driver postings and postings based
+only in India are left out (`run.wanted`; the India rule is `aijobs/roles.india_only`, shared by both tabs).
 
 The site's second tab, 「Private Sector」 (AI roles at big tech, all roles at AI labs and the other
 watch-list companies; no software engineering), is `aijobs/` → `docs/ai/`; see `aijobs/CLAUDE.md`

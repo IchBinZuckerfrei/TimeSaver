@@ -14,18 +14,40 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+from aijobs.roles import india_only  # same rule on both tabs (re only, no other imports)
 from scraper import details, sources, translate
+from scraper.common import get, html_text, job
 
 RETRY_PAUSE = 90  # seconds
 CLOSED_KEEP = timedelta(days=7)  # closed postings stay this long (the site's 隐藏已截止 hides them), then go
 DATA = Path(__file__).resolve().parent.parent / "docs" / "data" / "jobs.json"
+# postings found outside the career sites we scrape (e.g. a call for applications on an organization's
+# own page), listed by hand: [{"org", "title", "url", optional "deadline", "deadline_at", "location",
+# "grade", "unit"}]. They join that org's postings, get the Claude extras and go 7 days after closing.
+EXTRA = Path(__file__).resolve().parent / "extra.json"
 # postings the user doesn't want listed (by title): drivers, incl. Driver/Clerk and Spanish/French/Portuguese
 UNWANTED = re.compile(r"(?i)\bdrivers?\b(?! of\b)|\bchofer|\bmotorista|\bconduct(or|ora|or\(a\)) vehicular|"
                       r"\bchauffeur")
 
 
 def wanted(j: dict) -> bool:
-    return not UNWANTED.search(j.get("title") or "")
+    """Not a driver posting, and not based only in India (the user asked for both)."""
+    return not UNWANTED.search(j.get("title") or "") and not india_only(j.get("location") or "")
+
+
+def extras() -> list:
+    """The hand-listed postings of EXTRA as jobs."""
+    out = []
+    for e in json.loads(EXTRA.read_text()) if EXTRA.exists() else []:
+        j = job(e["org"], e["url"], e["title"], e["url"], location=e.get("location", ""),
+                grade=e.get("grade", ""), deadline=e.get("deadline", ""), unit=e.get("unit", ""),
+                deadline_at=e.get("deadline_at", ""))
+        try:  # the page's text; ASP.NET / SharePoint pages wrap everything in one <form>, kept here
+            j["description"] = html_text(re.sub(r"(?i)</?form\b[^>]*>", "", get(j["url"]).text))
+        except Exception as err:
+            print(f"extra {j['url']}: {err}")
+        out.append(j)
+    return out
 
 
 def closed_long_ago(j: dict, now: datetime) -> bool:
@@ -119,6 +141,11 @@ def main(argv):
             seen_before = prev.get(j["id"]) or prev_url.get(j["url"]) or {}
             j["first_seen"] = seen_before.get("first_seen", now)
             jobs.append(j)
+    ids = {j["id"] for j in jobs}  # a failing source's kept postings already hold its extras
+    for j in extras():
+        if j["id"] not in ids and wanted(j):
+            j["first_seen"] = prev.get(j["id"], {}).get("first_seen", now)
+            jobs.append(j)
 
     # long closed by the scraped deadline: dropped before Claude sees them, and from the caches too
     t = datetime.now(timezone.utc)
@@ -131,8 +158,8 @@ def main(argv):
     for j in jobs:
         j["title_zh"] = zh.get(j["title"], "")
         details.merge(j, extra.get(j["id"], {}))
-    # closed by a deadline only the JD states: their cache entries stay, so they aren't read again
-    jobs = [j for j in jobs if not closed_long_ago(j, t)]
+    # closed, or only in India, by what only the JD states: their cache entries stay, so they aren't read again
+    jobs = [j for j in jobs if not closed_long_ago(j, t) and wanted(j)]
     print(f"{n - len(jobs)} postings closed more than {CLOSED_KEEP.days} days ago dropped")
     DATA.write_text(json.dumps({"updated": now, "sources": status, "jobs": jobs},
                                ensure_ascii=False, indent=1))
