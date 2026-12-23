@@ -15,7 +15,9 @@ The third tab, 「知识库」 (`docs/kb/`), is the user's AI-safety knowledge b
 touched by the daily run: 信息 / 知识 are static HTML in `docs/kb/index.html`; 课程 / 申请 are cards
 rendered by `docs/kb/app.js` from `docs/kb/data/kb.json` (`programs`: stage 0–3, track, section
 `courses` / `apply`, status `open|rolling|upcoming|closed|ended|unknown|self`, `deadline`, eligibility,
-`degree`, `phd_required`; `resources`: plain links keyed by name). The roadmap (Stage 0–3 × track) and
+`degree`, `phd_required`; `resources`: plain links keyed by name; `people`: the researcher cards, whose
+window shows X's own timeline embed and links to LinkedIn activity — handles only when a homepage or
+employer page links them, never guessed from the name, and no scraping of X or LinkedIn). The roadmap (Stage 0–3 × track) and
 the link lists are `ROADMAP` / `LISTS` in `app.js`, matched to `kb.json` by name. Same rules as the
 job tabs: eligibility, degree and dates **only as stated on the official page**, "" otherwise, with
 anything taken from search snippets or third parties said so in `note`; programs that require a PhD

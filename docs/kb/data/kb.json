@@ -1706,5 +1706,347 @@
    "url": "https://substack.com",
    "zh": "Substack 是独立创作者发布通讯、播客、社区和视频节目的平台，可免费开通。"
   }
- }
+ },
+ "people": [
+  {
+   "name": "Jan Leike",
+   "group": "对齐科学与训练",
+   "org": "Anthropic",
+   "role": "对齐团队负责人（个人主页称2026年初前领导对齐团队，现做新项目）",
+   "x": "janleike",
+   "linkedin": "",
+   "site": "https://jan.leike.name",
+   "note": "X 账号链接自本人主页 jan.leike.name；未找到 LinkedIn（主页未列）。"
+  },
+  {
+   "name": "Sam Bowman",
+   "group": "对齐科学与训练",
+   "org": "Anthropic（纽约大学休假）",
+   "role": "AI 安全研究，对齐与评估",
+   "x": "sleepinyourhat",
+   "linkedin": "",
+   "site": "https://sleepinyourhat.github.io/",
+   "note": "X 账号链接自本人主页；未找到 LinkedIn。"
+  },
+  {
+   "name": "Evan Hubinger",
+   "group": "对齐科学与训练",
+   "org": "Anthropic",
+   "role": "对齐压力测试团队负责人",
+   "x": "EvanHub",
+   "linkedin": "",
+   "site": "https://www.alignmentforum.org/users/evhub",
+   "note": "X 句柄仅来自第三方（Wikidata/LongtermWiki），未能打开 X 本人页面；其主页 evhub.github.io 仅跳转到 Alignment Forum，无社交链接。未找到 LinkedIn。"
+  },
+  {
+   "name": "Roger Grosse",
+   "group": "对齐科学与训练",
+   "org": "多伦多大学 / Anthropic",
+   "role": "多伦多大学副教授，Anthropic 对齐科学团队成员（训练数据归因）",
+   "x": "",
+   "linkedin": "",
+   "site": "https://www.cs.toronto.edu/~rgrosse/",
+   "note": "主页无任何社交链接；CIFAR 页面出现 rogergrosse 但未标明平台，故未采用。"
+  },
+  {
+   "name": "Pavel Izmailov",
+   "group": "对齐科学与训练",
+   "org": "Anthropic / 纽约大学 Tandon",
+   "role": "Anthropic 研究员，NYU 助理教授",
+   "x": "Pavel_Izmailov",
+   "linkedin": "",
+   "site": "https://izmailovpavel.github.io",
+   "note": "X 链接自本人主页；主页未列 LinkedIn，搜索也未找到可靠的。"
+  },
+  {
+   "name": "Daniel Ziegler",
+   "group": "对齐科学与训练",
+   "org": "Anthropic",
+   "role": "",
+   "x": "",
+   "linkedin": "",
+   "site": "",
+   "note": "未核实。聚合站 me.sh 显示 Anthropic 技术人员（前 OpenAI、Redwood），并列出两个 LinkedIn 候选（linkedin.com/in/daniel-ziegler-b4b61882 与 /in/daniel-m-ziegler），无法确认，故留空；未找到 X 与主页。"
+  },
+  {
+   "name": "Chris Olah",
+   "group": "可解释性",
+   "org": "Anthropic",
+   "role": "联合创始人，可解释性研究负责人",
+   "x": "ch402",
+   "linkedin": "",
+   "site": "https://colah.github.io",
+   "note": "X 链接自本人主页 colah.github.io；主页无 LinkedIn。"
+  },
+  {
+   "name": "Jack Lindsey",
+   "group": "可解释性",
+   "org": "Anthropic",
+   "role": "可解释性团队下 Model Psych（模型心理学）团队负责人",
+   "x": "Jack_W_Lindsey",
+   "linkedin": "",
+   "site": "",
+   "note": "X 句柄仅来自搜索结果中的 Digg 镜像帖子，未能直接验证，可信度中等；未找到个人主页或 LinkedIn。"
+  },
+  {
+   "name": "Trenton Bricken",
+   "group": "可解释性",
+   "org": "Anthropic",
+   "role": "对齐科学团队技术人员（自动审计错位行为、可解释性）",
+   "x": "TrentonBricken",
+   "linkedin": "",
+   "site": "http://www.trentonbricken.com/",
+   "note": "X 与主页均来自本人网站；其主页未列 LinkedIn。"
+  },
+  {
+   "name": "Emmanuel Ameisen",
+   "group": "可解释性",
+   "org": "Anthropic",
+   "role": "可解释性研究（电路追踪）",
+   "x": "mlpowered",
+   "linkedin": "https://www.linkedin.com/in/ameisen",
+   "site": "",
+   "note": "X 与 LinkedIn 来自 Lenny's Newsletter 播客页面的嘉宾链接（搜索结果摘要），未直接打开个人页面；X 句柄 mlpowered 也与其书名吻合。未找到个人主页。"
+  },
+  {
+   "name": "Samuel Marks",
+   "group": "可解释性",
+   "org": "Anthropic",
+   "role": "对齐科学团队「认知监督」子团队负责人",
+   "x": "saprmarks",
+   "linkedin": "https://www.linkedin.com/in/samuel-marks-3211b134a",
+   "site": "https://scholar.google.com/citations?user=fW7yK10AAAAJ&hl=en",
+   "note": "X、LinkedIn、Scholar 均来自 MATS 导师页面 matsprogram.org/mentor/marks；未见独立个人主页。"
+  },
+  {
+   "name": "Arthur Conmy",
+   "group": "可解释性",
+   "org": "Anthropic",
+   "role": "技术人员，对齐即将训练的模型（原 Google DeepMind，2026年加入）",
+   "x": "ArthurConmy",
+   "linkedin": "",
+   "site": "https://arthurconmy.github.io/",
+   "note": "X 与 Scholar 来自本人主页；主页与 alphaXiv 均未列 LinkedIn。"
+  },
+  {
+   "name": "Ben Hawkes",
+   "group": "红队与安全防护",
+   "org": "Anthropic",
+   "role": "前沿红队网络安全负责人（前 Google Project Zero 负责人）",
+   "x": "benhawkes",
+   "linkedin": "",
+   "site": "",
+   "note": "X 仅来自搜索结果称维基百科 Ben Hawkes 条目外链 x.com/benhawkes，未打开 X 验证；媒体报道称其加入 Anthropic 前沿红队。blog.isosceles.com 为其前公司站点，未采用。未找到 LinkedIn。"
+  },
+  {
+   "name": "Ethan Perez",
+   "group": "红队与安全防护",
+   "org": "Anthropic",
+   "role": "对齐团队负责人",
+   "x": "EthanJPerez",
+   "linkedin": "https://www.linkedin.com/in/ethanjperez/",
+   "site": "https://ethanperez.net",
+   "note": "X、LinkedIn、Scholar 均链接自本人主页 ethanperez.net。"
+  },
+  {
+   "name": "Logan Graham",
+   "group": "红队与安全防护",
+   "org": "Anthropic",
+   "role": "前沿红队（Frontier Red Team）负责人",
+   "x": "logangraham",
+   "linkedin": "https://linkedin.com/in/logangraham",
+   "site": "https://logangraham.xyz",
+   "note": "X 与 LinkedIn 均链接自本人主页 logangraham.xyz。"
+  },
+  {
+   "name": "Jon Bottarini",
+   "group": "红队与安全防护",
+   "org": "",
+   "role": "",
+   "x": "",
+   "linkedin": "",
+   "site": "",
+   "note": "未核实：多次搜索没有找到与 Anthropic 或 AI 安全相关的任何结果，无法确认此人，也未猜测账号。"
+  },
+  {
+   "name": "Chris Rohlf",
+   "group": "红队与安全防护",
+   "org": "",
+   "role": "安全与软件工程师",
+   "x": "chrisrohlf",
+   "linkedin": "https://www.linkedin.com/in/chrisrohlf",
+   "site": "https://secure.dev/",
+   "note": "X、LinkedIn 链接自本人博客 secure.dev（署名 Chris Rohlf，博客名 Root Cause by struct）；页面未写明现任雇主，故 org 留空，是否在 Anthropic 需另行确认。"
+  },
+  {
+   "name": "Jerry Wei",
+   "group": "红队与安全防护",
+   "org": "Anthropic",
+   "role": "部署稳健性团队负责人（保护 Claude 免遭滥用的生产安全系统）",
+   "x": "JerryWeiAI",
+   "linkedin": "https://www.linkedin.com/in/jerryweiai/",
+   "site": "https://www.jerrywei.net",
+   "note": "X、LinkedIn、Scholar 均链接自本人主页 jerrywei.net。"
+  },
+  {
+   "name": "Stephen McAleer",
+   "group": "控制 / 监控与审计评测",
+   "org": "Anthropic",
+   "role": "AI 控制与监控、对抗鲁棒性、错位科学研究",
+   "x": "McaleerStephen",
+   "linkedin": "https://www.linkedin.com/in/stephen-mcaleer",
+   "site": "https://scholar.google.com/citations?hl=en&user=iEFL4-YAAAAJ",
+   "note": "X、LinkedIn、Scholar 均来自 MATS 导师页面（matsprogram.org/mentor/mcaleer）；未找到个人主页，site 用 Google Scholar。"
+  },
+  {
+   "name": "Drake Thomas",
+   "group": "控制 / 监控与审计评测",
+   "org": "Anthropic",
+   "role": "预训练团队（据 LessWrong 简介，截至2024年10月）",
+   "x": "",
+   "linkedin": "",
+   "site": "https://www.lesswrong.com/users/drake-thomas",
+   "note": "未找到可确认的 X / LinkedIn；LessWrong 简介无外链，仅确认其在 Anthropic 预训练团队。site 为 LessWrong 主页。"
+  },
+  {
+   "name": "Neev Parikh",
+   "group": "控制 / 监控与审计评测",
+   "org": "METR",
+   "role": "METR 欺骗能力研究组负责人",
+   "x": "",
+   "linkedin": "",
+   "site": "https://www.schmidtsciences.org/grantee/neev-parikh/",
+   "note": "仅找到 Schmidt Sciences 资助页，显示隶属 METR（非 Anthropic，可能是同名者或已变动，需人工确认）；页面无 X/LinkedIn。"
+  },
+  {
+   "name": "Rowan Wang",
+   "group": "控制 / 监控与审计评测",
+   "org": "Anthropic",
+   "role": "对齐审计（alignment auditing）研究",
+   "x": "",
+   "linkedin": "",
+   "site": "https://scholar.google.com/citations?user=Y4bU0bwAAAAJ",
+   "note": "alphaXiv 个人页（标注经历未验证）称其在 Anthropic 做对齐审计，并给出 Google Scholar；未找到 X/LinkedIn。"
+  },
+  {
+   "name": "John (Yueh-Han) Chen",
+   "group": "控制 / 监控与审计评测",
+   "org": "Anthropic",
+   "role": "技术团队成员，做对齐训练",
+   "x": "jcyhc_ai",
+   "linkedin": "https://www.linkedin.com/in/yueh-han-chen",
+   "site": "http://www.john-chen.cc/",
+   "note": "X、LinkedIn、主页均来自 alphaXiv 个人页；主页 john-chen.cc 同时见于其 Hugging Face/Bluesky，但本人主页未能打开核实。"
+  },
+  {
+   "name": "Scott Emmons",
+   "group": "控制 / 监控与审计评测",
+   "org": "Google DeepMind",
+   "role": "研究科学家，AI 安全与对齐；FAR.AI 联合创始人",
+   "x": "emmons_scott",
+   "linkedin": "https://www.linkedin.com/in/scott-emmons-5258005b/",
+   "site": "http://scottemmons.com",
+   "note": "X、LinkedIn、主页均来自 FAR.AI 个人页；X 另与 MATS 页面一致。"
+  },
+  {
+   "name": "Dario Amodei",
+   "group": "联创与安全统筹",
+   "org": "Anthropic",
+   "role": "联合创始人兼 CEO",
+   "x": "",
+   "linkedin": "",
+   "site": "https://darioamodei.com",
+   "note": "其个人站无 X/LinkedIn 链接，搜索未得到可靠的本人账号，故留空。"
+  },
+  {
+   "name": "Sam McCandlish",
+   "group": "联创与安全统筹",
+   "org": "Anthropic",
+   "role": "联合创始人、首席架构师（据官网领导层页面）",
+   "x": "",
+   "linkedin": "",
+   "site": "",
+   "note": "仅有低可靠第三方传记站称 X 为 samsamoa，未能交叉验证，故未采用；未找到 LinkedIn 与主页。"
+  },
+  {
+   "name": "Ben Mann",
+   "group": "联创与安全统筹",
+   "org": "Anthropic",
+   "role": "联合创始人，与 Mike Krieger 共同领导 Anthropic Labs",
+   "x": "8enmann",
+   "linkedin": "https://www.linkedin.com/in/benjamin-mann/",
+   "site": "https://benjmann.net/",
+   "note": "X、LinkedIn、主页均列于 Lenny's Newsletter 对他的访谈页。"
+  },
+  {
+   "name": "Nicholas Joseph",
+   "group": "联创与安全统筹",
+   "org": "Anthropic",
+   "role": "联合创始人，预训练/训练负责人，RSP 相关",
+   "x": "",
+   "linkedin": "",
+   "site": "",
+   "note": "仅在 Digg 摘要中见 @nickevanjoseph，无法确认为本人，故留空；未找到可验证的 LinkedIn。"
+  },
+  {
+   "name": "Nitarshan Rajkumar",
+   "group": "联创与安全统筹",
+   "org": "",
+   "role": "机器学习研究者，曾任英国 DSIT AI 政策顾问，与 UK AISI 有关",
+   "x": "",
+   "linkedin": "",
+   "site": "https://nitarshan.com",
+   "note": "主页 nitarshan.com 列有 GitHub/Scholar，无自己的 X/LinkedIn 链接；当前雇主页面未说明，故 org 留空。"
+  },
+  {
+   "name": "Amanda Askell",
+   "group": "价值观 / 宪法与哲学",
+   "org": "Anthropic",
+   "role": "哲学家，负责微调与 AI 对齐（Claude 性格/价值观）",
+   "x": "AmandaAskell",
+   "linkedin": "https://www.linkedin.com/in/amanda-askell",
+   "site": "https://askell.io",
+   "note": "X 和 LinkedIn 均直接链接自其个人主页 askell.io。"
+  },
+  {
+   "name": "Joe Carlsmith",
+   "group": "价值观 / 宪法与哲学",
+   "org": "Anthropic",
+   "role": "负责 Claude 宪法与性格；此前在 Coefficient Giving 研究 AI 生存风险",
+   "x": "jkcarlsmith",
+   "linkedin": "",
+   "site": "https://joecarlsmith.com",
+   "note": "X 链接自个人主页；主页未列 LinkedIn，未找到可靠的。"
+  },
+  {
+   "name": "Harvey Lederman",
+   "group": "价值观 / 宪法与哲学",
+   "org": "纽约大学 NYU（原 UT Austin）",
+   "role": "哲学教授，研究 AI 哲学、语言模型的指称与意义",
+   "x": "LedermanHarvey",
+   "linkedin": "",
+   "site": "https://www.harveylederman.com/",
+   "note": "X 与主页来自其个人主页；主页称2026年7月加入 NYU，需留意；未找到 LinkedIn。非 Anthropic 员工。"
+  },
+  {
+   "name": "Taylor Sorensen",
+   "group": "价值观 / 宪法与哲学",
+   "org": "Anthropic",
+   "role": "社会影响团队研究员；多元化对齐（pluralistic alignment）",
+   "x": "ma_tay_",
+   "linkedin": "https://www.linkedin.com/in/sorensen-taylor",
+   "site": "https://tsor13.github.io",
+   "note": "X、LinkedIn 均链接自个人主页 tsor13.github.io，主页标注 Research @ Anthropic。"
+  },
+  {
+   "name": "Ben Levinstein",
+   "group": "价值观 / 宪法与哲学",
+   "org": "Anthropic（同时为伊利诺伊大学厄巴纳-香槟分校哲学副教授）",
+   "role": "技术团队成员；研究认识论、决策论与 AI 安全（语言模型信念、可解释性）",
+   "x": "ben_levinstein",
+   "linkedin": "",
+   "site": "https://levinstein.org",
+   "note": "X 链接自个人主页 levinstein.org；主页无 LinkedIn，未找到。"
+  }
+ ]
 }

@@ -54,23 +54,8 @@
     <ul class="links" id="news-list"></ul>
 
     <h2 id="people">AI 安全研究者（按方向）</h2>
-    <table class="kv">
-      <tr><th>对齐科学与训练</th><td>Jan Leike；Sam Bowman；Evan Hubinger；Roger Grosse；Pavel Izmailov；Daniel Ziegler</td></tr>
-      <tr><th>可解释性</th><td>Chris Olah；Jack Lindsey；Trenton Bricken；Emmanuel Ameisen；Samuel Marks；Arthur Conmy</td></tr>
-      <tr><th>红队与安全防护</th><td>Ben Hawkes；Ethan Perez；Logan Graham；Jon Bottarini；Chris Rohlf；Jerry Wei</td></tr>
-      <tr><th>控制 / 监控与审计评测</th><td>Stephen McAleer；Drake Thomas；Neev Parikh；Rowan Wang；John (Yueh-Han) Chen；Scott Emmons</td></tr>
-      <tr><th>联创与安全统筹</th><td>Dario Amodei；Sam McCandlish；Ben Mann；Nicholas Joseph；Nitarshan Rajkumar</td></tr>
-      <tr><th>价值观 / 宪法与哲学</th><td>Amanda Askell；Joe Carlsmith；Harvey Lederman；Taylor Sorensen；Ben Levinstein</td></tr>
-    </table>
-
-    <h2 id="companies">公司版图</h2>
-    <table class="kv">
-      <tr><th>Frontier Model</th><td>Cohere / OAI / Mistral AI / TML</td></tr>
-      <tr><th>Physical &amp; Defense</th><td>Waymo；Skild AI</td></tr>
-      <tr><th>Infra</th><td>VAST Data；Fireworks</td></tr>
-      <tr><th>Neocloud</th><td>Crusoe / Fluidstack / Nscale</td></tr>
-    </table>
-    <p class="quote">Mercor as the Evaluation Management System enterprises rely on to organize human intelligence, evaluate models, and allocate inference spend.</p>
+    <p class="lead">点卡片打开小窗口，看这个人在 X 上的最新帖子；LinkedIn 不提供嵌入，窗口里给出动态页入口。卡片右上角显示你上次查看的时间。</p>
+    <div id="people-body"></div>
 
     <h2 id="labs">研究机构</h2>
     <ul class="links" id="labs-list"></ul>
@@ -214,6 +199,7 @@
     <h2 id="bench">基准测试与评估</h2>
     <p><b>Benchmarks</b>：</p>
     <ul class="links" id="bench-list"></ul>
+    <p class="quote">Mercor as the Evaluation Management System enterprises rely on to organize human intelligence, evaluate models, and allocate inference spend.</p>
     <p><b>现在的基准测试不够公平。</b>常见的模型排行榜只给一个分数，却没说明模型花了多少时间、用了多少 token 或成本。Noam 认为，应该在相同预算下比较模型，或者展示“算力投入增加时，表现如何变化”。<span class="src">来源：AI 播客索引</span></p>
     <p><b>这也影响安全评估。</b>模型在更大的推理预算下，可能更擅长完成复杂任务，包括有风险的任务。因此，安全测试需要说明给了模型多少时间和算力，不能只测一次就下结论。</p>
   </div>
@@ -255,6 +241,13 @@
 </section>
 
 </main>
+
+<dialog class="pwin" id="pwin" aria-labelledby="pwin-name">
+  <div class="pwin-head"><div><b id="pwin-name"></b><span id="pwin-role"></span></div>
+    <button class="pwin-x" id="pwin-close" type="button" aria-label="关闭">×</button></div>
+  <div class="pwin-links" id="pwin-links"></div>
+  <div class="pwin-feed" id="pwin-feed"></div>
+</dialog>
 
 <button class="to-top" id="to-top" type="button" title="回到顶部" aria-label="回到顶部"><svg class="i"><use href="#i-top"/></svg></button>
 <script src="app.js"></script>

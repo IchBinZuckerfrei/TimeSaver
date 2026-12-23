@@ -89,7 +89,7 @@ const LISTS = {
   "bench-list": [["ImpactBench", "MIT Media Lab"], ["Flourishing AI Benchmark", ""], ["HumaneBench", ""], ["EQ-Bench", ""], ["Spiral-Bench", ""]],
 };
 
-const state = { view: "info", track: "all", stage: "all", avail: "all", programs: [], byKey: {}, res: {}, starred: {} };
+const state = { view: "info", track: "all", stage: "all", avail: "all", programs: [], people: [], byKey: {}, res: {}, starred: {} };
 try { state.starred = JSON.parse(localStorage.getItem(NS + "starred") || "{}"); } catch (e) { /* private mode */ }
 
 const today = () => { const d = new Date(); d.setHours(0, 0, 0, 0); return d; };
@@ -133,6 +133,55 @@ function renderRoadmap() {
         }).join("") + "</ul>" : "")).join("")
     }</div>`).join("")}</div></div>`).join("");
 }
+
+// ---- researchers: cards by direction, and a small window with the person's X timeline ----
+const PGROUPS = ["对齐科学与训练", "可解释性", "红队与安全防护", "控制 / 监控与审计评测", "联创与安全统筹", "价值观 / 宪法与哲学"];
+let seen = {};
+try { seen = JSON.parse(localStorage.getItem(NS + "seen") || "{}"); } catch (e) { /* private mode */ }
+function seenHtml(name) {
+  if (!seen[name]) return '<span class="seen">未看过</span>';
+  const d = Math.floor((Date.now() - seen[name]) / DAY);
+  return `<span class="seen${d >= 14 ? " stale" : ""}">${d ? d + " 天前看过" : "今天看过"}</span>`;
+}
+function renderPeople() {
+  $("people-body").innerHTML = PGROUPS.map(g => `<div class="pgroup">${esc(g)}</div><div class="pcards">${
+    state.people.filter(p => p.group === g).map(p => `<button class="pcard" type="button" data-p="${esc(p.name)}">
+      <span class="pn"><b>${esc(p.name)}</b>${seenHtml(p.name)}</span>
+      <span class="pr">${esc([p.org, p.role].filter(Boolean).join(" · "))}</span>
+      <span class="pl">${p.x ? `<span class="ptag x">X @${esc(p.x)}</span>` : ""}${p.linkedin ? '<span class="ptag in">LinkedIn</span>' : ""}${
+        p.site ? '<span class="ptag">主页</span>' : ""}${!p.x && !p.linkedin && !p.site ? '<span class="ptag">未找到公开账号</span>' : ""}</span>
+    </button>`).join("")}</div>`).join("");
+}
+function openPerson(name) {
+  const p = state.people.find(x => x.name === name);
+  if (!p) return;
+  seen[name] = Date.now();
+  try { localStorage.setItem(NS + "seen", JSON.stringify(seen)); } catch (e) { /* private mode */ }
+  $("pwin-name").textContent = p.name;
+  $("pwin-role").textContent = [p.org, p.role].filter(Boolean).join(" · ");
+  const a = (url, t) => `<a href="${esc(url)}" target="_blank" rel="noopener">${t} ↗</a>`;
+  $("pwin-links").innerHTML = (p.x ? a("https://x.com/" + p.x, "X @" + esc(p.x)) : "") +
+    (p.linkedin ? a(p.linkedin.replace(/\/?$/, "/") + "recent-activity/all/", "LinkedIn 动态") : "") + (p.site ? a(p.site, "主页") : "");
+  // X's own embed (platform.twitter.com/widgets.js), loaded only when a window is opened
+  $("pwin-feed").innerHTML = p.x
+    ? `<a class="twitter-timeline" data-height="460" data-chrome="noheader nofooter noborders" data-dnt="true" href="https://twitter.com/${esc(p.x)}">正在加载 @${esc(p.x)} 的帖子…</a>
+       <p style="margin-top:10px">没显示出来？X 的嵌入时间线对未登录或开了内容拦截的浏览器经常不可用，点上面的按钮直接去 X 看。</p>`
+    : `<p>${p.linkedin ? "没有找到可确认的 X 账号，LinkedIn 不提供个人动态的嵌入，点上面的按钮去看。" : "没有找到可确认的 X / LinkedIn 账号。"}</p>`;
+  if (p.note) $("pwin-feed").insertAdjacentHTML("beforeend", `<p>${esc(p.note)}</p>`);
+  $("pwin").showModal();
+  if (p.x) {
+    if (window.twttr && twttr.widgets) twttr.widgets.load($("pwin-feed"));
+    else if (!document.getElementById("x-wjs")) {
+      const s = document.createElement("script");
+      s.id = "x-wjs"; s.async = true; s.src = "https://platform.twitter.com/widgets.js";
+      document.head.appendChild(s);
+    }
+  }
+  renderPeople();
+}
+$("people-body").addEventListener("click", e => { const b = e.target.closest("[data-p]"); if (b) openPerson(b.dataset.p); });
+$("pwin-close").addEventListener("click", () => $("pwin").close());
+$("pwin").addEventListener("click", e => { if (e.target === $("pwin")) $("pwin").close(); });
 
 function renderToc() {
   for (const v of ["info", "know"]) {
@@ -231,6 +280,7 @@ $("to-top").addEventListener("click", () => scrollTo({ top: 0, behavior: "smooth
 
 fetch("data/kb.json", { cache: "no-cache" }).then(r => r.json()).then(d => {
   state.programs = d.programs;
+  state.people = d.people || [];
   for (const p of d.programs) state.byKey[key(p.name)] = p;
   for (const [name, r] of Object.entries(d.resources)) state.res[key(name)] = r;
   const live = d.programs.filter(p => !p.phd_required);
@@ -243,5 +293,5 @@ fetch("data/kb.json", { cache: "no-cache" }).then(r => r.json()).then(d => {
   $("ago").textContent = "· 手动整理，不随每日抓取更新";
   $("checked").textContent = "资格与日期只按官网原文整理，以官网为准";
   $("verify-extra").textContent = d.verify || "";
-  renderLists(); renderRoadmap(); renderToc(); route();
+  renderLists(); renderPeople(); renderRoadmap(); renderToc(); route();
 }).catch(() => { $("refreshed").textContent = "数据加载失败"; });
