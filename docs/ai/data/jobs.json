@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-23T06:51:21Z",
+ "updated": "2026-12-23T06:54:47Z",
  "sources": {
   "Aaru": {
    "ok": true,
    "error": null,
    "count": 26,
    "fetched": 38,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Adaption Labs": {
@@ -15,8 +15,8 @@
    "error": null,
    "count": 6,
    "fetched": 10,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "AfterQuery": {
@@ -24,8 +24,8 @@
    "error": null,
    "count": 26,
    "fetched": 41,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 2
   },
   "AGI Inc": {
@@ -33,8 +33,8 @@
    "error": null,
    "count": 3,
    "fetched": 5,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "AI21 Labs": {
@@ -42,8 +42,8 @@
    "error": null,
    "count": 3,
    "fetched": 3,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Aire": {
@@ -51,17 +51,17 @@
    "error": null,
    "count": 0,
    "fetched": 1,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Amazon": {
    "ok": true,
    "error": null,
    "count": 736,
-   "fetched": 6702,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "fetched": 6703,
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 48
   },
   "AMI Labs": {
@@ -69,8 +69,8 @@
    "error": null,
    "count": 5,
    "fetched": 9,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Anduril": {
@@ -78,8 +78,8 @@
    "error": null,
    "count": 715,
    "fetched": 2651,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 7
   },
   "Anthropic": {
@@ -87,8 +87,8 @@
    "error": null,
    "count": 449,
    "fetched": 735,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 10
   },
   "Apple": {
@@ -96,8 +96,8 @@
    "error": null,
    "count": 67,
    "fetched": 255,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 1
   },
   "Applied Compute": {
@@ -105,8 +105,8 @@
    "error": null,
    "count": 22,
    "fetched": 29,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Applied Intuition": {
@@ -114,8 +114,8 @@
    "error": null,
    "count": 83,
    "fetched": 240,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 2
   },
   "Arcee AI": {
@@ -123,8 +123,8 @@
    "error": null,
    "count": 0,
    "fetched": 0,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Axiom Math": {
@@ -132,8 +132,8 @@
    "error": null,
    "count": 0,
    "fetched": 3,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Baba": {
@@ -141,8 +141,8 @@
    "error": null,
    "count": 11,
    "fetched": 15,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Basecamp Research": {
@@ -150,8 +150,8 @@
    "error": null,
    "count": 6,
    "fetched": 10,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Baseten": {
@@ -159,8 +159,8 @@
    "error": null,
    "count": 62,
    "fetched": 115,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Bolt": {
@@ -168,17 +168,17 @@
    "error": null,
    "count": 2,
    "fetched": 2,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "ByteDance": {
    "ok": true,
    "error": null,
    "count": 1566,
-   "fetched": 10679,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "fetched": 10677,
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 74
   },
   "Canva": {
@@ -186,8 +186,8 @@
    "error": null,
    "count": 32,
    "fetched": 36,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Cartesia": {
@@ -195,8 +195,8 @@
    "error": null,
    "count": 14,
    "fetched": 22,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 1
   },
   "Chai Discovery": {
@@ -204,8 +204,8 @@
    "error": null,
    "count": 16,
    "fetched": 24,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "ClickHouse": {
@@ -213,8 +213,8 @@
    "error": null,
    "count": 102,
    "fetched": 229,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Cognition": {
@@ -222,8 +222,8 @@
    "error": null,
    "count": 142,
    "fetched": 187,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 1
   },
   "Cohere": {
@@ -231,8 +231,8 @@
    "error": null,
    "count": 102,
    "fetched": 137,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Crusoe": {
@@ -240,8 +240,8 @@
    "error": null,
    "count": 79,
    "fetched": 241,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "CuspAI": {
@@ -249,8 +249,8 @@
    "error": null,
    "count": 19,
    "fetched": 25,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 1
   },
   "Databricks": {
@@ -258,8 +258,8 @@
    "error": null,
    "count": 496,
    "fetched": 727,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 3
   },
   "Deel": {
@@ -267,8 +267,8 @@
    "error": null,
    "count": 148,
    "fetched": 220,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 2
   },
   "Google DeepMind": {
@@ -276,8 +276,8 @@
    "error": null,
    "count": 102,
    "fetched": 127,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Discord": {
@@ -285,8 +285,8 @@
    "error": null,
    "count": 14,
    "fetched": 27,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "DiscoveryLoop": {
@@ -294,8 +294,8 @@
    "error": null,
    "count": 0,
    "fetched": 1,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "doubleAI": {
@@ -303,8 +303,8 @@
    "error": null,
    "count": 2,
    "fetched": 4,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Dream Labs": {
@@ -312,8 +312,8 @@
    "error": null,
    "count": 4,
    "fetched": 9,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Edison Scientific": {
@@ -321,8 +321,8 @@
    "error": null,
    "count": 13,
    "fetched": 28,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 1
   },
   "Eka Robotics": {
@@ -330,8 +330,8 @@
    "error": null,
    "count": 4,
    "fetched": 14,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "ElevenLabs": {
@@ -339,8 +339,8 @@
    "error": null,
    "count": 41,
    "fetched": 74,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Elorian": {
@@ -348,8 +348,8 @@
    "error": null,
    "count": 5,
    "fetched": 10,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 1
   },
   "Embo": {
@@ -357,8 +357,8 @@
    "error": null,
    "count": 4,
    "fetched": 8,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Emulate": {
@@ -366,8 +366,8 @@
    "error": null,
    "count": 0,
    "fetched": 0,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Engram": {
@@ -375,8 +375,8 @@
    "error": null,
    "count": 1,
    "fetched": 6,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Erebor": {
@@ -384,8 +384,8 @@
    "error": null,
    "count": 0,
    "fetched": 0,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "EvolutionaryScale": {
@@ -393,8 +393,8 @@
    "error": null,
    "count": 4,
    "fetched": 7,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "fal": {
@@ -402,8 +402,8 @@
    "error": null,
    "count": 34,
    "fetched": 55,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 1
   },
   "Fireworks AI": {
@@ -411,8 +411,8 @@
    "error": null,
    "count": 59,
    "fetched": 100,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 1
   },
   "Fluidstack": {
@@ -420,8 +420,8 @@
    "error": null,
    "count": 71,
    "fetched": 219,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Forus": {
@@ -429,8 +429,8 @@
    "error": null,
    "count": 34,
    "fetched": 53,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 1
   },
   "Fundamental": {
@@ -438,8 +438,8 @@
    "error": null,
    "count": 13,
    "fetched": 18,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Fundamental Research Labs": {
@@ -447,8 +447,8 @@
    "error": null,
    "count": 6,
    "fetched": 6,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "General Intuition": {
@@ -456,8 +456,8 @@
    "error": null,
    "count": 1,
    "fetched": 6,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Generalist AI": {
@@ -465,8 +465,8 @@
    "error": null,
    "count": 16,
    "fetched": 35,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 2
   },
   "Genesis AI": {
@@ -474,8 +474,8 @@
    "error": null,
    "count": 23,
    "fetched": 66,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Genspark": {
@@ -483,8 +483,8 @@
    "error": null,
    "count": 8,
    "fetched": 9,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Goodfire": {
@@ -492,8 +492,8 @@
    "error": null,
    "count": 10,
    "fetched": 16,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Google": {
@@ -501,8 +501,8 @@
    "error": null,
    "count": 259,
    "fetched": 2402,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 2
   },
   "Gradium": {
@@ -510,8 +510,8 @@
    "error": null,
    "count": 4,
    "fetched": 6,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Gray Swan AI": {
@@ -519,8 +519,8 @@
    "error": null,
    "count": 9,
    "fetched": 17,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "H Company": {
@@ -528,8 +528,8 @@
    "error": null,
    "count": 20,
    "fetched": 25,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Hark": {
@@ -537,8 +537,8 @@
    "error": null,
    "count": 32,
    "fetched": 76,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Harmonic": {
@@ -546,8 +546,8 @@
    "error": null,
    "count": 5,
    "fetched": 13,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Harvey": {
@@ -555,8 +555,8 @@
    "error": null,
    "count": 167,
    "fetched": 322,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 1
   },
   "Higgsfield": {
@@ -564,8 +564,8 @@
    "error": null,
    "count": 63,
    "fetched": 100,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 1
   },
   "Humans&": {
@@ -573,8 +573,8 @@
    "error": null,
    "count": 0,
    "fetched": 2,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Imbue": {
@@ -582,8 +582,8 @@
    "error": null,
    "count": 2,
    "fetched": 3,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Inception Labs": {
@@ -591,8 +591,8 @@
    "error": null,
    "count": 5,
    "fetched": 8,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Ineffable Intelligence": {
@@ -600,8 +600,8 @@
    "error": null,
    "count": 1,
    "fetched": 4,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Inflection AI": {
@@ -609,8 +609,8 @@
    "error": null,
    "count": 2,
    "fetched": 4,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Inherent": {
@@ -618,8 +618,8 @@
    "error": null,
    "count": 0,
    "fetched": 0,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Isara": {
@@ -627,8 +627,8 @@
    "error": null,
    "count": 0,
    "fetched": 0,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Isomorphic Labs": {
@@ -636,8 +636,8 @@
    "error": null,
    "count": 27,
    "fetched": 37,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 2
   },
   "Kyutai": {
@@ -645,8 +645,8 @@
    "error": null,
    "count": 1,
    "fetched": 1,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "LatchBio": {
@@ -654,8 +654,8 @@
    "error": null,
    "count": 24,
    "fetched": 53,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 4
   },
   "Legora": {
@@ -663,8 +663,8 @@
    "error": null,
    "count": 175,
    "fetched": 315,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 1
   },
   "Lila Sciences": {
@@ -672,8 +672,8 @@
    "error": null,
    "count": 54,
    "fetched": 94,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 5
   },
   "Liquid AI": {
@@ -681,8 +681,8 @@
    "error": null,
    "count": 14,
    "fetched": 21,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Longrun": {
@@ -690,8 +690,8 @@
    "error": null,
    "count": 4,
    "fetched": 6,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Luma AI": {
@@ -699,8 +699,8 @@
    "error": null,
    "count": 9,
    "fetched": 11,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Mercor": {
@@ -708,8 +708,8 @@
    "error": null,
    "count": 43,
    "fetched": 96,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Merge Labs": {
@@ -717,8 +717,8 @@
    "error": null,
    "count": 22,
    "fetched": 31,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 2
   },
   "Microsoft": {
@@ -726,8 +726,8 @@
    "error": null,
    "count": 216,
    "fetched": 1995,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 1
   },
   "Midjourney": {
@@ -735,8 +735,8 @@
    "error": null,
    "count": 4,
    "fetched": 10,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Mind Robotics": {
@@ -744,17 +744,17 @@
    "error": null,
    "count": 12,
    "fetched": 34,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Mirendil": {
    "ok": true,
    "error": null,
-   "count": 8,
-   "fetched": 19,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "count": 9,
+   "fetched": 20,
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Mistral AI": {
@@ -762,8 +762,8 @@
    "error": null,
    "count": 199,
    "fetched": 288,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 3
   },
   "Modal": {
@@ -771,8 +771,8 @@
    "error": null,
    "count": 38,
    "fetched": 71,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 1
   },
   "Modular": {
@@ -780,8 +780,8 @@
    "error": null,
    "count": 8,
    "fetched": 19,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Ndea": {
@@ -789,8 +789,8 @@
    "error": null,
    "count": 1,
    "fetched": 2,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "NewLimit": {
@@ -798,8 +798,8 @@
    "error": null,
    "count": 12,
    "fetched": 13,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Notion": {
@@ -807,8 +807,8 @@
    "error": null,
    "count": 105,
    "fetched": 174,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Nous Research": {
@@ -816,8 +816,8 @@
    "error": null,
    "count": 5,
    "fetched": 12,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 1
   },
   "Nscale": {
@@ -825,8 +825,8 @@
    "error": null,
    "count": 93,
    "fetched": 177,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 2
   },
   "Odyssey": {
@@ -834,8 +834,8 @@
    "error": null,
    "count": 13,
    "fetched": 26,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "OpenAI": {
@@ -843,8 +843,8 @@
    "error": null,
    "count": 522,
    "fetched": 892,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "OpenArt": {
@@ -852,8 +852,8 @@
    "error": null,
    "count": 23,
    "fetched": 33,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "OpenEvidence": {
@@ -861,8 +861,8 @@
    "error": null,
    "count": 0,
    "fetched": 0,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Outset": {
@@ -870,8 +870,8 @@
    "error": null,
    "count": 25,
    "fetched": 31,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Panthalassa": {
@@ -879,8 +879,8 @@
    "error": null,
    "count": 13,
    "fetched": 55,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 1
   },
   "Peec AI": {
@@ -888,8 +888,8 @@
    "error": null,
    "count": 20,
    "fetched": 35,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Periodic Labs": {
@@ -897,8 +897,8 @@
    "error": null,
    "count": 11,
    "fetched": 27,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 2
   },
   "Perplexity": {
@@ -906,8 +906,8 @@
    "error": null,
    "count": 67,
    "fetched": 148,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Physical Intelligence": {
@@ -915,8 +915,8 @@
    "error": null,
    "count": 11,
    "fetched": 40,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Physical Superintelligence": {
@@ -924,8 +924,8 @@
    "error": null,
    "count": 5,
    "fetched": 8,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Pika": {
@@ -933,8 +933,8 @@
    "error": null,
    "count": 5,
    "fetched": 12,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Poetiq": {
@@ -942,8 +942,8 @@
    "error": null,
    "count": 1,
    "fetched": 2,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Poolside": {
@@ -951,8 +951,8 @@
    "error": null,
    "count": 1,
    "fetched": 3,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Prime Intellect": {
@@ -960,8 +960,8 @@
    "error": null,
    "count": 21,
    "fetched": 33,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Radical Numerics": {
@@ -969,8 +969,8 @@
    "error": null,
    "count": 8,
    "fetched": 18,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Ramp": {
@@ -978,8 +978,8 @@
    "error": null,
    "count": 124,
    "fetched": 180,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Recursive Superintelligence": {
@@ -987,8 +987,8 @@
    "error": null,
    "count": 4,
    "fetched": 7,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Reflection AI": {
@@ -996,8 +996,8 @@
    "error": null,
    "count": 23,
    "fetched": 40,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 1
   },
   "Reka": {
@@ -1005,8 +1005,8 @@
    "error": null,
    "count": 3,
    "fetched": 3,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Retell AI": {
@@ -1014,8 +1014,8 @@
    "error": null,
    "count": 3,
    "fetched": 5,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Rhoda AI": {
@@ -1023,8 +1023,8 @@
    "error": null,
    "count": 18,
    "fetched": 44,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Ripple": {
@@ -1032,8 +1032,8 @@
    "error": null,
    "count": 40,
    "fetched": 95,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Rippling": {
@@ -1041,8 +1041,8 @@
    "error": null,
    "count": 195,
    "fetched": 429,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "River AI": {
@@ -1050,8 +1050,8 @@
    "error": null,
    "count": 8,
    "fetched": 22,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Rogo": {
@@ -1059,8 +1059,8 @@
    "error": null,
    "count": 73,
    "fetched": 97,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 1
   },
   "Runway": {
@@ -1068,8 +1068,8 @@
    "error": null,
    "count": 19,
    "fetched": 23,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Rystad Energy": {
@@ -1077,8 +1077,8 @@
    "error": null,
    "count": 4,
    "fetched": 6,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Sakana AI": {
@@ -1086,8 +1086,8 @@
    "error": null,
    "count": 49,
    "fetched": 72,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Sarvam AI": {
@@ -1095,8 +1095,8 @@
    "error": null,
    "count": 1,
    "fetched": 47,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Scale AI": {
@@ -1104,8 +1104,8 @@
    "error": null,
    "count": 85,
    "fetched": 151,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 2
   },
   "Scaled Cognition": {
@@ -1113,8 +1113,8 @@
    "error": null,
    "count": 3,
    "fetched": 5,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Serval": {
@@ -1122,8 +1122,8 @@
    "error": null,
    "count": 51,
    "fetched": 78,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Sierra": {
@@ -1131,8 +1131,8 @@
    "error": null,
    "count": 122,
    "fetched": 194,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Simile": {
@@ -1140,8 +1140,8 @@
    "error": null,
    "count": 11,
    "fetched": 18,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Skild AI": {
@@ -1149,8 +1149,8 @@
    "error": null,
    "count": 14,
    "fetched": 56,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "SSI": {
@@ -1158,8 +1158,8 @@
    "error": null,
    "count": 0,
    "fetched": 0,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Stability AI": {
@@ -1167,8 +1167,8 @@
    "error": null,
    "count": 1,
    "fetched": 5,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Stripe": {
@@ -1176,8 +1176,8 @@
    "error": null,
    "count": 484,
    "fetched": 727,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Subquadratic": {
@@ -1185,8 +1185,8 @@
    "error": null,
    "count": 2,
    "fetched": 4,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Suno": {
@@ -1194,8 +1194,8 @@
    "error": null,
    "count": 18,
    "fetched": 44,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Superhuman": {
@@ -1203,8 +1203,8 @@
    "error": null,
    "count": 34,
    "fetched": 69,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 2
   },
   "Surge AI": {
@@ -1212,8 +1212,8 @@
    "error": null,
    "count": 22,
    "fetched": 35,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Taste Labs": {
@@ -1221,17 +1221,17 @@
    "error": null,
    "count": 3,
    "fetched": 5,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Tencent": {
    "ok": true,
    "error": null,
    "count": 322,
-   "fetched": 1923,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "fetched": 1924,
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 16
   },
   "TensorWave": {
@@ -1239,8 +1239,8 @@
    "error": null,
    "count": 12,
    "fetched": 47,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Tessera Labs": {
@@ -1248,8 +1248,8 @@
    "error": null,
    "count": 16,
    "fetched": 31,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Thinking Machines Lab": {
@@ -1257,8 +1257,8 @@
    "error": null,
    "count": 27,
    "fetched": 54,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "TikTok": {
@@ -1266,8 +1266,8 @@
    "error": null,
    "count": 251,
    "fetched": 3522,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 54
   },
   "Together AI": {
@@ -1275,8 +1275,8 @@
    "error": null,
    "count": 38,
    "fetched": 81,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 1
   },
   "Tripo AI": {
@@ -1284,8 +1284,8 @@
    "error": null,
    "count": 14,
    "fetched": 20,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Typesafe": {
@@ -1293,8 +1293,8 @@
    "error": null,
    "count": 13,
    "fetched": 19,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Unconventional AI": {
@@ -1302,8 +1302,8 @@
    "error": null,
    "count": 6,
    "fetched": 32,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "VAST Data": {
@@ -1311,8 +1311,8 @@
    "error": null,
    "count": 150,
    "fetched": 270,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Veeda AI": {
@@ -1320,8 +1320,8 @@
    "error": null,
    "count": 5,
    "fetched": 15,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Verda": {
@@ -1329,8 +1329,8 @@
    "error": null,
    "count": 17,
    "fetched": 37,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Warp Sciences": {
@@ -1338,8 +1338,8 @@
    "error": null,
    "count": 8,
    "fetched": 15,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 1
   },
   "Waymo": {
@@ -1347,8 +1347,8 @@
    "error": null,
    "count": 120,
    "fetched": 309,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 3
   },
   "Wispr Flow": {
@@ -1356,8 +1356,8 @@
    "error": null,
    "count": 9,
    "fetched": 32,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 1
   },
   "World Labs": {
@@ -1365,8 +1365,8 @@
    "error": null,
    "count": 0,
    "fetched": 0,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   },
   "Xaira Therapeutics": {
@@ -1374,8 +1374,8 @@
    "error": null,
    "count": 7,
    "fetched": 7,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 4
   },
   "Zyphra": {
@@ -1383,12 +1383,36 @@
    "error": null,
    "count": 10,
    "fetched": 16,
-   "checked": "2026-12-23T06:51:21Z",
-   "last_ok": "2026-12-23T06:51:21Z",
+   "checked": "2026-12-23T06:54:47Z",
+   "last_ok": "2026-12-23T06:54:47Z",
    "phd": 0
   }
  },
  "jobs": [
+  {
+   "id": "Mirendil:a23a1cad-ecc6-4059-94d1-a11df1c4b103",
+   "org": "Mirendil",
+   "title": "Member of Technical Staff, Designer",
+   "url": "https://jobs.ashbyhq.com/mirendil/a23a1cad-ecc6-4059-94d1-a11df1c4b103",
+   "location": "San Francisco",
+   "grade": "Full-time",
+   "unit": "Tech",
+   "posted": "2026-12-23",
+   "deadline": "",
+   "deadline_at": "",
+   "salary": "$500,000 基本工资（另含可观的股权激励，视经验与背景而定）",
+   "track": "product",
+   "kind": "",
+   "regions": [
+    "us"
+   ],
+   "first_seen": "2026-12-23T06:54:47Z",
+   "title_zh": "技术人员（Member of Technical Staff）、设计师",
+   "yoe": "",
+   "summary": "负责设计并迭代 AI 产品的用户界面，与研究员和工程师紧密协作，梳理核心工作流并构建设计系统。专注于探索 AI 原生的交互形式，并确保对外产品与内部抽象的一致性。",
+   "no_jd": false,
+   "degree": ""
+  },
   {
    "id": "Microsoft:1970393557096870",
    "org": "Microsoft",
@@ -5881,54 +5905,6 @@
    "degree": ""
   },
   {
-   "id": "Rystad Energy:a956b572-d886-47ed-b994-8e06c8cf68bb",
-   "org": "Rystad Energy",
-   "title": "Market Analyst, Oil & Gas",
-   "url": "https://rystadenergy.scalis.ai/job/a956b572-d886-47ed-b994-8e06c8cf68bb",
-   "location": "Kuala Lumpur, Malaysia",
-   "grade": "Full-time",
-   "unit": "Product",
-   "posted": "2026-12-21",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "data",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-23T03:30:43Z",
-   "title_zh": "市场分析师，石油与天然气",
-   "yoe": "2–5 年相关工作经验",
-   "summary": "负责分析东南亚油气数据并同步至 Rystad 数据库，跟踪重点勘探与生产公司，并对油气资产进行建模与估值。 撰写行业趋势报告，支持外部客户与商业团队，并通过会议和行业活动与运营商、服务公司及政府机构建立联系。",
-   "no_jd": false,
-   "degree": "数学、工程、经济学或油气等数据驱动领域的大学学位（必需）"
-  },
-  {
-   "id": "Rystad Energy:ba55723f-12ae-4630-b2b5-681922742319",
-   "org": "Rystad Energy",
-   "title": "Graduate Management Consultant - Summer 2027",
-   "url": "https://rystadenergy.scalis.ai/job/ba55723f-12ae-4630-b2b5-681922742319",
-   "location": "Singapore",
-   "grade": "Full-time",
-   "unit": "Advisory",
-   "posted": "2026-12-21",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-23T03:30:43Z",
-   "title_zh": "研究生管理咨询顾问——2027年夏季",
-   "yoe": "",
-   "summary": "作为项目团队成员，承担定量与定性分析工作，形成洞见并支撑结论。 与客户密切合作，协助其制定决策与战略，并根据需要前往客户现场。",
-   "no_jd": false,
-   "degree": "硕士或学士学位（来自知名院校）"
-  },
-  {
    "id": "Rystad Energy:f3078c78-af41-4504-a977-d0f20831aabd",
    "org": "Rystad Energy",
    "title": "Graduate Analyst - Summer 2027",
@@ -5975,6 +5951,54 @@
    "summary": "作为项目团队成员，承担定量与定性分析工作，形成洞见并支撑结论。 与客户密切合作，协助其制定决策与战略，并根据需要前往客户现场。",
    "no_jd": false,
    "degree": "硕士或学士学位（来自知名院校）"
+  },
+  {
+   "id": "Rystad Energy:ba55723f-12ae-4630-b2b5-681922742319",
+   "org": "Rystad Energy",
+   "title": "Graduate Management Consultant - Summer 2027",
+   "url": "https://rystadenergy.scalis.ai/job/ba55723f-12ae-4630-b2b5-681922742319",
+   "location": "Singapore",
+   "grade": "Full-time",
+   "unit": "Advisory",
+   "posted": "2026-12-21",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "business",
+   "kind": "",
+   "regions": [
+    "apac"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-23T03:30:43Z",
+   "title_zh": "研究生管理咨询顾问——2027年夏季",
+   "yoe": "",
+   "summary": "作为项目团队成员，承担定量与定性分析工作，形成洞见并支撑结论。 与客户密切合作，协助其制定决策与战略，并根据需要前往客户现场。",
+   "no_jd": false,
+   "degree": "硕士或学士学位（来自知名院校）"
+  },
+  {
+   "id": "Rystad Energy:a956b572-d886-47ed-b994-8e06c8cf68bb",
+   "org": "Rystad Energy",
+   "title": "Market Analyst, Oil & Gas",
+   "url": "https://rystadenergy.scalis.ai/job/a956b572-d886-47ed-b994-8e06c8cf68bb",
+   "location": "Kuala Lumpur, Malaysia",
+   "grade": "Full-time",
+   "unit": "Product",
+   "posted": "2026-12-21",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "data",
+   "kind": "",
+   "regions": [
+    "apac"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-23T03:30:43Z",
+   "title_zh": "市场分析师，石油与天然气",
+   "yoe": "2–5 年相关工作经验",
+   "summary": "负责分析东南亚油气数据并同步至 Rystad 数据库，跟踪重点勘探与生产公司，并对油气资产进行建模与估值。 撰写行业趋势报告，支持外部客户与商业团队，并通过会议和行业活动与运营商、服务公司及政府机构建立联系。",
+   "no_jd": false,
+   "degree": "数学、工程、经济学或油气等数据驱动领域的大学学位（必需）"
   },
   {
    "id": "VAST Data:6D.76F",
@@ -130603,6 +130627,30 @@
    "degree": ""
   },
   {
+   "id": "Tencent:2070404306368118784",
+   "org": "Tencent",
+   "title": "微信安全-大模型安全工程师",
+   "url": "https://careers.tencent.com/jobdesc.html?postId=2070404306368118784",
+   "location": "广州, 中国",
+   "grade": "",
+   "unit": "WXG · WXG公共",
+   "posted": "2026-11-25",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "eng",
+   "kind": "",
+   "regions": [
+    "china"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-21T03:16:23Z",
+   "title_zh": "",
+   "yoe": "两年以上工作经验",
+   "summary": "参与大模型内容安全风控策略的研发、调优与上线运营，并研究提示词注入、数据投毒等攻防手段。同时参与自动化红队评测体系建设，以及 Agent 调用链路安全等方案落地。",
+   "no_jd": false,
+   "degree": "计算机科学、人工智能、信息安全、网络空间安全、数学等相关专业本科及以上学历（必需）"
+  },
+  {
    "id": "Tencent:2070404304531013632",
    "org": "Tencent",
    "title": "微信安全-大模型安全工程师",
@@ -130649,30 +130697,6 @@
    "summary": "主导大模型内容安全风控的整体策略规划与安全体系建设，制定模型安全准入规范与基线标准。同时负责安全攻防能力建设、大模型架构安全方案设计，以及策略从验证到全量上线的全生命周期管理。",
    "no_jd": false,
    "degree": "计算机科学、人工智能、信息安全、网络空间安全、数学等相关专业硕士及以上学历（必需）"
-  },
-  {
-   "id": "Tencent:2070404306368118784",
-   "org": "Tencent",
-   "title": "微信安全-大模型安全工程师",
-   "url": "https://careers.tencent.com/jobdesc.html?postId=2070404306368118784",
-   "location": "广州, 中国",
-   "grade": "",
-   "unit": "WXG · WXG公共",
-   "posted": "2026-11-25",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "eng",
-   "kind": "",
-   "regions": [
-    "china"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-21T03:16:23Z",
-   "title_zh": "",
-   "yoe": "两年以上工作经验",
-   "summary": "参与大模型内容安全风控策略的研发、调优与上线运营，并研究提示词注入、数据投毒等攻防手段。同时参与自动化红队评测体系建设，以及 Agent 调用链路安全等方案落地。",
-   "no_jd": false,
-   "degree": "计算机科学、人工智能、信息安全、网络空间安全、数学等相关专业本科及以上学历（必需）"
   },
   {
    "id": "Tencent:2092893584964628480",
@@ -130987,30 +131011,6 @@
    "degree": "本科及以上学历，计算机相关专业（必需）"
   },
   {
-   "id": "Tencent:2080545048625332224",
-   "org": "Tencent",
-   "title": "AI搜索引擎研发专家/工程师（上海/深圳/北京）",
-   "url": "https://careers.tencent.com/jobdesc.html?postId=2080545048625332224",
-   "location": "上海, 中国",
-   "grade": "",
-   "unit": "TEG · 技术 · 云架构平台",
-   "posted": "2026-11-23",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "eng",
-   "kind": "",
-   "regions": [
-    "china"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-21T03:16:23Z",
-   "title_zh": "",
-   "yoe": "一年以上工作经验",
-   "summary": "负责云存储多模态数据检索与漏斗系统的设计研发，包括索引结构、查询性能优化及离线到在线索引的同步机制。同时构建高可用搜索框架，完善监控告警、全链路追踪与容灾备份能力。",
-   "no_jd": false,
-   "degree": "本科及以上学历（必需）"
-  },
-  {
    "id": "Tencent:2080544639538081792",
    "org": "Tencent",
    "title": "AI大模型架构师",
@@ -131033,6 +131033,30 @@
    "summary": "负责公司大模型（LLM/VLM/MoE等）的整体技术架构规划，优化千亿、万亿参数模型的分布式训练与推理全流程。同时规划AI基础设施（芯片、存储、通信）及大模型训练、推理的全流程方案。",
    "no_jd": false,
    "degree": ""
+  },
+  {
+   "id": "Tencent:2080545048625332224",
+   "org": "Tencent",
+   "title": "AI搜索引擎研发专家/工程师（上海/深圳/北京）",
+   "url": "https://careers.tencent.com/jobdesc.html?postId=2080545048625332224",
+   "location": "上海, 中国",
+   "grade": "",
+   "unit": "TEG · 技术 · 云架构平台",
+   "posted": "2026-11-23",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "eng",
+   "kind": "",
+   "regions": [
+    "china"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-21T03:16:23Z",
+   "title_zh": "",
+   "yoe": "一年以上工作经验",
+   "summary": "负责云存储多模态数据检索与漏斗系统的设计研发，包括索引结构、查询性能优化及离线到在线索引的同步机制。同时构建高可用搜索框架，完善监控告警、全链路追踪与容灾备份能力。",
+   "no_jd": false,
+   "degree": "本科及以上学历（必需）"
   },
   {
    "id": "Tencent:2092149612814184448",
