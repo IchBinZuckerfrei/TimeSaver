@@ -254,7 +254,8 @@ h1 { margin: 0; font-size: clamp(25px, 3.4vw, 34px); line-height: 1.12; font-wei
   .band { padding: 22px 0 66px; }
   .globe { width: 250px; height: 250px; right: -80px; top: -60px; }
   .top { flex-direction: column; }
-  .stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 18px; }
+  /* five quick filters: 3 + 2 */
+  .stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 18px; }
   .stat { min-width: 0; padding: 9px 12px 10px; }
   .stat b { font-size: 22px; }
   .stat.static { display: none; }
