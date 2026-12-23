@@ -5,8 +5,8 @@ Everything runs on the user's Mac; GitHub only hosts the results (no Actions wor
 Sources: one module per organization in `scraper/sources/` (`ORG` + `fetch()`, optional
 `describe(job)`; shared adapters in `scraper/common.py`); `python3 -m scraper.run who unicef` tests a
 few modules without writing files. Postings the user finds outside those career sites (e.g. a call on
-an organization's own page) go by hand into `scraper/extra.json`. Driver postings and postings based
-only in India are left out (`run.wanted`; the India rule is `aijobs/roles.india_only`, shared by both tabs).
+an organization's own page) go by hand into `scraper/extra.json`. Driver postings, UN DESA internships and
+postings based only in India are left out (`run.wanted`; the India rule is `aijobs/roles.india_only`, shared by both tabs).
 Where an org states a closing date but no time, its module may set `DEADLINE_TZ` (the user's rule:
 UNHCR → Geneva); `run.zone_deadline` then sets `deadline_at` to 23:59 there and `deadline_assumed`.
 

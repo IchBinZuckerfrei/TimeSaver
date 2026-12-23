@@ -28,11 +28,18 @@ EXTRA = Path(__file__).resolve().parent / "extra.json"
 # postings the user doesn't want listed (by title): drivers, incl. Driver/Clerk and Spanish/French/Portuguese
 UNWANTED = re.compile(r"(?i)\bdrivers?\b(?! of\b)|\bchofer|\bmotorista|\bconduct(or|ora|or\(a\)) vehicular|"
                       r"\bchauffeur")
+# nor UN DESA internships (UN Careers gives the department as unit; grade "Intern")
+DESA = re.compile(r"(?i)\beconomic and social affairs\b|\bDESA\b")
+INTERN = re.compile(r"(?i)\bintern(ship)?s?\b")
 
 
 def wanted(j: dict) -> bool:
-    """Not a driver posting, and not based only in India (the user asked for both)."""
-    return not UNWANTED.search(j.get("title") or "") and not india_only(j.get("location") or "")
+    """Not a driver posting, not a UN DESA internship, and not based only in India (the user asked
+    for all three)."""
+    desa_intern = (DESA.search(j.get("unit") or "")
+                   and (INTERN.search(j.get("title") or "") or INTERN.search(j.get("grade") or "")))
+    return (not UNWANTED.search(j.get("title") or "") and not desa_intern
+            and not india_only(j.get("location") or ""))
 
 
 def extras() -> list:
