@@ -9,7 +9,8 @@ aijobs/run.py calls select(org, jobs) on every source's fetch() result. A postin
     customer-facing technical roles (SOLUTIONS_ENG), which get their own tracks, and
   - it is not a corporate support function (SUPPORT: finance, HR, recruiting, facilities,
     data-center build-out, IT ...), which AI labs post in large numbers, nor hardware (HARDWARE),
-  - and it is not an internship (INTERN).
+  - it is not an internship (INTERN),
+  - and it is not based only in India (india_only).
 Each kept posting gets track (see TRACKS), kind ("program" for fellowships, residencies and
 rotational programs, or "") and regions (see REGIONS).
 Chinese titles (ByteDance China, Tencent) have their own patterns (ZH_*), applied to the role
@@ -178,6 +179,23 @@ REGIONS = [
 ]
 REGIONS = [(name, re.compile(rx)) for name, rx in REGIONS]
 
+# Postings based only in India are left out (user's rule, 2026-12-23); one open in India and
+# elsewhere stays. Amazon writes India as "IND" ("Andhra Pradesh, IND").
+INDIA = re.compile(r"(?i)\bIndia\b|\bIND\b|Bengaluru|Bangalore|Hyderabad|\bPune\b|Chennai|Mumbai|"
+                   r"Gurgaon|Gurugram|\bDelhi\b|Noida|Kolkata|Ahmedabad|Kochi|Thiruvananthapuram|"
+                   r"Coimbatore|Jaipur|Chandigarh|Indore|Mysuru|Mysore|Karnataka|Telangana|"
+                   r"Maharashtra|Tamil Nadu|Haryana|Kerala|Andhra Pradesh|Uttar Pradesh|"
+                   r"印度|班加罗尔|海得拉巴|孟买|新德里")
+PLACES = re.compile(r"\s*(?:;|\||/|\n| or | and |、)\s*")
+
+
+def india_only(location: str) -> bool:
+    """Every place named is in India ("Bengaluru; Hyderabad", "Remote; India"); a bare "Remote"
+    names no place."""
+    parts = [p for p in PLACES.split(location or "")
+             if p.strip() and not re.fullmatch(r"(?i)\s*remote\s*", p)]
+    return bool(parts) and all(INDIA.search(p) for p in parts)
+
 
 def is_zh(title: str) -> bool:
     return bool(re.search(r"[\u4e00-\u9fff]", title))
@@ -285,7 +303,7 @@ def select(org: str, jobs: list) -> list:
     for j in jobs:
         kind = j["title"] + " " + j.get("grade", "")
         if not is_ai(org, j) or is_swe(j["title"], j.get("unit") or "") or is_support(j) \
-                or INTERN.search(kind):
+                or INTERN.search(kind) or india_only(j.get("location") or ""):
             continue
         j["track"] = track(j["title"])
         j["kind"] = "program" if PROGRAM.search(kind) else ""

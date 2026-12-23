@@ -1,10 +1,11 @@
-"""Rystad Energy - energy research and analytics; Workable (apply.workable.com/rystad-energy).
-Watch list: not an AI company, so only postings naming AI in the title or team are kept."""
+"""Rystad Energy - energy research and analytics; Scalis job board (rystadenergy.scalis.ai/jobs,
+linked from rystadenergy.com/career). Its older Workable board (apply.workable.com/rystad-energy)
+lists only some of the postings. Watch list."""
+from aijobs.boards import scalis
 from scraper.boards import roles
-from scraper.common import workable
 
 ORG = "Rystad Energy"
 
 
 def fetch():
-    return roles(ORG, workable(ORG, "rystad-energy"))
+    return roles(ORG, scalis(ORG, "rystadenergy.scalis.ai"))

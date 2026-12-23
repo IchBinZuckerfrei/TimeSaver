@@ -1,7 +1,9 @@
 """Ashby with pay ranges. scraper/boards.ashby() doesn't request compensation and
 scraper.common.job() has no pay field, so OpenAI's board is read here; the rest of the posting
-is built the same way. Also SmartRecruiters, Gem, Rippling's ATS, Homerun, Comeet, Deel's ATS and
-ByteDance's own hiring system (jobs.bytedance.com, lifeattiktok.com)."""
+is built the same way. Also SmartRecruiters, Gem, Rippling's ATS, Homerun, Comeet, Deel's ATS,
+Scalis and ByteDance's own hiring system (jobs.bytedance.com, lifeattiktok.com)."""
+import json
+import re
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 
@@ -242,4 +244,51 @@ def bytedance_ats(org: str, host: str, site: str, url: str, lang: str = "en-US",
                            posted=iso_date(datetime.fromtimestamp(ts / 1000, timezone.utc).isoformat()) if ts else "",
                            description="\n\n".join(x for x in (p.get("description"), p.get("requirement")) if x)))
         offset += len(posts)
+    return out
+
+
+# country codes in Scalis locations; roles.REGIONS reads names (a bare "IN" would be Indiana)
+COUNTRIES = {"US": "United States", "CA": "Canada", "GB": "United Kingdom", "NO": "Norway",
+             "DE": "Germany", "FR": "France", "NL": "Netherlands", "ES": "Spain", "IT": "Italy",
+             "IN": "India", "SG": "Singapore", "MY": "Malaysia", "ID": "Indonesia",
+             "TH": "Thailand", "JP": "Japan", "KR": "Korea", "CN": "China", "AU": "Australia",
+             "AE": "UAE", "SA": "Saudi Arabia", "QA": "Qatar", "BR": "Brazil", "MX": "Mexico",
+             "ZA": "South Africa"}
+_RSC = re.compile(r'self\.__next_f\.push\(\[1,"((?:[^"\\]|\\.)*)"\]\)')
+
+
+def scalis(org: str, host: str, limit: int = 50) -> list:
+    """Scalis job board (<company>.scalis.ai/jobs): a server-rendered Next.js page whose React
+    payload (self.__next_f.push chunks) holds the search results as JobSearchResultType objects.
+    Paged with page/limit. The description there is a reference into the payload, so the job page
+    is read for it (page_describe)."""
+    out, seen, dec = [], set(), json.JSONDecoder()
+    for page in range(1, 41):
+        r = session.get("https://%s/jobs" % host, params={"page": page, "limit": limit},
+                        timeout=TIMEOUT)
+        r.raise_for_status()
+        rsc = "".join(json.loads('"%s"' % c) for c in _RSC.findall(r.text))
+        new = 0
+        for m in re.finditer(r'\{"__typename":"JobSearchResultType"', rsc):
+            o, _ = dec.raw_decode(rsc, m.start())
+            if o.get("id") in seen:
+                continue
+            seen.add(o.get("id"))
+            new += 1
+            locs = ["%s, %s" % (l.get("city") or l.get("state") or "",
+                                COUNTRIES.get(l.get("country") or "", l.get("country") or ""))
+                    for l in o.get("locations") or []]
+            loc = "; ".join(x.strip(", ") for x in locs if x.strip(", "))
+            if o.get("workplace") == "REMOTE":
+                loc += " (remote)"
+            kind = (o.get("employment") or "").replace("_", "-").capitalize()
+            desc = o.get("descriptionHtml") or o.get("description") or ""
+            if desc.startswith("$"):  # a reference into the React payload ("$79"): the job page
+                desc = ""             # is server-rendered, so the default page_describe reads it
+            out.append(job(org, str(o["id"]), (o.get("title") or "").strip(), o.get("url") or "",
+                           location=loc, grade=kind, unit=o.get("department") or "",
+                           posted=iso_date(o.get("postedAt") or ""),
+                           description=desc))
+        if new < limit:
+            return out
     return out

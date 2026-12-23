@@ -5,7 +5,7 @@ AI roles at big tech companies and all roles at AI labs and the other watch-list
 until 2026-12-23; `docs/ai/`, data in `docs/ai/data/`). Same pipeline as `scraper/`
 (international organizations): `aijobs/{run,details,translate,pending,daily}.py` are adapted copies;
 `scraper.common`, `scraper.boards` and `scraper.llm` are imported, not copied (`aijobs/boards.py`
-adds Ashby pay ranges, SmartRecruiters, Gem, Rippling's ATS, Homerun, Comeet, Deel's ATS and
+adds Ashby pay ranges, SmartRecruiters, Gem, Rippling's ATS, Homerun, Comeet, Deel's ATS, Scalis and
 ByteDance's hiring system, which Feishu Hire 飞书招聘 also runs).
 
 Sources: one module per company in `aijobs/sources/`: OpenAI, Anthropic, Google DeepMind, Google,
@@ -27,8 +27,9 @@ Genspark's board lists only sales and go-to-market roles (its own careers page a
 No public listing (checked 2026-12-21): Decart (Amazon took its team), Glov (now Gengage), Roze,
 Flapping Airplanes, Core Automation, Flourish, Arda, Essential AI (team joined NVIDIA),
 Intelligent Machines, Standard Intelligence, EquiLibre, Corma, Sooth Labs, Revolution Labs
-(insolvent); Project Prometheus (prometheus.ai) answers a Vercel checkpoint (429). Same-name boards that belong to other companies: Ashby `magic`
-(Loyalist), `merge` (Merge API), `vastai` (Vast.ai, not Tripo's VAST), Greenhouse `flourish`.
+(insolvent); Project Prometheus (prometheus.ai) answers a Vercel checkpoint (429). Same-name
+boards that belong to other companies: Ashby `magic` (Loyalist), `merge` (Merge API), `vastai`
+(Vast.ai, not Tripo's VAST), Greenhouse `flourish`.
 Google and DeepMind share one read of Google Careers (`aijobs/google_careers.py`).
 Not covered: Meta (metacareers.com answers 400 to non-browser requests), NVIDIA (Workday 429) and
 QuantumBlack (McKinsey's careers site resets non-browser connections). Rippling's ATS API answered
@@ -38,11 +39,11 @@ No bot-protection workarounds.
 ## What counts as an AI job (`aijobs/roles.py`)
 
 `roles.select()` keeps every watch-list posting and big-tech postings naming AI in the title or
-team, drops software engineering (titles saying Software / SDE / SWE / Developer, and other engineering
-except ML / research / applied-AI engineering and customer-facing solutions roles; "Member of
-Technical Staff, Post-Training" is judged by its specialty like "Post-Training Engineer",
-`roles.as_engineer()`, and a bare "Member of Technical Staff" is engineering), corporate
-support functions and hardware. Chinese titles (ByteDance China, Tencent) have their own `ZH_*`
+team, drops software engineering (titles saying Software / SDE / SWE / Developer, and other
+engineering except ML / research / applied-AI engineering and customer-facing solutions roles;
+"Member of Technical Staff, Post-Training" is judged by its specialty like "Post-Training
+Engineer", `roles.as_engineer()`, and a bare "Member of Technical Staff" is engineering),
+corporate support functions and hardware. Chinese titles (ByteDance China, Tencent) have their own `ZH_*`
 patterns, applied to the role part of the title without the team names around it (`roles.role()`:
 "微信搜索-AI Infra 工程师-大模型推理方向" → "AI Infra 工程师"); ByteDance's own job categories
 (研发 · 后端/前端/客户端/测试/运维) count as software engineering (`SWE_UNIT`). Each job gets
@@ -52,7 +53,9 @@ apac, other) for the site's filters. After changing rules, re-run `python3 -m ai
 extras are cached by job id, so only new postings cost calls).
 
 **Internships** (intern, internship, student researcher, co-op, apprentice, 实习) are left out
-(user's rule, `roles.INTERN`); fellowships, residencies and rotational programs stay.
+(user's rule, `roles.INTERN`); fellowships, residencies and rotational programs stay. Postings based
+**only in India** are left out too (user's rule, `roles.india_only()`: every place named is in
+India; "United States; India" stays).
 
 Postings whose JD **requires a PhD** (or being a PhD student) with no alternative are left out
 (user's rule): `roles.phd_required()` reads the Chinese `degree` text from the Claude extras
