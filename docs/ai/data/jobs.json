@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-23T06:22:15Z",
+ "updated": "2026-12-23T06:29:23Z",
  "sources": {
   "Aaru": {
    "ok": true,
    "error": null,
    "count": 26,
    "fetched": 38,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Adaption Labs": {
@@ -15,8 +15,8 @@
    "error": null,
    "count": 6,
    "fetched": 10,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "AfterQuery": {
@@ -24,8 +24,8 @@
    "error": null,
    "count": 26,
    "fetched": 41,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 2
   },
   "AGI Inc": {
@@ -33,8 +33,8 @@
    "error": null,
    "count": 3,
    "fetched": 5,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "AI21 Labs": {
@@ -42,8 +42,8 @@
    "error": null,
    "count": 3,
    "fetched": 3,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Aire": {
@@ -51,17 +51,17 @@
    "error": null,
    "count": 0,
    "fetched": 1,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Amazon": {
    "ok": true,
    "error": null,
    "count": 736,
-   "fetched": 6703,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "fetched": 6704,
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 48
   },
   "AMI Labs": {
@@ -69,8 +69,8 @@
    "error": null,
    "count": 5,
    "fetched": 9,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Anduril": {
@@ -78,8 +78,8 @@
    "error": null,
    "count": 715,
    "fetched": 2651,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 7
   },
   "Anthropic": {
@@ -87,8 +87,8 @@
    "error": null,
    "count": 449,
    "fetched": 735,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 10
   },
   "Apple": {
@@ -96,8 +96,8 @@
    "error": null,
    "count": 67,
    "fetched": 255,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 1
   },
   "Applied Compute": {
@@ -105,8 +105,8 @@
    "error": null,
    "count": 22,
    "fetched": 29,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Applied Intuition": {
@@ -114,8 +114,8 @@
    "error": null,
    "count": 83,
    "fetched": 240,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 2
   },
   "Arcee AI": {
@@ -123,8 +123,8 @@
    "error": null,
    "count": 0,
    "fetched": 0,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Axiom Math": {
@@ -132,8 +132,8 @@
    "error": null,
    "count": 0,
    "fetched": 3,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Baba": {
@@ -141,8 +141,8 @@
    "error": null,
    "count": 11,
    "fetched": 15,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Basecamp Research": {
@@ -150,8 +150,8 @@
    "error": null,
    "count": 6,
    "fetched": 10,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Baseten": {
@@ -159,8 +159,8 @@
    "error": null,
    "count": 62,
    "fetched": 115,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Bolt": {
@@ -168,8 +168,8 @@
    "error": null,
    "count": 2,
    "fetched": 2,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "ByteDance": {
@@ -177,8 +177,8 @@
    "error": null,
    "count": 1565,
    "fetched": 10667,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 74
   },
   "Canva": {
@@ -186,8 +186,8 @@
    "error": null,
    "count": 32,
    "fetched": 36,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Cartesia": {
@@ -195,8 +195,8 @@
    "error": null,
    "count": 14,
    "fetched": 22,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 1
   },
   "Chai Discovery": {
@@ -204,8 +204,8 @@
    "error": null,
    "count": 16,
    "fetched": 24,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "ClickHouse": {
@@ -213,8 +213,8 @@
    "error": null,
    "count": 102,
    "fetched": 229,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Cognition": {
@@ -222,8 +222,8 @@
    "error": null,
    "count": 142,
    "fetched": 187,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 1
   },
   "Cohere": {
@@ -231,8 +231,8 @@
    "error": null,
    "count": 102,
    "fetched": 137,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Crusoe": {
@@ -240,8 +240,8 @@
    "error": null,
    "count": 79,
    "fetched": 241,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "CuspAI": {
@@ -249,8 +249,8 @@
    "error": null,
    "count": 19,
    "fetched": 25,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 1
   },
   "Databricks": {
@@ -258,8 +258,8 @@
    "error": null,
    "count": 496,
    "fetched": 727,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 3
   },
   "Deel": {
@@ -267,8 +267,8 @@
    "error": null,
    "count": 148,
    "fetched": 220,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 2
   },
   "Google DeepMind": {
@@ -276,8 +276,8 @@
    "error": null,
    "count": 102,
    "fetched": 127,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Discord": {
@@ -285,8 +285,8 @@
    "error": null,
    "count": 14,
    "fetched": 27,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "DiscoveryLoop": {
@@ -294,8 +294,8 @@
    "error": null,
    "count": 0,
    "fetched": 1,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "doubleAI": {
@@ -303,8 +303,8 @@
    "error": null,
    "count": 2,
    "fetched": 4,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Dream Labs": {
@@ -312,8 +312,8 @@
    "error": null,
    "count": 4,
    "fetched": 9,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Edison Scientific": {
@@ -321,8 +321,8 @@
    "error": null,
    "count": 13,
    "fetched": 28,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 1
   },
   "Eka Robotics": {
@@ -330,8 +330,8 @@
    "error": null,
    "count": 4,
    "fetched": 14,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "ElevenLabs": {
@@ -339,8 +339,8 @@
    "error": null,
    "count": 41,
    "fetched": 74,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Elorian": {
@@ -348,8 +348,8 @@
    "error": null,
    "count": 5,
    "fetched": 10,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 1
   },
   "Embo": {
@@ -357,8 +357,8 @@
    "error": null,
    "count": 4,
    "fetched": 8,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Emulate": {
@@ -366,8 +366,8 @@
    "error": null,
    "count": 0,
    "fetched": 0,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Engram": {
@@ -375,8 +375,8 @@
    "error": null,
    "count": 1,
    "fetched": 6,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Erebor": {
@@ -384,8 +384,8 @@
    "error": null,
    "count": 0,
    "fetched": 0,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "EvolutionaryScale": {
@@ -393,8 +393,8 @@
    "error": null,
    "count": 4,
    "fetched": 7,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "fal": {
@@ -402,8 +402,8 @@
    "error": null,
    "count": 34,
    "fetched": 55,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 1
   },
   "Fireworks AI": {
@@ -411,8 +411,8 @@
    "error": null,
    "count": 59,
    "fetched": 100,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 1
   },
   "Fluidstack": {
@@ -420,8 +420,8 @@
    "error": null,
    "count": 71,
    "fetched": 219,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Forus": {
@@ -429,8 +429,8 @@
    "error": null,
    "count": 34,
    "fetched": 53,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 1
   },
   "Fundamental": {
@@ -438,8 +438,8 @@
    "error": null,
    "count": 13,
    "fetched": 18,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Fundamental Research Labs": {
@@ -447,8 +447,8 @@
    "error": null,
    "count": 6,
    "fetched": 6,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "General Intuition": {
@@ -456,8 +456,8 @@
    "error": null,
    "count": 1,
    "fetched": 6,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Generalist AI": {
@@ -465,8 +465,8 @@
    "error": null,
    "count": 16,
    "fetched": 35,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 2
   },
   "Genesis AI": {
@@ -474,8 +474,8 @@
    "error": null,
    "count": 23,
    "fetched": 66,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Genspark": {
@@ -483,8 +483,8 @@
    "error": null,
    "count": 8,
    "fetched": 9,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Goodfire": {
@@ -492,8 +492,8 @@
    "error": null,
    "count": 10,
    "fetched": 16,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Google": {
@@ -501,8 +501,8 @@
    "error": null,
    "count": 260,
    "fetched": 2403,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 2
   },
   "Gradium": {
@@ -510,8 +510,8 @@
    "error": null,
    "count": 4,
    "fetched": 6,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Gray Swan AI": {
@@ -519,8 +519,8 @@
    "error": null,
    "count": 9,
    "fetched": 17,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "H Company": {
@@ -528,8 +528,8 @@
    "error": null,
    "count": 20,
    "fetched": 25,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Hark": {
@@ -537,8 +537,8 @@
    "error": null,
    "count": 32,
    "fetched": 76,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Harmonic": {
@@ -546,8 +546,8 @@
    "error": null,
    "count": 5,
    "fetched": 13,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Harvey": {
@@ -555,8 +555,8 @@
    "error": null,
    "count": 167,
    "fetched": 322,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 1
   },
   "Higgsfield": {
@@ -564,8 +564,8 @@
    "error": null,
    "count": 63,
    "fetched": 100,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 1
   },
   "Humans&": {
@@ -573,8 +573,8 @@
    "error": null,
    "count": 0,
    "fetched": 2,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Imbue": {
@@ -582,8 +582,8 @@
    "error": null,
    "count": 2,
    "fetched": 3,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Inception Labs": {
@@ -591,8 +591,8 @@
    "error": null,
    "count": 5,
    "fetched": 8,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Ineffable Intelligence": {
@@ -600,8 +600,8 @@
    "error": null,
    "count": 1,
    "fetched": 4,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Inflection AI": {
@@ -609,8 +609,8 @@
    "error": null,
    "count": 2,
    "fetched": 4,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Inherent": {
@@ -618,8 +618,8 @@
    "error": null,
    "count": 0,
    "fetched": 0,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Isara": {
@@ -627,8 +627,8 @@
    "error": null,
    "count": 0,
    "fetched": 0,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Isomorphic Labs": {
@@ -636,8 +636,8 @@
    "error": null,
    "count": 27,
    "fetched": 37,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 2
   },
   "Kyutai": {
@@ -645,8 +645,8 @@
    "error": null,
    "count": 1,
    "fetched": 1,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "LatchBio": {
@@ -654,8 +654,8 @@
    "error": null,
    "count": 24,
    "fetched": 53,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 4
   },
   "Legora": {
@@ -663,8 +663,8 @@
    "error": null,
    "count": 175,
    "fetched": 315,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 1
   },
   "Lila Sciences": {
@@ -672,8 +672,8 @@
    "error": null,
    "count": 54,
    "fetched": 94,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 5
   },
   "Liquid AI": {
@@ -681,8 +681,8 @@
    "error": null,
    "count": 14,
    "fetched": 21,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Longrun": {
@@ -690,8 +690,8 @@
    "error": null,
    "count": 4,
    "fetched": 6,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Luma AI": {
@@ -699,8 +699,8 @@
    "error": null,
    "count": 9,
    "fetched": 11,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Mercor": {
@@ -708,8 +708,8 @@
    "error": null,
    "count": 43,
    "fetched": 96,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Merge Labs": {
@@ -717,8 +717,8 @@
    "error": null,
    "count": 22,
    "fetched": 31,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 2
   },
   "Microsoft": {
@@ -726,8 +726,8 @@
    "error": null,
    "count": 217,
    "fetched": 1996,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 1
   },
   "Midjourney": {
@@ -735,8 +735,8 @@
    "error": null,
    "count": 4,
    "fetched": 10,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Mind Robotics": {
@@ -744,8 +744,8 @@
    "error": null,
    "count": 12,
    "fetched": 34,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Mirendil": {
@@ -753,8 +753,8 @@
    "error": null,
    "count": 8,
    "fetched": 19,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Mistral AI": {
@@ -762,8 +762,8 @@
    "error": null,
    "count": 199,
    "fetched": 288,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 3
   },
   "Modal": {
@@ -771,8 +771,8 @@
    "error": null,
    "count": 38,
    "fetched": 71,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 1
   },
   "Modular": {
@@ -780,8 +780,8 @@
    "error": null,
    "count": 8,
    "fetched": 19,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Ndea": {
@@ -789,8 +789,8 @@
    "error": null,
    "count": 1,
    "fetched": 2,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "NewLimit": {
@@ -798,8 +798,8 @@
    "error": null,
    "count": 12,
    "fetched": 13,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Notion": {
@@ -807,8 +807,8 @@
    "error": null,
    "count": 105,
    "fetched": 174,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Nous Research": {
@@ -816,17 +816,17 @@
    "error": null,
    "count": 5,
    "fetched": 12,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
-   "phd": 0
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
+   "phd": 1
   },
   "Nscale": {
    "ok": true,
    "error": null,
    "count": 93,
    "fetched": 177,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 2
   },
   "Odyssey": {
@@ -834,8 +834,8 @@
    "error": null,
    "count": 13,
    "fetched": 26,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "OpenAI": {
@@ -843,8 +843,8 @@
    "error": null,
    "count": 522,
    "fetched": 892,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "OpenArt": {
@@ -852,8 +852,8 @@
    "error": null,
    "count": 23,
    "fetched": 33,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "OpenEvidence": {
@@ -861,8 +861,8 @@
    "error": null,
    "count": 0,
    "fetched": 0,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Outset": {
@@ -870,8 +870,8 @@
    "error": null,
    "count": 25,
    "fetched": 31,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Panthalassa": {
@@ -879,8 +879,8 @@
    "error": null,
    "count": 13,
    "fetched": 55,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 1
   },
   "Peec AI": {
@@ -888,8 +888,8 @@
    "error": null,
    "count": 20,
    "fetched": 35,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Periodic Labs": {
@@ -897,17 +897,17 @@
    "error": null,
    "count": 11,
    "fetched": 27,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
-   "phd": 0
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
+   "phd": 2
   },
   "Perplexity": {
    "ok": true,
    "error": null,
    "count": 67,
    "fetched": 148,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Physical Intelligence": {
@@ -915,8 +915,8 @@
    "error": null,
    "count": 11,
    "fetched": 40,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Physical Superintelligence": {
@@ -924,8 +924,8 @@
    "error": null,
    "count": 5,
    "fetched": 8,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Pika": {
@@ -933,8 +933,8 @@
    "error": null,
    "count": 5,
    "fetched": 12,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Poetiq": {
@@ -942,8 +942,8 @@
    "error": null,
    "count": 1,
    "fetched": 2,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Poolside": {
@@ -951,8 +951,8 @@
    "error": null,
    "count": 1,
    "fetched": 3,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Prime Intellect": {
@@ -960,8 +960,8 @@
    "error": null,
    "count": 21,
    "fetched": 33,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Radical Numerics": {
@@ -969,8 +969,8 @@
    "error": null,
    "count": 8,
    "fetched": 18,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Ramp": {
@@ -978,8 +978,8 @@
    "error": null,
    "count": 124,
    "fetched": 180,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Recursive Superintelligence": {
@@ -987,8 +987,8 @@
    "error": null,
    "count": 4,
    "fetched": 7,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Reflection AI": {
@@ -996,17 +996,17 @@
    "error": null,
    "count": 23,
    "fetched": 40,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
-   "phd": 0
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
+   "phd": 1
   },
   "Reka": {
    "ok": true,
    "error": null,
    "count": 3,
    "fetched": 3,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Retell AI": {
@@ -1014,8 +1014,8 @@
    "error": null,
    "count": 3,
    "fetched": 5,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Rhoda AI": {
@@ -1023,8 +1023,8 @@
    "error": null,
    "count": 18,
    "fetched": 44,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Ripple": {
@@ -1032,8 +1032,8 @@
    "error": null,
    "count": 40,
    "fetched": 95,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Rippling": {
@@ -1041,8 +1041,8 @@
    "error": null,
    "count": 195,
    "fetched": 429,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "River AI": {
@@ -1050,8 +1050,8 @@
    "error": null,
    "count": 8,
    "fetched": 22,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Rogo": {
@@ -1059,8 +1059,8 @@
    "error": null,
    "count": 73,
    "fetched": 97,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Runway": {
@@ -1068,8 +1068,8 @@
    "error": null,
    "count": 19,
    "fetched": 23,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Rystad Energy": {
@@ -1077,8 +1077,8 @@
    "error": null,
    "count": 4,
    "fetched": 6,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Sakana AI": {
@@ -1086,8 +1086,8 @@
    "error": null,
    "count": 49,
    "fetched": 72,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Sarvam AI": {
@@ -1095,8 +1095,8 @@
    "error": null,
    "count": 1,
    "fetched": 47,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Scale AI": {
@@ -1104,8 +1104,8 @@
    "error": null,
    "count": 85,
    "fetched": 151,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Scaled Cognition": {
@@ -1113,8 +1113,8 @@
    "error": null,
    "count": 3,
    "fetched": 5,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Serval": {
@@ -1122,8 +1122,8 @@
    "error": null,
    "count": 51,
    "fetched": 78,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Sierra": {
@@ -1131,8 +1131,8 @@
    "error": null,
    "count": 122,
    "fetched": 194,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Simile": {
@@ -1140,8 +1140,8 @@
    "error": null,
    "count": 11,
    "fetched": 18,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Skild AI": {
@@ -1149,8 +1149,8 @@
    "error": null,
    "count": 14,
    "fetched": 56,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "SSI": {
@@ -1158,8 +1158,8 @@
    "error": null,
    "count": 0,
    "fetched": 0,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Stability AI": {
@@ -1167,8 +1167,8 @@
    "error": null,
    "count": 1,
    "fetched": 5,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Stripe": {
@@ -1176,8 +1176,8 @@
    "error": null,
    "count": 484,
    "fetched": 727,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Subquadratic": {
@@ -1185,8 +1185,8 @@
    "error": null,
    "count": 2,
    "fetched": 4,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Suno": {
@@ -1194,8 +1194,8 @@
    "error": null,
    "count": 18,
    "fetched": 44,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Superhuman": {
@@ -1203,8 +1203,8 @@
    "error": null,
    "count": 34,
    "fetched": 69,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 2
   },
   "Surge AI": {
@@ -1212,8 +1212,8 @@
    "error": null,
    "count": 22,
    "fetched": 35,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Taste Labs": {
@@ -1221,17 +1221,17 @@
    "error": null,
    "count": 3,
    "fetched": 5,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Tencent": {
    "ok": true,
    "error": null,
    "count": 323,
-   "fetched": 1924,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "fetched": 1925,
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 16
   },
   "TensorWave": {
@@ -1239,8 +1239,8 @@
    "error": null,
    "count": 12,
    "fetched": 47,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Tessera Labs": {
@@ -1248,8 +1248,8 @@
    "error": null,
    "count": 16,
    "fetched": 31,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Thinking Machines Lab": {
@@ -1257,8 +1257,8 @@
    "error": null,
    "count": 27,
    "fetched": 54,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "TikTok": {
@@ -1266,8 +1266,8 @@
    "error": null,
    "count": 251,
    "fetched": 3522,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 54
   },
   "Together AI": {
@@ -1275,8 +1275,8 @@
    "error": null,
    "count": 38,
    "fetched": 81,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Tripo AI": {
@@ -1284,8 +1284,8 @@
    "error": null,
    "count": 14,
    "fetched": 20,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Typesafe": {
@@ -1293,8 +1293,8 @@
    "error": null,
    "count": 13,
    "fetched": 19,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Unconventional AI": {
@@ -1302,8 +1302,8 @@
    "error": null,
    "count": 6,
    "fetched": 32,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "VAST Data": {
@@ -1311,8 +1311,8 @@
    "error": null,
    "count": 150,
    "fetched": 270,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Veeda AI": {
@@ -1320,8 +1320,8 @@
    "error": null,
    "count": 5,
    "fetched": 15,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Verda": {
@@ -1329,8 +1329,8 @@
    "error": null,
    "count": 17,
    "fetched": 37,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Warp Sciences": {
@@ -1338,8 +1338,8 @@
    "error": null,
    "count": 8,
    "fetched": 15,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Waymo": {
@@ -1347,8 +1347,8 @@
    "error": null,
    "count": 120,
    "fetched": 309,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 2
   },
   "Wispr Flow": {
@@ -1356,8 +1356,8 @@
    "error": null,
    "count": 9,
    "fetched": 32,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "World Labs": {
@@ -1365,8 +1365,8 @@
    "error": null,
    "count": 0,
    "fetched": 0,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Xaira Therapeutics": {
@@ -1374,8 +1374,8 @@
    "error": null,
    "count": 7,
    "fetched": 7,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   },
   "Zyphra": {
@@ -1383,8 +1383,8 @@
    "error": null,
    "count": 10,
    "fetched": 16,
-   "checked": "2026-12-23T06:22:15Z",
-   "last_ok": "2026-12-23T06:22:15Z",
+   "checked": "2026-12-23T06:29:23Z",
+   "last_ok": "2026-12-23T06:29:23Z",
    "phd": 0
   }
  },
@@ -5809,6 +5809,54 @@
    "degree": ""
   },
   {
+   "id": "Rystad Energy:a956b572-d886-47ed-b994-8e06c8cf68bb",
+   "org": "Rystad Energy",
+   "title": "Market Analyst, Oil & Gas",
+   "url": "https://rystadenergy.scalis.ai/job/a956b572-d886-47ed-b994-8e06c8cf68bb",
+   "location": "Kuala Lumpur, Malaysia",
+   "grade": "Full-time",
+   "unit": "Product",
+   "posted": "2026-12-21",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "data",
+   "kind": "",
+   "regions": [
+    "apac"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-23T03:30:43Z",
+   "title_zh": "市场分析师，石油与天然气",
+   "yoe": "2–5 年相关工作经验",
+   "summary": "负责分析东南亚油气数据并同步至 Rystad 数据库，跟踪重点勘探与生产公司，并对油气资产进行建模与估值。 撰写行业趋势报告，支持外部客户与商业团队，并通过会议和行业活动与运营商、服务公司及政府机构建立联系。",
+   "no_jd": false,
+   "degree": "数学、工程、经济学或油气等数据驱动领域的大学学位（必需）"
+  },
+  {
+   "id": "Rystad Energy:ba55723f-12ae-4630-b2b5-681922742319",
+   "org": "Rystad Energy",
+   "title": "Graduate Management Consultant - Summer 2027",
+   "url": "https://rystadenergy.scalis.ai/job/ba55723f-12ae-4630-b2b5-681922742319",
+   "location": "Singapore",
+   "grade": "Full-time",
+   "unit": "Advisory",
+   "posted": "2026-12-21",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "business",
+   "kind": "",
+   "regions": [
+    "apac"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-23T03:30:43Z",
+   "title_zh": "研究生管理咨询顾问——2027年夏季",
+   "yoe": "",
+   "summary": "作为项目团队成员，承担定量与定性分析工作，形成洞见并支撑结论。 与客户密切合作，协助其制定决策与战略，并根据需要前往客户现场。",
+   "no_jd": false,
+   "degree": "硕士或学士学位（来自知名院校）"
+  },
+  {
    "id": "Rystad Energy:f3078c78-af41-4504-a977-d0f20831aabd",
    "org": "Rystad Energy",
    "title": "Graduate Analyst - Summer 2027",
@@ -5855,54 +5903,6 @@
    "summary": "作为项目团队成员，承担定量与定性分析工作，形成洞见并支撑结论。 与客户密切合作，协助其制定决策与战略，并根据需要前往客户现场。",
    "no_jd": false,
    "degree": "硕士或学士学位（来自知名院校）"
-  },
-  {
-   "id": "Rystad Energy:ba55723f-12ae-4630-b2b5-681922742319",
-   "org": "Rystad Energy",
-   "title": "Graduate Management Consultant - Summer 2027",
-   "url": "https://rystadenergy.scalis.ai/job/ba55723f-12ae-4630-b2b5-681922742319",
-   "location": "Singapore",
-   "grade": "Full-time",
-   "unit": "Advisory",
-   "posted": "2026-12-21",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-23T03:30:43Z",
-   "title_zh": "研究生管理咨询顾问——2027年夏季",
-   "yoe": "",
-   "summary": "作为项目团队成员，承担定量与定性分析工作，形成洞见并支撑结论。 与客户密切合作，协助其制定决策与战略，并根据需要前往客户现场。",
-   "no_jd": false,
-   "degree": "硕士或学士学位（来自知名院校）"
-  },
-  {
-   "id": "Rystad Energy:a956b572-d886-47ed-b994-8e06c8cf68bb",
-   "org": "Rystad Energy",
-   "title": "Market Analyst, Oil & Gas",
-   "url": "https://rystadenergy.scalis.ai/job/a956b572-d886-47ed-b994-8e06c8cf68bb",
-   "location": "Kuala Lumpur, Malaysia",
-   "grade": "Full-time",
-   "unit": "Product",
-   "posted": "2026-12-21",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "data",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-23T03:30:43Z",
-   "title_zh": "市场分析师，石油与天然气",
-   "yoe": "2–5 年相关工作经验",
-   "summary": "负责分析东南亚油气数据并同步至 Rystad 数据库，跟踪重点勘探与生产公司，并对油气资产进行建模与估值。 撰写行业趋势报告，支持外部客户与商业团队，并通过会议和行业活动与运营商、服务公司及政府机构建立联系。",
-   "no_jd": false,
-   "degree": "数学、工程、经济学或油气等数据驱动领域的大学学位（必需）"
   },
   {
    "id": "VAST Data:6D.76F",
@@ -137397,7 +137397,7 @@
   {
    "id": "TikTok:7714248112665168133",
    "org": "TikTok",
-   "title": "AI Data Quality Enforcement Expert - Portuguese Speaking",
+   "title": "AI Data Quality Expert - Portuguese",
    "url": "https://lifeattiktok.com/search/7714248112665168133",
    "location": "Kuala Lumpur",
    "grade": "Regular",
@@ -137412,7 +137412,7 @@
    ],
    "salary": "",
    "first_seen": "2026-12-21T03:16:23Z",
-   "title_zh": "AI数据质量执行专家 - 葡萄牙语",
+   "title_zh": "AI数据质量专家（葡萄牙语）",
    "yoe": "",
    "summary": "负责为基础模型的训练与评测制定并持续迭代数据质量标准、判断规则和验收标准，审核数据输出、发现问题并推动纠错闭环。 同时参与复杂、模糊和边界案例的裁决，将结论沉淀为可复用的判断规则，并跟踪质量指标、分析根因以改进生产流程。",
    "no_jd": false,
@@ -166991,7 +166991,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "产品经理",
    "yoe": "",
-   "summary": "",
+   "summary": "负责推动具体产品实验从想法走向产品市场契合，亲自拥有一个或多个实验并让真实用户尽早使用产品，据此迭代、决定优先级并决定做什么、暂缓什么、放弃什么。 需要把模糊想法转化为工程师可执行的需求，并与ML、推理和工程团队紧密协作。",
    "no_jd": false,
    "degree": ""
   },
@@ -167014,8 +167014,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "战略业务拓展",
-   "yoe": "",
-   "summary": "",
+   "yoe": "10 年以上（科技公司的战略业务拓展或合作伙伴关系）",
+   "summary": "端到端负责大客户交易，从识别和筛选合作伙伴到谈判、签约和交付，对收入结果负责，并谈判包含授权、收入分成、共同开发和路线图承诺的首创协议。 主导与CTO和AI负责人的技术对话，协同工程师开展评估与部署，并把市场反馈带回产品和模型路线图，同时搭建GTM体系。",
    "no_jd": false,
    "degree": ""
   },
@@ -167039,9 +167039,9 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "技术人员 - 机器学习科学家，日语多模态",
    "yoe": "",
-   "summary": "",
+   "summary": "作为专注后训练的机器学习科学家，负责通过监督微调、偏好优化、强化学习和蒸馏等方法提升语言与多模态模型在日语及全球市场的能力，并完整负责实验闭环。 工作内容包括识别模型弱点、构建和筛选高质量训练数据（尤其是日语与领域数据）、设计评估与错误分析，并把成功的方法沉淀为可复用的流程。",
    "no_jd": false,
-   "degree": ""
+   "degree": "无学位要求（学位与论文发表均非必需）"
   },
   {
    "id": "Liquid AI:d799cd9f-a745-487f-8eb9-0822c7c6e746",
@@ -167063,7 +167063,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "技术人员 - 机器学习研究工程师，视觉预训练数据",
    "yoe": "",
-   "summary": "",
+   "summary": "在视觉-语言模型团队中设计图像、视频和文本的训练数据集，决定各类数据的来源、采样比例以及从预训练到中期训练的数据配比演变。 负责获取和筛选图文对、视频文本对及图文交错文档，构建合成数据，并通过小规模消融实验验证数据改动对视觉与语言能力的影响。",
    "no_jd": false,
    "degree": ""
   },
@@ -167086,8 +167086,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "战略业务拓展，生命科学",
-   "yoe": "",
-   "summary": "",
+   "yoe": "10 年以上（制药、生物技术或生命科学技术领域的业务拓展、合作伙伴或企业发展）",
+   "summary": "负责生命科学业务，从识别和筛选制药、生物技术及研究机构合作伙伴到谈判、签约和交付，端到端推进交易并对收入负责，同时管理现有合作（包括与Insilico Medicine的合作）。 与AI负责人、计算科学家和R&D高管进行技术与科学对话，谈判包含授权、收入分成和共同开发的首创协议，并搭建生命科学GTM体系。",
    "no_jd": false,
    "degree": ""
   },
@@ -167111,7 +167111,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "技术人员 - 机器学习研究工程师，预训练数据",
    "yoe": "",
-   "summary": "",
+   "summary": "负责预训练数据团队的数据来源、过滤、去重、合成和配比决策，并设计实验验证数据改动是否真正提升模型表现。 端到端拥有预训练数据栈中的关键部分，构建可复现、可追溯的大规模生产数据管道，并通过基线、代理实验和防污染检查确保实验结论可靠。",
    "no_jd": false,
    "degree": ""
   },
@@ -167135,7 +167135,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "战略业务拓展，初创企业",
    "yoe": "",
-   "summary": "",
+   "summary": "作为首位专注初创企业的业务负责人，负责获取和成交初创企业客户，推动其进入生产阶段后扩大账户，并对初创企业收入负责。 设计并运行初创企业计划与商业方案（如积分、承诺消费协议），通过黑客松、开发者社区和投资机构拓展外拓渠道，并把客户反馈整理为优先级需求推动工程团队落地。",
    "no_jd": false,
    "degree": ""
   },
@@ -167159,7 +167159,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "技术人员 - 研究工程师，Omni",
    "yoe": "",
-   "summary": "",
+   "summary": "负责Omni多模态模型的端到端训练，包括预训练、后训练、数据、评估，以及该模型的推理与部署路径，并与视觉、音频团队及首席科学官紧密协作。 同时推进多模态MoE、视觉编码器token效率等开放研究方向，并整合和加固训练基础设施，使研究代码成为可维护、可投入生产的系统。",
    "no_jd": false,
    "degree": ""
   },
@@ -167183,7 +167183,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "战略业务拓展，公共部门",
    "yoe": "",
-   "summary": "",
+   "summary": "负责Liquid AI的公共部门业务，首要聚焦美国国防领域，从首次接触、争取合同授予到部署和拓展全程负责，并对收入与客户关系负责。 与国防机构、项目办公室、预算方及主承包商建立关系，协调产品、工程、法务和财务推动试点转为持续资助的部署，并谈判模型授权与合作协议。",
    "no_jd": false,
    "degree": ""
   },
@@ -167207,7 +167207,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "技术人员 - 多模态研究与工程",
    "yoe": "",
-   "summary": "",
+   "summary": "参与构建下一代以音频和视觉为重点的多模态基础模型，可在多模态数据、模型架构、训练方法与配方，以及强化学习和训练基础设施中的一个或多个方向上深入工作。 可以独立研究问题、设计新的高效模型架构与训练方法，或主导模型从首次实验到发布的全过程。",
    "no_jd": false,
    "degree": ""
   },
@@ -167231,7 +167231,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究科学家/工程师，强化学习基础设施",
    "yoe": "",
-   "summary": "",
+   "summary": "负责设计、构建并扩展分布式强化学习后训练系统，协调训练、rollout 生成、环境执行与奖励计算等负载在数千 GPU 上稳定运行。同时构建高吞吐的推理引擎集成、智能体环境与奖励基础设施，并开发评估和调试工具以保证大规模 RL 训练的稳定性。",
    "no_jd": false,
    "degree": ""
   },
@@ -167256,7 +167256,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究科学家/工程师，训练基础设施",
    "yoe": "",
-   "summary": "",
+   "summary": "构建在数千 GPU 上训练 Luma 大规模多模态模型的分布式训练系统，实现 FSDP、张量并行、流水线并行和专家并行等高级并行方案。同时优化训练稳定性、收敛性与集群资源利用率，并搭建大规模训练运行的监控与调试工具。",
    "no_jd": false,
    "degree": ""
   },
@@ -167279,8 +167279,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "剪辑师 + 动态图形设计师",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上专业剪辑经验（侧重社交平台内容、数字叙事、娱乐或创意营销）",
+   "summary": "为 Dream Lab 和 Luma 剪辑并发布适配 TikTok、Instagram、YouTube 等平台的横竖版社交视频，并制作动态图形、文字动画与片头片尾。负责从原始素材中找到钩子与故事结构，同时完成长视频与叙事作品的剪辑及多版本交付。",
    "no_jd": false,
    "degree": ""
   },
@@ -167304,7 +167304,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究科学家/工程师，强化学习基础设施",
    "yoe": "",
-   "summary": "",
+   "summary": "负责设计、构建并扩展分布式强化学习后训练系统，协调训练、rollout 生成、环境执行与奖励计算等负载在数千 GPU 上稳定运行。同时构建高吞吐的推理引擎集成、智能体环境与奖励基础设施，并开发评估和调试工具以保证大规模 RL 训练的稳定性。",
    "no_jd": false,
    "degree": ""
   },
@@ -167328,7 +167328,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究科学家/工程师，训练基础设施",
    "yoe": "",
-   "summary": "",
+   "summary": "构建在数千 GPU 上训练 Luma 大规模多模态模型的分布式训练系统，实现 FSDP、张量并行、流水线并行和专家并行等高级并行方案。同时优化训练稳定性、收敛性与集群资源利用率，并搭建大规模训练运行的监控与调试工具。",
    "no_jd": false,
    "degree": ""
   },
@@ -167352,7 +167352,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究科学家/工程师，训练基础设施",
    "yoe": "",
-   "summary": "",
+   "summary": "构建在数千 GPU 上训练 Luma 大规模多模态模型的分布式训练系统，实现 FSDP、张量并行、流水线并行和专家并行等高级并行方案。同时优化训练稳定性、收敛性与集群资源利用率，并搭建大规模训练运行的监控与调试工具。",
    "no_jd": false,
    "degree": ""
   },
@@ -167376,7 +167376,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究科学家/工程师，强化学习基础设施",
    "yoe": "",
-   "summary": "",
+   "summary": "负责设计、构建并扩展分布式强化学习后训练系统，协调训练、rollout 生成、环境执行与奖励计算等负载在数千 GPU 上稳定运行。同时构建高吞吐的推理引擎集成、智能体环境与奖励基础设施，并开发评估和调试工具以保证大规模 RL 训练的稳定性。",
    "no_jd": false,
    "degree": ""
   },
@@ -167399,8 +167399,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "高级客户成功经理（MENA）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5–10+ 年（战略客户管理、企业销售或 SaaS、AI、企业技术领域的商务客户成功）",
+   "summary": "负责管理一组高价值企业客户账户，通过分析使用数据推动其在团队与组织内的平台用量和覆盖范围扩张。同时与技术、运营及高管层干系人建立关系，主导客户规划与商务谈判并协助续约，还与产品和工程团队合作解决采用障碍。",
    "no_jd": false,
    "degree": ""
   },
@@ -167424,7 +167424,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "战略项目负责人",
    "yoe": "",
-   "summary": "",
+   "summary": "负责多百万美元数据项目从客户需求到最终交付的端到端执行，包括流程设计、吞吐量与质量把控。同时管理 1,000 余名分布式贡献者，并作为顶尖 AI 实验室客户的主要联系人，负责日常质量汇报。",
    "no_jd": false,
    "degree": ""
   },
@@ -167447,8 +167447,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "战略项目负责人，Deeptune",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 年以上（背景可为咨询、金融、初创公司或其他高强度运营环境）",
+   "summary": "端到端负责数据项目的截止时间、吞吐量与质量，并招募、培训和管理分布式贡献者团队。同时与工程师合作优化数据管道基础设施，持续识别瓶颈与质量缺口并构建可规模化的解决方案。",
    "no_jd": false,
    "degree": ""
   },
@@ -167471,8 +167471,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "产品经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 年以上产品经理经验；SWE、ML 或 DS 相关经验优先",
+   "summary": "负责一个核心产品领域，与工程、研究和领导层协作，把模糊问题转化为可交付的产品。主要工作包括理解专家、客户与业务需求，撰写规格与 PRD，并通过数据看板和小型 PR 推动产品上线与迭代。",
    "no_jd": false,
    "degree": ""
   },
@@ -167495,10 +167495,10 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究运营，代码",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 2 年软件开发或前沿部署工程师（forward deployed engineer）相关经验",
+   "summary": "负责前沿代码模型相关的多个百万美元级数据项目，端到端把握交付。主要工作是设计人工专家、合成数据与模型在环的数据生产流程，搭建可扩展的数据管线，并与研究人员建立信任关系。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机科学、STEM 或同等技术学科学士（必需）"
   },
   {
    "id": "Mercor:b560990b-6743-4db3-8953-98d5f55e4af1",
@@ -167520,7 +167520,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "战略项目专员",
    "yoe": "",
-   "summary": "",
+   "summary": "与战略项目负责人合作，推动大规模人类数据项目的日常执行，负责筛选和管理数百名领域专家的绩效。同时维护与 AI 实验室研究人员的关系，协调运营团队推动项目交付和收入目标。",
    "no_jd": false,
    "degree": ""
   },
@@ -167544,7 +167544,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究工程师 - 环境、数据与后训练",
    "yoe": "",
-   "summary": "",
+   "summary": "参与后训练（RLVR）、奖励塑造实验及合成数据生成，改进大模型的工具使用与智能体推理能力。同时构建数据增强管线、评估体系与评分标准，量化数据质量与基准提升。",
    "no_jd": false,
    "degree": ""
   },
@@ -167567,10 +167567,10 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "Engagement 经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "4 年以上总工作经验，需有咨询或行业技术项目管理岗位经验",
+   "summary": "负责管理应用层公司、研究实验室与企业客户的关系，担任从评估到交付的主要联系人并处理升级问题。同时主导商务流程以拓展新老客户业务，协调产品、运营与工程团队管理时间线并预测收入增长。",
    "no_jd": false,
-   "degree": ""
+   "degree": "技术类学士或硕士（或同等实践经验）（理想条件）"
   },
   {
    "id": "Mercor:9c546843-035f-4400-9d0d-d5de5f7205ff",
@@ -167591,8 +167591,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究项目经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "理想情况下 2–3 年职业经验（学术研究、应用研究或技术咨询背景）",
+   "summary": "负责设计、规划和支持新基准的创建，运行并监控新的评测，并推进新的研究项目。同时负责基准发布的信息传递与营销配合，协调研究、运营与市场团队确保评测严谨、结果对外分享。",
    "no_jd": false,
    "degree": ""
   },
@@ -167615,8 +167615,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "企业 AI 负责人",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上客户对接岗位经验（如管理咨询、企业销售、私募股权或科技公司 GTM/运营岗位）",
+   "summary": "与企业 AI 负责人共同拓展企业业务，负责企业客户从初次接触到续约与扩展的全流程。主要工作包括制定商业策略、推进销售管道与谈判，并为高管受众准备汇报材料与商业分析。",
    "no_jd": false,
    "degree": ""
   },
@@ -167639,8 +167639,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "医疗健康销售负责人",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3–7 年合作伙伴关系、商务拓展（BD）或企业销售经验，并有医疗或健康科技生态经验",
+   "summary": "从零搭建并负责医疗健康数据合作业务，主动识别、接洽并签约医疗系统、支付方、EHR 供应商等数据伙伴。同时起草与谈判数据授权协议，并长期维护合作关系，建立标准化流程与衡量指标。",
    "no_jd": false,
    "degree": ""
   },
@@ -167663,8 +167663,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "企业 AI 助理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "1–3 年管理咨询、运营、战略、产品管理或类似结构化分析环境经验",
+   "summary": "支持企业 AI 客户的交付工作，包括梳理工作范围、跟踪里程碑并协调内外部干系人，同时参与客户会议记录 AI 痛点。另外，把客户反馈转化为执行计划，并支持市场定位与销售材料更新。",
    "no_jd": false,
    "degree": ""
   },
@@ -167687,8 +167687,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "设计员工",
-   "yoe": "",
-   "summary": "",
+   "yoe": "4 年以上产品设计经验",
+   "summary": "负责核心用户旅程的设计，从初始流程到精致界面，并与工程和产品团队合作实现功能。同时维护简洁现代的视觉语言，并与设计负责人共同打磨产品设计理念与新手引导。",
    "no_jd": false,
    "degree": ""
   },
@@ -167711,8 +167711,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "安全GRC负责人",
-   "yoe": "",
-   "summary": "",
+   "yoe": "7 年以上（安全 GRC、合规工程或审计），其中至少 2 年独立负责企业客户审计环境下的 SOC 2 Type 2 项目",
+   "summary": "负责公司持续 SOC 2 监控、ISO 27001 建设、年度客户审计和安全问卷响应，并管理第三方风险、政策生命周期与数据处理流程。同时用代码编写控制措施并利用 LLM 加速合规材料的起草与审核。",
    "no_jd": false,
    "degree": ""
   },
@@ -167735,8 +167735,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "企业 AI 负责人",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上面向客户的岗位经验（如管理咨询、企业销售、私募股权，或科技公司的 GTM 或运营岗位）",
+   "summary": "与企业 AI 副总裁合作，负责企业客户从初次接触到续约和拓展的全流程关系管理。同时制定商业策略、推进销售管道与谈判，并牵头跨部门项目与面向高管的分析材料。",
    "no_jd": false,
    "degree": ""
   },
@@ -167759,8 +167759,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "运营规划负责人",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上（运营、项目管理或业务运营，并有在多账户复杂交付环境中进行需求、人员配置或预测管理的直接经验）",
+   "summary": "从零搭建运营规划职能，设计团队、工作流程和工具，统一人力数据业务的计划与报告标准。负责需求预测、人员配置容量模型、商机管道质量把控，并向领导层提供项目状态看板。",
    "no_jd": false,
    "degree": ""
   },
@@ -167783,8 +167783,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "医疗健康 GTM 助理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2–4 年（合作伙伴关系、商务拓展或销售经验）",
+   "summary": "负责医疗数据合作方的高强度外呼、邮件和主动开拓，搭建合作伙伴销售管道，覆盖医疗系统、支付方和 EHR 厂商。同时协助交易推进、起草数据授权材料并维护合作关系。",
    "no_jd": false,
    "degree": ""
   },
@@ -167808,7 +167808,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究工程师，真实环境",
    "yoe": "",
-   "summary": "",
+   "summary": "为企业和前沿实验室构建端到端的真实工作环境（RL 环境），包括将企业数据装入沙盒、设计任务提示和基于黄金输出的验证器。同时开发用于抽取、分类和评分的模型，并把环境生产流程系统化以提高规模和质量。",
    "no_jd": false,
    "degree": ""
   },
@@ -167831,8 +167831,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "产品经理，应用AI",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 年以上产品管理、技术项目管理、解决方案工程、前线工程、实施咨询或类似技术性面向客户的岗位经验",
+   "summary": "在销售前与客户和 GTM 团队合作，评估复杂 AI 数据项目的技术范围与投入产出比，并制定大客户的账户增长计划。项目签约后负责组建交付团队、协调各方推进上线，并主导客户集成路线图与交付问题的根因分析。",
    "no_jd": false,
    "degree": ""
   },
@@ -167856,7 +167856,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究工程师 – 基准测试",
    "yoe": "",
-   "summary": "",
+   "summary": "设计、实现并维护工具使用、智能体行为和真实推理的基准测试与评估系统，包括评分器和评分标准。同时对模型输出做系统性失败分析，并将结论反馈给后训练、RLVR 和数据流程。",
    "no_jd": false,
    "degree": ""
   },
@@ -167879,8 +167879,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "产品经理，环境",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上产品经理经验（优先具备软件工程、机器学习或数据科学经验）",
+   "summary": "负责环境平台的产品规划，将单一真实工作场景扩展为可生成数千个困难且可验证任务的系统。同时制定环境与任务的质量标准，建立运行反馈闭环，并把项目成果整合为各团队可复用的共享平台。",
    "no_jd": false,
    "degree": ""
   },
@@ -167904,9 +167904,9 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究科学家，APEX基准测试",
    "yoe": "",
-   "summary": "",
+   "summary": "主导下一代 APEX 基准测试及其专家构建数据集的设计，决定测量方向、任务难度、污染控制和评分标准。同时负责统计严谨性、对外发表研究成果，并与学术和行业合作方共同推进基准落地。",
    "no_jd": false,
-   "degree": ""
+   "degree": "博士（优先，同等行业或前沿实验室研究经验亦可考虑）"
   },
   {
    "id": "Mercor:38739126-b77b-400b-b1e5-e7b968366b53",
@@ -167927,8 +167927,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "产品经理，真实世界数据",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上产品经理经验（优先具备软件工程、机器学习或数据科学经验）",
+   "summary": "负责将真实世界数据转化为实验室愿意购买的数据集产品，定义数据在预训练、中训练和后训练各阶段的价值。同时规划数据集的包装、定位与质量标准，并缩短从客户需求到交付验收的周期。",
    "no_jd": false,
    "degree": ""
   },
@@ -167951,8 +167951,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "战略项目负责人",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3–6+ 年专业经验",
+   "summary": "端到端负责战略项目，与顶尖 AI 实验室及企业客户建立信任关系并担任主要联系人。管理 Strategic Project Associates，协调大型领域专家网络，确保项目在质量、速度和客户体验上达到高标准。",
    "no_jd": false,
    "degree": ""
   },
@@ -167975,8 +167975,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "战略项目专员",
-   "yoe": "",
-   "summary": "",
+   "yoe": "0–3 年专业经验",
+   "summary": "协助战略项目负责人执行面向顶尖 AI 实验室的大规模项目，负责招募、评估和管理数百名领域专家的绩效。同时监控项目表现，排查运营与数据质量问题，并与客户及内部团队沟通进展与风险。",
    "no_jd": false,
    "degree": ""
   },
@@ -168001,7 +168001,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "Mercor AI安全基金资助",
    "yoe": "",
-   "summary": "",
+   "summary": "该项目提供 500 万美元资助，支持 AI 安全研究，涵盖研究人员时间、API 费用、会议差旅补贴及 Mercor 专家资源。申请者需提交一至两页的研究意向书（Expression of Interest），说明团队背景、研究计划及预期产出。",
    "no_jd": false,
    "degree": ""
   },
@@ -168025,7 +168025,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究科学家，环境、数据与后训练",
    "yoe": "",
-   "summary": "",
+   "summary": "在研究与工程交叉领域开发前沿后训练方法，如 RLVR、GRPO 等，以提升模型的推理、工具使用和智能体行为。设计涵盖数据、奖励函数和优化策略的实验，并构建可扩展的数据生成与评估流水线。",
    "no_jd": false,
    "degree": ""
   },
@@ -168048,10 +168048,10 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "技术负责人，应用AI - 评测",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5+ 年构建并运行生产环境后端系统的经验，需有高级或 staff 级别经历",
+   "summary": "主导 Evals 产品的端到端架构、路线图和技术取舍，并亲自参与代码开发。负责 APEX 基准测试的运行与公开排行榜发布、失败模式分析及评分器校准，同时招聘、指导和管理工程师团队。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机科学或相关领域学士学位"
   },
   {
    "id": "Mercor:323c2a6f-6242-4624-9fab-52f92407dda3",
@@ -168072,8 +168072,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "高级产品营销经理，Evals",
-   "yoe": "",
-   "summary": "",
+   "yoe": "8–10 年产品营销经验（早期或高增长 B2B 公司）",
+   "summary": "负责 Mercor 评估与后训练产品的定位、价值主张和信息框架，并主导产品发布与竞争情报分析。为销售团队提供宣传材料和演示故事线，并与增长团队合作推动销售管道。",
    "no_jd": false,
    "degree": ""
   },
@@ -168096,8 +168096,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "定价与变现经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "6+ 年定价策略、变现、收入运营或相关分析/战略岗位经验",
+   "summary": "为各类数据产品从零搭建定价体系，包括采购端的公允市场价与成本上限建模，以及销售端的定价、套餐和报价卡设计。同时负责单笔交易与单个产品的单位经济效益分析，并与采购、销售、财务和产品团队协作。",
    "no_jd": false,
    "degree": ""
   },
@@ -168120,8 +168120,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "产品经理，前沿数据",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5+ 年产品管理或需要技术熟练度的客户面向岗位经验",
+   "summary": "负责前沿数据品类的愿景、路线图和损益，决定构建哪些数据集，并与前沿实验室的研究人员共同推进市场拓展。同时设计数据管线与评估框架，产出研究成果和内容，以建立 Mercor 在该领域的品牌。",
    "no_jd": false,
    "degree": ""
   },
@@ -168144,8 +168144,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "AI基础设施工程师",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5+ 年构建和运营生产级分布式系统或 ML 基础设施的经验",
+   "summary": "负责跨 AWS、GCP、neocloud 及本地机房的多云 GPU 集群部署与运维，涵盖 Kubernetes/Slurm 编排、调度策略和 LLM 推理服务优化。同时构建自愈式健康检查、GPU 成本归因流水线及面向研究人员的内部工具，以提高加速器利用率。",
    "no_jd": false,
    "degree": ""
   },
@@ -168168,10 +168168,10 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "Engagement 经理，Code",
-   "yoe": "",
-   "summary": "",
+   "yoe": "4+ 年销售工程师、解决方案工程师、解决方案架构师或技术客户经理经验（企业 B2B 软件公司）",
+   "summary": "负责管理 AI 实验室、编码工具公司和企业工程团队的客户账户，完成从技术沟通到签约及拓展的完整销售周期，并承担收入目标。同时进行技术需求挖掘，设计代码评估与后训练数据方案，并协调产品、运营和工程团队交付。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机科学或相关技术领域学士或硕士（理想条件）"
   },
   {
    "id": "Mercor:2fe32142-e620-4aa2-89b8-e99ef2e86bf2",
@@ -168192,10 +168192,10 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "Engagement 经理，法务",
-   "yoe": "",
-   "summary": "",
+   "yoe": "4+ 年总工作经验（可包括法律实务、法律科技或为法律客户提供的咨询工作）",
+   "summary": "负责管理法律科技公司、应用层 AI 公司和律所客户组合，从初次接触到交付与拓展全程对接，并主导报价、定价与签约等商务流程。同时与客户、产品和研究团队合作，将法律实务转化为模型评估与训练数据的评分标准和任务规范，并协助招募和校准律师专家。",
    "no_jd": false,
-   "degree": ""
+   "degree": "JD 学位（必需）；律师执业资格及律所或企业内部法律执业经验（强烈优先）"
   },
   {
    "id": "Mercor:a0c11121-8ffd-4c1d-9faf-bcdb9e8ca481",
@@ -168216,8 +168216,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "AI基础设施与后训练合作负责人",
-   "yoe": "",
-   "summary": "",
+   "yoe": "6+ 年在 AI 基础设施、推理或算力公司从事合作伙伴关系、业务拓展或销售工作的经验",
+   "summary": "负责拓展 Mercor 在 AI 基础设施生态中的合作关系，包括推理服务商、GPU 云、开源模型公司和强化学习平台。同时建立推荐与联合销售计划，管理合作伙伴的营收目标、预测及商业协议谈判。",
    "no_jd": false,
    "degree": ""
   },
@@ -168240,8 +168240,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究资助协调员",
-   "yoe": "",
-   "summary": "",
+   "yoe": "理想情况下 2–4 年项目协调、研究运营、资助管理、咨询或相关岗位经验",
+   "summary": "负责管理 Mercor 研究资助项目的日常流程，从申请、评审、决策到资助交付与成果发表全程跟进，并为受资助研究者提供运营支持。同时协调法务、财务和运营团队完成协议签署与拨款，组织相关活动并建立资助追踪与报告系统。",
    "no_jd": false,
    "degree": ""
   },
@@ -168264,8 +168264,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "AI数据系统技术负责人",
-   "yoe": "",
-   "summary": "",
+   "yoe": "工程经验 6–10 年；领导团队经验 2–3 年以上",
+   "summary": "领导 Applied AI 组织中的工程团队，负责评估系统、评分标准与奖励模型流水线，以及将人工示范和专家数据转化为训练数据的系统建设。同时负责复杂 AI 系统的架构设计、工程人才的招聘与培养，并与产品、研究和外部 AI 实验室合作以提升模型质量。",
    "no_jd": false,
    "degree": ""
   },
@@ -168288,8 +168288,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "企业 AI 助理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "1–3 年管理咨询、运营、战略、产品管理或类似结构化分析环境的工作经验",
+   "summary": "协助支持大型企业客户 AI 项目的端到端交付，包括工作流范围界定、里程碑追踪以及内外部协调，并参与客户会议记录 AI 痛点与优先事项。同时将客户反馈转化为执行计划并与工程团队协作，还负责完善销售材料、品牌定位及内部流程模板。",
    "no_jd": false,
    "degree": ""
   },
@@ -168313,7 +168313,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "战略项目负责人",
    "yoe": "",
-   "summary": "",
+   "summary": "负责推进价值数百万美元的数据项目的战术执行，统筹 1,000 名以上分布式贡献者，并对其进行招募、培训与绩效管理。同时作为顶尖 AI 实验室研究人员的主要对接人，设计端到端数据流程、诊断瓶颈并提升质量、产出与成本效率。",
    "no_jd": false,
    "degree": ""
   },
@@ -168336,8 +168336,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "企业AI产品负责人",
-   "yoe": "",
-   "summary": "",
+   "yoe": "8+ 年经验，包括在技术复杂的 AI/ML 或 B2B SaaS 产品上的深度产品管理经验，以及管理产品经理或领导产品领域的经验",
+   "summary": "全面负责 Mercor 企业 AI 产品组合，涵盖评估、后训练、失败分析及 AI 智能体的部署与优化，制定愿景与路线图并带领产品经理团队。同时将定制化项目转化为可规模化的产品，负责新产品的早期销售、定价配合及产品成功指标的定义。",
    "no_jd": false,
    "degree": ""
   },
@@ -168360,10 +168360,10 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "Engagement 经理，网络安全",
-   "yoe": "",
-   "summary": "",
+   "yoe": "4+ 年在网络安全公司担任销售工程师、解决方案工程师或解决方案架构师的经验",
+   "summary": "负责网络安全领域客户（包括 AI 实验室、网络安全公司和企业安全团队）的完整销售周期，并开展技术探索、技术演示与试点。同时与安全从业者共同设计并定价安全类评估与后训练数据项目，协调产品、运营和工程团队交付，并承担收入目标。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机科学、网络安全或相关领域的学士或硕士，或同等实践经验（优先）；OSCP、CISSP 等安全认证为加分项"
   },
   {
    "id": "Mercor:c1aa01cc-df9d-4af6-8264-a344a8e59b1a",
@@ -168384,8 +168384,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "Director, Expert Network Operations 专家网络运营总监",
-   "yoe": "",
-   "summary": "",
+   "yoe": "运营经验 10 年以上，其中管理经理的经验 5 年以上",
+   "summary": "领导负责专家招募、专家支持和平台诚信的运营团队，制定目标与关键指标并建立运营节奏。同时推动流程规模化与自动化工具建设，并与产品、工程及交付团队协作，确保专家网络与业务需求保持一致。",
    "no_jd": false,
    "degree": ""
   },
@@ -168408,10 +168408,10 @@
    "salary": "",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "AI 员工销售专员",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3+ 年科技相关销售或客户管理经验（需具备学士学位）；或 4+ 年科技相关销售或客户管理经验；优先条件为学士学位加 4+ 年，或 5+ 年经验",
+   "summary": "负责澳新（ANZ）地区企业客户中 AI Workforce 与现代工作（Modern Work）相关商机的开拓与推进，从识别需求、建立销售管线到促成成交。同时与business决策者沟通生成式 AI 与 Microsoft 365 Copilot 的业务价值，并协调客户团队、技术专家与合作伙伴资源。",
    "no_jd": false,
-   "degree": ""
+   "degree": "信息技术、工商管理或相关专业学士学位加 3+ 年经验，或仅 4+ 年经验（必需）"
   },
   {
    "id": "Microsoft:1970393557132014",
@@ -168433,9 +168433,9 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "客户体验工程师2（AI专家）",
    "yoe": "",
-   "summary": "",
+   "summary": "作为客户的主要工程联系人，负责推动 Azure 关键复杂问题的解决，并对重大事件进行缓解与根因分析。同时代表客户声音，与产品团队协作推动反复出现问题的改进。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士（工程、计算机科学、信息技术、数据分析/科学、人工智能或相关领域）并具备相关经验，或同等经验（必需）"
   },
   {
    "id": "Midjourney:2ef177d4-42a0-4756-9c11-0738b9bcbc87",
@@ -168472,7 +168472,7 @@
    "posted": "2026-07-24",
    "deadline": "",
    "deadline_at": "",
-   "salary": "",
+   "salary": "$100,000–$125,000 + 福利（原文未注明周期）",
    "track": "data",
    "kind": "",
    "regions": [
@@ -168481,7 +168481,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "质量保证分析师",
    "yoe": "",
-   "summary": "",
+   "summary": "主导重点产品项目的测试工作，设计测试计划，深入调查疑难 bug 与边缘情况，并复现问题、验证修复。同时与产品、设计和工程团队协作，改进测试工具、自动化和测试实践。",
    "no_jd": false,
    "degree": ""
   },
@@ -168496,7 +168496,7 @@
    "posted": "2026-07-24",
    "deadline": "",
    "deadline_at": "",
-   "salary": "",
+   "salary": "$185,000–$225,000 + 福利（原文未注明周期）",
    "track": "product",
    "kind": "",
    "regions": [
@@ -168505,7 +168505,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "产品经理",
    "yoe": "",
-   "summary": "",
+   "summary": "负责主要产品项目的执行，撰写产品需求文档、管理待办事项并推动项目从构思到上线。同时协调设计、工程和研究团队的规划、站会与沟通，并通过用户研究和原型验证支持关键产品决策。",
    "no_jd": false,
    "degree": ""
   },
@@ -168529,7 +168529,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "物理科学家／测试工程师",
    "yoe": "",
-   "summary": "",
+   "summary": "负责新型硬件系统的测试与验证，在实验室中独立进行动手实验，并诊断故障、排查问题。同时记录实验数据，使用 Python/Matlab 进行数据分析与可视化。",
    "no_jd": false,
    "degree": ""
   },
@@ -168553,7 +168553,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究科学家，机器人基础模型",
    "yoe": "",
-   "summary": "",
+   "summary": "负责大规模预训练与后训练多模态机器人基础模型，独立完成实验的数据配比、训练、评估与真实机器人部署。同时制定数据收集策略，并建立能预测现实成功率的评估体系。",
    "no_jd": false,
    "degree": ""
   },
@@ -168577,7 +168577,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究工程师，机器人基础模型",
    "yoe": "",
-   "summary": "",
+   "summary": "负责大规模分布式训练的扩展与稳定性，并优化训练栈的性能与成本。同时构建面向多模态机器人数据的高吞吐数据加载，使实验易于启动与复现，并推动模型在机器人上满足延迟要求地运行。",
    "no_jd": false,
    "degree": ""
   },
@@ -168600,10 +168600,10 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "技术项目经理，软件",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上（软件产品技术项目管理经验）",
+   "summary": "负责软件项目计划的端到端管理，从路线图规划到集成、验证和向车队发布，并对功能结果负责。同时建立里程碑与进度跟踪机制，识别并升级技术、依赖和资源风险。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士（工程类，软件/计算机科学优先）或同等经验（必需）"
   },
   {
    "id": "Mind Robotics:dc99eff5-34e5-4595-bb80-ba5b5b9eea16",
@@ -168625,7 +168625,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "前线部署工程师",
    "yoe": "",
-   "summary": "",
+   "summary": "作为现场工程师，负责客户站点的数据采集设备车队，包括诊断维修、配置新硬件以及排查网络问题。同时担任客户现场主要技术联系人，并将现场问题转化为可复现的缺陷报告和代码修复。",
    "no_jd": false,
    "degree": ""
   },
@@ -168648,8 +168648,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "技术主管经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上管理工程师经验（现场、硬件、基础设施或平台方向）",
+   "summary": "领导现场前线与软件工程团队，负责团队招聘、培养与绩效管理。同时对车队可靠性指标负责，管理客户关系与升级到总部工程团队的路径，并保持动手参与代码审查与故障排查。",
    "no_jd": false,
    "degree": ""
   },
@@ -168673,7 +168673,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "技术负责人，远程操控",
    "yoe": "",
-   "summary": "",
+   "summary": "负责构建并维护遥操作系统，确保机器人低延迟、精确控制，并实现从操作设备到机械臂、手部的动作重定向与逆运动学。同时负责录制高质量示范数据，并为团队提供技术方向与代码评审。",
    "no_jd": false,
    "degree": ""
   },
@@ -168697,9 +168697,9 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "机器人数据采集与战略负责人",
    "yoe": "",
-   "summary": "",
+   "summary": "负责制定并管理机器人训练数据的年度与季度采购计划、供应商选择与合同管理，并通过数据消融和扩展实验衡量每增加一小时数据对模型性能的边际价值。同时跟踪行业数据格局与定价，并与法务和财务共同处理数据授权、隐私与使用权问题。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士或硕士（计算机、机器人、电子或机械工程、统计或相近定量专业），或同等经验（必需）"
   },
   {
    "id": "Mind Robotics:338ae6e0-e7ca-4004-92dd-f8eed6707be8",
@@ -168720,8 +168720,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "高级角色与动效设计师，机器人",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5–7 年",
+   "summary": "为工业机器人定义动作语言、待机行为、手势及情绪与功能性表达，运用动画原理让机器人动作清晰、友好且自然。同时搭建符合真实机器人运动学的绑定与动作库，并在实体样机上测试和迭代动作的时序、重量感与可读性。",
    "no_jd": false,
    "degree": ""
   },
@@ -168744,10 +168744,10 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "高级工业设计师，机器人",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5–7 年专业工业设计经验，其中 3–5 年机器人或同等机电系统经验",
+   "summary": "主导复杂多段式工业机器人整机与关节外壳的工业设计，负责从概念探索到量产发布的全过程。同时负责传感器与线缆的封装、防护密封及人机交互体验，并借助原型、渲染和运动研究与机械、工程团队协作验证可行性。",
    "no_jd": false,
-   "degree": ""
+   "degree": "工业设计学士或硕士（优先）"
   },
   {
    "id": "Mind Robotics:a2861512-d8a8-45f5-bbbb-b59d424603bb",
@@ -168768,8 +168768,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "产品经理，远程操控",
-   "yoe": "",
-   "summary": "",
+   "yoe": "8 年以上产品管理经验",
+   "summary": "负责遥操作完整系统的产品路线图，包括操作员硬件、操作界面、机器人端控制与安全、网络延迟以及输出至训练平台的数据管线。同时追踪每操作员小时可用片段数、任务成功率与单位可用小时成本，并设计操作员的招募、培训、轮班与人因方案。",
    "no_jd": false,
    "degree": ""
   },
@@ -168792,10 +168792,10 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "产品经理，数据质量",
-   "yoe": "",
-   "summary": "",
+   "yoe": "6 年以上质量工程、数据质量或数据运营经验",
+   "summary": "负责建立公司统一的数据质量标准，覆盖第三方数据、遥操作数据及现场采集数据三大来源。主要工作包括设计自动化检查与抽样人工审核、制定质量指标、追溯缺陷根因并推动纠正与预防措施，确保进入训练集的数据达标。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士或硕士（工业工程、计算机、统计、电子或机械工程、机器人或相近定量专业），或同等经验（必需）"
   },
   {
    "id": "Mind Robotics:7e2ca724-2fde-4580-b014-b262913865dc",
@@ -168816,10 +168816,10 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "远程操控运营经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "8 年以上运营经验，其中 4 年以上带领 20 人及以上的多班次团队",
+   "summary": "负责遥操作采集车间的全面运营，包括排班、工位分配、任务调度，并保证机器人与工位的正常运行。同时负责团队招聘与培训、跟踪吞吐量与数据质量指标、管理现场安全，并编写新采集站点的运营手册。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士（工业工程、运筹学、机械或电子工程、机器人或相近专业），或同等经验（必需）"
   },
   {
    "id": "Mirendil:7cd3a54a-8e8f-4c3e-83e7-2bbc75b4c937",
@@ -168832,7 +168832,7 @@
    "posted": "2026-11-08",
    "deadline": "",
    "deadline_at": "",
-   "salary": "",
+   "salary": "$250,000–$350,000（基本薪资，原文未注明周期，另有股权激励）",
    "track": "other",
    "kind": "",
    "regions": [
@@ -168840,8 +168840,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "创始财务",
-   "yoe": "",
-   "summary": "",
+   "yoe": "通常 6 年以上投资银行、私募股权、其他投资或战略财务经验",
+   "summary": "负责公司的财务规划、预算与现金流预测，管理承诺支出、流动性及财务控制，并评估算力采购与融资方案。同时负责供应商与商业合同的谈判与管理、客户信用与回款，以及财务报告、税务与董事会报告。",
    "no_jd": false,
    "degree": ""
   },
@@ -168865,8 +168865,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "Forward Deployed Engineer - ML 前沿部署工程师（ML）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 年以上专业机器学习工程经验",
+   "summary": "与前沿 AI 公司及基础模型实验室合作，帮助其优化 LLM 推理服务、模型训练（SFT、RLHF）、音频流程等生产工作负载的性能。同时编写技术演示与概念验证，参与 SGLang 等开源项目并发布技术内容，并与客户的 CTO、工程副总裁等技术负责人建立信任关系。",
    "no_jd": false,
    "degree": ""
   },
@@ -168889,8 +168889,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "商务运营经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上某种业务职能经验（如银行、咨询或初创公司）",
+   "summary": "负责定量分析以支持定价与套餐策略，并协助搭建企业交易审批（deal desk）流程以简化大客户合同。同时协助高管团队处理投资者关系、大型云厂商谈判与成本优化等财务事务，并为市场与销售团队引入新的工具和流程。",
    "no_jd": false,
    "degree": ""
   },
@@ -168914,7 +168914,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "客户工程师",
    "yoe": "",
-   "summary": "",
+   "summary": "与客户一起排查 AI/ML 训练与推理工作负载中的技术问题，并在平台代码中修复根本原因。同时开发工具、仪表盘与自动化流程以消除重复出现的摩擦点，并将现场反馈转化为文档、API 改进与开源示例，工作时间约一半与客户互动、一半开发产品。",
    "no_jd": false,
    "degree": ""
   },
@@ -168937,8 +168937,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "Forward Deployed Engineer - Systems 前沿部署工程师（系统）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上专业软件工程经验",
+   "summary": "与 AI 公司和基础模型实验室合作，在 Modal 平台上设计并交付云架构、网络、存储、容器化和沙箱等生产级基础设施。同时通过技术探索会议、架构讨论和概念验证帮助客户解决难题，并把客户需求反馈给产品与销售团队。",
    "no_jd": false,
    "degree": ""
   },
@@ -168961,8 +168961,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "客户经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "7–10+ 年企业软件销售经验",
+   "summary": "负责企业客户的完整销售周期，从搭建商机管道到谈判并签下大型战略交易。同时与客户共同推进概念验证，扩大现有账户，并把客户反馈带给产品和 GTM 团队。",
    "no_jd": false,
    "degree": ""
   },
@@ -168985,10 +168985,10 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "GTM 助理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "1–4 年技术领域（如计算机科学、机器学习）或分析领域（如投资银行、风险投资）相关经验",
+   "summary": "负责筛选入站的 GPU、推理和沙箱等工作负载团队的销售线索，研究客户账户，并将合适的机会交给 AE 和 AM 跟进。同时主导内部项目，从范围设计到交付端到端负责，以提升整个 GTM 团队的效率。",
    "no_jd": false,
-   "degree": ""
+   "degree": "工程学位、完成专业训练营或在previous职位交付过生产软件（加分项，非必需）"
   },
   {
    "id": "Modal:23311dfd-2a80-40dc-a41c-1ff7202e15a2",
@@ -169009,8 +169009,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "设计员工 - 品牌",
-   "yoe": "",
-   "summary": "",
+   "yoe": "7 年以上品牌设计经验",
+   "summary": "负责定义并持续演进 Modal 的视觉识别体系，覆盖官网、营销活动、活动、编辑内容及户外广告，建立可长期使用的品牌系统。同时指导和评审其他设计师的作品，保持设计团队输出的一致性与高标准。",
    "no_jd": false,
    "degree": ""
   },
@@ -169033,8 +169033,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "应用AI架构师",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上解决方案工程、销售工程或面向企业的技术岗位经验（基础设施、云或开发者平台领域）",
+   "summary": "担任大型企业客户的技术负责人，与企业 AE 协作推进复杂评估、云迁移和基础设施现代化方案，并设计主持概念验证。同时与 CTO、工程副总裁等高层沟通，将架构决策与业务价值相连，并指导其他解决方案架构师。",
    "no_jd": false,
    "degree": ""
   },
@@ -169057,8 +169057,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "Forward Deployed Engineer - ML 前沿部署工程师（ML）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 年以上专业机器学习工程经验",
+   "summary": "与 Suno、Cognition 等 AI 公司合作，优化其在 Modal 上运行的生产级 AI 负载，涵盖 LLM 推理服务、模型训练和音频处理等。同时参与 SGLang 等开源项目并发布技术内容，通过演示和概念验证展示 Modal 的性能优势。",
    "no_jd": false,
    "degree": ""
   },
@@ -169081,8 +169081,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "Forward Deployed Engineer - ML (London) 前沿部署工程师（ML，伦敦）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 年以上专业机器学习工程经验",
+   "summary": "与 Suno、Cognition 等 AI 公司合作，优化其在 Modal 上运行的生产级 AI 负载，涵盖 LLM 推理服务、模型训练和音频处理等。同时参与 SGLang 等开源项目并发布技术内容，通过演示和概念验证展示 Modal 的性能优势。",
    "no_jd": false,
    "degree": ""
   },
@@ -169106,7 +169106,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "安全现场工程师",
    "yoe": "",
-   "summary": "",
+   "summary": "负责面向客户安全团队的技术安全沟通，应对安全评审、深入技术会议、安全问卷和 RFP，并协助销售推进交易。同时维护信任中心、白皮书和架构文档，并推动工程团队改进安全控制与流程。",
    "no_jd": false,
    "degree": ""
   },
@@ -169129,8 +169129,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "客户经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "7–10+ 年企业软件销售经验",
+   "summary": "负责企业客户的完整销售周期，从搭建商机管道到谈判并签下大型战略交易。同时与客户共同推进概念验证，扩大现有账户，并把客户反馈带给产品和 GTM 团队。",
    "no_jd": false,
    "degree": ""
   },
@@ -169153,8 +169153,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "客户经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "7–10+ 年企业软件销售经验",
+   "summary": "负责企业客户的完整销售周期，从搭建商机管道到谈判并签下大型战略交易。同时与客户共同推进概念验证，扩大现有账户，并把客户反馈带给产品和 GTM 团队。",
    "no_jd": false,
    "degree": ""
   },
@@ -169177,8 +169177,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "应用AI架构师",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上（解决方案工程、销售工程，或基础设施、云、开发者平台等面向企业的技术岗位）",
+   "summary": "负责大型企业账户的技术策略，与企业客户经理合作推动 6 至 7 位数以上商机，主导从资格审核到签约的技术探索、架构设计与概念验证。 同时向 CTO、工程副总裁等高管阐述基础设施现代化与云迁移方案，并协调跨部门团队推动客户成功落地。",
    "no_jd": false,
    "degree": ""
   },
@@ -169202,7 +169202,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "Field Marketing Manager 现场市场营销经理",
    "yoe": "",
-   "summary": "",
+   "summary": "在旧金山策划并执行面向目标客户的区域市场活动，包括高管晚宴、圆桌会议、技术工作坊及会议赞助，与销售团队协作带动管道增长。 同时负责活动的前后期执行、效果追踪与报告，并主办 Modal 年度大会 Runtime 的 VIP 体验。",
    "no_jd": false,
    "degree": ""
   },
@@ -169226,9 +169226,9 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "客户经理",
    "yoe": "",
-   "summary": "",
+   "summary": "负责管理所分配客户账户的收入目标，通过留存与扩展业务增加收入，并参与搭建客户管理职能与流程。 同时与开发者、ML 团队及 CxO 沟通其 GPU、推理和批处理工作负载，并将客户反馈传递给 FDE、支持和产品团队。",
    "no_jd": false,
-   "degree": ""
+   "degree": "工程师认证，如计算机科学学位或专业训练营（加分项）"
   },
   {
    "id": "Modal:d33a46c8-44d8-4bf4-bdca-dd11c0a48588",
@@ -169250,9 +169250,9 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "客户经理",
    "yoe": "",
-   "summary": "",
+   "summary": "负责管理所分配客户账户的收入目标，通过留存与扩展业务增加收入，并参与搭建客户管理职能与流程。 同时与开发者、ML 团队及 CxO 沟通其 GPU、推理和批处理工作负载，并将客户反馈传递给 FDE、支持和产品团队。",
    "no_jd": false,
-   "degree": ""
+   "degree": "工程师认证，如计算机科学学位或专业训练营（加分项）"
   },
   {
    "id": "Modal:e2524dd4-da40-47ce-9626-6d9778258a2e",
@@ -169273,8 +169273,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "客户经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "7–10+ 年企业软件销售经验（最好来自基础设施、ML/AI 或开发者平台）",
+   "summary": "负责完整的企业销售周期，从开拓商机、谈判到签约大型 AI 公司的复杂交易。 同时与技术和高管利益相关方建立信任关系，主导概念验证与采购流程，并将客户反馈带回以影响产品路线图和销售策略。",
    "no_jd": false,
    "degree": ""
   },
@@ -169297,8 +169297,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "应用AI架构师",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上（解决方案工程、销售工程，或基础设施、云、开发者平台等面向企业的技术岗位）",
+   "summary": "负责大型企业账户的技术策略，与企业客户经理合作推动 6 至 7 位数以上商机，主导从资格审核到签约的技术探索、架构设计与概念验证。 同时向 CTO、工程副总裁等高管阐述基础设施现代化与云迁移方案，并协调跨部门团队推动客户成功落地。",
    "no_jd": false,
    "degree": ""
   },
@@ -169322,7 +169322,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "IT负责人",
    "yoe": "",
-   "summary": "",
+   "summary": "负责员工技术环境的端到端建设与运营，包括身份与访问管理、设备生命周期、SaaS 应用、内部系统及日常 IT 运维。 同时与安全和工程团队合作搭建安全、易用且可扩展的 IT 体系，并在公司增长后逐步组建 IT 团队。",
    "no_jd": false,
    "degree": ""
   },
@@ -169346,7 +169346,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "安全现场工程师（斯德哥尔摩/伦敦）",
    "yoe": "",
-   "summary": "",
+   "summary": "负责向客户安全团队讲解 Modal 的系统架构、安全控制与权衡取舍，并主导安全问卷、RFP 与安全审查以加速交易。 同时维护信任中心、白皮书等对外安全材料，并与工程团队合作识别客户需求中的安全缺口、推动改进。",
    "no_jd": false,
    "degree": ""
   },
@@ -169369,10 +169369,10 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "高级商业法务顾问",
-   "yoe": "",
-   "summary": "",
+   "yoe": "约 5–10 年（律所与企业内部法务合计，需有商业科技协议谈判经验）",
+   "summary": "负责客户商业合同（MSA、服务订单、NDA、DPA、BAA 等）及供应商合同的起草与谈判，全程支持销售团队的交易周期。 同时搭建合同模板库、谈判手册和 CLM 审批流程，并审阅服务条款、隐私政策等运营性政策。",
    "no_jd": false,
-   "degree": ""
+   "degree": "JD 学位，并在纽约或加州持有有效律师执业资格（列于“适合条件”中）"
   },
   {
    "id": "Modal:71b9ac77-5daf-4a9e-8a84-7e949d103fd5",
@@ -169393,8 +169393,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "客户经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "7–10+ 年企业软件销售经验（最好来自基础设施、ML/AI 或开发者平台）",
+   "summary": "负责完整的企业销售周期，从开拓商机、谈判到签约大型 AI 公司的复杂交易。 同时与技术和高管利益相关方建立信任关系，主导概念验证与采购流程，并将客户反馈带回以影响产品路线图和销售策略。",
    "no_jd": false,
    "degree": ""
   },
@@ -169417,8 +169417,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "交易策略与运营负责人",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 5 年（在高增长公司从事交易策略、交易台、定价、战略财务、投资或收入运营相关工作，其中数年需负责复杂的非标准交易结构）",
+   "summary": "负责 Modal 最大、最复杂交易的商业结构与经济性，从初始方案到签约全程把控，包括定价、产能承诺和合同条款。同时与销售、财务、法务、产品和基础设施团队协作，制定折扣框架与审批流程，并搭建交易台的运营流程与自动化工具。",
    "no_jd": false,
    "degree": ""
   },
@@ -169441,8 +169441,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "战略与分析负责人",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 8 年（在分析、商业智能、战略或战略财务领域，其中数年需支持高增长科技公司的高层领导）",
+   "summary": "统一并维护 Modal 的核心公司指标，搭建仪表盘，为董事会和高管报告提供准确的分析，并支持 GPU 产能规划与需求预测。同时带领一个小型分析团队，在保持亲自动手分析的同时制定严谨标准，并开展定价、单位经济和客户分析。",
    "no_jd": false,
    "degree": ""
   },
@@ -169466,7 +169466,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "客户经理",
    "yoe": "",
-   "summary": "",
+   "summary": "负责管理一组客户账户并完成收入目标，通过留存和扩展带动增长，推动客户从首个用例拓展到第二个用例。与开发者、ML 团队及 CxO 进行技术层面的沟通，并与 FDE、支持和产品团队协作，把客户需求反馈到产品路线图中。",
    "no_jd": false,
    "degree": ""
   },
@@ -169490,7 +169490,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "客户经理",
    "yoe": "",
-   "summary": "",
+   "summary": "负责管理一组客户账户并完成收入目标，通过留存和扩展带动增长，推动客户从首个用例拓展到第二个用例。与开发者、ML 团队及 CxO 进行技术层面的沟通，并与 FDE、支持和产品团队协作，把客户需求反馈到产品路线图中。",
    "no_jd": false,
    "degree": ""
   },
@@ -169513,8 +169513,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "应用AI架构师",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 5 年（解决方案工程、销售工程或面向企业的技术岗位，涉及基础设施、云或开发者平台）",
+   "summary": "担任大型企业客户的技术负责人，主导复杂评估、基础设施迁移与现代化方案，并与企业客户 AE 合作推动 6–7 位数以上的机会从资格审核到成交。同时与 CTO、工程副总裁和 ML 平台负责人进行高管级技术沟通，设计概念验证并协调跨职能虚拟团队。",
    "no_jd": false,
    "degree": ""
   },
@@ -169538,7 +169538,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "Field Marketing Manager- London 现场市场营销经理（伦敦）",
    "yoe": "",
-   "summary": "",
+   "summary": "负责 Modal 在欧洲、中东和非洲（EMEA）主要科技中心的 field marketing 策略，策划并执行线下活动、ABM 项目、开发者聚会和黑客松。追踪活动效果（如参会人数、会议预约和带来的商机），并与销售团队合作，把线下体验转化为客户关系和管道。",
    "no_jd": false,
    "degree": ""
   },
@@ -169561,8 +169561,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "业务拓展代表",
-   "yoe": "",
-   "summary": "",
+   "yoe": "1–2 年以上（销售、商务拓展或面向客户的岗位；实习和 SDR 项目经历可计入）",
+   "summary": "负责向 AI 原生初创公司和企业进行主动外联，通过邮件、电话、LinkedIn 和活动挖掘潜在客户，为销售团队生成管道。同时筛选入站线索并交接给 AE，研究目标客户，并在 CRM 中严格记录活动数据。",
    "no_jd": false,
    "degree": ""
   },
@@ -169585,8 +169585,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "GTM 助理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "1–4 年（技术领域，如计算机科学、机器学习；或分析领域，如投资银行、风险投资）",
+   "summary": "负责筛选 GPU 推理、批处理和沙盒等团队的入站销售机会，并将合格的机会交给 AE 和 AM 推进，同时对账户进行研究并向管道提供稳定的合格机会。另一半时间负责内部项目，从需求梳理到构建和交付，以提升 GTM 团队的效率。",
    "no_jd": false,
    "degree": ""
   },
@@ -169609,8 +169609,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "增长营销，推理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "4–8 年（开发者工具或 AI 公司的增长或需求开发工作）",
+   "summary": "负责 Modal 某一产品（如 LLM 推理、Sandbox、训练）的增长目标，包括注册、激活和收入，覆盖自助式开发者与销售协同的客户账户。通过搜索、LinkedIn 与 Meta 广告及 AI 问答渠道获取需求，并定位从注册到付费使用之间的流失环节加以修复。",
    "no_jd": false,
    "degree": ""
   },
@@ -169633,8 +169633,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "产品营销经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 5 年（开发者工具和/或 AI 领域的产品营销经验）",
+   "summary": "负责 Modal 的定位、文案与产品发布策略，面向 ML 工程师和技术决策者撰写内容，覆盖网站、视频、邮件、社交媒体和活动等渠道。与销售团队合作了解交易中的阻碍，并通过案例研究、视频和产品更新等内容加以解决。",
    "no_jd": false,
    "degree": ""
   },
@@ -169657,8 +169657,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "战略活动经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上活动制作经验（包括主办 700 人以上的会议）",
+   "summary": "负责 Modal 全年战略活动日历（每年 4–6 场品牌活动，包括旗舰大会 Runtime），从概念到活动后复盘全程负责。与营销、DevRel、销售等团队协作，确定城市、活动目标与预算，并将经验沉淀为可复制的活动手册。",
    "no_jd": false,
    "degree": ""
   },
@@ -169681,8 +169681,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "客户营销负责人",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5–8 年（客户营销、技术内容或类似岗位，开发者工具、云或 AI 公司）",
+   "summary": "负责撰写客户案例与故事，采访客户工程师并输出技术深度文章，让同行工程师能从中学习。同时与销售和品牌团队合作挖掘业务影响，并为 Runtime 等活动挑选客户演讲者。",
    "no_jd": false,
    "degree": ""
   },
@@ -169697,7 +169697,7 @@
    "posted": "2026-11-17",
    "deadline": "",
    "deadline_at": "",
-   "salary": "",
+   "salary": "$196,000–$219,000/年（基本工资，适用于旧金山或纽约）",
    "track": "research",
    "kind": "",
    "regions": [
@@ -169706,7 +169706,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "市场研究员",
    "yoe": "",
-   "summary": "",
+   "summary": "负责市场研究工作，把市场信号转化为 GTM 策略，包括品牌追踪、竞争与客户研究，并为营销团队提供洞察。同时牵头 AI 转型、ROI 等原创研究，并与全球及区域团队协作。",
    "no_jd": false,
    "degree": ""
   },
@@ -169721,7 +169721,7 @@
    "posted": "2026-12-17",
    "deadline": "",
    "deadline_at": "",
-   "salary": "",
+   "salary": "$250,000–$310,000/年（目标总收入，含基本工资与目标激励，适用于旧金山或纽约）",
    "track": "solutions",
    "kind": "",
    "regions": [
@@ -169729,8 +169729,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "应用AI架构师，企业级",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上（解决方案工程、前线工程、解决方案架构、应用 AI 工程或软件工程，服务企业客户）",
+   "summary": "为 Notion 的大型企业商机设计并搭建技术解决方案，包括集成、架构与可运行原型，并与 SC 共同制作业务价值评估（BVA）。同时支持 POC 与付费试点，把定制方案沉淀为可复用的演示环境和手册，并向产品与工程团队反馈技术缺口。",
    "no_jd": false,
    "degree": ""
   },
@@ -169745,7 +169745,7 @@
    "posted": "2026-12-09",
    "deadline": "",
    "deadline_at": "",
-   "salary": "",
+   "salary": "$214,000–$300,000/年（基本工资，适用于旧金山或纽约）",
    "track": "eng",
    "kind": "",
    "regions": [
@@ -169754,7 +169754,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究工程师，Notion Labs",
    "yoe": "",
-   "summary": "",
+   "summary": "负责为 AI 智能体定义“更好的上下文”并构建基准测试与评估，同时训练和微调模型以查找、使用相关知识。另外探索持续学习等技术，把研究成果转化为产品原型，推动从假设到功能落地。",
    "no_jd": false,
    "degree": ""
   },
@@ -169778,7 +169778,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "合作伙伴负责人",
    "yoe": "",
-   "summary": "",
+   "summary": "作为合作伙伴的主要联系人管理现有关系，并负责筛选、评估新的合作机会，将其分配给公司内部合适团队。同时建立跟踪对话与后续行动的轻量系统，撰写简报辅助决策，并保持与中国团队的时区重叠。",
    "no_jd": false,
    "degree": ""
   },
@@ -169801,8 +169801,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "前线部署工程师",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上（软件工程或解决方案工程，构建并部署生产系统）",
+   "summary": "在客户复杂环境中部署并定制 Hermes Agent Enterprise，并将其与企业 API、内部数据源和身份认证系统集成。同时直接与客户合作、排查生产问题，并沉淀可复用的部署模式与可观测性工具。",
    "no_jd": false,
    "degree": ""
   },
@@ -169825,8 +169825,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "产品经理，Hermes Business",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上产品管理经验（包括向大型企业客户交付 B2B 产品）",
+   "summary": "负责 Hermes Enterprise 的路线图与产品打包，包括 SSO、权限、审计和管理后台等企业基础功能。同时与设计合作伙伴共同部署，撰写规格与验收标准交给工程团队，并定义激活率、成本等企业价值指标。",
    "no_jd": false,
    "degree": ""
   },
@@ -169850,31 +169850,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "产品经理，Hermes Agent",
    "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "Nous Research:880bf269-1131-488a-9758-33cf681e9ce8",
-   "org": "Nous Research",
-   "title": "Senior Counsel",
-   "url": "https://jobs.ashbyhq.com/nousresearch/880bf269-1131-488a-9758-33cf681e9ce8",
-   "location": "Americas (US time zones) (remote)",
-   "grade": "Full-time",
-   "unit": "Operations",
-   "posted": "2026-12-02",
-   "deadline": "",
-   "deadline_at": "",
-   "salary": "",
-   "track": "policy",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "first_seen": "2026-12-21T02:48:54Z",
-   "title_zh": "高级法务顾问",
-   "yoe": "",
-   "summary": "",
+   "summary": "负责 Hermes Agent 的日常产品路线图，把产品愿景转化为规格、路线图和发布计划，并协调核心、移动端、设计和企业团队的进度与风险。同时通过用户研究和数据分析定义 KPI，并代表产品参与社区和公开活动。",
    "no_jd": false,
    "degree": ""
   },
@@ -169898,7 +169874,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "产品员工，技术产品经理",
    "yoe": "",
-   "summary": "",
+   "summary": "负责定义并推进 Odyssey 技术在产品体验、平台能力与应用研究三方面的路线图，依据真实开发者行为确定优先级。需协调研究、工程与平台团队，设定里程碑和成功指标，确保交付与问责。",
    "no_jd": false,
    "degree": ""
   },
@@ -169923,9 +169899,9 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "AI 驻留研究员",
    "yoe": "",
-   "summary": "",
+   "summary": "以驻场形式加入研究小组，在资深研究员和工程师指导下承担世界模拟、多模态生成、机器人或多智能体等方向的真实课题。主要工作是运行实验、搭建训练与评估流程，并把成果应用到实际发布的模型中。",
    "no_jd": false,
-   "degree": ""
+   "degree": "硕士或同等经验（必需）"
   },
   {
    "id": "Odyssey:4a055aab-2957-4b3a-b7ef-32053bcdf3ff",
@@ -169946,8 +169922,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "数据项目经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上技术公司项目或产品管理经验，其中至少 2 年需处于 AI、ML 或数据密集型背景",
+   "summary": "负责规划数据获取方案，把研究团队模糊的数据需求转化为有质量标准、时间表和数据参数的排期，并管理数据供应商与合同人员团队。同时维护每周数据需求评审与预测，提前识别数据风险并追踪质量与产出指标。",
    "no_jd": false,
    "degree": ""
   },
@@ -169970,10 +169946,10 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "技术运营负责人，仿真与机器人",
-   "yoe": "",
-   "summary": "",
+   "yoe": "10 年以上机器人、自主系统、仿真或测试基础设施的技术运营经验，包括领导实操技术团队",
+   "summary": "负责建设并运营机器人仿真与实物测试实验室 PAL，将客户任务与工况复现到仿真环境和代表性机器人上。同时领导技术操作员与技师团队，管理策略检查点的评估流程、设备维护、采购与预算。",
    "no_jd": false,
-   "degree": ""
+   "degree": "机械工程学位或类似专业"
   },
   {
    "id": "Odyssey:0a05f6f9-bc21-4de5-9b66-3b7e197a32e4",
@@ -169994,8 +169970,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "客户部署成功负责人",
-   "yoe": "",
-   "summary": "",
+   "yoe": "10 年以上技术客户解决方案、客户成功、应用工程或技术项目领导经验；优先具备 8 年以上管理经验",
+   "summary": "负责客户从签约前需求梳理到上线的全流程部署，包括 API 集成、仿真环境和机器人现场交付，并牵头处理生产问题。同时领导客户成功团队，跟踪上线速度与客户表现，推动续约和账户扩展。",
    "no_jd": false,
    "degree": ""
   },
@@ -170018,8 +169994,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "技术威胁调查员（暴力活动）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 2 年技术调查、数据科学或工程经验（使用 SQL 和 Python）；列于“可能适合”的条件中",
+   "summary": "负责识别、调查并遏制平台上与暴力活动相关的滥用行为，包括处理有时效性的威胁升级。同时开发检测流程、分类器和内部工具，把个案调查结论转化为可规模化的识别方法。",
    "no_jd": false,
    "degree": ""
   },
@@ -170043,7 +170019,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "初级产品UI/UX设计师",
    "yoe": "",
-   "summary": "",
+   "summary": "负责 OpenArt 产品的端到端用户体验设计，包括绘制用户旅程、制作线框图、原型和交互流程。同时作为产品与设计之间的桥梁，把用户研究和产品需求转化为可执行的设计方案。",
    "no_jd": false,
    "degree": ""
   },
@@ -170066,8 +170042,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "增长产品经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上在 PLG 消费级或专业消费级公司的增长产品管理经验",
+   "summary": "负责新用户激活、各获客渠道转化、免费转付费漏斗、留存与生命周期营销，以及实验体系的搭建。需诊断各渠道的新手流失并设计分渠道引导，同时优化付费墙和定价实验。",
    "no_jd": false,
    "degree": ""
   },
@@ -170090,8 +170066,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "销售客户经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上 SaaS 或 AI 行业全流程成交经验，业绩配额完成率需超过 100%",
+   "summary": "负责面向营销、创意和设计团队的高速全流程销售，通过入站与外拓每年成交 30–50 单，单笔金额多在 $10,000–$50,000。同时通过承诺用量和场景扩展把初始订单做大，并把一线反馈传递给定价和产品团队。",
    "no_jd": false,
    "degree": ""
   },
@@ -170114,8 +170090,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "销售客户经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上 SaaS 或 AI 行业全流程成交经验，业绩配额完成率需超过 100%",
+   "summary": "负责大量成长型和新兴客户账户的高速全流程销售，通过入站与外拓每年成交 30–50 单，单笔金额多在 $10,000–$50,000。同时通过承诺用量和场景扩展把初始订单做大，并与客户成功经理合作确保客户达到用量目标。",
    "no_jd": false,
    "degree": ""
   },
@@ -170138,8 +170114,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "区域企业销售总监",
-   "yoe": "",
-   "summary": "",
+   "yoe": "8 年以上企业销售经验",
+   "summary": "负责管理美国等关键市场的企业销售业务，直接维护财富 500 强品牌、影视工作室、广告公司等高层客户关系，并主导与 CMO、首席创意官等高管的对话。同时制定市场拓展计划，招聘、培训并带领客户经理团队，推动业务与收入增长。",
    "no_jd": false,
    "degree": ""
   },
@@ -170154,7 +170130,7 @@
    "posted": "2026-09-10",
    "deadline": "",
    "deadline_at": "",
-   "salary": "",
+   "salary": "基本薪资 $100K–$200K/年；OTE $300K–$400K/年（美国市场，具体依级别与经验确定）；另提供股权",
    "track": "business",
    "kind": "",
    "regions": [
@@ -170162,8 +170138,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "区域企业销售总监",
-   "yoe": "",
-   "summary": "",
+   "yoe": "8 年以上企业销售经验",
+   "summary": "负责管理美国等关键市场的企业销售业务，直接维护财富 500 强品牌、影视工作室、广告公司等高层客户关系，并主导与 CMO、首席创意官等高管的对话。同时制定市场拓展计划，招聘、培训并带领客户经理团队，推动业务与收入增长。",
    "no_jd": false,
    "degree": ""
   },
@@ -170186,8 +170162,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "高级销售客户总监",
-   "yoe": "",
-   "summary": "",
+   "yoe": "8 年以上企业销售经验（需有大型复杂客户的成交与增长记录）",
+   "summary": "负责开拓和深耕大型企业客户，制定目标客户策略，通过主动外联、高管关系与合作伙伴获取商机，并全程主导复杂交易从初次沟通到签约。同时与客户成功团队交接，推动客户采用与团队内扩展，并维护销售管道与预测。",
    "no_jd": false,
    "degree": ""
   },
@@ -170211,7 +170187,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "Forward Deployed Creatives 前沿部署创意设计师",
    "yoe": "",
-   "summary": "",
+   "summary": "负责为品牌、广告公司、工作室等企业客户进行现场与线上的上手培训，讲解 AI 图像与视频生成的创意工作流与模型选择。同时负责标准化培训流程与教学资料，并参与 OpenArt Studios 的客户项目、创意构思与模型实验。",
    "no_jd": false,
    "degree": ""
   },
@@ -170235,7 +170211,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "创意技术专家（AI设计工程师）",
    "yoe": "",
-   "summary": "",
+   "summary": "连接创意团队与产品，找出专业制作流程中的瓶颈，并定义可由 AI 代理完成的工作流程与专业交付标准。负责以 AI 工具快速制作可用原型，并与产品、模型和工程团队合作将验证后的原型推进为上线功能。",
    "no_jd": false,
    "degree": ""
   },
@@ -170259,7 +170235,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "Forward Deployed Creatives_Webinars & Events 前沿部署创意设计师（网络研讨会与活动）",
    "yoe": "",
-   "summary": "",
+   "summary": "负责主持 OpenArt 的线上研讨会与线下活动，通过现场演示、实操教学与观众互动讲解 AI 图像与视频创作流程。同时制作示范素材、准备课程内容并维护教学资源，并在活动中配合销售跟进潜在客户。",
    "no_jd": false,
    "degree": ""
   },
@@ -170282,8 +170258,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "用户生命周期营销负责人",
-   "yoe": "",
-   "summary": "",
+   "yoe": "7 年以上生命周期、CRM、用户留存或增长营销经验；其中 4 年以上负责 B2C 订阅或自助式（self-serve）生命周期项目",
+   "summary": "负责设计并优化用户从注册、激活、重复创作到付费转化与留存的邮件及应用内营销旅程，并建立 B2B 企业线索的培育与销售交接流程。同时撰写文案、搭建与测试营销活动，并通过 A/B 测试与数据分析衡量对激活、付费与留存的增量影响。",
    "no_jd": false,
    "degree": ""
   },
@@ -170298,7 +170274,7 @@
    "posted": "2026-10-28",
    "deadline": "",
    "deadline_at": "",
-   "salary": "",
+   "salary": "$155,000–$215,000/年（基本工资，另加奖金及股权）",
    "track": "business",
    "kind": "",
    "regions": [
@@ -170306,8 +170282,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "B2B生命周期营销经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "4–5 年生命周期、CRM、用户留存或增长营销经验，需具备 B2B 或 B2C2B 实操经验",
+   "summary": "负责商务用户（Business Plan 客户、使用工作邮箱的用户及企业线索）的生命周期营销体系，设计基于行为与数据信号的自助升级及销售线索转交旅程。同时跨邮件、应用内与网站渠道编排消息，与 RevOps、产品和增长团队合作，并以收入与转化数据衡量成效。",
    "no_jd": false,
    "degree": ""
   },
@@ -170330,8 +170306,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "区域营销与增长经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "6 年以上市场营销、增长或市场拓展（GTM）经验，最好来自消费科技、SaaS、订阅产品或创意工具领域",
+   "summary": "负责 OpenArt 在日本市场的增长策略，制定区域优先级、渠道计划与预算，并执行社交、内容、付费投放等本地营销活动。同时建立创作者、社区、合作伙伴与线下活动关系，将本地关注转化为活跃用户与付费客户。",
    "no_jd": false,
    "degree": ""
   },
@@ -170354,8 +170330,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "区域营销与增长经理，拉丁美洲",
-   "yoe": "",
-   "summary": "",
+   "yoe": "6 年以上市场营销、增长或市场拓展（GTM）经验，最好来自消费科技、SaaS、订阅产品或创意工具领域",
+   "summary": "负责 OpenArt 在巴西及拉丁美洲的增长策略，制定区域优先级、渠道计划与预算，并执行本地营销活动、创作者合作与社区活动。同时推动信息与产品体验的本地化，并在需要时建立本地合作伙伴与语言支持，拓展至更多拉美市场。",
    "no_jd": false,
    "degree": ""
   },
@@ -170379,7 +170355,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "高级产品设计师 - 智能体创作",
    "yoe": "",
-   "summary": "",
+   "summary": "负责设计创作者与 OpenArt 智能体协作的完整创作体验，包括对话引导、进度展示、失败时的反馈以及界面文案，让创作过程保持简单清晰。 同时负责设计智能体的行为与交互方式，并探索设计师如何借助 AI 进行原型制作和协作设计。",
    "no_jd": false,
    "degree": ""
   },
@@ -170403,7 +170379,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "高级产品设计师 - 增长",
    "yoe": "",
-   "summary": "",
+   "summary": "负责从访客到创作者、再到付费客户的关键路径设计，包括新手引导、付费墙、定价、积分与结账流程。 通过设计假设和 A/B 实验推动激活、转化与留存等业务指标，并将有效的实验变体沉淀为正式产品模式。",
    "no_jd": false,
    "degree": ""
   },
@@ -170427,7 +170403,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "高级产品设计师 - 工作区与协作",
    "yoe": "",
-   "summary": "",
+   "summary": "负责设计创作者作品的存放与协作空间，包括作品的组织、查找、版本管理以及团队共享、角色权限和审阅审批功能。 注重构建可复用的系统性设计模式，并确保界面对人类用户和智能体同样清晰一致。",
    "no_jd": false,
    "degree": ""
   },
@@ -170450,8 +170426,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "定价与变现负责人",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上（变现、定价、产品、增长或商业策略相关经验）",
+   "summary": "负责制定个人、商业及企业版套餐的定价与包装策略，包括价格、免费额度、积分与折扣。 同时负责定价页、结账与升级流程的体验优化，并通过财务模型和实验统筹转化、收入与毛利率等指标。",
    "no_jd": false,
    "degree": ""
   },
@@ -170474,8 +170450,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "高级达人营销经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "4 年以上（网红营销、创作者营销或密切相关岗位经验）",
+   "summary": "负责 OpenArt 网红营销的端到端工作，包括策略、预算分配、创作者筛选与谈判、活动执行和效果衡量，并以获客、付费转化与 ROI 作为投放决策依据。 同时搭建长期创作者合作网络，并组建团队、建立流程与数据体系以规模化拓展该增长渠道。",
    "no_jd": false,
    "degree": ""
   },
@@ -170498,8 +170474,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "高级社交媒体经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "4 年以上（社交媒体营销、内容营销或密切相关岗位经验）",
+   "summary": "负责 OpenArt 在 Instagram、TikTok、X、LinkedIn 等平台的自然社交媒体策略与执行，并为各平台制定差异化内容方向，同时策划产品发布和社交优先的营销活动。 同时带领社交媒体团队，设定指标并通过数据分析持续优化内容，推动关注增长、流量与付费转化。",
    "no_jd": false,
    "degree": ""
   },
@@ -170522,8 +170498,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "数据科学家（B2B）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3–6 年（数据科学或数据分析相关经验；职级与头衔视候选人实力而定）",
+   "summary": "负责搭建 B2B 业务的预测模型，包括 PQL/MQL 线索评分、LTV、扩展与流失风险模型，并为销售输出优先触达名单。 同时设计和分析 B2B 漏斗与 A/B 实验，构建收入预测与异常检测，并向销售、市场、产品和财务团队提供可执行的建议。",
    "no_jd": false,
    "degree": ""
   },
@@ -170547,7 +170523,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "企业客户经理",
    "yoe": "",
-   "summary": "",
+   "summary": "负责企业客户的完整销售周期，从开发、资格审核到谈判与成交，并与高层决策者建立长期关系。 向客户清晰展示 Outset AI 研究平台的价值，并与产品和客户成功团队协作，确保客户满意并完成收入目标。",
    "no_jd": false,
    "degree": ""
   },
@@ -170570,8 +170546,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "销售开发代表",
-   "yoe": "",
-   "summary": "",
+   "yoe": "1–2 年 SaaS 或 AI 公司 SDR 经验（加分项，非必需）",
+   "summary": "负责高频率的外联开发，通过电话、邮件和社交渠道主动联系企业潜在客户并挖掘线索。 与企业客户开发经理紧密协作完成线索交接，并通过 CRM 跟踪外联活动，达成每月和每季度的商机目标。",
    "no_jd": false,
    "degree": ""
   },
@@ -170594,8 +170570,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "销售总监 - 市场研究与洞察",
-   "yoe": "",
-   "summary": "",
+   "yoe": "B2B SaaS 销售 5 年以上；市场研究经验 5 年以上（或向市场研究、洞察团队销售的经验）",
+   "summary": "作为高级个人贡献者，负责向市场研究与洞察团队销售 Outset，覆盖从开发、推进到成交与扩展的完整销售周期，包括新客户与存量客户。 与研究与洞察负责人建立信任关系，主导复杂的企业销售流程，并将研究领袖的市场反馈传递给产品与市场团队。",
    "no_jd": false,
    "degree": ""
   },
@@ -170618,8 +170594,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "全球合作伙伴负责人",
-   "yoe": "",
-   "summary": "",
+   "yoe": "8 年以上合作伙伴关系、联盟、渠道或业务拓展经验，其中 3 年以上领导合作伙伴或联盟项目",
+   "summary": "负责制定并执行 Outset 全球合作伙伴战略，统筹专家网络与面板公司、技术平台联盟、咨询公司与系统集成商三类合作模式，包括转售、共同销售和产品集成。 同时搭建合作伙伴运营体系（分级、激励、合同与管道报告），并与销售、产品、市场等团队协同推进。",
    "no_jd": false,
    "degree": ""
   },
@@ -170643,7 +170619,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "销售开发代表 - 伦敦",
    "yoe": "",
-   "summary": "",
+   "summary": "负责高频外呼、邮件和社交渠道的主动开拓，寻找并研究潜在企业客户，为英国和欧洲市场带来新商机。 同时从行业会议、网络研讨会等渠道筛选合格线索，移交给企业客户经理，并持续完成月度和季度管道目标。",
    "no_jd": false,
    "degree": ""
   },
@@ -170666,8 +170642,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "企业销售经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "企业级或复杂 B2B 销售 5 年以上，其中至少 3 年直接管理 AE 团队",
+   "summary": "管理并指导企业级 AE 团队，负责团队的业绩、管道产出、销售预测与成员发展，并参与复杂交易的策略制定。 同时搭建和完善企业销售流程与赋能材料，推动企业销售体系随公司成长而扩展。",
    "no_jd": false,
    "degree": ""
   },
@@ -170691,7 +170667,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "企业客户销售经理 - 伦敦",
    "yoe": "",
-   "summary": "",
+   "summary": "负责企业客户的完整销售周期，从开拓、资格认定到谈判与成交，并与高层决策者建立长期关系。 同时清晰展示 Outset AI 研究平台的价值，并与产品和客户成功团队协作，确保客户对齐与满意。",
    "no_jd": false,
    "degree": ""
   },
@@ -170714,8 +170690,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "客户总监",
-   "yoe": "",
-   "summary": "",
+   "yoe": "客户成功、客户管理或咨询经验 5–10 年以上，其中至少 2 年管理战略或企业级客户",
+   "summary": "负责一组高价值企业和中型市场客户的关系，推动续约、增购和客户价值实现，并制定账户计划与成功框架。 同时与销售团队合作发掘扩展机会，预测留存与增长指标，并把客户反馈转化为产品和工程的输入。",
    "no_jd": false,
    "degree": ""
   },
@@ -170738,8 +170714,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究员",
-   "yoe": "",
-   "summary": "",
+   "yoe": "研究、洞察、咨询或战略岗位 3–5 年以上，并具备扎实的定性研究实操经验",
+   "summary": "端到端负责分配给自己的客户与潜在客户的研究项目，包括范围界定、访谈指南设计、招募、现场监督和分析。 同时帮助客户把研究问题转化为平台上的结构化研究，并将定性数据提炼为客户可行动的结论。",
    "no_jd": false,
    "degree": ""
   },
@@ -170762,8 +170738,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "创始 CX 解决方案客户经理（AE）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "企业软件销售实战经验 6 年以上（如 SDR、AE、解决方案顾问或售前工程师），其中 2 年以上专门从事客户体验（CX）解决方案",
+   "summary": "负责客户体验（CX）解决方案的完整漏斗，从需求发现、演示、试点到成交，并独立或与其他 AE 协作推进交易。 同时与产品团队紧密合作，把客户反馈转化为路线图优先级，并搭建 CX 销售流程、模板与方法。",
    "no_jd": false,
    "degree": ""
   },
@@ -170786,8 +170762,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "产品经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "通常需产品管理经验 5 年以上，其中至少 2 年负责 B2B 软件的产品决策",
+   "summary": "负责从策略、需求发现到上线和衡量客户影响的完整产品项目，目标是让复杂的研究工作流更直观，并帮助客户信任和采用 AI 结果。 同时与工程和设计紧密协作，基于客户访谈和使用数据确定问题、测试方案、保障产品质量并持续迭代。",
    "no_jd": false,
    "degree": ""
   },
@@ -170810,8 +170786,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "全球客户经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "企业销售 10 年以上，其中至少 5 年担任全球或战略客户经理（或同等职位）负责大型品牌账户",
+   "summary": "负责少数全球战略大客户（如 Amazon、Microsoft、Google 等）的扩展、交叉销售、定价与续约，并在各业务单元和地区寻找新的采购中心。 同时制定全球账户计划、维护多层级高管关系，并协调跨职能账户团队推动统一的账户战略。",
    "no_jd": false,
    "degree": ""
   },
@@ -170834,8 +170810,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "客户经理 - 医疗健康与生命科学",
-   "yoe": "",
-   "summary": "",
+   "yoe": "配额承担型 B2B SaaS 销售经验 5 年以上",
+   "summary": "负责医疗健康与生命科学客户（主要是制药、生物科技企业和医疗保险公司）的完整销售周期，包括开拓新客户和拓展现有客户。 同时与市场研究、洞察与分析团队建立信任关系，并在 HIPAA 等合规要求下推进复杂的企业交易。",
    "no_jd": false,
    "degree": ""
   },
@@ -170858,8 +170834,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "客户经理 - 快消/食品饮料",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上有配额的 B2B SaaS 销售经验",
+   "summary": "负责消费品与食品饮料客户的完整销售周期，主要面向市场研究和消费者洞察团队，拓展新客户并深化现有账户的跨品牌合作。需建立买方关系、制定账户规划，并将 CPG 行业的市场反馈带回产品与 GTM 团队。",
    "no_jd": false,
    "degree": ""
   },
@@ -170882,8 +170858,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "客户经理 - 金融服务",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上有配额的 B2B SaaS 销售经验",
+   "summary": "负责金融服务机构（银行、保险、资管、支付与金融科技）的完整销售周期，主要对接市场研究和客户洞察团队，并推动账户在各业务线扩张。需协调第三方风险、安全与合规审查，并向 UX、产品与 CX 团队拓展。",
    "no_jd": false,
    "degree": ""
   },
@@ -170906,8 +170882,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "客户经理 - 媒体与娱乐",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上有配额的 B2B SaaS 销售经验",
+   "summary": "负责影视、流媒体、网络、出版、音乐与游戏等媒体娱乐公司的完整销售周期，主要对接市场研究与受众洞察团队，并在客户内部拓展至各部门。需制定账户规划、推动跨部门扩张，并把行业反馈带回产品与 GTM 团队。",
    "no_jd": false,
    "degree": ""
   },
@@ -170930,8 +170906,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "客户经理 - 制药",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上有配额的 B2B SaaS 销售经验",
+   "summary": "负责制药与生命科学公司的完整销售周期，主要面向市场研究与商业洞察团队，推动品牌与治疗领域的组合式扩张。需处理合规、药物不良事件报告、隐私及医学/法律/监管审查，并协同 UX、产品与 CX 团队拓展业务。",
    "no_jd": false,
    "degree": ""
   },
@@ -170954,8 +170930,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "客户经理 - 零售",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上有配额的 B2B SaaS 销售经验",
+   "summary": "负责零售商与全渠道商务公司的完整销售周期，主要对接市场研究、品牌与消费者洞察团队，并在企业内拓展至电商、门店、自有品牌、会员与零售媒体等业务单元。需制定账户规划，应对采购、安全审查及季节性规划周期。",
    "no_jd": false,
    "degree": ""
   },
@@ -170978,8 +170954,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "全球客户经理 - 咨询与研究机构",
-   "yoe": "",
-   "summary": "",
+   "yoe": "10 年以上企业销售经验，其中 5 年以上担任命名的全球或战略客户岗位",
+   "summary": "负责少数全球管理咨询与专业服务公司的全面商业责任，包括扩展、交叉销售、定价与续约，并承担年度七位数增长目标。需从项目经理到合伙人及公司高层建立关系，推动按项目使用转为全公司多年期协议，并领导跨职能客户团队。",
    "no_jd": false,
    "degree": ""
   },
@@ -171003,7 +170979,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究工程师",
    "yoe": "",
-   "summary": "",
+   "summary": "负责构建和维护支持数字孪生研究团队的评估基础设施与数据管道，确保实验按设计精确、可复现地执行。同时保持研究代码与生产产品同步，监控计算与 API 成本，并防范评估有效性风险。",
    "no_jd": false,
    "degree": ""
   },
@@ -171027,7 +171003,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "创始产品营销经理 - 新兴产品",
    "yoe": "",
-   "summary": "",
+   "summary": "负责 Simulations Lab 数字孪生等新产品线的定位、叙事与上市推广，从策略到执行完成产品发布并获取新客户。同时运行增长实验，将兴趣转化为销售线索与收入，并与销售团队协作优化转化路径。",
    "no_jd": false,
    "degree": ""
   },
@@ -171050,8 +171026,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "产品解决方案合作伙伴",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2–4 年，经验领域为研究运营、市场研究、现场执行、小组管理、专家网络、咨询或相邻领域",
+   "summary": "负责所支持客户的研究运营，包括研究方案审核、受访者招募与配额管理、质量与欺诈监控，并实时处理客户问题。同时与面板合作伙伴、客户成功和工程团队协作，识别扩张机会并改进内部流程与文档。",
    "no_jd": false,
    "degree": ""
   },
@@ -171075,7 +171051,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "总监 - 增长与需求生成",
    "yoe": "",
-   "summary": "",
+   "summary": "负责公司入站需求生成体系的整体策略、团队、渠道与绩效，目标是将认知与兴趣转化为合格的企业销售线索。需统筹入站 SDR、现场营销与活动、客户营销、ABM、付费媒体与代理机构，并强化衡量、预测与实验机制。",
    "no_jd": false,
    "degree": ""
   },
@@ -171098,8 +171074,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "客户成功总监",
-   "yoe": "",
-   "summary": "",
+   "yoe": "8 年以上客户成功、客户管理或咨询经验；5 年以上面向客户团队的人员管理经验（含带领其他经理）",
+   "summary": "带领 Account Director 团队，负责招聘、入职培训、绩效管理和职业发展，并确保团队规模扩大时客户关系质量不下降。 搭建客户成功的运营节奏、仪表盘、健康度评分和预测体系，并与销售团队共同建立可复制的客户扩展机制。",
    "no_jd": false,
    "degree": ""
   },
@@ -171122,8 +171098,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "技术产品支持专员",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3–6+ 年技术支持、支持工程或面向客户的技术运营经验",
+   "summary": "负责产品的一线支持，处理 Tier 1 和 Tier 2 咨询，深入排查复杂问题并与产品和工程团队合作修复缺陷。 同时改进支持流程与工具，包括工单分配、自动化、文档以及 AI 支持工作流，帮助小团队实现规模化的高质量服务。",
    "no_jd": false,
    "degree": ""
   },
@@ -171146,8 +171122,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "客户支持经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 年以上客户成功或支持经验",
+   "summary": "作为用户的第一联系人，解答问题、解决故障并帮助客户充分发挥产品价值，也会与重点品牌和代理机构通话。 共同维护产品文档和帮助中心，并优化支持流程、AI 助手和客户体验体系以支撑公司增长。",
    "no_jd": false,
    "degree": ""
   },
@@ -171170,8 +171146,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "AI 搜索策略师",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3–5 年 SEO 或自然增长实操经验",
+   "summary": "为重点品牌和代理机构客户完成入驻与激活，分析其网站、内容和搜索表现，并提供 GEO 战略建议与路线图。 与销售、增长和产品团队协作，完善客户激活流程、案例和赋能项目，并参与制定 AI 搜索的最佳实践。",
    "no_jd": false,
    "degree": ""
   },
@@ -171195,7 +171171,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "高级产品设计师",
    "yoe": "",
-   "summary": "",
+   "summary": "负责搭建和维护设计系统，开展用户访谈以持续理解客户，并独立做出功能与流程的产品决策。 与工程师紧密协作从想法到上线，发现并修复产品中的体验问题，同时提升整个团队的设计水准。",
    "no_jd": false,
    "degree": ""
   },
@@ -171218,10 +171194,10 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "访问人才专员",
-   "yoe": "",
-   "summary": "",
+   "yoe": "1–2 段实习或在招聘、风险投资、咨询、高速成长初创公司或人才相关职能的工作经验",
+   "summary": "负责为技术和非技术岗位寻找并招募人才，包括主动搜寻候选人、撰写个性化外联信息并主持初轮面试。 同时协调终面和后续决策会议，维护 Ashby 中的招聘流程，并与各部门负责人协作优化岗位要求和招聘流程。",
    "no_jd": false,
-   "degree": ""
+   "degree": "正在攻读学士或硕士学位（必需）；商科、经济学、心理学或相关专业为优先"
   },
   {
    "id": "Peec AI:c859b12d-03c4-43a5-9acf-4770b43312c5",
@@ -171243,7 +171219,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "网页体验负责人",
    "yoe": "",
-   "summary": "",
+   "summary": "全面负责 Peec 官网的结构、用户体验、设计质量、文案和性能，推动从首页到产品注册的关键转化路径。 通过 SEO 基础和内容架构提升自然流量，并与产品、营销、增长和设计团队协作，管理设计师和外部合作方。",
    "no_jd": false,
    "degree": ""
   },
@@ -171266,8 +171242,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "客户经理 - 企业",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上配备销售配额的软件销售岗位经验",
+   "summary": "负责北美最大、最复杂的客户交易，从首次沟通、演示到谈判和成交，面向企业和代理机构的 SEO、营销和增长负责人。 自主建立销售管道，协调多方利益相关者推动成交，并为美国销售团队建立打法标准，同时把客户反馈传递给产品和营销团队。",
    "no_jd": false,
    "degree": ""
   },
@@ -171291,7 +171267,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "销售开发代表",
    "yoe": "",
-   "summary": "",
+   "summary": "为纽约办公室从零搭建北美外呼体系，以电话为主、邮件和 LinkedIn 为辅，向中型及中小企业的 SEO、营销和增长负责人开发客户。 负责确定目标客户、撰写开场话术和外联序列，为纽约 AE 团队生成合格的会议线索。",
    "no_jd": false,
    "degree": ""
   },
@@ -171314,8 +171290,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "AI 搜索策略师",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3–5 年 SEO 或自然增长实操经验",
+   "summary": "为重点品牌和代理机构客户完成入驻与激活，分析其网站、内容和搜索表现，并提供 GEO 战略建议与路线图。 同时负责客户组合的增长与留存，发现追加销售机会，并通过监测账户健康度及早发现流失风险。",
    "no_jd": false,
    "degree": ""
   },
@@ -171338,8 +171314,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "客户经理 - 中型市场/企业",
-   "yoe": "",
-   "summary": "",
+   "yoe": "4 年以上（配额型软件销售岗位经验）",
+   "summary": "负责在 EMEA 地区全程推进新业务销售，从需求沟通、演示到谈判成交，并通过外呼自建销售管道。同时维护 CRM 与销售预测的准确性，与客户建立长期关系并发掘扩展机会。",
    "no_jd": false,
    "degree": ""
   },
@@ -171363,7 +171339,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "高级数据科学家",
    "yoe": "",
-   "summary": "",
+   "summary": "训练、测试并上线为 Peec AI 推荐功能提供支持的模型，负责模型从实验到生产部署的全生命周期。同时设计数据管道处理大规模数据，从 AI 搜索行为中提取可操作的洞察。",
    "no_jd": false,
    "degree": ""
   },
@@ -171387,7 +171363,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "销售开发代表",
    "yoe": "",
-   "summary": "",
+   "summary": "负责通过电话、邮件和 LinkedIn 向 SEO、营销和增长负责人进行外呼，识别高潜力客户并生成合格的销售线索。同时与销售和市场团队协作优化目标定位与话术，并参与外呼流程的建设。",
    "no_jd": false,
    "degree": ""
   },
@@ -171410,8 +171386,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "客户经理 - 中小企业",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 年以上（B2B SaaS 配额型全流程成交岗位经验）",
+   "summary": "负责大批量中小企业（SMB）客户的全流程销售，从演示到成交，并通过外呼自建大部分销售管道。同时保持 CRM 与预测的准确性，并将客户反馈传递给产品与工程团队。",
    "no_jd": false,
    "degree": ""
   },
@@ -171434,8 +171410,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "客户经理 - 中小企业",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 年以上（B2B SaaS 配额型全流程成交岗位经验）",
+   "summary": "负责北美中小企业（SMB）客户的全流程销售，从探索、演示到成交，并同时处理大量并行的交易。通过外呼自建管道，并将通话中的洞察反馈给产品、市场和销售流程。",
    "no_jd": false,
    "degree": ""
   },
@@ -171458,8 +171434,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "AI 搜索经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "1–3 年（SEO 或自然增长相关的实操经验）",
+   "summary": "负责新客户的 onboarding，帮助他们提升在搜索引擎、AI 助手和生成式平台上的可见度，并分析网站与搜索表现提出建议。同时管理客户组合、跟进使用情况与账户健康度，并与销售、增长和产品团队协作优化客户激活流程。",
    "no_jd": false,
    "degree": ""
   },
@@ -171482,8 +171458,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "GTM 赋能专员",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3–5 年（GTM、销售赋能、销售培训或类似岗位经验）",
+   "summary": "负责销售团队（AE 与 SDR）的入职培训、产品与销售方法论培训以及日常辅导，并协助制定销售手册与材料。同时开展竞争情报分析，衡量赋能项目效果并推动销售工具的采用。",
    "no_jd": false,
    "degree": ""
   },
@@ -171507,7 +171483,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "传播负责人",
    "yoe": "",
-   "summary": "",
+   "summary": "负责确定 Peec 希望被认知的 2 到 3 个核心观点，并把研究数据转化为报告、媒体、社交和活动等各渠道的内容，保持叙事一致。同时亲自撰写和编辑高风险内容，负责创始人公开发言与媒体公关，并管理 Peec 在 ChatGPT、Claude 和 Gemini 等 AI 中的描述。",
    "no_jd": false,
    "degree": ""
   },
@@ -171531,7 +171507,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "传播负责人（纽约）",
    "yoe": "",
-   "summary": "",
+   "summary": "负责确定 Peec 希望被认知的 2 到 3 个核心观点，并把研究数据转化为报告、媒体、社交和活动等各渠道的内容，保持叙事一致。同时亲自撰写和编辑高风险内容，负责创始人公开发言与媒体公关，并确保 Peec 在 AI 搜索中被准确引用和描述。",
    "no_jd": false,
    "degree": ""
   },
@@ -171555,7 +171531,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "客户教育",
    "yoe": "",
-   "summary": "",
+   "summary": "负责产品文档、更新日志、产品公告及应用内沟通文案，帮助客户快速理解每次发布的内容。同时制作教学内容（如视频、指南和模板），并根据支持工单与客户反馈优化文档，衡量其使用效果。",
    "no_jd": false,
    "degree": ""
   },
@@ -171578,8 +171554,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "客户成功经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上（在 B2B SaaS 公司担任客户成功经理或客户经理，负责中大型及企业客户）",
+   "summary": "负责管理中大型及企业客户账户组合，从入职培训到长期增长全程担任主要合作伙伴，确保客户获得实际价值。 同时对留存率和扩张目标负责，与客户营销负责人及高管定期复盘，并指导客户利用 Peec AI 提升品牌在 AI 搜索中的表现。",
    "no_jd": false,
    "degree": ""
   },
@@ -171602,8 +171578,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "销售经理 - 企业客户",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 年以上（领导全周期 AE 团队的 B2B SaaS 销售管理经验）",
+   "summary": "领导 6 至 7 名全周期客户经理（AE）在欧洲、中东及非洲（EMEA）地区销售 Peec AI，并对团队业绩与销售预测负责。 同时招聘和培养销售人员，通过交易复盘和亲自参与关键交易，确保销售管道质量与转化率。",
    "no_jd": false,
    "degree": ""
   },
@@ -171618,7 +171594,7 @@
    "posted": "2026-10-08",
    "deadline": "",
    "deadline_at": "",
-   "salary": "",
+   "salary": "$250,000–$325,000 + 股权（未注明周期）",
    "track": "policy",
    "kind": "",
    "regions": [
@@ -171626,58 +171602,10 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "环境健康与安全（EHS）负责人",
-   "yoe": "",
-   "summary": "",
+   "yoe": "10 年以上（EHS、过程安全或实验室化学运营经验）",
+   "summary": "领导现场环境、健康与安全（EH&S）团队，负责法规合规、许可审批、危险化学品管理及生命安全系统设计。 同时开展过程危害分析，并与 AI 团队合作，将安全风险推理融入自主实验系统的规划与执行。",
    "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "Periodic Labs:e90c6050-e544-4a2b-ae30-7c41e5eb4f16",
-   "org": "Periodic Labs",
-   "title": "Research Scientist, Materials Characterization",
-   "url": "https://jobs.ashbyhq.com/periodic-labs/e90c6050-e544-4a2b-ae30-7c41e5eb4f16",
-   "location": "Menlo Park, CA",
-   "grade": "Full-time",
-   "unit": "Science",
-   "posted": "2026-07-09",
-   "deadline": "",
-   "deadline_at": "",
-   "salary": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "first_seen": "2026-12-21T02:48:54Z",
-   "title_zh": "研究科学家，材料表征",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "Periodic Labs:7f36ea6e-3e67-40df-82c6-5540859a2ac5",
-   "org": "Periodic Labs",
-   "title": "Research Scientist, Thin Films",
-   "url": "https://jobs.ashbyhq.com/periodic-labs/7f36ea6e-3e67-40df-82c6-5540859a2ac5",
-   "location": "Menlo Park, CA",
-   "grade": "Full-time",
-   "unit": "Science",
-   "posted": "2026-07-09",
-   "deadline": "",
-   "deadline_at": "",
-   "salary": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "first_seen": "2026-12-21T02:48:54Z",
-   "title_zh": "研究科学家，薄膜方向",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
+   "degree": "学士或同等经验（最低要求）"
   },
   {
    "id": "Periodic Labs:67f49f4e-2d0c-49f4-9f4b-15dbc840f8f5",
@@ -171699,7 +171627,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "没有找到适合你的岗位？在此申请",
    "yoe": "",
-   "summary": "",
+   "summary": "该页面未描述具体职位及其职责。 它面向希望加入 Periodic Labs 的优秀人才，即使当前没有完全匹配的职位，也欢迎投递简历。",
    "no_jd": false,
    "degree": ""
   },
@@ -171714,7 +171642,7 @@
    "posted": "2026-09-04",
    "deadline": "",
    "deadline_at": "",
-   "salary": "",
+   "salary": "$250,000–$350,000 + 股权（未注明周期）",
    "track": "research",
    "kind": "",
    "regions": [
@@ -171723,9 +171651,9 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "计算科学家，可微物理",
    "yoe": "",
-   "summary": "",
+   "summary": "开发可微分、适配加速器的连续介质物理（尤其是流体力学）数值求解器，并结合深度学习实现代理建模、逆问题与参数估计。 同时使用 JAX 或 PyTorch 实现自动微分与规模化训练，并通过实验或高保真模拟验证模型，为 LLM 构建数据集与评估。",
    "no_jd": false,
-   "degree": ""
+   "degree": "博士或同等研究经验（列为条件）；最低学历：学士或同等经验"
   },
   {
    "id": "Periodic Labs:d039ec58-a97d-47e1-b1e5-db003d772f77",
@@ -171738,7 +171666,7 @@
    "posted": "2026-07-25",
    "deadline": "",
    "deadline_at": "",
-   "salary": "",
+   "salary": "$250,000–$350,000 + 股权（未注明周期）",
    "track": "research",
    "kind": "",
    "regions": [
@@ -171747,9 +171675,9 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究科学家，数据",
    "yoe": "",
-   "summary": "",
+   "summary": "负责 AI 训练栈中的评估与数据策略，将科学工作流转化为严谨的评测、基准与强化学习环境。 同时采购与清洗外部数据集，构建大规模数据管道，并开发工具帮助研究人员分析模型失败原因。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士或同等经验（最低要求）"
   },
   {
    "id": "Periodic Labs:95d290bd-6420-42e8-82a0-f0230722c19c",
@@ -171762,7 +171690,7 @@
    "posted": "2026-08-08",
    "deadline": "",
    "deadline_at": "",
-   "salary": "",
+   "salary": "$220,000–$300,000 + 股权（未注明周期）",
    "track": "eng",
    "kind": "",
    "regions": [
@@ -171771,9 +171699,9 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究工程师，半导体",
    "yoe": "",
-   "summary": "",
+   "summary": "负责将新型薄膜材料堆叠从沉积制作到图案化器件测试结构，并测量其电学性能，验证材料在器件层面的表现。 同时设计短回路实验、搭建定制测试平台，并将结果反馈给薄膜与工艺开发，参与客户项目。",
    "no_jd": false,
-   "degree": ""
+   "degree": "材料科学、电气工程、物理或相关领域硕士或博士，并需相关行业经验；最低学历：硕士学位加相关经验"
   },
   {
    "id": "Periodic Labs:168dbf20-2230-49a0-9f00-f2ff58dad5c8",
@@ -171786,7 +171714,7 @@
    "posted": "2026-09-30",
    "deadline": "",
    "deadline_at": "",
-   "salary": "",
+   "salary": "$250,000–$350,000 + 股权（未注明周期）",
    "track": "research",
    "kind": "",
    "regions": [
@@ -171795,9 +171723,9 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究科学家/研究工程师，中期训练",
    "yoe": "",
-   "summary": "",
+   "summary": "对基础模型进行中期训练以提升科学推理能力，包括筛选与生成科学数据，并构建与科学任务表现相关的评估。 同时运用自蒸馏等技术，设计并运行大规模训练实验，与超算工程师协作扩展到数千块 GPU。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士或同等经验（最低要求）"
   },
   {
    "id": "Periodic Labs:e82a30cb-ad71-402f-b1c2-1b762fc50bfe",
@@ -172059,8 +171987,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "产品营销经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "8+ 年产品营销经验",
+   "summary": "负责梳理产品的市场定位与对外叙事，明确目标客户、替代方案和核心优势。统筹产品发布的成功指标与各团队就绪进度，并为销售和客户团队提供话术与竞品情报。",
    "no_jd": false,
    "degree": ""
   },
@@ -172083,8 +172011,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "技术人员（搜索质量分析师）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "4+ 年数据分析或相关岗位经验",
+   "summary": "负责发现搜索管线中的质量问题，设计搜索质量指标，并构建模型训练数据集（包括 LLM 评判标注流程）。同时改进摘要质量与网页选取算法，并设计、分析 A/B 实验以验证优化效果。",
    "no_jd": false,
    "degree": ""
   },
@@ -172107,8 +172035,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "数据员工（数据科学家）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "6+ 年数据科学家或密切相关岗位经验",
+   "summary": "通过分析用户行为与实验结果，为产品路线图和增长决策提供洞察，并定义产品与公司健康指标及看板。同时与工程、产品、增长等团队协作，构建可复用的数据资产并推动 AI 辅助的分析工作流。",
    "no_jd": false,
    "degree": ""
   },
@@ -172131,8 +172059,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "需求生成负责人",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5+ 年在快节奏创业公司建设和扩展多个增长渠道的经验",
+   "summary": "负责企业及商业产品的需求生成策略，通过程序化外联、ABM、付费投放及活动等多渠道持续获取高质量销售线索。与销售、产品营销和营收运营团队协作，优化从营销到销售的漏斗转化。",
    "no_jd": false,
    "degree": ""
   },
@@ -172155,8 +172083,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "Field Marketing Manager 现场市场营销经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5+ 年现场营销和活动营销经验",
+   "summary": "负责设计并执行线下活动与第三方赞助项目，包括高管晚宴、行业圆桌和会议展台，将现场互动转化为企业销售线索。同时管理供应商与预算，并追踪活动带来的销售线索与营收影响。",
    "no_jd": false,
    "degree": ""
   },
@@ -172179,8 +172107,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "解决方案产品营销经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "8+ 年产品营销经验（B2B 经验优先）",
+   "summary": "负责金融、医疗、法律和咨询四个重点行业的垂直市场打法，梳理各行业企业买家的采购流程与竞争态势。产出行业营销活动、销售赋能材料（如竞品卡、异议应对话术）及行业观点内容，并按管道和转化效果衡量成果。",
    "no_jd": false,
    "degree": ""
   },
@@ -172203,8 +172131,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "产品经理（Builder）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "4+ 年产品管理经验",
+   "summary": "负责规划 Perplexity Computer 与搜索体验相关的新产品，挖掘企业行业中的创新机会并制定长期愿景。与工程、设计、研究和数据团队协作，将非确定性模型的输出引导至高价值的用户结果。",
    "no_jd": false,
    "degree": ""
   },
@@ -172227,8 +172155,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "企业客户经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5+ 年全周期软件销售经验",
+   "summary": "负责把已在使用 Perplexity 的团队发展为企业级长期客户，主导 Perplexity Teammates 与 Perplexity for Engineering 等技术产品的销售，包括演示、评估与价值导向销售。同时对接 CTO、CIO 等高管，推进合同经过安全审查、法务与采购直至成交。",
    "no_jd": false,
    "degree": ""
   },
@@ -172251,8 +172179,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "客户成功经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3+ 年客户成功、客户管理、销售或相关客户对接岗位经验",
+   "summary": "负责管理一批中小企业及中端市场客户，推动其上线、使用深度、续约和扩展，并通过数据跟踪客户健康度与使用趋势。同时协助自助服务客户转化为企业客户，并与销售、产品和支持团队协作优化规模化的客户成功流程。",
    "no_jd": false,
    "degree": ""
   },
@@ -172276,7 +172204,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "动态设计师",
    "yoe": "",
-   "summary": "",
+   "summary": "主要负责制作 Perplexity 社交渠道的动效与 GTM 视频内容，涵盖概念、分镜、动画制作到交付的全流程。次要职责是参与制定动效原则与模板，并探索 AI 辅助的动效与创意技术工作流。",
    "no_jd": false,
    "degree": ""
   },
@@ -172300,7 +172228,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "商务客户经理",
    "yoe": "",
-   "summary": "",
+   "summary": "负责向技术创始人、CTO 和工程负责人销售 Perplexity Computer，重点推广 Teammates 和 Perplexity for Engineering，并自行完成现场演示与技术评估。 同时主动开拓客户、把握增长账户，围绕客户的业务成果量化价值，并负责谈判与签约。",
    "no_jd": false,
    "degree": ""
   },
@@ -172323,10 +172251,10 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "产品经理，法务",
-   "yoe": "",
-   "summary": "",
+   "yoe": "1–4+ 年相关经验（产品管理、创业或早期产品建设、前线产品/解决方案岗位，或高强度分析/运营岗位，并需有产品落地实践）",
+   "summary": "负责构建并扩大 Perplexity 的法律垂直业务，制定从诉讼研究、并购尽调到合同审阅和内部法务的端到端产品路线图。 与工程、设计和律所合作交付多文档审阅、带引用的来源核验、红线对比以及 Word、Outlook 等工作流集成。",
    "no_jd": false,
-   "degree": ""
+   "degree": "无需 JD 或正式法律学位"
   },
   {
    "id": "Perplexity:9740bc68-7297-4d69-ae54-3be81ae3745a",
@@ -172347,8 +172275,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "社交媒体经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3+ 年（为品牌运营社交媒体，最好是科技和 AI 领域）",
+   "summary": "负责日常运营 Perplexity 品牌与产品社交账号，撰写社交文案、规划内容并管理互动，重点为 Instagram 和 LinkedIn，并兼顾 Reddit 与开发者社区。 同时制定社交策略与增长目标，支持员工以统一品牌语气发布内容，并与市场、产品和工程团队快速协作。",
    "no_jd": false,
    "degree": ""
   },
@@ -172371,8 +172299,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "高级编辑",
-   "yoe": "",
-   "summary": "",
+   "yoe": "7+ 年（编辑、写作或编辑管理经验）",
+   "summary": "负责公司所有对外发布内容的编辑质量与发布节奏，统筹编辑日历与生产流程，覆盖从整体编辑构想到文字校对的各个层级。 同时指导和培养写作者，制定并维护风格指南与编辑工作流，确保内容准确且语气统一。",
    "no_jd": false,
    "degree": ""
   },
@@ -172395,8 +172323,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "增长品牌设计师",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5+ 年行业经验",
+   "summary": "负责增长营销的品牌设计，包括付费广告、社交媒体、生命周期邮件和活动素材，从概念到成品端到端完成。 同时参与增长团队的战略构思，提出测试假设，并根据效果数据迭代素材，搭建可复用的广告与邮件模板体系。",
    "no_jd": false,
    "degree": ""
   },
@@ -172419,8 +172347,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "增长经理，企业生命周期",
-   "yoe": "",
-   "summary": "",
+   "yoe": "7+ 年（在快节奏创业公司从事产品增长、生命周期或增长营销）",
+   "summary": "负责企业客户全生命周期的培育与运营，涵盖外联、MQL 到 SQL 转化、商机推进、售后激活、扩展与续约，并对管线和留存收入结果负责。 同时搭建 AI 驱动的生命周期工具与多渠道培育流程，并将每个项目作为实验来设计、衡量和复盘。",
    "no_jd": false,
    "degree": ""
   },
@@ -172443,10 +172371,10 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "客户经理，API",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3+ 年全流程 SaaS 销售经验（最好面向大型企业客户）",
+   "summary": "负责向大型企业销售 Perplexity API 平台（Search、Sonar 和 Agent API），通过主动开拓、演示、响应 RFP 并完成从技术评估到签约的全部销售周期。 同时与产品、DevRel 和工程团队合作保障客户成功，并将客户反馈纳入产品路线图。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士或同等经验"
   },
   {
    "id": "Perplexity:db7270c8-3eeb-45aa-b759-b65b9638c4a0",
@@ -172468,7 +172396,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "技术人员（软件工程师，AI政策与战略项目）",
    "yoe": "",
-   "summary": "",
+   "summary": "借助 AI 代理研究高风险的政策与监管议题，构建专利与发明管理等自动化平台，并参与诉讼支持和隐私合规系统的工程开发。 同时直接服务公司高层领导，撰写监管材料，并为人事等内部团队实施软件解决方案。",
    "no_jd": false,
    "degree": ""
   },
@@ -172491,8 +172419,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "撰稿人",
-   "yoe": "",
-   "summary": "",
+   "yoe": "4+ 年内容写作与策略经验（最好来自消费类科技品牌）",
+   "summary": "负责 Perplexity 的内容策略、开发与文案撰写，覆盖邮件、社交、应用内文案、帮助页面、案例研究、白皮书和博客等消费者与企业场景。 同时建立独特的品牌语气，管理对外内容日历，并通过数据分析优化内容表现。",
    "no_jd": false,
    "degree": ""
   },
@@ -172515,8 +172443,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "首席产品设计师（增长）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5+ 年行业经验",
+   "summary": "负责增长方向的产品设计，覆盖获客、新手引导、激活、转化、升级付费、定价与留存等全漏斗环节，并以实验和数据驱动设计决策。 同时与增长和产品营销团队协作确定定位、文案与漏斗策略，并兼顾从 0 到 1 的产品设计与大规模优化。",
    "no_jd": false,
    "degree": ""
   },
@@ -172539,8 +172467,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "首席产品设计师（企业级）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5+ 年行业经验",
+   "summary": "负责为企业版产品从 0 到 1 设计全新的界面体验，涵盖组织与席位管理、基于角色的权限、管理员控制、隐私、安全与合规。需在成熟的 UI 范式与 AI 新应用之间取得平衡，并推动功能快速上线、从真实使用中迭代优化。",
    "no_jd": false,
    "degree": ""
   },
@@ -172563,8 +172491,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "应用AI架构师，Perplexity Computer",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5+ 年面向客户的技术岗位经验（如解决方案架构、高级售前工程、AI 实施、前置部署、技术咨询或技术项目管理）",
+   "summary": "与客户合作挖掘真实业务问题，梳理人员、数据、工具、审批与权限之间的关系，并设计、配置和测试 Perplexity Computer 的工作流与连接器。同时主导项目范围、里程碑与成果交付，并将重复需求转化为可复用的方案及产品反馈。",
    "no_jd": false,
    "degree": ""
   },
@@ -172588,8 +172516,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "产品经理，移动应用",
-   "yoe": "",
-   "summary": "",
+   "yoe": "4+ 年产品管理经验",
+   "summary": "负责 iOS 与 Android 移动端的端到端体验，包括用户获取与引导、搜索与行动、语音、相机、通知、小组件及订阅管理。需识别最高价值的移动端用户问题，制定产品方向，并与设计、工程、数据科学和研究团队协作，使复杂的 AI 行为在小屏幕上易于理解和控制。",
    "no_jd": false,
    "degree": ""
   },
@@ -172612,8 +172540,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "产品经理，核心体验",
-   "yoe": "",
-   "summary": "",
+   "yoe": "4+ 年产品管理经验",
+   "summary": "负责核心体验中的基础交互，包括用户如何开始与延续工作、理解产品行为、查找所需内容、管理上下文与偏好以及跨平台协作。需识别最高价值的用户问题并制定产品方向，与设计、工程、数据和研究团队协作交付。",
    "no_jd": false,
    "degree": ""
   },
@@ -172636,8 +172564,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "AI能力产品经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2+ 年产品管理经验",
+   "summary": "负责 Skills、协作、产物生成和 Projects 等可复用、可组合的 AI 能力的长期规划与交付，推动这些能力被发现、采用、复用与分享。需与工程、设计和研究合作，将模型、工具与智能体能力转化为用户可理解、可控制的产品。",
    "no_jd": false,
    "degree": ""
   },
@@ -172660,8 +172588,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "产品经理，SMB增长",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2–4 年总工作经验；另需 2 年投行、战略咨询或同类高强度分析岗位经验，之后有一定运营经验",
+   "summary": "与部分中小企业客户合作，构建并测试能运行其营收相关工作流的智能体能力，并将客户经验转化为连接器、Skills 和智能体功能的产品需求。同时负责中小企业获客与使用扩展，通过演示、案例、付费及生命周期渠道推动增长，并以获客目标和 CAC 衡量成效。",
    "no_jd": false,
    "degree": ""
   },
@@ -172684,8 +172612,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "技术员工（应用 AI 工程师，Agent 能力）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "通常需 6 年以上专业软件工程经验（经验较少但成果突出的候选人也鼓励申请）",
+   "summary": "负责将前沿 AI 模型的突破转化为可复用的智能体产品能力，包括评估模型在真实用户任务上的表现并推进上线。需提升智能体的规划、工具使用、上下文管理、错误恢复与长时任务能力，并负责权限、安全、评估与可观测性等生产系统的端到端建设。",
    "no_jd": false,
    "degree": ""
   },
@@ -172709,7 +172637,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "Perplexity 研究奖学金",
    "yoe": "",
-   "summary": "",
+   "summary": "该项目是面向早期职业阶段 STEM 人才的旗舰计划，旨在帮助这些人才参与塑造前沿智能的未来。本页面为申请入口，要求申请材料必须由本人独立完成，不得使用他人或 AI 代写。",
    "no_jd": false,
    "degree": ""
   },
@@ -172732,8 +172660,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "活动与体验总监",
-   "yoe": "",
-   "summary": "",
+   "yoe": "12+ 年活动制作经验（最好在科技公司内部，包括大型自办活动、赞助和现场项目）",
+   "summary": "负责 Perplexity 对外活动的整体策略、预算与执行，包括自办活动、演讲舞台及赞助，并决定参加哪些活动。同时负责组建并领导活动团队，建立流程与供应商体系，并通过出席人数、覆盖面、销售线索和注册数据衡量每场活动的效果。",
    "no_jd": false,
    "degree": ""
   },
@@ -172756,8 +172684,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "技术员工（分析师，搜索爬虫）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "4+ 年数据分析师、机器学习工程师或相关岗位经验",
+   "summary": "负责诊断搜索爬虫流水线（URL 发现、抓取、解析、索引）中的质量问题，并设计相关指标与数据管道。同时构建模型训练数据集（包括 LLM 作为评判者的标注流程）、训练优化解析质量等环节的小模型，并设计实验验证改进效果。",
    "no_jd": false,
    "degree": ""
   },
@@ -172780,8 +172708,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "数据员工（数据加速）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "6 年以上（数据科学、分析工程、数据工程或相关岗位）",
+   "summary": "构建 AI 智能体，使其能够端到端地完成数据分析流程，包括提出假设、编写并运行查询、解读结果并给出建议，同时配套评估与人工审核机制。另一方面搭建数据仓库检索基础设施与评估体系，并自动化数据生命周期工作，如自愈管道、dbt 模型生成与数据质量诊断。",
    "no_jd": false,
    "degree": ""
   },
@@ -172804,8 +172732,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "客户体验运营负责人",
-   "yoe": "",
-   "summary": "",
+   "yoe": "6 年以上（客户成功运营、收入运营、GTM 战略或相关职能，SaaS 或其他高增长行业）",
+   "summary": "定义从签约、onboarding、使用采纳到续约和扩展的客户旅程，明确各细分市场和产品的职责分工、账户分配与交接规则。同时设计客户成功、客户管理和支持团队的运营打法，并与数据团队共同搭建留存、扩展等业务指标与报表。",
    "no_jd": false,
    "degree": ""
   },
@@ -172828,8 +172756,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "销售赋能运营经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "4–6 年 GTM 相关岗位经验，其中至少 2 年负责销售赋能运营、收入运营、GTM 系统或销售内容策略",
+   "summary": "制定销售团队的内容与知识管理策略，包括分类体系、治理、审批流程和内容生命周期，并参与内容平台的自建或采购评估。同时负责维护销售内容中心、通话库和培训平台，并开发面向销售与经理的 AI 技能和工作流。",
    "no_jd": false,
    "degree": ""
   },
@@ -172852,8 +172780,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "GTM onboarding 项目经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2–4 年销售赋能、销售入职或销售培训经验",
+   "summary": "负责 AE 与 BDR 的入职培训项目，包括课程设计、阶段目标与上岗效率指标，并亲自主持课堂培训。同时统筹新人分批排期与后勤，组织能力认证，判断新人是否可以独立销售，并持续根据产品变化更新内容。",
    "no_jd": false,
    "degree": ""
   },
@@ -172876,8 +172804,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "内容设计师",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上内容设计、UX 写作或产品设计经验，并有规模化交付软件的经历",
+   "summary": "负责 Perplexity 各产品（包括 Web、移动端、桌面端和语音）中的界面文案、流程、引导、错误提示等语言设计，并为功能和产品命名。同时编写与优化 AI 提示词和系统指令，制定内容质量标准与评估方式，并维护语音语气指南。",
    "no_jd": false,
    "degree": ""
   },
@@ -172900,8 +172828,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "EMEA 创始客户经理（AE）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "7 年以上面向英国企业客户的全周期 SaaS 销售经验",
+   "summary": "负责开拓 EMEA 地区的企业客户，自主建立销售管道，并主导从首次会议、技术评估、采购谈判到成交与上线的完整销售周期。同时参与制定区域市场策略与销售打法，并与美国团队协作，为后续 EMEA 团队的搭建奠定基础。",
    "no_jd": false,
    "degree": ""
   },
@@ -172924,8 +172852,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "首席产品设计师（移动端，原生与移动）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上行业经验",
+   "summary": "负责 iPhone 和 Android 应用的产品设计，从早期概念到成品全程主导，并设计手机与 macOS、Windows、Linux 桌面端之间的协作体验。同时设计后台智能体的进度展示、打断提醒、审批与权限等信任相关交互，并借助编码代理在 SwiftUI 中做原型并直接参与代码交付。",
    "no_jd": false,
    "degree": ""
   },
@@ -172948,8 +172876,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "首席产品设计师（增长，移动端）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上行业经验",
+   "summary": "负责移动端增长相关的产品设计，覆盖首次启动与引导、获客、转化、付费墙与定价、升级提示以及留存机制。同时通过实验与真实使用数据驱动设计决策，并在 Xcode 中使用 SwiftUI 直接做原型并提交代码。",
    "no_jd": false,
    "degree": ""
   },
@@ -172972,8 +172900,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "销售管道运营负责人",
-   "yoe": "",
-   "summary": "",
+   "yoe": "8 年以上 B2B SaaS 公司营销运营或收入运营经验，其中至少 2 年团队管理经验",
+   "summary": "负责营销自动化平台、线索的富化与路由、MQL/PQL 生命周期与评分规则，确保线索在 SLA 内被跟进，并管理 BDR 的销售自动化与线索队列系统。同时负责 ABM 投放、营销活动基础设施、归因与管道报表，并组建和带领 Pipeline Operations 团队。",
    "no_jd": false,
    "degree": ""
   },
@@ -172996,8 +172924,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "客户营销经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "7 年以上客户营销、客户倡导、内容、新闻或产品营销经验",
+   "summary": "负责搭建客户故事与倡导计划，从销售和客户成功团队中挖掘有真实成果的客户，并亲自采访和撰写具体、真实的客户故事。同时将故事转化为案例研究、视频、社交内容与销售资料，并建立客户倡导者的招募、维护与运营流程。",
    "no_jd": false,
    "degree": ""
   },
@@ -173020,8 +172948,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "创作者与网红营销负责人",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 5 年（创作者/网红或效果营销，包括领导或从零搭建该职能的经验）",
+   "summary": "负责搭建并规模化Perplexity的创作者与网红营销职能，从战略制定到大型活动执行，并谈判创作者合作合同。同时审核创作内容质量、推动创作者社区建设，并与增长、产品、商务和传播团队协作，支撑产品发布。",
    "no_jd": false,
    "degree": ""
   },
@@ -173045,8 +172973,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "技术员工（网络安全解决方案架构师）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上（安全工程、安全架构或面向客户的安全岗位，如解决方案架构师、售前工程师或安全顾问）",
+   "summary": "为企业客户主持安全架构研讨和加固评审，帮助其安全配置身份认证、数据访问和管理控制等企业设置。同时作为大型交易中的技术安全专家，编写加固指南和参考架构，并将客户反复提出的安全需求反馈给产品团队。",
    "no_jd": false,
    "degree": ""
   },
@@ -173069,10 +172997,10 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "高级艺术总监",
-   "yoe": "",
-   "summary": "",
+   "yoe": "10 年以上",
+   "summary": "负责塑造Perplexity的品牌视觉风格，从营销活动、网站到线下活动，原创创意概念并直接指导拍摄与制作。同时以AI驱动的设计方式加快产出，并把控外部代理商和合作方的交付质量。",
    "no_jd": false,
-   "degree": ""
+   "degree": "平面设计背景为必需"
   },
   {
    "id": "Perplexity:e148b984-eafe-48fa-a679-78a55d371f37",
@@ -173093,8 +173021,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "企业客户经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上（配额制企业技术销售）",
+   "summary": "负责管理少量关键企业客户账户，制定账户规划并推动扩张与续约，主要销售Perplexity Teammates和Perplexity for Engineering等技术产品。同时对接CTO、CIO等高层决策者，组织高管业务评审，并对收入目标和预测负责。",
    "no_jd": false,
    "degree": ""
   },
@@ -173118,7 +173046,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究站点负责人（伦敦）",
    "yoe": "",
-   "summary": "",
+   "summary": "领导Perplexity伦敦研发站点，负责站点的交付、规模化、文化建设及在英国的影响力。同时定义伦敦的研发议程（涵盖多智能体编排、强化学习、持续学习等），并代表公司与英国AI社区的高校和实验室建立联系。",
    "no_jd": false,
    "degree": ""
   },
@@ -173141,10 +173069,10 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "企业客户经理（法律行业）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上（全流程 SaaS 销售，且有向律所或企业法务团队销售的经验）",
+   "summary": "负责向律所和企业法务团队开拓新业务，推动Perplexity Enterprise的采用。全程主导销售周期，包括安全与合规审查、采购、谈判和签约，并与产品和客户成功团队协作以达成月度和季度收入目标。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士或同等经验（必需）"
   },
   {
    "id": "Perplexity:179dfb70-1190-4e92-9f9a-a63218d36ca4",
@@ -173165,10 +173093,10 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "法务区域销售总监",
-   "yoe": "",
-   "summary": "",
+   "yoe": "10 年以上企业 SaaS 销售经验，其中 4 年以上带领配额制销售团队",
+   "summary": "负责法律垂直行业的业绩目标，制定市场进入策略和目标客户划分，并招聘、培养和带领客户经理团队。同时直接推进最大规模的交易（如律所全所试点），推动客户从试点走向全面部署，并与产品和市场团队共同塑造法律场景方案。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士或同等经验（必需）"
   },
   {
    "id": "Perplexity:966d8dc8-2edd-4729-9e13-50e03ac29140",
@@ -173189,8 +173117,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "渠道合作负责人，垂直行业与平台",
-   "yoe": "",
-   "summary": "",
+   "yoe": "10 年以上（渠道销售、战略合作或业务拓展，且需有高增长科技、SaaS、AI或平台公司的高级领导经验）",
+   "summary": "负责发起并达成Perplexity Computer及API的渠道合作，对象包括转售商、垂直软件与服务商、战略技术平台和企业系统集成商。同时设计渠道商业结构和合作伙伴经济模型，搭建渠道运营体系，并亲自推动重大交易在高层落地。",
    "no_jd": false,
    "degree": ""
   },
@@ -173213,8 +173141,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "合作伙伴经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "4–7+ 年（合作伙伴管理、渠道管理、业务拓展或战略合作，且需在高增长SaaS、AI或平台公司工作）",
+   "summary": "负责将已签约的渠道和连接器合作推进到上线和收入落地，包括合作伙伴入驻、销售团队赋能、归因追踪和联合营销。同时协调API、MCP等技术集成，并持续监测激活、转化和留存数据，优化合作效果。",
    "no_jd": false,
    "degree": ""
   },
@@ -173237,8 +173165,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "应用AI架构师，Perplexity Computer（伦敦）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上（面向客户的技术岗位，如解决方案架构、高级售前工程、AI实施、技术咨询或技术项目管理）",
+   "summary": "帮助客户将Perplexity Computer落地为可衡量价值的解决方案，主导技术需求调研、方案设计、工作流配置与原型验证。同时管理项目范围、里程碑和交付结果，协助销售与客户成功团队推动客户从验证走向规模化使用，并将重复需求转化为产品反馈。",
    "no_jd": false,
    "degree": ""
   },
@@ -173261,8 +173189,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "设计传播编辑",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上（编辑、编辑制作人或设计传播负责人经验）",
+   "summary": "负责搭建并运营 Perplexity Design 的对外内容，统筹外部设计编辑日历，并担任设计站点、博客文章、设计社交内容及内部故事台的日常负责人。 与设计师合作撰写和编辑文章与过程短帖，并与内容工作室和创意工作室协作，将每个故事适配到各个渠道。",
    "no_jd": false,
    "degree": ""
   },
@@ -173286,7 +173214,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "商务客户主管",
    "yoe": "",
-   "summary": "",
+   "summary": "负责管理一批中型企业客户账户，推动其在 Perplexity Computer（重点是 Teammates 与 Perplexity for Engineering）上的扩展与续约。 通过基于价值的销售、接触决策者并依据使用信号安排工作，完成扩展与续约的业绩目标。",
    "no_jd": false,
    "degree": ""
   },
@@ -173309,8 +173237,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "渠道合作负责人，经销商与系统集成商",
-   "yoe": "",
-   "summary": "",
+   "yoe": "8 年以上（渠道销售、合作伙伴或业务拓展经验，需来自高增长软件、SaaS、AI 或云公司）",
+   "summary": "负责 Perplexity Enterprise、Computer 与 API 的渠道合作管线，覆盖经销商、系统集成商、咨询公司、托管服务商与分销商，从伙伴筛选、商务方案、谈判签约到上线与持续收入全程推进。 为每类合作伙伴设计商业模式与经济条款，搭建转售体系，并亲自推进重点交易和组建团队。",
    "no_jd": false,
    "degree": ""
   },
@@ -173334,7 +173262,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "主权 AI 负责人，欧洲与英国",
    "yoe": "",
-   "summary": "",
+   "summary": "负责欧洲与英国主权 AI 合作伙伴管线，与电信运营商、主权云与数据中心服务商、算力提供商及系统集成商洽谈合作与交易条款。 主导部署的技术范围、架构图与安全方案，并与合作方工程师及公司的法务、财务团队协作完成落地与扩展。",
    "no_jd": false,
    "degree": ""
   },
@@ -173357,8 +173285,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "金融科技合作负责人",
-   "yoe": "",
-   "summary": "",
+   "yoe": "8 年以上（支付、银行或金融科技领域的合作经验）",
+   "summary": "负责与卡组织、发卡行、银行及支付公司建立并扩展金融科技合作，通过卡权益、优惠和联合营销推动 Perplexity Computer 获得更多企业用户。 设计合作的经济模型，统筹合作从初次接触、条款谈判到上线及后续管理，并负责报告合作的激活、使用与收入情况。",
    "no_jd": false,
    "degree": ""
   },
@@ -173381,8 +173309,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "技术合作伙伴负责人",
-   "yoe": "",
-   "summary": "",
+   "yoe": "6 年以上（技术合作、业务拓展，或科技公司的解决方案与产品角色经验）",
+   "summary": "负责汽车、电信、工程与制造等技术密集行业的合作管线，为各行业确定策略并推动合作从洽谈到集成、上线的全过程。 亲自主导技术与商务工作，包括与合作方的产品和工程负责人梳理架构、制定集成方案，并搭建 API 与 agent 使用、授权和分成的经济模型。",
    "no_jd": false,
    "degree": ""
   },
@@ -173405,8 +173333,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "AI合作伙伴负责人",
-   "yoe": "",
-   "summary": "",
+   "yoe": "6 年以上（科技公司的合作、业务拓展或产品角色经验）",
+   "summary": "负责与全球 AI 模型供应商的合作，为每家供应商制定策略，并将现有模型关系升级为涵盖产品协作、联合营销与分发的战略合作。 与供应商及公司的产品、工程和研究团队共同规划模型集成与发布，并与财务团队搭建定价、用量承诺与分成的交易模型。",
    "no_jd": false,
    "degree": ""
   },
@@ -173429,10 +173357,10 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "战略客户经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "6 年以上（全周期 SaaS 销售经验，并完成大型全球企业的复杂新业务交易）",
+   "summary": "负责管理一组指定的全球大型企业客户，通过自主外联和与高管的多线接触拓展 Perplexity Enterprise 的新业务。 从需求挖掘、技术评估，到采购、法务与安全审核直至签约全程负责，并完成季度与年度收入目标。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士或同等经验（必需）"
   },
   {
    "id": "Physical Intelligence:eb3ed968-630f-429a-9e44-5508b77d554b",
@@ -173445,7 +173373,7 @@
    "posted": "2026-08-06",
    "deadline": "",
    "deadline_at": "",
-   "salary": "",
+   "salary": "$25/小时",
    "track": "other",
    "kind": "",
    "regions": [
@@ -173454,7 +173382,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "机器人操作员",
    "yoe": "",
-   "summary": "",
+   "summary": "通过遥操作机械臂完成各类任务（如折叠衣物、分拣餐具、组装小件），生成用于训练机器人基础模型的高质量示范数据。 同时负责审核和标注机器人任务视频、反馈数据质量，并在每个班次内达到数据采集量与质量指标。",
    "no_jd": false,
    "degree": ""
   },
@@ -173478,7 +173406,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "商务运营",
    "yoe": "",
-   "summary": "",
+   "summary": "与创始人紧密合作，独立推动跨部门的高影响力项目，主要涵盖数据、算力与基础设施合作的寻源、谈判与管理。 同时参与部署业务的合同、定价与运营设置，并支持国际化、公司扩张规划及投资人与董事会材料。",
    "no_jd": false,
    "degree": ""
   },
@@ -173741,8 +173669,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "产品经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "4+ 年产品经理经验（创意科技、消费级平台或创新型初创公司）",
+   "summary": "负责创意平台某一关键领域的路线图，带领项目从构想到上线。与工程师、设计师和研究员紧密协作，把 AI 进展转化为用户体验，并通过数据与创作者反馈定义和追踪成功指标。",
    "no_jd": false,
    "degree": ""
   },
@@ -173765,8 +173693,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "创作者与网红合作经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5+ 年网红、创作者、合作伙伴或社区营销经验（最好来自科技或消费品公司）",
+   "summary": "负责 Pika 每次产品发布的网红与创作者合作全流程，包括寻找合作方、谈判报价、排期审批以及付费与自然合作的效果衡量。同时运营和壮大创作者社区，并把创作者反馈传递给产品与工程团队。",
    "no_jd": false,
    "degree": ""
   },
@@ -173789,8 +173717,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "YouTube制作与剪辑",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3–5 年专业视频剪辑经验，其中至少 1 年长视频 YouTube 经验",
+   "summary": "负责 Pika YouTube 频道的视频剪辑与成片，每周完成三条视频，包括节奏、动效、声音、调色和发布。同时与创意总监共同研究选题、起草脚本，并维护剪辑模板与每周排期。",
    "no_jd": false,
    "degree": ""
   },
@@ -173813,8 +173741,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "社区经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2+ 年在线社区运营经验（最好面向创作者、游戏或消费科技）",
+   "summary": "负责运营 Pika 的创作者社区（Discord、WhatsApp 及早期访问群组），包括欢迎新成员、组织活动、制定并执行社区规则、管理版主。每次产品发布前后动员社区，并作为新模型和功能的大使举办工作坊。",
    "no_jd": false,
    "degree": ""
   },
@@ -173838,7 +173766,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "GTM负责人",
    "yoe": "",
-   "summary": "",
+   "summary": "负责制定 Poetiq 的市场进入策略，寻找首批客户，并与模型厂商、云平台和 AI 基础设施公司建立合作关系，推动集成、分销与收入。同时主导试点项目与商务谈判，并把一线洞察反馈给研究与产品团队。",
    "no_jd": false,
    "degree": ""
   },
@@ -173862,7 +173790,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "Finance Manager 财务经理",
    "yoe": "",
-   "summary": "",
+   "summary": "负责跨国多实体集团的财务数据准确性，包括合并、关联交易、按美国 GAAP 的会计处理、月结、对外报告与审计，并管理税务与合规。同时利用 AI 代理和自动化工具优化财务流程，并逐步参与投资者沟通。",
    "no_jd": false,
    "degree": ""
   },
@@ -173877,7 +173805,7 @@
    "posted": "2026-07-08",
    "deadline": "",
    "deadline_at": "",
-   "salary": "",
+   "salary": "$150,000–$350,000/年（薪酬区间，含股权激励）",
    "track": "eng",
    "kind": "",
    "regions": [
@@ -173886,7 +173814,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究工程师 - 分布式训练",
    "yoe": "",
-   "summary": "",
+   "summary": "负责构建和优化用于预训练与大规模强化学习的分布式训练基础设施，提升计算、内存、网络和调度各层的端到端训练效率。同时设计底层性能优化（如内核与通信路径），并参与 RL 训练栈的架构设计。",
    "no_jd": false,
    "degree": ""
   },
@@ -173910,7 +173838,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "算力负责人",
    "yoe": "",
-   "summary": "",
+   "summary": "负责 Prime Intellect 的 GPU 算力采购、合同谈判与成本经济模型，包括长期预留容量与现货市场的组合结构。同时与研究和工程团队协作确定训练与推理所需的算力，并持续追踪全球算力市场与供应商动态。",
    "no_jd": false,
    "degree": ""
   },
@@ -173925,7 +173853,7 @@
    "posted": "2026-07-08",
    "deadline": "",
    "deadline_at": "",
-   "salary": "",
+   "salary": "$160,000–$200,000/年（现金薪酬，另含股权）",
    "track": "business",
    "kind": "",
    "regions": [
@@ -173933,8 +173861,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "技术客户经理 - AI基础设施",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3–6 年客户成功、技术客户经理、解决方案工程或相近岗位经验（基础设施、云或 AI/ML 公司）",
+   "summary": "负责管理一组企业客户，推动其采用、留存与扩展，深入理解其训练与推理工作负载。同时与客户工程团队协作解决集群性能与容量规划问题，并与销售协作推进续约和扩容。",
    "no_jd": false,
    "degree": ""
   },
@@ -173949,7 +173877,7 @@
    "posted": "2026-10-19",
    "deadline": "",
    "deadline_at": "",
-   "salary": "",
+   "salary": "$150,000–$300,000/年（现金薪酬，另含股权激励）",
    "track": "research",
    "kind": "",
    "regions": [
@@ -173958,7 +173886,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "应用研究员 - 智能体强化学习",
    "yoe": "",
-   "summary": "",
+   "summary": "研究用于长程、工具调用、多智能体任务的强化学习方法，涵盖信用分配、奖励设计与评估体系。负责构建可复用的环境、评测和实验系统，并与应用团队合作，把成果转化为开源系统与产品能力。",
    "no_jd": false,
    "degree": ""
   },
@@ -174469,7 +174397,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "AI 系统工程师，Agents 方向",
    "yoe": "",
-   "summary": "",
+   "summary": "负责设计、构建和优化智能体（agent）框架，包括系统提示、工具接口、上下文构建、执行循环和终止策略，使模型能够推理、调用工具并完成复杂的科学工作流。主要工作还包括构建可靠的长时间运行任务系统、执行环境、上下文与记忆机制，以及轨迹记录和调试基础设施。",
    "no_jd": false,
    "degree": ""
   },
@@ -174492,10 +174420,10 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究助理，分子与细胞生物学",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 2 年动手实验台（bench）工作经验（学士或硕士）",
+   "summary": "负责设计并执行湿实验，通过前沿引物/碱基编辑等方法在细胞中导入候选变异，检验基因组语言模型对人类遗传变异的预测。同时维护细胞模型、开展分子生物学读数实验、制备并质控测序文库，并保持样本和实验记录可追溯。",
    "no_jd": false,
-   "degree": ""
+   "degree": "分子生物学、遗传学、生物工程或相关领域的学士或硕士（必需）"
   },
   {
    "id": "Ramp:d204e136-2749-42de-82b4-88a0dd352090",
@@ -174517,7 +174445,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "应用AI工程师",
    "yoe": "",
-   "summary": "",
+   "summary": "负责端到端开发全栈 AI 项目，包括 AI 智能体、检索增强生成（RAG）、结构化信息抽取和模型微调等，并支持生产环境中的大模型推理。同时搭建后端系统与基础设施，开发内部工具和平台以提升 AI 与工程团队的效率。",
    "no_jd": false,
    "degree": ""
   },
@@ -174540,8 +174468,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "AI 解决方案工程师",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上（解决方案工程、解决方案咨询、技术销售、解决方案架构、企业软件销售或相关面向客户岗位经验）",
+   "summary": "负责销售 Ramp 的 AI 应用、智能体及基础设施产品，独立承担配额并推动从需求发现到成交的完整销售周期。同时需要做技术演示和概念验证，构建高管层面的 ROI 与总拥有成本分析，并协助客户完成部署落地。",
    "no_jd": false,
    "degree": ""
   },
@@ -174565,7 +174493,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究工程师，基准与评估",
    "yoe": "",
-   "summary": "",
+   "summary": "负责构建 LLM 基准测试和评估体系，将真实金融工作流（如费用政策审核、发票编码、月末结账、电子表格问答）转化为版本化基准和强化学习环境。同时设计评分器（规则、程序化检查及 LLM 评判），并将评估结果用于后训练和奖励函数设计。",
    "no_jd": false,
    "degree": ""
   },
@@ -174589,7 +174517,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究工程师，智能体系统",
    "yoe": "",
-   "summary": "",
+   "summary": "负责设计和运行大规模多智能体系统，包括任务拆分、智能体协作、结果去重、验证与排序，并控制成本与延迟。主要工作还包括衡量输出质量、通过模型路由和缓存等方式优化效率，并将一次性实验转化为可复用的工作流。",
    "no_jd": false,
    "degree": ""
   },
@@ -174614,7 +174542,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "员工",
    "yoe": "",
-   "summary": "",
+   "summary": "这是一个非技术岗位的通用申请入口，招聘对象是希望帮助公司搭建组织、提升重要工作质量的人员。主要职责是识别需要关注的问题，交付可靠的成果，并帮助同事专注于公司使命。",
    "no_jd": false,
    "degree": ""
   },
@@ -174638,7 +174566,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "开发者关系",
    "yoe": "",
-   "summary": "",
+   "summary": "负责开发并维护可运行的演示、示例应用和参考集成，并编写教程、文档和视频，帮助开发者从上手到完成实际项目。同时组织研讨会和答疑，收集开发者常见问题并推动文档、工具和产品改进。",
    "no_jd": false,
    "degree": ""
   },
@@ -174662,7 +174590,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "创始营销负责人",
    "yoe": "",
-   "summary": "",
+   "summary": "负责从零搭建并领导营销职能，将 Recursive 的技术进展转化为面向开发者、技术负责人和合作伙伴的清晰故事，并主导产品发布与推广活动。主要工作包括撰写文章和案例、制定受众与信息策略，并通过实验衡量合格兴趣与采用情况。",
    "no_jd": false,
    "degree": ""
   },
@@ -174687,7 +174615,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "没有找到适合你的岗位？在此申请",
    "yoe": "",
-   "summary": "",
+   "summary": "这是一个通用申请入口，未描述具体岗位职责。适合认同公司开放基础模型使命、但未找到合适岗位的人员投递简历，以便公司考虑其他机会。",
    "no_jd": false,
    "degree": ""
   },
@@ -174710,8 +174638,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "前线部署工程师",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5+ 年相关经验（交付技术系统），其中 2+ 年技术领导岗位经验（如技术负责人、工程经理或创始工程师）",
+   "summary": "作为客户合作中的技术负责人，端到端负责技术发现、方案架构、概念验证与生产交付，覆盖 GPU 编排、推理、模型后训练等 AI 技术栈。 同时构建智能体应用、模型服务基础设施与评估体系，并把现场经验沉淀为平台与模型改进的输入。",
    "no_jd": false,
    "degree": ""
   },
@@ -174735,8 +174663,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究项目经理，模型开发",
-   "yoe": "",
-   "summary": "",
+   "yoe": "7+ 年（技术项目管理、研究运营或 ML 工程相关经验，并有从零搭建项目的记录）",
+   "summary": "嵌入预训练 ML 与数据团队，推动跨团队研究项目端到端执行，协调实验优先级、训练运行排期、数据就绪与检查点交接。 搭建轻量级流程与协调机制以替代临时沟通，并作为预训练、中训练、后训练与基础设施团队之间的纽带。",
    "no_jd": false,
    "degree": ""
   },
@@ -174759,8 +174687,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "MTS 负责人，产品安全",
-   "yoe": "",
-   "summary": "",
+   "yoe": "12+ 年（网络安全、基础设施安全、企业技术或相关领域）",
+   "summary": "负责建设并运营覆盖物理与数据中心、云及 neocloud 环境、供应商生态的企业安全体系，作为 CISO 的资深合作伙伴落地长期安全战略。 主导数据中心物理安全与第三方 neocloud 的安全标准、评估及合同谈判，并负责并购尽调与供应商风险管理。",
    "no_jd": false,
    "degree": ""
   },
@@ -174783,8 +174711,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "安全运营经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "8+ 年（企业或全球安全运营，包括高管出行安全与活动安保）",
+   "summary": "负责门禁管理流程、高管出行安全与保护性行动，并统筹公司活动安保（包括重大公开发布活动）。 管理安保、集成商与技术供应商，推动统一门禁、闭路电视与访客管理系统在各站点落地，并担任物理安全事件的第一响应人。",
    "no_jd": false,
    "degree": ""
   },
@@ -174807,8 +174735,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "合同经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5+ 年（合同管理、商业法律运营或相关岗位）",
+   "summary": "负责合同全流程管理，涵盖接收、分诊、跟踪、内部审批、签署协调与归档，并对 NDA 等常规协议进行初审与谈判。 协调法务与业务、安全、隐私、合规、财务等团队的审查与审批，并优化合同流程、模板与报告指标。",
    "no_jd": false,
    "degree": ""
   },
@@ -174831,10 +174759,10 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "法务总顾问，诉讼负责人",
-   "yoe": "",
-   "summary": "",
+   "yoe": "约 12+ 年相关诉讼经验（律所执业与科技公司内部法务经验相结合）；更看重职责范围与实际运营能力，而非确切年限",
+   "summary": "负责公司的诉讼与争议策略，统筹版权、知识产权、商业、隐私及监管调查等重大案件，并管理外部律师。 建立诉讼职能体系（案件接收、证据保全、取证与传票处理等），并就训练数据与模型发布的法律风险向管理层提供建议。",
    "no_jd": false,
-   "degree": ""
+   "degree": "法学博士（J.D.）并具有至少一个美国州律师协会有效会员资格（必需）"
   },
   {
    "id": "Reflection AI:218d08cb-4838-4a96-bc6f-9d454d7b499d",
@@ -174856,7 +174784,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "产品营销经理",
    "yoe": "",
-   "summary": "",
+   "summary": "负责开源模型、开源工具与企业产品的定位、信息传达与发布策略，主导从市场调研到资产与渠道的端到端产品上市。 与研究和工程团队合作，将技术突破转化为开发者与企业信任的叙事，并组建带领小型产品营销团队、拓展开发者社区。",
    "no_jd": false,
    "degree": ""
   },
@@ -174879,8 +174807,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "品牌设计师",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5+ 年品牌或视觉设计经验（最好来自科技公司或代理机构）",
+   "summary": "负责定义并维护 Reflection 的视觉识别体系，为网站、社交媒体、演示、邮件等渠道创作概念与高质量数字素材。 将复杂技术理念转化为图表与视觉故事，建立可扩展的品牌系统与模板，并与网页工程师及外部创意合作方协作落地。",
    "no_jd": false,
    "degree": ""
   },
@@ -174903,8 +174831,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "客户经理，美国政府",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5+ 年企业或联邦销售经验（有向美国政府客户成交并扩大六位数及七位数合同的记录）",
+   "summary": "负责美国政府客户的新业务拓展与收入增长，主导从初次接触到合同授予及部署的完整销售周期，并应对联邦采购与合规要求。 在涉密设施中与客户面对面沟通，推动已签约项目的后续扩展，并管理战略账户计划与渠道合作伙伴。",
    "no_jd": false,
    "degree": ""
   },
@@ -174927,8 +174855,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "Forward Deployed Engineer - Public Sector 前沿部署工程师（公共部门）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5+ 年相关经验（交付技术系统），其中 2+ 年技术领导岗位经验（如技术负责人、工程经理或创始工程师）",
+   "summary": "为美国政府客户设计、部署并运维在气隙与涉密网络中运行的智能体系统，包括完全离线的模型服务。 在现场主导技术发现、架构设计、概念验证与生产交付，并把现场经验沉淀为可复用的模板与平台改进。",
    "no_jd": false,
    "degree": ""
   },
@@ -174951,8 +174879,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究项目经理，预训练",
-   "yoe": "",
-   "summary": "",
+   "yoe": "7 年以上（技术项目管理、研究运营或机器学习工程经验，且有在研究或机器学习密集环境中从零搭建项目的经历）",
+   "summary": "该岗位嵌入预训练机器学习与数据团队，负责协调实验优先级、训练运行排期、数据就绪度及检查点交接，推动跨团队研究项目端到端执行。 同时衔接预训练、中期训练、后训练与基础设施团队，建立轻量流程和协作机制，让研究人员专注于推进前沿。",
    "no_jd": false,
    "degree": ""
   },
@@ -174975,8 +174903,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究项目经理，研究基础设施与训练框架",
-   "yoe": "",
-   "summary": "",
+   "yoe": "7 年以上（技术项目管理、研究运营或基础设施协调经验，最好来自机器学习/AI 或大规模分布式系统环境）",
+   "summary": "该岗位负责跨预训练、中期训练和后训练的训练基础设施项目，制定训练框架路线图，并与基础设施及研究工程负责人协作推进训练栈的扩展重写。 同时监控训练运行健康状况，建立检查点流程与配置管理等协调机制，确保基础设施投入直接服务于研究速度。",
    "no_jd": false,
    "degree": ""
   },
@@ -174999,32 +174927,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "部署策略师，美国政府",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "Reflection AI:420d97ac-3862-4789-9ac6-27410f8c9b26",
-   "org": "Reflection AI",
-   "title": "Senior Commercial Counsel, Government Contracts & Technology Transactions",
-   "url": "https://jobs.ashbyhq.com/reflectionai/420d97ac-3862-4789-9ac6-27410f8c9b26",
-   "location": "New York, NY; San Francisco, CA; Washington, D.C.",
-   "grade": "Full-time",
-   "unit": "Legal",
-   "posted": "2026-11-25",
-   "deadline": "",
-   "deadline_at": "",
-   "salary": "",
-   "track": "policy",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "first_seen": "2026-12-21T02:48:54Z",
-   "title_zh": "高级商业法务顾问，政府合同与技术交易",
-   "yoe": "",
-   "summary": "",
+   "yoe": "7 年以上（项目管理、咨询或面向客户的交付经验），其中至少 3 年需为向国防部（DoD）、情报界（IC）或联邦民用客户交付技术项目的经验",
+   "summary": "该岗位负责已签约美国政府项目从启动、投入生产到续约的端到端交付，管理范围、进度、里程碑及成果验收，并主持与合同官、项目经理等客户的定期治理会议。 同时统筹前线部署工程师与研究、安全、产品团队，推动试点转化为生产部署并拓展续约与增购机会。",
    "no_jd": false,
    "degree": ""
   },
@@ -175049,7 +174953,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "MTS - 共享服务，安全",
    "yoe": "",
-   "summary": "",
+   "summary": "该岗位负责为运行不可信代码的沙箱设计并维护安全隔离边界，包括运行时权限、网络出口、横向移动限制，以及侧信道和隐蔽通道的防护。 同时负责镜像与执行时的准入控制、将已知逃逸转化为 CI 回归测试，并与安全团队共同完成证据溯源和隔离规则制定。",
    "no_jd": false,
    "degree": ""
   },
@@ -175074,7 +174978,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "MTS - 平台基础，安全",
    "yoe": "",
-   "summary": "",
+   "summary": "该岗位负责保障开发者体验、构建系统、CI/CD 流水线和云基础设施的安全，包括源代码管理、构建溯源和制品完整性。 同时设计身份、访问、密钥和网络的安全默认方案（golden paths），并以策略即代码的方式实现自动化护栏，让安全做法成为工程师最便捷的选择。",
    "no_jd": false,
    "degree": ""
   },
@@ -175097,8 +175001,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "销售员工",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上（销售、业务拓展或面向客户的技术岗位经验，面向技术型买家或 AI、基础设施、开发者工具领域）",
+   "summary": "该岗位端到端负责目标客户账户，涵盖开拓、需求探索、技术评估支持、谈判及成交，并维护准确的销售管线和可靠的业绩预测。 同时与应用 AI、产品和研究团队协作完成概念验证与基准测试，并在行业活动中代表 Reka 与客户沟通。",
    "no_jd": false,
    "degree": ""
   },
@@ -175122,7 +175026,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "供给负责人",
    "yoe": "",
-   "summary": "",
+   "summary": "该岗位负责建立并扩大供给端网络，包括合作企业（员工在日常工作中采集数据）和贡献者，并开拓新地区与新行业。 同时负责各地区单位价格表、产能预测、贡献者入职、付款与留存，并与平台团队合作打造自助化的供给工具。",
    "no_jd": false,
    "degree": ""
   },
@@ -175146,7 +175050,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "项目负责人",
    "yoe": "",
-   "summary": "",
+   "summary": "该岗位负责把开放式的研究需求转化为包含范围、标准、时间表和经济模型的数据项目，并对交付结果与单位成本负责。 同时直接与前沿实验室及机器人团队沟通，协调供给端的合作伙伴与贡献者建设，并以现场一线反馈影响平台的产品路线图。",
    "no_jd": false,
    "degree": ""
   },
@@ -175169,10 +175073,10 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "机器人部署工程师",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上（工业机器人或工业自动化部署、调试或现场工程的实操经验）",
+   "summary": "该岗位负责在客户现场（物流和制造）执行机器人部署，包括场地准备、安装调试、FAT/SAT 测试、现场安全验证以及向稳定运营的交接。 同时在产线爬坡期间协助现场班次运营，培训操作人员和服务伙伴技术人员，并编写运维手册、维护流程和备件清单。",
    "no_jd": false,
-   "degree": ""
+   "degree": "机械工程、电气工程、机器人、机电一体化或相关专业学位，或同等的工业实践经验（如 Techniker 或 Meister）（必需）"
   },
   {
    "id": "Rhoda AI:03060001-3f94-4c34-95e9-b33ff3f8f87e",
@@ -175194,7 +175098,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "机器人飞行员 - 二级",
    "yoe": "",
-   "summary": "",
+   "summary": "主要通过 VR 遥操作机器人，稳定高效地采集高质量的操作训练数据，并严格遵循任务规范与 SOP。同时负责日常安全操作、基础软硬件问题排查与报告，并协助研究人员执行评估流程。",
    "no_jd": false,
    "degree": ""
   },
@@ -175218,7 +175122,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "高级 / 资深技术项目经理，AI研究",
    "yoe": "",
-   "summary": "",
+   "summary": "负责统筹 AI 研究项目的整体执行计划，衔接预训练、后训练、数据、GPU 算力与机器人硬件等团队的里程碑和依赖关系。推动跨团队阻塞问题解决，并为研究与技术领导层提供清晰、可供决策的进度与风险视图。",
    "no_jd": false,
    "degree": ""
   },
@@ -175242,7 +175146,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "机器人飞行员",
    "yoe": "",
-   "summary": "",
+   "summary": "主要通过 VR 遥操作机器人，稳定高效地采集高质量的操作训练数据，并遵循任务规范与 SOP。同时负责日常安全操作、排查并报告软硬件问题，并协助研究人员执行评估流程。",
    "no_jd": false,
    "degree": ""
   },
@@ -175265,8 +175169,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "市场传播高级专员",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3–5 年（社交媒体、内容或营销传播相关经验）",
+   "summary": "负责 Rhoda 在 X、LinkedIn 等平台的日常运营与内容发布，并将研究成果、机器人演示和公司里程碑转化为社交内容。同时制作短视频与图形素材、维护官网，并支持产品发布、活动与品牌营销工作。",
    "no_jd": false,
    "degree": ""
   },
@@ -175289,8 +175193,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "高级 UX/UI 设计师",
-   "yoe": "",
-   "summary": "",
+   "yoe": "4 年以上（设计复杂、实时且与物理硬件相连的界面）",
+   "summary": "负责设计人员与机器人交互的数字界面，包括机器人运行、监控以及车队状态与任务管理仪表盘。同时主导从线框图到高保真视觉设计的完整流程，并建立视觉设计系统与产品设计标准。",
    "no_jd": false,
    "degree": ""
   },
@@ -175313,10 +175217,10 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "Field Robotics Deployment Lead 现场机器人部署负责人",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上（工业机器人或工业自动化的部署、调试或现场工程实操经验）",
+   "summary": "负责机器人在客户现场的部署全流程，包括场地准备、安装、系统集成、调试以及 FAT/SAT 验收，并交接至远程运营中心。同时建立现场运营框架，编写运行手册、培训合同操作员，并管理本地服务合作伙伴。",
    "no_jd": false,
-   "degree": ""
+   "degree": "机械工程、电气工程、机器人、机电一体化或相关专业学位，或同等的工业实操经验（必需）"
   },
   {
    "id": "Rhoda AI:0ce30909-a2e8-4c19-bb63-906656b40b49",
@@ -175337,10 +175241,10 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "资深产品经理 - 远程操控与车队管理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "产品管理经验 5 年以上，总工作经验 7 年以上",
+   "summary": "负责公司数字化操作界面的产品愿景、路线图与优先级，涵盖内部车队管理、遥操作支持工具及客户 HMI。同时撰写详细的需求、状态逻辑与可测试的验收标准，并与设计和工程团队协作将产品推进上线。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、工程或相关技术领域学士学位，或同等实践经验（必需）；硕士学位为加分项"
   },
   {
    "id": "Rhoda AI:606bf4ff-5048-4d83-812d-e13337be06d1",
@@ -175361,10 +175265,10 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "解决方案工程师",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上（在制造或物流环境中设计和部署自动化或机器人系统的经验）",
+   "summary": "负责将成功的 POC 转化为生产部署，包括梳理客户需求、进行可行性分析，并设计生产工作流与工作站。同时主导与客户环境（传感器、输送线、PLC、MES）的系统集成，编写生产 SOP，并负责 FAT、SAT 与现场调试支持。",
    "no_jd": false,
-   "degree": ""
+   "degree": "机械、电气、机电一体化、工业或机器人工程等相关专业学士或硕士（必需）"
   },
   {
    "id": "Rhoda AI:297c1f95-9258-4afb-ad2d-994b1a4dd40d",
@@ -175385,10 +175289,10 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "技术项目经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "4 年以上技术项目或项目管理经验（最好来自机器人、自动化、制造或硬件领域）",
+   "summary": "负责客户项目从首次沟通到 POC 完成的交付管理，包括时间线与资源规划、客户沟通与状态汇报。同时协调研发、产品与运营团队，推进现场准备与物流，识别并化解风险，并完善团队的流程与模板。",
    "no_jd": false,
-   "degree": ""
+   "degree": "工程或相关技术领域学士学位，或同等经验（必需）"
   },
   {
    "id": "Rhoda AI:51180039-a804-4535-a04b-4c3f13c83805",
@@ -175409,8 +175313,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "远程机器人遥操作技术员",
-   "yoe": "",
-   "summary": "",
+   "yoe": "1 年以上面向客户的技术岗位经验（如服务台、NOC、现场服务或机器人运营）",
+   "summary": "在远程运营中心通过 VR 遥操作机器人采集训练数据，并远程监控客户现场机器人、依据运行手册解决常见问题。同时处理客户来电与聊天支持，进行问题分级、路由转交，并撰写每班交接记录。",
    "no_jd": false,
    "degree": ""
   },
@@ -175433,10 +175337,10 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "技术项目经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "4 年以上技术项目或项目管理经验",
+   "summary": "负责欧洲客户项目从初次洽谈到 POC 完成的全流程交付，包括时间线与资源规划、客户沟通和风险管理。同时协调慕尼黑与加州总部团队，确保现场准备就绪，并把现场反馈转达给产品与工程团队。",
    "no_jd": false,
-   "degree": ""
+   "degree": "工程或相关技术领域学士学位，或同等经验（必需）"
   },
   {
    "id": "Rhoda AI:4973454e-04c7-460f-9a4c-1bf05777a818",
@@ -175457,10 +175361,10 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "解决方案工程师",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上自动化或机器人系统设计与部署经验",
+   "summary": "负责客户下达采购订单后的生产方案设计，包括工作站布局、与 PLC、MES 等系统的集成，以及 AI 模型与机器人的对接。主导工厂验收（FAT）、调试和现场验收（SAT），并协助完成安全风险评估与 CE 文档。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士或硕士，机械、电气、机电一体化、工业或机器人工程等相关领域（必需）"
   },
   {
    "id": "River AI:4483321009",
@@ -175478,13 +175382,13 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$200,000–$420,000/年（另有股权）",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "应用研究员",
    "yoe": "",
-   "summary": "",
+   "summary": "与客户合作，将其行业问题和数据转化为模型，负责从问题定义、数据准备、实验设计到训练和评估的完整研究流程。同时协助客户将模型投入生产，并把经验沉淀为可复用的训练方法和评估工具。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士、硕士或博士（计算机科学、机器学习、数学等专业，或同等实际行业经验）（必需）"
   },
   {
    "id": "River AI:4480731009",
@@ -175502,11 +175406,11 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$150,000–$195,000/年（另有股权）",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "设施运营负责人",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 7 年数据中心或其他关键设施运营经验，其中至少 2 年团队领导经验",
+   "summary": "负责数据中心供电、制冷、消防和安防等设施的稳定运行与安全，带领现场技术团队并管理维护计划和承包商。主导事故响应与根因分析，并确保在不影响在线系统的情况下完成维护和升级。",
    "no_jd": false,
    "degree": ""
   },
@@ -175526,13 +175430,13 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$330,000–$380,000/年（另有股权）",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "法律顾问",
-   "yoe": "",
-   "summary": "",
+   "yoe": "6 年以上（顶级律所及高增长科技公司内部法务合计）",
+   "summary": "作为公司第二位律师，为业务团队提供法律咨询，涵盖商业、产品、公司、融资和员工事务。负责起草并谈判大量合同、跟踪 AI 监管动态，并搭建法务流程和模板。",
    "no_jd": false,
-   "degree": ""
+   "degree": "法学博士（J.D.），来自经认可的法学院，并为加州律师协会在册会员（或具备在加州注册为内部法律顾问的资格）（必需）"
   },
   {
    "id": "River AI:4285512009",
@@ -175550,13 +175454,13 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$200,000–$300,000/年（另有股权）",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "项目员工，数据",
    "yoe": "",
-   "summary": "",
+   "summary": "负责设计并执行面向下一代模型和个性化系统的数据项目与评估，包括与研究团队确定所需数据，并管理外部数据标注合作方。同时参与设计收集导师和用户反馈的界面与训练方案。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士或更高学位（已完成或在读），或同等专业经验（必需）；人文、社会科学或理工科的学士、硕士或博士（优先）"
   },
   {
    "id": "River AI:4414212009",
@@ -175574,11 +175478,11 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$200,000–$380,000/年（另有股权）",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "运营负责人",
    "yoe": "",
-   "summary": "",
+   "summary": "跨职能统筹公司最重要的运营事项，将模糊问题推进为明确的决策和执行方案。负责在研究、工程、产品、法务、财务等团队之间建立沟通与协作机制，并推动关键工作落地。",
    "no_jd": false,
    "degree": ""
   },
@@ -175598,13 +175502,13 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$200,000–$420,000/年（另有股权）",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "研究工程师 / 研究科学家",
    "yoe": "",
-   "summary": "",
+   "summary": "负责设计、训练和评估用于个人 AI 的基础模型，重点探索推理、多模态理解和持续学习等方向。负责从算法构思到大规模训练的完整研究流程，并与基础设施团队合作扩展实验。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士、硕士或博士（计算机科学、机器学习、数学等专业，或同等实际行业经验）（必需）"
   },
   {
    "id": "River AI:4475228009",
@@ -175622,11 +175526,11 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$200,000–$420,000/年（另有股权）",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "安全负责人，产品与基础设施（InfoSec）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "10 年以上安全领域经验，需在科技公司有重要经验",
+   "summary": "从零搭建公司安全体系，涵盖产品与基础设施安全、检测响应、合规以及企业 IT 和身份管理。重点保护模型权重、训练数据和源代码，并负责对外安全信任沟通及 SOC 2、ISO 27001 等合规路线图。",
    "no_jd": false,
    "degree": ""
   },
@@ -175646,11 +175550,11 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$200,000–$350,000/年（另有股权）",
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "战略客户经理",
    "yoe": "",
-   "summary": "",
+   "summary": "负责 River API 的企业销售和客户拓展，识别高价值行业与应用场景，并推动客户从试点到部署和扩展的全过程。同时建立合作伙伴关系，参与早期销售流程与定价策略的建设。",
    "no_jd": false,
    "degree": ""
   },
@@ -175673,10 +175577,10 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "GTM 助理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 至 4 年工作经验（客户面向销售岗位，或投行、PE、资管、咨询、金融科技等金融相关领域；两者兼有的客户面向经验更佳）",
+   "summary": "协助 Account Executive 推进企业销售全流程，包括需求挖掘、产品演示、评估和概念验证，并主动开拓重点机构客户。同时深入掌握 Rogo 产品，将客户与竞争洞察反馈给产品、市场和管理层。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士（必需）"
   },
   {
    "id": "Rogo:0c016b7d-348a-4574-8698-6a4c354f9fed",
@@ -175697,8 +175601,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "企业客户经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上（复杂 SaaS 交易成交经验，其中至少 2 年需来自 Fortune 1000 或受监管行业客户）",
+   "summary": "负责全球银行、PE 与资管机构的新客户和扩展配额，推动交易从前期挖掘到多年期企业授权协议。同时建立 C 级高管关系、制定多线索交易策略，并完成 ARR 目标。",
    "no_jd": false,
    "degree": ""
   },
@@ -175722,9 +175626,9 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "产品设计师",
    "yoe": "",
-   "summary": "",
+   "summary": "端到端设计核心产品体验，涵盖问题定义、流程、原型、视觉设计与产品打磨，并与工程师紧密协作。同时参与建立公司的设计文化、标准与设计系统。",
    "no_jd": false,
-   "degree": ""
+   "degree": "不要求学历"
   },
   {
    "id": "Rogo:e7f8cd1c-6dad-433a-b3fe-0b59a8d3a4f5",
@@ -175745,10 +175649,10 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "品牌设计师",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3–8 年（品牌或视觉/平面设计经验）",
+   "summary": "负责定义、演进并规模化 Rogo 品牌在数字、线下、内外部各触点的呈现，建立品牌视觉系统。同时设计官网、社交、演示、产品营销、活动及周边等品牌作品，确保风格统一。",
    "no_jd": false,
-   "degree": ""
+   "degree": "不要求学历"
   },
   {
    "id": "Rogo:27b32b85-e265-4580-b8f2-d72462170981",
@@ -175769,8 +175673,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "解决方案架构师",
-   "yoe": "",
-   "summary": "",
+   "yoe": "4 年以上（客户面向的技术岗位，如解决方案架构师、技术客户经理或基础设施架构师）",
+   "summary": "作为企业客户的主要技术联系人，在售前和售后阶段主导架构评审，说明 Rogo 与客户基础设施的集成及安全合规要求。同时配合销售解决技术异议，并协调工程团队诊断和解决技术问题。",
    "no_jd": false,
    "degree": ""
   },
@@ -175793,8 +175697,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "企业客户经理（EMEA）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上（复杂 SaaS 交易成交经验，其中至少 2 年需来自 Fortune 1000 或受监管行业客户）",
+   "summary": "负责面向全球银行、PE 与资管机构（EMEA 地区）的新客户和扩展配额，推动交易从挖掘到多年期企业授权协议。同时建立高管关系、制定多线索交易策略、构建高管级商业论证，并完成 ARR 目标。",
    "no_jd": false,
    "degree": ""
   },
@@ -175817,10 +175721,10 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "GTM 助理，伦敦",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 至 4 年工作经验（客户面向销售岗位，或投行、PE、资管、咨询、金融科技等金融相关领域；两者兼有的客户面向经验更佳）",
+   "summary": "协助 Account Executive 推进企业销售全流程，包括需求挖掘、产品演示、评估和概念验证，并主动开拓重点机构客户。同时深入掌握 Rogo 产品，将客户与竞争洞察反馈给产品、市场和管理层。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士（必需）"
   },
   {
    "id": "Rogo:5c7ba1dd-27be-4b84-8e65-81f4450101bc",
@@ -175841,8 +175745,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "Field Marketing Manager 现场市场营销经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上（现场营销或活动营销经验，最好来自 B2B SaaS、机构金融、金融科技或 AI 行业）",
+   "summary": "制定以线下活动（会议、圆桌、晚宴、品牌活动等）为核心、线上活动为补充的现场营销策略，并负责活动的预算、供应商和现场执行。同时实施现场线索获取与会后跟进，并对单场活动及整体现场营销路线图的成果负责汇报。",
    "no_jd": false,
    "degree": ""
   },
@@ -175865,8 +175769,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "前线部署银行家，伦敦",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 年以上（顶级投资银行前台经验）",
+   "summary": "作为前投行或投资背景的专家，为金融机构客户提供全流程咨询式服务，定制产品演示并展示 Rogo 如何解决其业务问题。同时作为客户声音，向销售和产品团队反馈洞察，并与市场团队合作制作内容。",
    "no_jd": false,
    "degree": ""
   },
@@ -175889,8 +175793,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "解决方案架构师，EMEA",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5–7+ 年相关技术经验（包括大量客户面向的负责经验，背景可为解决方案架构、软件工程、前线工程、云工程等）",
+   "summary": "作为客户的可信顾问，设计安全、可扩展且与客户云环境、身份、网络、数据集成的解决方案，并主导架构讨论与技术评估。同时构建原型、API 集成与自动化以验证方案，并与销售、产品和客户成功团队协作。",
    "no_jd": false,
    "degree": ""
   },
@@ -175913,8 +175817,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "商业客户战略",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 年以上投行、私募股权、私募信贷、资产管理、对冲基金或同类投资岗位前台经验（优先）；或 3 年以上面向客户岗位经验（可替代，需在高速增长的金融科技企业任职）",
+   "summary": "负责端到端管理分配的客户账户组合，推动客户初始采用、价值实现、续约与扩展。作为日常用户和高管的主要联系人，组织 QBR、管理续约与流失风险，并将客户反馈传递给产品与工程团队。",
    "no_jd": false,
    "degree": ""
   },
@@ -175937,8 +175841,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "战略客户经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "10 年以上复杂 SaaS 交易成交经验（需包括面向受监管金融机构的销售经验）",
+   "summary": "负责一小批最重要的战略客户的扩展配额，绘制复杂组织结构，识别跨业务单元、产品线、地区的机会。制定多年期战略客户计划以推动七位数的扩展，并与 C 级高管建立长期信任关系。",
    "no_jd": false,
    "degree": ""
   },
@@ -175961,8 +175865,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "战略客户经理，EMEA",
-   "yoe": "",
-   "summary": "",
+   "yoe": "10 年以上复杂 SaaS 交易成交经验（需包括面向受监管金融机构的销售经验）",
+   "summary": "负责一小批最重要的战略客户的扩展配额，绘制复杂组织结构，识别跨业务单元、产品线、地区及新用例的机会。制定多年期战略客户计划以推动七位数的扩展，并与 C 级高管建立长期信任关系。",
    "no_jd": false,
    "degree": ""
   },
@@ -175985,8 +175889,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "商务客户经理，美洲",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 年以上 SaaS 交易成交经验，并持续达成配额（6 个季度以上成功记录）",
+   "summary": "负责中型市场（银行、PE、资产管理）指定区域的新客户配额，主导从线索开发到成交的完整销售周期。带领严格的价值验证（proof of value），并与方案和售后团队合作，确保试点扩展为多年期企业许可协议。",
    "no_jd": false,
    "degree": ""
   },
@@ -176009,8 +175913,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "商务客户经理，EMEA",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 年以上 SaaS 交易成交经验，并持续达成配额（6 个季度以上成功记录）",
+   "summary": "负责中型市场（银行、PE、资产管理）指定区域的新客户配额，主导从线索开发到成交的完整销售周期。带领严格的价值验证（proof of value），并与方案和售后团队合作，确保试点扩展为多年期企业许可协议。",
    "no_jd": false,
    "degree": ""
   },
@@ -176033,8 +175937,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "企业客户经理（APAC）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "7 年以上复杂 SaaS 交易成交经验，其中至少 2 年为财富 1000 强或受监管行业客户，并有面向亚太地区企业销售的经验",
+   "summary": "负责亚太地区全球银行、PE 和资产管理客户的新客户及扩展配额，推动从开拓到签订多年期企业许可协议。作为亚太地区的首位 GTM 人员，参与制定区域销售方法，建立 C 级高管关系并达成 ARR 目标。",
    "no_jd": false,
    "degree": ""
   },
@@ -176058,8 +175962,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "产品策略师",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上相关经验（产品、产品营销、咨询、投资银行或其组合）",
+   "summary": "负责产品发布的定位、信息传递与协调，将技术能力转化为面向高管、技术人员和终端用户的清晰价值主张。同时制作竞争对比卡、演示材料等销售赋能内容，并收集客户与竞争情报反馈以支持产品决策。",
    "no_jd": false,
    "degree": ""
   },
@@ -176082,8 +175986,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "Forward Deployed, Equity Research 前沿部署（股票研究）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 年以上卖方股票研究经验",
+   "summary": "作为前线部署团队成员，与现有及潜在客户的投资人员沟通，识别其工作流程挑战并演示 Rogo AI 方案的价值。主导全周期客户合作，定制演示内容，并进行客户与竞争对手研究以反馈给销售与产品团队。",
    "no_jd": false,
    "degree": ""
   },
@@ -176106,8 +176010,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "Forward Deployed Banker, Singapore 前沿部署银行家（新加坡）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "4 年以上前台金融岗位经验",
+   "summary": "作为前线部署团队成员，主导新加坡地区的全周期客户合作，帮助金融机构将 AI 应用于日常工作流程和长期战略。负责定制产品演示、识别客户价值，并进行客户与竞争对手研究，将客户洞察反馈给团队。",
    "no_jd": false,
    "degree": ""
   },
@@ -176131,9 +176035,9 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "GTM 助理，APAC",
    "yoe": "",
-   "summary": "",
+   "summary": "负责成为平台产品专家并了解竞争格局，按明确的筛选标准管理入站线索。同时开展面向高端潜在客户的外展销售、与营销团队合作推动线索增长，并维护准确的 CRM 记录。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士学位（BA/BS，必需）；有销售经验者优先但非必需"
   },
   {
    "id": "Rogo:902fbf79-091f-49a5-896d-2624dbfbfc0c",
@@ -176154,8 +176058,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "商业客户战略（EMEA）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 年以上前台金融经验（优先）；或 3 年以上面向客户岗位经验",
+   "summary": "负责管理客户账户组合，推动产品落地、价值实现、续约与扩展，并担任用户与高管的主要联系人。同时主导季度业务回顾与续约流程，监控客户健康度，并将客户反馈传递给产品与工程团队。",
    "no_jd": false,
    "degree": ""
   },
@@ -176178,8 +176082,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "解决方案架构师，APAC",
-   "yoe": "",
-   "summary": "",
+   "yoe": "4 年以上面向客户的技术岗位经验",
+   "summary": "作为企业客户的主要技术联系人，在售前与售后阶段提供云架构、安全与集成方案，主导架构评审并解答安全合规问题。同时配合销售完成复杂交易的技术验证，并协调工程团队解决部署与使用中的技术问题。",
    "no_jd": false,
    "degree": ""
   },
@@ -176203,7 +176107,7 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "GRC 分析师",
    "yoe": "",
-   "summary": "",
+   "summary": "负责响应客户安全问卷与风险评估，维护安全文档，确保对外的安全与合规说明准确一致。同时支持 SOC 2、ISO 27001、EU AI Act、GDPR 等框架的证据收集与审计准备。",
    "no_jd": false,
    "degree": ""
   },
@@ -176228,9 +176132,9 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "产品经理 | Agents",
    "yoe": "",
-   "summary": "",
+   "summary": "负责 Felix 智能体的产品路线图，涵盖核心智能体与执行框架、智能体与自动化、记忆与上下文层，决定优先级并持续交付。同时通过原型开发探索值得上线的功能，并与工程和设计团队紧密合作。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、数学或工程专业学位或同等经验（优先）"
   },
   {
    "id": "Rogo:cad7bdca-0b85-4425-a3a7-d8cdfb1b3b20",
@@ -176253,9 +176157,9 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "产品经理 | 安全",
    "yoe": "",
-   "summary": "",
+   "summary": "负责 Rogo 的安全、治理与信任产品，为管理员和安全负责人提供 AI 使用情况的可视性与控制能力。同时与客户安全团队、内部团队及第三方审计方合作，将其需求转化为打磨精良的产品功能。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、数学或工程专业学位或同等经验（优先）"
   },
   {
    "id": "Rogo:a1855605-9084-4a4c-bc45-6ac77f3a92f4",
@@ -176278,9 +176182,9 @@
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "产品经理 | 企业",
    "yoe": "",
-   "summary": "",
+   "summary": "负责企业级管理平台，包括管理后台、角色权限、授权与管控功能，帮助大型金融机构部署、治理和扩展 Rogo。同时与销售、售后及客户团队合作，把企业需求转化为产品，并推动大型机构的上线与留存。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、数学或工程专业学位或同等经验（优先）"
   },
   {
    "id": "Rogo:e649fb92-5803-431a-ac34-78e83f7a3a3e",
@@ -176301,8 +176205,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "Forward Deployed Banker, Japan 前沿部署银行家（日本）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上前台经验",
+   "summary": "常驻东京，面向日本大型金融机构（从证券公司到资产管理公司）开展全流程客户合作，通过日语演示与培训帮助其落地 Rogo。同时识别客户工作流痛点并提供解决方案，并将日本客户反馈转化为对产品团队的洞察。",
    "no_jd": false,
    "degree": ""
   },
@@ -176325,8 +176229,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "Forward Deployed Banker, Australia 前沿部署银行家（澳大利亚）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "4 年以上前台金融岗位经验",
+   "summary": "作为前台金融背景的顾问，为金融机构开展全流程客户合作，设计贴合客户场景的产品演示，展示 Rogo 在银行与投资工作流中的价值。同时与营销团队合作开发内容，并将客户反馈转化为对产品团队的洞察。",
    "no_jd": false,
    "degree": ""
   },
@@ -176349,8 +176253,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "Forward Deployed, Sales & Trading 前沿部署（销售与交易）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上前台岗位经验（专注销售与交易）",
+   "summary": "与金融机构的投行与投资人员合作，识别其工作流挑战并展示 Rogo 的 AI 方案价值，主导量身定制的产品演示与客户关系管理。同时研究客户与竞争对手，并将行业反馈传递给销售与产品团队。",
    "no_jd": false,
    "degree": ""
   },
@@ -176373,8 +176277,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "Forward Deployed, Corporate Banking 前沿部署（公司银行业务）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上前台岗位经验（公司银行和/或商业银行）",
+   "summary": "依托公司银行或商业银行背景，与客户合作识别其工作流痛点，展示 Rogo 的 AI 方案价值，并定制演示与新方案的引入。同时开展客户与竞品研究，并将客户反馈传递给销售与产品团队。",
    "no_jd": false,
    "degree": ""
   },
@@ -176397,8 +176301,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "企业客户战略",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上面向客户类岗位经验（如客户成功、客户管理、管理咨询等）",
+   "summary": "负责管理企业客户账户组合，推动客户的初始采用、价值实现、续约与扩展，并担任客户的主要联系人。主要工作包括组织季度业务回顾、制定账户计划、监测客户健康度以防止流失，并将客户洞察反馈给产品与工程团队。",
    "no_jd": false,
    "degree": ""
   },
@@ -176421,8 +176325,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "客户支持专员",
-   "yoe": "",
-   "summary": "",
+   "yoe": "1 年以上客户支持或用户运营经验（B2B SaaS 或科技环境）",
+   "summary": "通过聊天和邮件为现有 Rogo 客户提供一线支持，处理日常支持队列并确保按 SLA 及时解决问题。协助诊断问题根因、提供临时解决方案，并通过流程优化与自动化提升支持效率。",
    "no_jd": false,
    "degree": ""
   },
@@ -176445,8 +176349,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "客户支持专员（EMEA）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "1 年以上客户支持或用户运营经验（B2B SaaS 或科技环境）",
+   "summary": "通过聊天和邮件为现有客户提供一线支持，处理日常支持队列并按 SLA 及时解决问题。协助诊断问题根因并提供临时解决方案，同时推动流程优化与自动化，并与产品、工程和销售团队保持协作。",
    "no_jd": false,
    "degree": ""
   },
@@ -176469,8 +176373,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "企业客户战略（EMEA）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 年以上顶级投行、私募股权或对冲基金前台经验（优先）；或 3 年以上面向客户岗位经验",
+   "summary": "负责管理企业客户账户组合，推动采用、价值实现、续约和扩展，并担任客户的主要联系人。主要工作包括组织季度业务回顾、制定账户计划、防范客户流失，并利用客户绩效数据识别追加销售机会。",
    "no_jd": false,
    "degree": ""
   },
@@ -176493,10 +176397,10 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "Forward Deployed Investor 前沿部署投资人",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3–5 年以上顶级投行、私募股权或对冲基金前台经验",
+   "summary": "担任金融领域专家，设计并主导针对投资流程（尽职调查、组合构建、交易执行）的定制化产品演示，并与潜在客户共同定义概念验证的成功标准。同时与销售、产品和工程团队协作，将客户需求转化为产品改进。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士或以上（必需）"
   },
   {
    "id": "Rogo:9ab1b819-4fcf-4b14-98af-06dcfc82c31e",
@@ -176517,10 +176421,10 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "Forward Deployed Banker 前沿部署银行家",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 年以上顶级投行投资银行经验",
+   "summary": "担任投资银行领域专家，设计并主导针对公司研究、财务建模、估值、并购等银行工作流程的定制化演示，并负责设计概念验证。同时与销售、产品和工程团队协作，将客户反馈转化为产品改进。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士或以上（必需）"
   },
   {
    "id": "Rogo:7775d80b-81eb-4ee1-9481-ea411b368800",
@@ -176541,10 +176445,10 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "商务法务",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3–6 年法律工作经验",
+   "summary": "负责与主要银行、金融机构及数据提供商谈判并主导商业合同，包括 MSA、数据许可和合作协议。同时搭建合同基础设施，包括法律科技工具、谈判模板和审批流程，并为销售、产品、安全和运营团队提供法律指导。",
    "no_jd": false,
-   "degree": ""
+   "degree": "顶尖法学院 JD（必需）"
   },
   {
    "id": "Rogo:bae7053e-80de-4cd7-966f-06abe55426c1",
@@ -176565,8 +176469,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "Forward Deployed, Wealth Management 前沿部署（财富管理）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上私人银行或经纪类财富管理经验",
+   "summary": "担任财富管理领域的专家，主导与现有及潜在客户的全流程合作，通过定制演示展示 Rogo AI 方案在银行与投资业务中的价值。同时开发面向财富管理场景的内容，并将客户反馈整理给销售和产品团队。",
    "no_jd": false,
    "degree": ""
   },
@@ -176589,8 +176493,8 @@
    ],
    "first_seen": "2026-12-21T02:48:54Z",
    "title_zh": "市场运营总监",
-   "yoe": "",
-   "summary": "",
+   "yoe": "6 年以上 B2B SaaS 或金融科技公司市场运营或增长运营经验",
+   "summary": "负责搭建和运营市场营销的技术栈、归因模型、需求生成基础设施及报表体系，确保营销数据干净可信。同时对接 RevOps 与销售团队统一管线定义与指标，并为董事会和公司级规划提供数据支持。",
    "no_jd": false,
    "degree": ""
   },
