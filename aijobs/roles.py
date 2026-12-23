@@ -1,8 +1,9 @@
 """Which postings count as AI jobs, minus software engineering, and how they are grouped.
 
 aijobs/run.py calls select(org, jobs) on every source's fetch() result. A posting is kept when
-  - it is an AI role: a posting of an AI lab or AI-native company (AI_LABS, AI_NATIVE), or AI
-    named in the title or team (AI), and
+  - it is a watch-list company's posting (every company but BIG_TECH: AI labs, AI startups and
+    the other companies the user follows, all postings), or a big-tech posting naming AI in
+    the title or team (AI), and
   - it is not software engineering (is_swe): titles saying Software / SDE / SWE / Developer /
     Programmer, or another engineering role, except ML / AI / research engineering (ML_ENG) and
     customer-facing technical roles (SOLUTIONS_ENG), which get their own tracks, and
@@ -16,30 +17,10 @@ named in the title without the team names around it (role()).
 """
 import re
 
-AI_LABS = {"Anthropic", "OpenAI", "Google DeepMind"}
-# Watch-list AI labs and AI-native companies: every posting is an AI role (like AI_LABS).
-# Other watch-list companies (fintech, general software, autonomy, GPU clouds, biotech) are
-# not listed, so only postings naming AI in the title or team are kept there.
-AI_NATIVE = {
-    "AGI Inc", "AI21 Labs", "AMI Labs", "Aaru", "Adaption Labs", "AfterQuery", "Aire",
-    "Applied Compute", "Arcee AI", "Axiom Math", "Basecamp Research", "Baseten", "Bolt", "Cartesia",
-    "Chai Discovery", "Cognition", "Cohere", "CuspAI", "DiscoveryLoop", "Dream Labs",
-    "Edison Scientific", "Eka Robotics", "ElevenLabs", "Elorian", "Embo", "Emulate", "Engram",
-    "EvolutionaryScale", "Fireworks AI", "Forus", "Fundamental", "Fundamental Research Labs",
-    "General Intuition", "Generalist AI", "Genesis AI", "Genspark", "Goodfire", "Gradium",
-    "Gray Swan AI", "H Company", "Hark", "Harmonic", "Harvey", "Higgsfield", "Humans&", "Imbue",
-    "Inception Labs", "Ineffable Intelligence", "Inflection AI", "Inherent", "Isara",
-    "Isomorphic Labs", "Kyutai", "Legora", "Lila Sciences", "Liquid AI", "Longrun", "Luma AI",
-    "Mercor", "Midjourney", "Mind Robotics", "Mirendil", "Mistral AI", "Modal", "Modular", "Ndea",
-    "Nous Research", "Odyssey", "OpenArt", "OpenEvidence", "Outset", "Peec AI", "Periodic Labs",
-    "Perplexity", "Physical Intelligence", "Physical Superintelligence", "Pika", "Poetiq",
-    "Poolside", "Prime Intellect", "Radical Numerics", "Recursive Superintelligence",
-    "Reflection AI", "Reka", "Retell AI", "Rhoda AI", "River AI", "Rogo", "Runway", "SSI",
-    "Sakana AI", "Sarvam AI", "Scale AI", "Scaled Cognition", "Serval", "Sierra", "Simile",
-    "Skild AI", "Stability AI", "Subquadratic", "Suno", "Surge AI", "Taste Labs", "Tessera Labs",
-    "Thinking Machines Lab", "Together AI", "Tripo AI", "Typesafe", "Unconventional AI", "Veeda AI",
-    "Warp Sciences", "Wispr Flow", "World Labs", "Xaira Therapeutics", "Zyphra", "doubleAI", "fal",
-}
+# Big tech keeps only postings naming AI (AI, ORG_AI). Every other source is a company on the
+# user's watch list (AI labs, AI startups, other tech companies), and all its postings count
+# (user's rule), still minus software engineering, support functions, hardware and internships.
+BIG_TECH = {"Google", "Microsoft", "Amazon", "Apple", "ByteDance", "TikTok", "Tencent"}
 
 AI = re.compile(
     r"(?<![A-Za-z])(AI|ML(?!RO)|LLMs?|AGI|NLP|GenAI|AI/ML)(?![a-z])|"
@@ -216,7 +197,7 @@ def bare(text: str) -> str:
 
 
 def is_ai(org: str, j: dict) -> bool:
-    if org in AI_LABS or org in AI_NATIVE:
+    if org not in BIG_TECH:
         return True
     text = j["title"] + "\n" + (j.get("unit") or "")
     return bool(AI.search(text) or ZH_AI.search(text) or (org in ORG_AI and ORG_AI[org].search(text)))

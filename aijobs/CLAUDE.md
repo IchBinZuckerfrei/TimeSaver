@@ -13,10 +13,10 @@ hiring 校招 is not read), TikTok (both over `aijobs.boards.bytedance_ats`), Te
 careers JSON API), plus the user's watch list (about 130 AI labs, AI startups and tech
 companies, most a few lines over a board adapter; Sakana AI, Dream Labs, Fundamental Research
 Labs and Ndea read their own server-rendered careers pages, doubleAI its site's JSON);
-`python3 -m aijobs.run openai apple` tests modules without writing files. Watch-list labs and
-AI-native companies are in `roles.AI_NATIVE` (all postings count as AI roles); the other
-watch-list companies only keep postings naming AI. New companies also go in `GROUPS` (and, if
-renamed, `ORG_ZH`) in `docs/ai/app.js`. Board slugs are often not the company name ("Gray Swan
+`python3 -m aijobs.run openai apple` tests modules without writing files. Big tech
+(`roles.BIG_TECH`) keeps only postings naming AI; every watch-list company, AI or not, keeps all
+its postings (user's rule, 2026-12-22). New companies go in `GROUPS` (and, if renamed, `ORG_ZH`)
+in `docs/ai/app.js`. Board slugs are often not the company name ("Gray Swan
 AI", "mistral.ai", "skildai-careers"): start from the company's careers page. Renamed or merged:
 Magic is Longrun, AAI is doubleAI, EvolutionaryScale hires through Biohub (AI departments only),
 Subquadratic is SubQ, Grammarly is Superhuman. Boards added while empty: SSI (its one posting is
@@ -29,14 +29,14 @@ Intelligent Machines, Standard Intelligence, EquiLibre, Corma, Sooth Labs, Revol
 (Loyalist), `merge` (Merge API), `vastai` (Vast.ai, not Tripo's VAST), Greenhouse `flourish`.
 Google and DeepMind share one read of Google Careers (`aijobs/google_careers.py`).
 Not covered: Meta (metacareers.com answers 400 to non-browser requests), NVIDIA (Workday 429) and
-QuantumBlack (McKinsey's careers site resets non-browser connections). Rippling's ATS API answers
-403 to every request since 2026-12-22 (the source stays and alerts; it may recover).
+QuantumBlack (McKinsey's careers site resets non-browser connections). Rippling's ATS API answered
+403 to every request for some hours on 2026-12-22 (after many probes), then recovered.
 No bot-protection workarounds.
 
 ## What counts as an AI job (`aijobs/roles.py`)
 
-`roles.select()` keeps AI roles (every AI-lab posting; elsewhere AI named in the title or team),
-drops software engineering (titles saying Software / SDE / SWE / Developer, and other engineering
+`roles.select()` keeps every watch-list posting and big-tech postings naming AI in the title or
+team, drops software engineering (titles saying Software / SDE / SWE / Developer, and other engineering
 except ML / research / applied-AI engineering and customer-facing solutions roles; "Member of
 Technical Staff, Post-Training" is judged by its specialty like "Post-Training Engineer",
 `roles.as_engineer()`, and a bare "Member of Technical Staff" is engineering), corporate

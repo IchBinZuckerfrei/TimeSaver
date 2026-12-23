@@ -34,8 +34,8 @@ const GROUPS = [
     "Simile", "Suno", "Surge AI", "Taste Labs", "Tessera Labs", "Together AI", "Tripo AI",
     "Typesafe", "Unconventional AI", "Wispr Flow"
   ]],
-  ["科技大厂", ["Google", "Microsoft", "Amazon", "Apple", "ByteDance", "TikTok", "Tencent"]],
-  ["其他科技公司（只收 AI 岗位）", [
+  ["科技大厂（只收 AI 岗位）", ["Google", "Microsoft", "Amazon", "Apple", "ByteDance", "TikTok", "Tencent"]],
+  ["其他科技公司", [
     "Anduril", "Applied Intuition", "Baba", "Canva", "ClickHouse", "Crusoe", "Databricks", "Deel",
     "Discord", "Erebor", "LatchBio", "Merge Labs", "NewLimit", "Notion", "Panthalassa", "Ramp",
     "Ripple", "Rippling", "Rystad Energy", "Stripe", "Superhuman", "TensorWave", "Verda", "Waymo"
