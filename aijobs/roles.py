@@ -21,24 +21,24 @@ AI_LABS = {"Anthropic", "OpenAI", "Google DeepMind"}
 # Other watch-list companies (fintech, general software, autonomy, GPU clouds, biotech) are
 # not listed, so only postings naming AI in the title or team are kept there.
 AI_NATIVE = {
-    "AGI Inc", "AI21 Labs", "AMI Labs", "Aaru", "Adaption Labs", "Aire", "Applied Compute",
-    "Arcee AI", "Axiom Math", "Basecamp Research", "Baseten", "Bolt", "Cartesia", "Chai Discovery",
-    "Cognition", "Cohere", "CuspAI", "DiscoveryLoop", "Dream Labs", "Edison Scientific",
-    "Eka Robotics", "ElevenLabs", "Elorian", "Embo", "Emulate", "Engram", "EvolutionaryScale",
-    "Fireworks AI", "Forus", "Fundamental", "Fundamental Research Labs", "General Intuition",
-    "Generalist AI", "Genesis AI", "Genspark", "Goodfire", "Gradium", "Gray Swan AI", "H Company",
-    "Hark", "Harmonic", "Harvey", "Higgsfield", "Humans&", "Imbue", "Inception Labs",
-    "Ineffable Intelligence", "Inflection AI", "Inherent", "Isara", "Isomorphic Labs", "Kyutai",
-    "Legora", "Lila Sciences", "Liquid AI", "Longrun", "Luma AI", "Mercor", "Midjourney",
-    "Mind Robotics", "Mirendil", "Mistral AI", "Modal", "Modular", "Ndea", "Nous Research",
-    "Odyssey", "OpenArt", "Outset", "Peec AI", "Periodic Labs", "Perplexity",
-    "Physical Intelligence", "Physical Superintelligence", "Pika", "Poetiq", "Poolside",
-    "Prime Intellect", "Radical Numerics", "Recursive Superintelligence", "Reflection AI", "Reka",
-    "Rhoda AI", "River AI", "Rogo", "Runway", "SSI", "Sakana AI", "Sarvam AI", "Scale AI",
-    "Scaled Cognition", "Serval", "Sierra", "Simile", "Skild AI", "Stability AI", "Subquadratic",
-    "Suno", "Surge AI", "Taste Labs", "Tessera Labs", "Thinking Machines Lab", "Together AI",
-    "Tripo AI", "Typesafe", "Unconventional AI", "Veeda AI", "Warp Sciences", "Wispr Flow",
-    "World Labs", "Xaira Therapeutics", "Zyphra", "doubleAI", "fal",
+    "AGI Inc", "AI21 Labs", "AMI Labs", "Aaru", "Adaption Labs", "AfterQuery", "Aire",
+    "Applied Compute", "Arcee AI", "Axiom Math", "Basecamp Research", "Baseten", "Bolt", "Cartesia",
+    "Chai Discovery", "Cognition", "Cohere", "CuspAI", "DiscoveryLoop", "Dream Labs",
+    "Edison Scientific", "Eka Robotics", "ElevenLabs", "Elorian", "Embo", "Emulate", "Engram",
+    "EvolutionaryScale", "Fireworks AI", "Forus", "Fundamental", "Fundamental Research Labs",
+    "General Intuition", "Generalist AI", "Genesis AI", "Genspark", "Goodfire", "Gradium",
+    "Gray Swan AI", "H Company", "Hark", "Harmonic", "Harvey", "Higgsfield", "Humans&", "Imbue",
+    "Inception Labs", "Ineffable Intelligence", "Inflection AI", "Inherent", "Isara",
+    "Isomorphic Labs", "Kyutai", "Legora", "Lila Sciences", "Liquid AI", "Longrun", "Luma AI",
+    "Mercor", "Midjourney", "Mind Robotics", "Mirendil", "Mistral AI", "Modal", "Modular", "Ndea",
+    "Nous Research", "Odyssey", "OpenArt", "OpenEvidence", "Outset", "Peec AI", "Periodic Labs",
+    "Perplexity", "Physical Intelligence", "Physical Superintelligence", "Pika", "Poetiq",
+    "Poolside", "Prime Intellect", "Radical Numerics", "Recursive Superintelligence",
+    "Reflection AI", "Reka", "Retell AI", "Rhoda AI", "River AI", "Rogo", "Runway", "SSI",
+    "Sakana AI", "Sarvam AI", "Scale AI", "Scaled Cognition", "Serval", "Sierra", "Simile",
+    "Skild AI", "Stability AI", "Subquadratic", "Suno", "Surge AI", "Taste Labs", "Tessera Labs",
+    "Thinking Machines Lab", "Together AI", "Tripo AI", "Typesafe", "Unconventional AI", "Veeda AI",
+    "Warp Sciences", "Wispr Flow", "World Labs", "Xaira Therapeutics", "Zyphra", "doubleAI", "fal",
 }
 
 AI = re.compile(
@@ -111,7 +111,9 @@ ZH_SUPPORT_UNIT = re.compile(r"(研发|R&D) · (硬件|Hardware)$|职能 / 支�
                              r"IT support|Facilities|Internal Approval)$|· (行政支持|人力资源|财务)( · |$)")
 
 SUPPORT = re.compile(
-    r"(?i)\b((?!recruitment program)recruit\w*|sourcer|talent (acquisition|partner|sourcing)|"
+    r"(?i)\b((?!recruitment program)recruit\w*|sourcer|"
+    r"talent (acquisition|partner|sourcing|coordinator|operations)|strategic finance|"
+    r"billing (manager|operations|specialist)|"
     r"people (partner|operations|business)|HRBP|HR|human resources|total rewards|benefits|payroll|"
     r"compensation|"
     r"employee relations|accounting|accountant|accounts (payable|receivable)|tax|treasury|"

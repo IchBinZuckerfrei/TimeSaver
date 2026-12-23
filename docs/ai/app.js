@@ -27,17 +27,18 @@ const GROUPS = [
     "Xaira Therapeutics", "Zyphra"
   ]],
   ["AI 创业公司", [
-    "Aaru", "AGI Inc", "Baseten", "Bolt", "Cognition", "ElevenLabs", "fal", "Fireworks AI", "Forus",
-    "Genspark", "Gradium", "Gray Swan AI", "Harvey", "Higgsfield", "Legora", "Mercor", "Midjourney",
-    "Modal", "Modular", "OpenArt", "Outset", "Peec AI", "Perplexity", "Pika", "Rogo", "Runway",
-    "Scale AI", "Serval", "Sierra", "Simile", "Suno", "Surge AI", "Taste Labs", "Tessera Labs",
-    "Together AI", "Tripo AI", "Typesafe", "Unconventional AI", "Wispr Flow"
+    "Aaru", "AfterQuery", "AGI Inc", "Baseten", "Bolt", "Cognition", "ElevenLabs", "fal",
+    "Fireworks AI", "Forus", "Genspark", "Gradium", "Gray Swan AI", "Harvey", "Higgsfield",
+    "Legora", "Mercor", "Midjourney", "Modal", "Modular", "OpenArt", "OpenEvidence", "Outset",
+    "Peec AI", "Perplexity", "Pika", "Retell AI", "Rogo", "Runway", "Scale AI", "Serval", "Sierra",
+    "Simile", "Suno", "Surge AI", "Taste Labs", "Tessera Labs", "Together AI", "Tripo AI",
+    "Typesafe", "Unconventional AI", "Wispr Flow"
   ]],
   ["科技大厂", ["Google", "Microsoft", "Amazon", "Apple", "ByteDance", "TikTok", "Tencent"]],
   ["其他科技公司（只收 AI 岗位）", [
     "Anduril", "Applied Intuition", "Baba", "Canva", "ClickHouse", "Crusoe", "Databricks", "Deel",
     "Discord", "Erebor", "LatchBio", "Merge Labs", "NewLimit", "Notion", "Panthalassa", "Ramp",
-    "Ripple", "Rippling", "Stripe", "Superhuman", "TensorWave", "Verda", "Waymo"
+    "Ripple", "Rippling", "Rystad Energy", "Stripe", "Superhuman", "TensorWave", "Verda", "Waymo"
   ]],
 ];
 // tracks are assigned by scraper/roles.py; software-engineering titles are not in the data at all

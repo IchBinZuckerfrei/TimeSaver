@@ -20,14 +20,17 @@ renamed, `ORG_ZH`) in `docs/ai/app.js`. Board slugs are often not the company na
 AI", "mistral.ai", "skildai-careers"): start from the company's careers page. Renamed or merged:
 Magic is Longrun, AAI is doubleAI, EvolutionaryScale hires through Biohub (AI departments only),
 Subquadratic is SubQ, Grammarly is Superhuman. Boards added while empty: SSI (its one posting is
-unlisted), Isara, Erebor, Emulate, Arcee AI. No public listing (checked 2026-12-21): Decart
-(Amazon took its team), Glov (now Gengage), Roze, Flapping Airplanes, Core Automation, Flourish,
-Arda, Essential AI (team joined NVIDIA), Intelligent Machines, Standard Intelligence, EquiLibre,
-Corma, Sooth Labs, Revolution Labs (insolvent); Project Prometheus (prometheus.ai) answers a
-Vercel checkpoint (429). Same-name boards that belong to other companies: Ashby `magic`
+unlisted), Isara, Erebor, Emulate, Arcee AI, OpenEvidence (2026-12-22; its site answers 403).
+Genspark's board lists only sales and go-to-market roles (its own careers page answers 403).
+No public listing (checked 2026-12-21): Decart (Amazon took its team), Glov (now Gengage), Roze,
+Flapping Airplanes, Core Automation, Flourish, Arda, Essential AI (team joined NVIDIA),
+Intelligent Machines, Standard Intelligence, EquiLibre, Corma, Sooth Labs, Revolution Labs
+(insolvent); Project Prometheus (prometheus.ai) answers a Vercel checkpoint (429). Same-name boards that belong to other companies: Ashby `magic`
 (Loyalist), `merge` (Merge API), `vastai` (Vast.ai, not Tripo's VAST), Greenhouse `flourish`.
 Google and DeepMind share one read of Google Careers (`aijobs/google_careers.py`).
-Not covered: Meta (metacareers.com answers 400 to non-browser requests) and NVIDIA (Workday 429).
+Not covered: Meta (metacareers.com answers 400 to non-browser requests), NVIDIA (Workday 429) and
+QuantumBlack (McKinsey's careers site resets non-browser connections). Rippling's ATS API answers
+403 to every request since 2026-12-22 (the source stays and alerts; it may recover).
 No bot-protection workarounds.
 
 ## What counts as an AI job (`aijobs/roles.py`)
@@ -42,9 +45,9 @@ patterns, applied to the role part of the title without the team names around it
 "微信搜索-AI Infra 工程师-大模型推理方向" → "AI Infra 工程师"); ByteDance's own job categories
 (研发 · 后端/前端/客户端/测试/运维) count as software engineering (`SWE_UNIT`). Each job gets
 `track` (research, eng, solutions, product, policy, data, business, other), `kind` ("program"
-for fellowships, residencies and rotational programs, or "") and `regions` (us, europe, china, apac, other) for the site's filters. After changing rules,
-re-run `python3 -m aijobs.run` (Claude extras are cached by job id, so only new postings cost
-calls).
+for fellowships, residencies and rotational programs, or "") and `regions` (us, europe, china,
+apac, other) for the site's filters. After changing rules, re-run `python3 -m aijobs.run` (Claude
+extras are cached by job id, so only new postings cost calls).
 
 **Internships** (intern, internship, student researcher, co-op, apprentice, 实习) are left out
 (user's rule, `roles.INTERN`); fellowships, residencies and rotational programs stay.
