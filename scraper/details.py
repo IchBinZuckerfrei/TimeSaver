@@ -22,7 +22,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from scraper import llm
-from scraper.common import html_text, page_describe
+from scraper.common import Later, html_text, page_describe
 
 CACHE = Path(__file__).resolve().parent.parent / "docs" / "data" / "details.json"
 VERSION = 4
@@ -150,6 +150,8 @@ def update(jobs: list, describers: dict) -> dict:
         def fetch(j):
             try:
                 return j, _description(j, describers.get(j["org"])), None
+            except Later:  # the site refuses for now: next run, no try counted
+                return j, None, None
             except Exception as e:  # one posting must not stop the rest
                 return j, "", f"{type(e).__name__}: {e}"[:200]
 
@@ -167,9 +169,11 @@ def update(jobs: list, describers: dict) -> dict:
             else:
                 cache[j["id"]] = {"tries": tries, "error": err}
 
-        ready = []
+        ready, n_later = [], 0
         for j, text, err in fetched:
-            if len(text) >= 300:
+            if text is None:
+                n_later += 1
+            elif len(text) >= 300:
                 ready.append((j, text))
             else:
                 failed(j, err or "description not available", True)
@@ -209,7 +213,8 @@ def update(jobs: list, describers: dict) -> dict:
                         n_new += 1
         left = sum(1 for j in jobs if needs(j, cache.get(j["id"], {})))
         print(f"details: {n_new} new, {n_fill} re-read for newer fields, {n_failed} failed, "
-              f"{len(todo) - len(ready)} without a description; {left} left for later runs")
+              f"{len(todo) - len(ready) - n_later} without a description, {n_later} refused by the site "
+              f"for now; {left} left for later runs")
         if n_held:
             print(f"details: {n_held} not sent: {llm.stopped()}")
     elif todo:

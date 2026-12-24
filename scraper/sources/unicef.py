@@ -9,15 +9,23 @@ Cards show the closing time with its zone, e.g. "Closing at: 19 Dec 2026 - 23:55
 are resolved through the tz database (only when they denote a single UTC offset on
 that date, so ambiguous ones like CST/IST get no deadline_at)."""
 import re
+import threading
 import time
 import zoneinfo
 from datetime import datetime, timedelta, timezone
 from functools import lru_cache
 
-from scraper.common import session, job, iso_date, soup, text, TIMEOUT
+from scraper.common import Later, session, job, iso_date, soup, text, html_text, TIMEOUT
 
 ORG = "UNICEF"
 SITE = "https://jobs.unicef.org"
+# describe(): the WAF (AWS, 202 + x-amzn-waf-action) blocks this IP for a while after about 8-10
+# quick requests (the search pages get about 8 deep), so posting pages are read slowly, a capped
+# number per run; the rest wait for the next run (common.Later: no try counted).
+PAUSE = 30             # seconds between posting-page requests
+MAX_PAGES = 40         # posting pages per run
+_LOCK = threading.Lock()
+_state = {"last": 0.0, "pages": 0, "refused": False}
 
 _GRADE_PATTERNS = [
     (r"\b(p|d)[ -]?([1-7])\b", lambda m: "%s-%s" % (m.group(1).upper(), m.group(2))),
@@ -100,6 +108,24 @@ def _page(n):
 
 def _slug(url):
     return url.rstrip("/").rsplit("/", 1)[-1]
+
+
+def describe(j):
+    """The posting page's text, read one at a time PAUSE apart (details.py asks 8 at a time; such a
+    burst used to leave most UNICEF postings with "no description"). Once the WAF answers 202, or
+    MAX_PAGES have been read, every later call raises Later for the rest of the run."""
+    with _LOCK:
+        if _state["refused"] or _state["pages"] >= MAX_PAGES:
+            raise Later("UNICEF: posting pages left for the next run")
+        time.sleep(max(0.0, PAUSE - (time.monotonic() - _state["last"])))
+        r = session.get(j["url"], timeout=TIMEOUT)
+        _state["last"] = time.monotonic()
+        _state["pages"] += 1
+        if r.status_code == 202:  # WAF challenge: this IP is blocked for a while
+            _state["refused"] = True
+            raise Later("UNICEF: posting page answered 202 (WAF challenge)")
+        r.raise_for_status()
+        return html_text(r.text)
 
 
 def fetch():

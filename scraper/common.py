@@ -35,6 +35,11 @@ session.mount("https://", adapter)
 session.mount("http://", adapter)
 
 
+class Later(Exception):
+    """Raised by a describe() when the site refuses for now (a WAF's rate limit): details.py leaves
+    the posting for the next run without counting a try, so it isn't given up as "no description"."""
+
+
 def job(org: str, id: str, title: str, url: str,
         location: str = "", grade: str = "", posted: str = "",
         deadline: str = "", unit: str = "", deadline_at: str = "", description: str = "",

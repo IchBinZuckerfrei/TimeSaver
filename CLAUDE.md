@@ -7,6 +7,11 @@ Sources: one module per organization in `scraper/sources/` (`ORG` + `fetch()`, o
 few modules without writing files. Postings the user finds outside those career sites (e.g. a call on
 an organization's own page) go by hand into `scraper/extra.json`. Driver postings, UN DESA internships and
 postings based only in India are left out (`run.wanted`; the India rule is `aijobs/roles.india_only`, shared by both tabs).
+Answering bot challenges (checked 2026-12-24; a failing source keeps its last postings until
+they close): ADB, IFAD (job.ifad.org), WEF and UNHCR (their Workday tenants) behind Cloudflare, and
+UNFCCC, whose Incapsula wall now also refuses the r.jina.ai reader. UNICEF's WAF blocks the IP for a
+while after ~8-10 quick requests, so `unicef.describe` reads posting pages 30 s apart, 40 a run, and
+raises `common.Later` once refused (details.py then holds the posting without counting a try).
 Where an org states a closing date but no time, its module may set `DEADLINE_TZ` (the user's rule:
 UNHCR → Geneva); `run.zone_deadline` then sets `deadline_at` to 23:59 there and `deadline_assumed`.
 
