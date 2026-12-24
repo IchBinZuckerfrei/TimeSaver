@@ -3114,8 +3114,8 @@
    "deadline_at": "2026-12-30T04:50:00+00:00",
    "first_seen": "2026-12-23T12:08:29Z",
    "title_zh": "监测、评估、问责与学习（MEAL）分析师（对Tier 0、1、2申请人开放）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 2 年（学士学位）；硕士学位无需工作经验",
+   "summary": "负责设计、管理和维护跟踪项目绩效、保障社区问责并记录经验教训的系统，并支持项目规划、监测评估及年度项目审查。另协助合作伙伴推进活动，编写捐助方和KOICA报告，跟踪资源动员机会并推动知识分享。",
    "no_jd": false,
    "languages": "",
    "lang_req": ""
@@ -3524,11 +3524,12 @@
    "deadline_at": "2027-01-07T04:59:59+00:00",
    "first_seen": "2026-12-23T12:08:29Z",
    "title_zh": "道路安全数据系统专家顾问（RSDS）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "10 年相关专业经验",
+   "summary": "为联合国人居署墨西哥洲办公室和知识产品团队提供道路安全数据系统（RSDS）专业技术咨询，负责全球知识产品RSDS部分及洪都拉斯、墨西哥差距分析的交付。同时将数据系统专业知识应用于相关分析，并与各技术团队及联合国机构协调以确保成果质量和协同。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "duration": "7 个月"
   },
   {
    "id": "UN-Habitat:290437",
@@ -3543,11 +3544,12 @@
    "deadline_at": "2027-01-11T04:59:59+00:00",
    "first_seen": "2026-12-23T12:08:29Z",
    "title_zh": "气候与住房专员",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 2 年；学士学位另加 2 年合格经验可替代硕士学位",
+   "summary": "提供气候适应型住房方面的技术专长和应用研究，支持低碳、气候韧性住房系统的策略设计与实施。同时参与编写政策简报、研究报告等知识产品，推动伙伴关系建设、倡导宣传及项目概念书编写。",
    "no_jd": false,
-   "languages": "",
-   "lang_req": ""
+   "languages": "英语（必需）；法语（高度优先）；另一种联合国正式语言（加分）",
+   "lang_req": "",
+   "duration": "6 个月（可延长）"
   },
   {
    "id": "UN-Habitat:289652",
@@ -3562,11 +3564,12 @@
    "deadline_at": "2027-01-07T04:59:59+00:00",
    "first_seen": "2026-12-23T12:08:29Z",
    "title_zh": "采购助理（固定期限，有限），多工作地点，G-6",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 7 年；持学士学位者减 2 年",
+   "summary": "每日处理和质量审核分配的采购流程，维护采购档案，并协助起草招标询价文件、报价比较、采购订单和合同文件。同时在Umoja/SAP中录入授权交易，跟踪文件与审批，并编制采购数据报告。",
    "no_jd": false,
-   "languages": "",
-   "lang_req": ""
+   "languages": "英语（必需）；阿拉伯语（必需）",
+   "lang_req": "阿拉伯语",
+   "duration": "1 年（可延长）"
   },
   {
    "id": "UN-Habitat:290394",
@@ -3582,10 +3585,11 @@
    "first_seen": "2026-12-23T12:08:29Z",
    "title_zh": "实习生——传播支持",
    "yoe": "",
-   "summary": "",
+   "summary": "支持联合国人居署摩洛哥办公室的传播活动，包括活动和材料的规划与实施，并协助实施非洲新城市议程平台的传播战略。负责撰写新闻、通讯和社交媒体内容，并支持平面设计及图片、视频编辑。",
    "no_jd": false,
-   "languages": "",
-   "lang_req": ""
+   "languages": "英语和法语（必需）；阿拉伯语（优先）；其他联合国语言（优先）",
+   "lang_req": "法语",
+   "duration": "6 个月"
   },
   {
    "id": "UN-Habitat:290483",
@@ -3601,10 +3605,11 @@
    "first_seen": "2026-12-23T12:08:29Z",
    "title_zh": "实习生 - 项目支持",
    "yoe": "",
-   "summary": "",
+   "summary": "支持新城市议程相关项目的技术活动执行与跟进，协助组织专家小组会议及研讨会。同时协助制作传播材料、准备报告和文件、翻译资料，并开展与项目相关的研究。",
    "no_jd": false,
-   "languages": "",
-   "lang_req": ""
+   "languages": "英语和西班牙语（必需）；另一种联合国语言（优先）",
+   "lang_req": "西班牙语",
+   "duration": "6 个月"
   },
   {
    "id": "UNICEF:partnerships-reporting-specialist-p-3-ta-364-days-140004-kinshasa-dr-of-the-congo-wcar-democratic-republic-of-congo-bas-congo-congo-the-democratic-republic-of-the",
@@ -3612,18 +3617,19 @@
    "title": "Partnerships (Reporting) Specialist (P-3), TA (364 days), #140004, Kinshasa, DR of the Congo-WCAR",
    "url": "https://jobs.unicef.org/jobs/partnerships-reporting-specialist-p-3-ta-364-days-140004-kinshasa-dr-of-the-congo-wcar-democratic-republic-of-congo-bas-congo-congo-the-democratic-republic-of-the",
    "location": "Democratic Republic of Congo, Bas-Congo",
-   "grade": "",
+   "grade": "P-3",
    "unit": "Partnerships",
    "posted": "",
    "deadline": "2027-01-03",
    "deadline_at": "2027-01-03T23:55:00+01:00",
    "first_seen": "2026-12-23T12:08:29Z",
    "title_zh": "合作伙伴（报告）专家（P-3），临时合同（364天），#140004，刚果民主共和国金沙萨，WCAR",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 5 年",
+   "summary": "为联合国儿童基金会刚果民主共和国卫生和社会行为改变（SBC）部门起草捐助方提案和报告，并撰写高质量的传播文件。同时协调卫生与SBC部门的多部门拨款，分析数据并跟踪指标，报告项目进展与成果。",
    "no_jd": false,
-   "languages": "",
-   "lang_req": ""
+   "languages": "英语和法语（必需）；其他联合国正式语言或当地语言（加分）",
+   "lang_req": "法语",
+   "duration": "364 天"
   },
   {
    "id": "UNICEF:child-protection-specialist-p-3-ta-364-days-139954-dakar-senegal-wcar-senegal-dakar",
@@ -3631,18 +3637,19 @@
    "title": "Child Protection Specialist (P-3), TA (364 days), #139954, Dakar, Senegal - WCAR",
    "url": "https://jobs.unicef.org/jobs/child-protection-specialist-p-3-ta-364-days-139954-dakar-senegal-wcar-senegal-dakar",
    "location": "Senegal, Dakar",
-   "grade": "",
+   "grade": "P-3",
    "unit": "Child Protection",
    "posted": "",
    "deadline": "2026-12-30",
    "deadline_at": "2026-12-30T23:55:00+00:00",
    "first_seen": "2026-12-23T12:08:29Z",
    "title_zh": "儿童保护专员（P-3），临时职位（364天），#139954，达喀尔，塞内加尔，西非和中非区域（WCAR）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 5 年",
+   "summary": "以资源动员和捐助方关系为重点，临时领导儿童保护科并协调正在进行的方案实施。同时负责儿童保护项目从战略规划到交付的全过程管理，并开展伙伴关系建设、倡导和网络联络。",
    "no_jd": false,
-   "languages": "",
-   "lang_req": ""
+   "languages": "英语和法语（必需）；其他联合国正式语言或当地语言（加分）",
+   "lang_req": "法语",
+   "duration": "364 天"
   },
   {
    "id": "UNICEF:budget-officer-no-1-ta-364-days-00139983-maputo-mozambique-east-and-south-africa-region-esar-mozambique",
@@ -3650,18 +3657,19 @@
    "title": "Budget Officer (NO-1), TA (364 days), #00139983, Maputo, Mozambique, East and South Africa Region (ESAR)",
    "url": "https://jobs.unicef.org/jobs/budget-officer-no-1-ta-364-days-00139983-maputo-mozambique-east-and-south-africa-region-esar-mozambique",
    "location": "Mozambique",
-   "grade": "",
+   "grade": "NO-1",
    "unit": "Financial Management",
    "posted": "",
    "deadline": "2027-01-05",
    "deadline_at": "2027-01-05T23:55:00+02:00",
    "first_seen": "2026-12-23T12:08:29Z",
    "title_zh": "预算官（NO-1），临时职位（364天），#00139983，马普托，莫桑比克，东部和南部非洲区域（ESAR）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 1 年",
+   "summary": "负责在VISION系统中分配并监测方案资金的预算执行，确保资金分配与支出状态准确。同时编制预算状态和管理指标报告，担任总部及各办公室预算问询的联络人，并参与年终结账。",
    "no_jd": false,
-   "languages": "",
-   "lang_req": ""
+   "languages": "英语（必需）；葡萄牙语（高度优先）；其他联合国正式语言或当地语言（加分）",
+   "lang_req": "",
+   "duration": "364 天"
   },
   {
    "id": "UNICEF:operations-manager-p-3-ta-364-days-139912-kano-nigeria-wcar-nigeria",
@@ -3669,18 +3677,19 @@
    "title": "Operations Manager (P-3), TA (364 days), #139912, Kano, Nigeria - WCAR",
    "url": "https://jobs.unicef.org/jobs/operations-manager-p-3-ta-364-days-139912-kano-nigeria-wcar-nigeria",
    "location": "Nigeria",
-   "grade": "",
+   "grade": "P-3",
    "unit": "Operations",
    "posted": "",
    "deadline": "2027-01-05",
    "deadline_at": "2027-01-05T23:55:00+01:00",
    "first_seen": "2026-12-23T12:08:29Z",
    "title_zh": "运营经理（P-3），临时合同（364天），#139912，尼日利亚卡诺，WCAR",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 5 年",
+   "summary": "作为战略业务伙伴，负责预算、财务管理与报告、设施、行政、供应链和ICT等运营职能，并为办公室决策提供风险分析和建议。同时支持审计、风险管理和物有所值采购，并推动员工职业发展。",
    "no_jd": false,
-   "languages": "",
-   "lang_req": ""
+   "languages": "英语（必需）；其他联合国正式语言或当地语言（加分）",
+   "lang_req": "",
+   "duration": "364 天"
   },
   {
    "id": "UNICEF:chief-child-protection-p-4-ft-068155-cairo-egypt-mena-egypt-ad-daqahliyah",
@@ -3688,17 +3697,17 @@
    "title": "Chief Child Protection (P-4), FT, #068155, Cairo, Egypt, MENA",
    "url": "https://jobs.unicef.org/jobs/chief-child-protection-p-4-ft-068155-cairo-egypt-mena-egypt-ad-daqahliyah",
    "location": "Egypt, Ad Daqahliyah",
-   "grade": "",
+   "grade": "P-4",
    "unit": "Child Protection",
    "posted": "",
    "deadline": "2027-01-02",
    "deadline_at": "2027-01-02T23:55:00+02:00",
    "first_seen": "2026-12-23T12:08:29Z",
    "title_zh": "儿童保护主任（P-4），全职，#068155，开罗，埃及，中东和北非",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 8 年",
+   "summary": "负责管理和监督儿童保护项目的各个阶段，包括战略规划、方案制定和实施，并确保按照成果管理方法取得具体、可持续的成果。该岗位还需领导和管理团队，发展政府、民间社会、联合国机构等伙伴关系，并推动儿童保护纳入国别办公室的整体优先事项。",
    "no_jd": false,
-   "languages": "",
+   "languages": "英语（必需）；其他联合国正式语言或当地语言（优先）",
    "lang_req": ""
   },
   {
@@ -3707,18 +3716,19 @@
    "title": "Re-advertised Documentation of Performance-based Grants for the Philippine Multisectoral Nutrition Project Consultant, Manila, Philippines, 3.5 months, Remote with travel, Nationals",
    "url": "https://jobs.unicef.org/jobs/re-advertised-documentation-of-performance-based-grants-for-the-philippine-multisectoral-nutrition-project-consultant-manila-philippines-3-5-months-remote-with-travel-nationals-philippines",
    "location": "Philippines",
-   "grade": "",
+   "grade": "Consultant",
    "unit": "Nutrition",
    "posted": "",
    "deadline": "2026-12-28",
    "deadline_at": "2026-12-28T23:55:00+08:00",
    "first_seen": "2026-12-23T12:08:29Z",
    "title_zh": "重新招聘：菲律宾多部门营养项目基于绩效的赠款文件编制顾问，马尼拉，菲律宾，3.5个月，远程并出差，限本国国民",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 10 年",
+   "summary": "在已有文档和案例研究的基础上，深入记录菲律宾多部门营养项目（PMNP）中绩效导向拨款（PBG）机制的实施过程，包括绩效要求、核查与问责安排，以及其与地方公共财政管理的衔接。该工作还需分析地方政府单位对PBG资源和绩效激励的响应及营养干预的变化，并形成经验教训和未来项目设计的建议。",
    "no_jd": false,
-   "languages": "",
-   "lang_req": ""
+   "languages": "英语和菲律宾语（必需）",
+   "lang_req": "菲律宾语",
+   "duration": "3.5 个月"
   },
   {
    "id": "UNICEF:people-culture-assistant-g-5-ft-139445-ha-noi-viet-nam-apr-for-vietnamese-nationals-viet-nam-vietnam",
@@ -3980,11 +3990,12 @@
    "deadline_at": "2027-01-12T23:59:00+01:00",
    "first_seen": "2026-12-23T12:08:29Z",
    "title_zh": "信息管理专家",
-   "yoe": "",
-   "summary": "",
+   "yoe": "学士学位需 8 年；硕士学位（或同等学历）需 5 年；博士学位需 3 年",
+   "summary": "负责乌克兰绿色工业复苏项目的信息管理和信息安全工作，包括跟踪信息管理与安全风险、事件状况以及访问权限审查结果。需定期向管理层提交进度更新，并在任务结束时提交报告，列明成果进展、未决事项及需管理层关注的问题和建议。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "duration": "6 个月"
   },
   {
    "id": "UNITAR:447",
@@ -3999,11 +4010,12 @@
    "deadline_at": "",
    "first_seen": "2026-12-23T12:08:29Z",
    "title_zh": "个人承包商——伙伴关系协议",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 2 年",
+   "summary": "负责及时审查与捐助方、执行伙伴及其他合作伙伴的协议草案及附件，确保其符合联合国和UNITAR的规章制度。同时向方案单位提出意见和替代措辞建议，协助解决起草中的瓶颈问题，并将需要关注的事项转交财务与预算或行政与采购部门。",
    "no_jd": false,
-   "languages": "",
-   "lang_req": ""
+   "languages": "英语（必需）",
+   "lang_req": "",
+   "duration": "11 个月"
   },
   {
    "id": "UNOPS:5490",
@@ -4018,11 +4030,12 @@
    "deadline_at": "2027-01-05T23:59:00+01:00",
    "first_seen": "2026-12-23T12:08:29Z",
    "title_zh": "高级项目管理支持助理（反腐败）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "学士学位需 5 年",
+   "summary": "负责支持反腐败项目的信息管理和文件工作，包括收集、整理和更新项目相关信息，并归档文件以便查阅和跟踪。同时协助组织会议、研讨会和培训活动，准备相关材料，并协助更新项目活动的日程安排。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "duration": "截至 2027 年 6 月 30 日（可续）"
   },
   {
    "id": "UNOPS:5505",
@@ -4037,11 +4050,12 @@
    "deadline_at": "2027-01-05T23:59:00+01:00",
    "first_seen": "2026-12-23T12:08:29Z",
    "title_zh": "项目管理支持专员（虚拟资产）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "中学教育（或同等学历）需 6 年；学士学位（相关专业）需 2 年",
+   "summary": "负责支持与加密货币、虚拟资产、区块链及其他新兴技术相关的项目，协助组织、记录、跟踪和系统化相关信息与方法。同时协助收集知识资料，支持机构能力建设、知识交流以及与公共和私营部门的合作。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "duration": "截至 2027 年 6 月 30 日（可续）"
   },
   {
    "id": "UNOPS:5624",
@@ -4056,11 +4070,12 @@
    "deadline_at": "2027-01-13T23:59:00+01:00",
    "first_seen": "2026-12-23T12:08:29Z",
    "title_zh": "国家经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "学士学位（或同等学历）需 12 年；硕士学位（或同等学历）需 10 年",
+   "summary": "负责国家级项目办公室的规划、执行和监测，管理项目组合并确保服务按时、符合成本效益且可持续地交付，同时负责财务控制和风险管理。还需领导和培养团队、维护行为与安全标准，并通过伙伴关系建设和业务拓展为办公室争取新的合作机会。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "duration": "长期"
   },
   {
    "id": "UNOPS:5612",
@@ -4075,11 +4090,12 @@
    "deadline_at": "2027-01-12T23:59:00+01:00",
    "first_seen": "2026-12-23T12:08:29Z",
    "title_zh": "数据科学家（连接交付解决方案）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 5 年（其中至少 3 年为组合优化、混合整数规划或相关领域经验）",
+   "summary": "负责开发和维护基于优化与经济建模的成本估算模型，用于估算为学校和医疗机构提供连接服务的成本，并分析供应商竞争与预期价格区间。同时开发连接优先级和分阶段实施的分析方法，为政府规划和项目预算提供支持，并根据实际竞标结果校准模型。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "duration": "12 个月（可续）"
   },
   {
    "id": "UNOPS:5623",
@@ -4094,11 +4110,12 @@
    "deadline_at": "2027-01-13T23:59:00+01:00",
    "first_seen": "2026-12-23T12:08:29Z",
    "title_zh": "项目负责人",
-   "yoe": "",
-   "summary": "",
+   "yoe": "学士学位（或同等学历）需 12 年；硕士学位（或同等学历）需 10 年",
+   "summary": "负责国家办公室项目组合的规划、实施和监测，监督项目管理办公室，确保项目按时、按预算并符合协议要求交付，同时识别和管理项目风险。还需负责项目开发与战略规划、资源和财务预测管理、团队培养，并通过伙伴关系建设和业务拓展支持办公室发展。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "duration": "长期"
   },
   {
    "id": "UNOPS:5620",
@@ -4114,10 +4131,11 @@
    "first_seen": "2026-12-23T12:08:29Z",
    "title_zh": "ICT实习生",
    "yoe": "",
-   "summary": "",
+   "summary": "负责为人员提供一线IT支持，包括协助设置用户账户与访问权限、处理硬件、软件和网络问题，并将复杂问题升级给中央IT团队。同时协助管理IT资产和软件许可清单，支持局域网与广域网管理、数据备份，并参与ICT系统的测试和培训材料准备。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "duration": "6 个月（可延长）"
   },
   {
    "id": "UNOPS:5614",
@@ -4132,11 +4150,12 @@
    "deadline_at": "2026-12-28T23:59:00+01:00",
    "first_seen": "2026-12-23T12:08:29Z",
    "title_zh": "ICT官员（解决方案设计）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 年（第一级大学学位或专业资格）；高级学位可替代部分工作经验年限",
+   "summary": "负责为 CT Travel 项目开发、测试、调试和维护软件，重点是 goTravel 系统新版本的开发与部署。主要使用 .NET、C#、Angular 等技术设计和开发 Web 应用、API 及业务逻辑，并负责缺陷排查、技术文档和用户培训材料。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "duration": "6 个月（可延长，视绩效和资金情况而定）"
   },
   {
    "id": "UNOPS:5639",
@@ -4152,10 +4171,11 @@
    "first_seen": "2026-12-23T12:08:29Z",
    "title_zh": "管理支持助理（合作伙伴与未来）",
    "yoe": "",
-   "summary": "",
+   "summary": "为主任提供高级前台支持，包括日程安排、公务差旅、往来文件和行政协调。同时负责 PFG 的采购与合同管理、财务交易处理以及资产和人事行政事务，确保符合联合国与 UNOPS 规则。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "duration": "初始 1 年（可延长，视资金情况和绩效而定）"
   },
   {
    "id": "UNOPS:5632",
@@ -4170,11 +4190,12 @@
    "deadline_at": "2027-01-06T23:59:00+01:00",
    "first_seen": "2026-12-23T12:08:29Z",
    "title_zh": "项目管理支持助理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "6 年（中学学历）；或 2 年（学士学位）",
+   "summary": "为项目规划、协调和监督提供实质性支持，协助维护项目文件并跟踪工作计划进度、风险和问题。同时负责培训与会议的后勤组织、预算和报告草拟，以及项目文件归档与合规管理。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "duration": "截至 2027 年 6 月 30 日（可延长，视绩效和资金情况而定）"
   },
   {
    "id": "UNOPS:5634",
@@ -4189,11 +4210,12 @@
    "deadline_at": "2027-01-06T23:59:00+01:00",
    "first_seen": "2026-12-23T12:08:29Z",
    "title_zh": "项目管理支持助理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "6 年（中学学历）；或 2 年（学士学位）",
+   "summary": "为 UNODC 吉尔吉斯斯坦项目办公室的项目规划、协调和监督提供实质性支持，协助维护项目文件并跟踪工作计划进度、风险和问题。同时负责培训与会议的后勤组织、预算和报告草拟，以及项目文件归档与合规管理。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "duration": "截至 2027 年 6 月 30 日（可延长，视绩效和资金情况而定）"
   },
   {
    "id": "UNOPS:5618",
@@ -4208,11 +4230,12 @@
    "deadline_at": "2027-01-06T23:59:00+01:00",
    "first_seen": "2026-12-23T12:08:29Z",
    "title_zh": "项目管理支持助理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "6 年（中学学历）；或 2 年（学士学位）",
+   "summary": "为 UNODC 乌克兰项目办公室的反腐败项目规划、协调和交付提供支持，协助与技术负责人和项目经理开展利益相关方协调与培训需求评估。同时负责预算准备、采购、风险管理、报告草拟以及项目文件和合规管理。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "duration": "截至 2027 年 6 月 30 日（可延长，视绩效和资金情况而定）"
   },
   {
    "id": "UNOPS:5633",
@@ -4227,11 +4250,12 @@
    "deadline_at": "2027-01-06T23:59:00+01:00",
    "first_seen": "2026-12-23T12:08:29Z",
    "title_zh": "项目管理支持高级干事",
-   "yoe": "",
-   "summary": "",
+   "yoe": "4 年（学士学位）；或 2 年（硕士学位）",
+   "summary": "支持项目经理监督实施、跟踪进度、预算和支出，确保符合 UNOPS 政策、财务规则和质量标准。负责编制和审核叙述性与财务报告、配合审计、协调利益相关方沟通，并可能指导初级人员。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "duration": "截至 2027 年 6 月 30 日（可延长，视绩效和资金情况而定）"
   },
   {
    "id": "UNOPS:5609",
@@ -4246,11 +4270,12 @@
    "deadline_at": "2027-01-10T23:59:00+01:00",
    "first_seen": "2026-12-23T12:08:29Z",
    "title_zh": "项目经理（基础设施）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "7 年（工程学士学位）；或 5 年（工程硕士学位）",
+   "summary": "负责基础设施项目的日常管理与交付，包括实施计划、设计审查、承包商协调，以及质量、进度、成本和风险控制。作为捐助方、合作伙伴和受益人的主要联络人，负责报告义务和利益相关方沟通。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "duration": "长期（视组织需要、资金和绩效而定）"
   },
   {
    "id": "UNOPS:5617",
@@ -4265,11 +4290,12 @@
    "deadline_at": "2027-01-10T23:59:00+01:00",
    "first_seen": "2026-12-23T12:08:29Z",
    "title_zh": "高级项目经理（实施）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "9 年（学士学位）；或 7 年（硕士学位）",
+   "summary": "负责项目从启动到结束的全过程规划、组织和领导，确保在时间、成本、范围、质量和风险容差内交付。同时负责捐助方报告、风险与质量管理、利益相关方协调以及 UNOPS 服务推广。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "duration": "长期（视组织需要、资金和绩效而定）"
   },
   {
    "id": "UNRWA:290071",
@@ -4284,11 +4310,12 @@
    "deadline_at": "2026-12-30T04:59:59+00:00",
    "first_seen": "2026-12-23T12:08:29Z",
    "title_zh": "主任 TC - 锡布林培训中心（仅限近东救济工程处内部员工），05",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 5 年烹饪经验",
+   "summary": "负责制定每日菜单，确保营养均衡并控制在预算内，组织和指导餐食的准备、供应与卫生标准。同时负责管理厨房员工、分配任务和培训、维护设备，并负责接收和管理厨房食品库存。",
    "no_jd": false,
-   "languages": "",
-   "lang_req": ""
+   "languages": "英语（必需）；阿拉伯语（优先）",
+   "lang_req": "",
+   "duration": "1 年（含 1 年试用期，可进一步延长）"
   },
   {
    "id": "UN Women:38633",
@@ -4303,10 +4330,10 @@
    "deadline_at": "2026-12-31T04:59:00+00:00",
    "first_seen": "2026-12-23T12:08:29Z",
    "title_zh": "项目分析师——消除针对妇女和女童的暴力（EVAWG），索马里摩加迪沙，NPSA 8",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 2 年渐进式相关项目管理经验；学士学位可替代硕士学位，但需另加 2 年合格经验",
+   "summary": "在 WPP II 项目中领导 EVAWG 相关组成部分（包括一站式服务中心 OSC）的实施，并牵头制定与政府共同认可的综合 OSC 模式与最低标准。同时协调政府、医疗机构和妇女组织等合作伙伴，加强能力建设、数据监测和季度成果报告。",
    "no_jd": false,
-   "languages": "",
+   "languages": "索马里语（加分）；另一种联合国官方工作语言（加分）",
    "lang_req": ""
   },
   {
@@ -4322,11 +4349,11 @@
    "deadline_at": "2027-01-07T04:59:00+00:00",
    "first_seen": "2026-12-23T12:08:29Z",
    "title_zh": "联合国妇女署行政助理，瑞士日内瓦（NPSA-5）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 5 年（具中等教育）或 2 年（具学士学位）的递进式责任经验，涉及高管支持、行政或办公室管理",
+   "summary": "为日内瓦办事处主任办公室提供高级行政和前台支持，包括管理日程、安排会议与外部沟通、跟进简报和行动事项，以及统筹差旅和代表团接待。同时负责汇总办事处信息、维护活动日历、协助筹备会议，并管理 SharePoint 文件归档和办公流程。",
    "no_jd": false,
-   "languages": "",
-   "lang_req": ""
+   "languages": "英语和法语（必需）；阿拉伯语、中文、俄语或西班牙语（加分）",
+   "lang_req": "法语"
   },
   {
    "id": "UN Women:38755",
@@ -4341,11 +4368,12 @@
    "deadline_at": "2027-01-06T04:59:00+00:00",
    "first_seen": "2026-12-23T12:08:29Z",
    "title_zh": "联合国妇女署国家顾问：战略伙伴关系——区域政府间伙伴、民间社会组织及私营部门——埃及开罗（面向埃及籍人员的本地职位，办公室工作）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 5 年（政府间事务、伙伴关系、国际关系、性别平等或相关领域的递进式专业经验）；可用一级大学学位加 2 年相关经验替代高级学位",
+   "summary": "为地区办公室提供技术、分析、起草和协调支持，负责与阿拉伯国家联盟、伊斯兰合作组织妇女发展组织等区域政府间机构的合作，并起草阿拉伯语和英语的正式文件与政策分析。同时推进与民间社会组织和私营部门的战略合作，整理成员国立场并为 CSW71/CSW72 相关工作提供支持。",
    "no_jd": false,
-   "languages": "",
-   "lang_req": ""
+   "languages": "阿拉伯语和英语（必需，依据职责描述）",
+   "lang_req": "阿拉伯语",
+   "duration": "6 个月（2027 年 1 月 20 日至 2027 年 7 月 20 日）"
   },
   {
    "id": "UN Women:38760",
@@ -4360,8 +4388,8 @@
    "deadline_at": "2027-01-01T04:59:00+00:00",
    "first_seen": "2026-12-23T12:08:29Z",
    "title_zh": "联合国妇女署监测与评估分析师，洪都拉斯特古西加尔巴（NPSA-8）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 1 年（监测与评估、结果跟踪、指标分析、基于结果的管理或项目报告的相关工作经验）",
+   "summary": "为洪都拉斯办公室各方案领域提供监测与评估方面的技术支持，参与结果框架、监测计划和指标的设计与完善，并协调实地监测访问。同时分析项目进展与风险，编制报告和捐助方报告，并为员工和执行伙伴提供结果管理方面的能力建设。",
    "no_jd": false,
    "languages": "",
    "lang_req": ""
@@ -4379,11 +4407,12 @@
    "deadline_at": "2026-12-30T23:59:00+05:30",
    "first_seen": "2026-12-23T12:08:29Z",
    "title_zh": "项目助理/业务支持助理（SC-5）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年以上（递进式责任经验，涉及项目或行政支持、协调、信息管理或相关职能）",
+   "summary": "为世界粮食计划署斯里兰卡办事处与灾害管理中心及政府机构的合作提供项目协调和行政支持，重点支持防灾备灾及厄尔尼诺应对规划。同时维护行动跟踪表和会议记录，协助安排会议与培训后勤，并整理简报、进度报告和相关文件。",
    "no_jd": false,
-   "languages": "",
-   "lang_req": ""
+   "languages": "英语（优秀的书面和口语，必需）；僧伽罗语或泰米尔语（熟练其一，必需）",
+   "lang_req": "僧伽罗语或泰米尔语",
+   "duration": "6 个月"
   },
   {
    "id": "WFP:JR129326-1",
@@ -4398,10 +4427,10 @@
    "deadline_at": "2026-12-24T23:59:00+03:00",
    "first_seen": "2026-12-23T12:08:29Z",
    "title_zh": "管理服务助理（工程）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "6 年以上（支持建设、翻修或设施维护项目的相关实践经验，包括编制或审核图纸、工作范围、工程量清单和估算，现场监督，以及编写技术报告）",
+   "summary": "负责协调世界粮食计划署肯尼亚办事处办公楼、仓库及粮食系统基础设施的建设、翻修和维护工程，涵盖需求受理、现场评估、图纸与成本估算，并跟进招标技术支持。同时监督现场施工质量和安全，协助合同管理、付款与移交，并维护项目记录和每周进度报告。",
    "no_jd": false,
-   "languages": "",
+   "languages": "英语（C 级流利，必需）",
    "lang_req": ""
   },
   {
@@ -4417,11 +4446,12 @@
    "deadline_at": "2027-01-06T23:59:00+03:00",
    "first_seen": "2026-12-23T12:08:29Z",
    "title_zh": "重新招聘——IT运营助理，SC-6，多洛阿多",
-   "yoe": "",
-   "summary": "",
+   "yoe": "6 年以上（相关业务领域的递进式责任工作经验，具备数字解决方案和数据管理的扎实经验）",
+   "summary": "负责维护和支持外地办事处的信息技术系统与电信设备，包括系统和硬件维护、网络监控、解答用户问题并提供标准技术培训。同时协调 IT 团队工作，支持新应用系统的部署，编写技术和用户文档，并提出流程改进建议。",
    "no_jd": false,
-   "languages": "",
-   "lang_req": ""
+   "languages": "英语（口语和书面 C 级流利，必需）；索马里语（当地语言，流利，加分）",
+   "lang_req": "",
+   "duration": "12 个月"
   },
   {
    "id": "WFP:JR129451-2",
@@ -4436,11 +4466,12 @@
    "deadline_at": "2027-01-11T23:59:00-06:00",
    "first_seen": "2026-12-23T12:08:29Z",
    "title_zh": "IT运营专员 - 全职 GS6",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 6 年（相关、递进式且有责任的经验）",
+   "summary": "负责协调和指导 IT 维护与支持工作，包括系统和硬件维护、网络监控、解答 IT 问题并为终端用户提供支持。同时协调 IT 团队、支持新应用的实施、编写技术文档，并提出服务流程改进建议。",
    "no_jd": false,
-   "languages": "",
-   "lang_req": ""
+   "languages": "英语和西班牙语（必需）",
+   "lang_req": "西班牙语",
+   "duration": "12 个月"
   },
   {
    "id": "WFP:JR129453-1",
@@ -4455,11 +4486,12 @@
    "deadline_at": "2027-01-11T23:59:00-06:00",
    "first_seen": "2026-12-23T12:08:29Z",
    "title_zh": "安全助理 - 全职 GS5",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 5 年（相关、递进式且有责任的经验）",
+   "summary": "协助分析安保威胁与风险，编制相关趋势和形势报告，并与当地行政、安全机构、联合国及非政府组织的安保人员协调联络，以保障项目执行。同时协助规划和实施外地任务、编写安全评估报告、管理安保设备，并对其他工作人员进行在职培训。",
    "no_jd": false,
-   "languages": "",
-   "lang_req": ""
+   "languages": "英语和西班牙语（必需）",
+   "lang_req": "西班牙语",
+   "duration": "12 个月"
   },
   {
    "id": "WFP:JR129452",
@@ -4474,11 +4506,12 @@
    "deadline_at": "2027-01-11T23:59:00-06:00",
    "first_seen": "2026-12-23T12:08:29Z",
    "title_zh": "IT运营助理 - 全职 GS5",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 5 年（相关、递进式且有责任的经验）",
+   "summary": "负责系统、硬件和数据的维护，包括日常监控诊断、修理与配置、解答 IT 相关咨询，并协助对终端用户进行标准技术培训。同时安装服务器设备和电信系统，维护 IT 记录、网站和数据库，并提出流程改进建议。",
    "no_jd": false,
-   "languages": "",
-   "lang_req": ""
+   "languages": "英语和西班牙语（必需）",
+   "lang_req": "西班牙语",
+   "duration": "12 个月"
   },
   {
    "id": "WFP:JR129439",
@@ -4493,8 +4526,8 @@
    "deadline_at": "2027-01-05T23:59:00-05:00",
    "first_seen": "2026-12-23T12:08:29Z",
    "title_zh": "区域医疗顾问 III",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 10 年临床执业经验（其中至少 2 年在国际组织）；另需至少 5 年跨学科团队管理经验",
+   "summary": "负责设计并协调拉丁美洲及加勒比地区的员工医疗服务，涵盖职业健康、差旅医疗、健康促进、医疗体检与健康风险统计分析。同时指导各国办事处的医疗支持和联合国诊所管理，开展实地考察，并与其他员工保障职能部门共同建立区域健康与安全网络。",
    "no_jd": false,
    "languages": "",
    "lang_req": ""
@@ -4512,11 +4545,12 @@
    "deadline_at": "2027-01-10T23:59:00+01:00",
    "first_seen": "2026-12-23T12:08:29Z",
    "title_zh": "付款绩效专家",
-   "yoe": "",
-   "summary": "",
+   "yoe": "5 年（数字支付、支付运营或支付优化方面的渐进式责任经验）",
+   "summary": "负责制定并推进个人捐赠（IG）业务的支付优化战略和路线图，协调支付服务提供商并改进支付集成、路由和新支付方式。同时监测端到端支付表现，识别收入风险与失败趋势，重点提升收款成功率、追回失败的定期捐款并降低因支付问题导致的非自愿流失。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "duration": "11 个月"
   },
   {
    "id": "WFP:JR129509",
@@ -4531,10 +4565,10 @@
    "deadline_at": "2027-01-07T23:59:00+03:00",
    "first_seen": "2026-12-23T12:08:29Z",
    "title_zh": "监测助理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "4 年或以上（相关业务领域的渐进式相关工作经验）",
+   "summary": "在所辖难民营支持WFP项目的规划与执行，协调合作伙伴和参与者，核实食品及非食品物资的发放情况并监督合作伙伴的运营。负责收集反馈、处理投诉并撰写影响故事，同时与库管人员协作保障食品援助点的日常运营。",
    "no_jd": false,
-   "languages": "",
+   "languages": "流利（C 级）的口头和书面沟通能力（未指明具体语种）",
    "lang_req": ""
   },
   {
@@ -4551,10 +4585,10 @@
    "duration": "11 个月",
    "first_seen": "2026-12-23T12:08:29Z",
    "title_zh": "IDS技术支持顾问（职级A）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "最多 5 年相关专业经验",
+   "summary": "为WHO东地中海区域办事处实施区域综合疾病监测（IDS）工作计划提供技术支持，包括梳理监测体系与工作流程、识别重复和互操作性缺口，并调整数据提取与映射工具。负责准备国家验证材料和技术简报，并汇编最终技术报告、幻灯片简报和论文提纲。",
    "no_jd": false,
-   "languages": "",
+   "languages": "英语（必需，读、写、说）；阿拉伯语（加分）",
    "lang_req": ""
   },
   {
@@ -4571,10 +4605,10 @@
    "duration": "1 年",
    "first_seen": "2026-12-23T12:08:29Z",
    "title_zh": "公共卫生官员（卫生系统强化）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 5 年",
+   "summary": "为所罗门群岛推进综合卫生服务质量改进（艾滋病、结核、疟疾、妇幼保健、免疫规划和非传染性疾病）的全国推广提供技术支持，并起草公共卫生指南和国家战略。同时分析疾病暴发数据、提出应对和预防建议，并作为传染病方面的技术资源为国家对口部门提供咨询。",
    "no_jd": false,
-   "languages": "",
+   "languages": "英语（必需）",
    "lang_req": ""
   },
   {
@@ -4590,11 +4624,12 @@
    "deadline_at": "2027-01-05T23:59:00+01:00",
    "first_seen": "2026-12-23T12:08:29Z",
    "title_zh": "助理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 3 年（办公室支持经验，包括财务或预算方面的经验）",
+   "summary": "为拉丁美洲和加勒比司提供行政和业务支持，包括管理主任日程、处理日常函件、维护工作计划记录并协助编制预算与绩效报告。同时监督财务和行政交易（采购、合同、差旅与付款）的完整性，协助会议、访问和活动的后勤安排，并维护司内档案与信息系统。",
    "no_jd": false,
-   "languages": "",
-   "lang_req": ""
+   "languages": "英语和西班牙语（必需，口语和书面）；其他联合国语言（优先）",
+   "lang_req": "西班牙语",
+   "duration": "临时任命，最长累计 2 年（可续）"
   },
   {
    "id": "WRI:2026-JR100657",
@@ -4609,8 +4644,8 @@
    "deadline_at": "",
    "first_seen": "2026-12-23T12:08:29Z",
    "title_zh": "项目运营经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 7 年（全职工作经验，项目运营、项目实施或财务管理）",
+   "summary": "为WRI印度尼西亚的各项目提供运营管理，负责预算监控、财务预测、捐助方合规、拨款与合作伙伴管理以及采购，并确保项目按时、按预算推进。作为运营事务的核心顾问，统筹与捐助方在财务和行政方面的联络，并领导项目运营专员团队。",
    "no_jd": false,
    "languages": "",
    "lang_req": ""
@@ -17334,7 +17369,7 @@
    "title_zh": "供应与物流主管（P-4），定期合同，139533，also 也门亚丁，中东及北非区域，也门",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -17353,7 +17388,7 @@
    "title_zh": "应急管理主管（P-4），定期合同，139527，也门亚丁，中东及北非区域，也门",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -19249,7 +19284,7 @@
    "title_zh": "重新发布：伙伴关系专家 P-3 临时任用364天 138406 尼日利亚阿布贾 WCAR 尼日利亚",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -19268,7 +19303,7 @@
    "title_zh": "重新发布：儿童保护官员，NO-1，TA 6个月，139136，埃里温，亚美尼亚，仅面向亚美尼亚籍人士开放，亚美尼亚",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -19287,7 +19322,7 @@
    "title_zh": "供应物流助理 GS-5 全职 139162 共享服务中心 CSC UNICEF泰国国家办事处（仅限泰国国籍）泰国",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -19306,7 +19341,7 @@
    "title_zh": "首席儿童保护官 P-5 全职 011368 仰光 缅甸（对非缅甸籍国民开放） 亚太区域 缅甸",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -19325,7 +19360,7 @@
    "title_zh": "重新发布：WASH官员，NO-2，FT，00091799，大马士革，叙利亚，MENA，阿拉伯叙利亚共和国",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -19344,7 +19379,7 @@
    "title_zh": "卫生专员（项目协调），NO-3，临时任命（6个月），139928，内罗毕，肯尼亚，肯尼亚",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -19363,7 +19398,7 @@
    "title_zh": "青少年发展主管（NO-4），定期合同，老挝万象，面向老挝籍人员开放，00139272，老挝人民民主共和国",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -19382,7 +19417,7 @@
    "title_zh": "项目协调员，P-3，临时任命364天，供应司，哥本哈根，丹麦，00139852，丹麦",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -19401,7 +19436,7 @@
    "title_zh": "倡导专员，NO-3，TA 139901，万象，老挝人民民主共和国，APR，面向老挝籍人士开放",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -19420,7 +19455,7 @@
    "title_zh": "国家卫生管理信息与数字卫生系统强化顾问，驻点且需出差，12个月，孟加拉国",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -19439,7 +19474,7 @@
    "title_zh": "项目助理，G-6，临时任命364天，139786，彭巴，莫桑比克，ESAR，莫桑比克",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -19458,7 +19493,7 @@
    "title_zh": "免疫专员（NO-3，临时协议364天，编号00140008，利比里亚蒙罗维亚，西非及中非区域WCAR）",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -19477,7 +19512,7 @@
    "title_zh": "营养专家（集群协调员，P-3，临时协议364天，编号00139906，南苏丹朱巴，东部及南部非洲区域ESAR）",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -19496,7 +19531,7 @@
    "title_zh": "传播专员（P-3），定期合同，128961，巴勒斯坦国东耶路撒冷，东地中海及中东区域",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -19515,7 +19550,7 @@
    "title_zh": "应急官员（P-2），临时合同5个月，00139975，洪都拉斯特古西加尔巴，拉丁美洲及加勒比区域，洪都拉斯",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -19534,7 +19569,7 @@
    "title_zh": "项目助理（G-5，临时5个月，编号00139907，洪都拉斯德古西加尔巴）",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -19553,7 +19588,7 @@
    "title_zh": "WASH项目助理（G-6，临时协议364天，编号00139977，厄瓜多尔基多）",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -19572,7 +19607,7 @@
    "title_zh": "数据专员：治理数据分析师（P-4），定期合同，执行主任办公室，美国纽约",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -19591,7 +19626,7 @@
    "title_zh": "治理与风险总监（D-1），执行主任办公室，纽约总部，美国纽约",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -19610,7 +19645,7 @@
    "title_zh": "高级治理监督顾问（P-5），固定期限，执行主任办公室，纽约，美国",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -19629,7 +19664,7 @@
    "title_zh": "行政助理（G-5），定期合同，00102985，哥斯达黎加圣何塞，拉丁美洲及加勒比区域",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -19648,7 +19683,7 @@
    "title_zh": "教育数据分析顾问，战略与证据办公室教育司，意大利佛罗伦萨，5个月，远程办公并赴意大利出差",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -19667,7 +19702,7 @@
    "title_zh": "高级营养政策战略与管理顾问（P-5），固定期限，布鲁塞尔，比利时，全球项目司营养与儿童发展处",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -19686,7 +19721,7 @@
    "title_zh": "紧急情况儿童联盟伙伴关系专员（P-3，临时协议364天，编号00139829，意大利罗马，PFP）",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -19705,7 +19740,7 @@
    "title_zh": "企业合作专员（P-3），临时合同364天，00139719，日本东京",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -22725,7 +22760,7 @@
    "title_zh": "国际卫生与营养顾问 4个月 比绍 远程 出差 596625 重新发布 几内亚比绍",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -22744,7 +22779,7 @@
    "title_zh": "重新发布 气候环境与减少灾害风险专家 NO-3 定期合同 1年 00137686 亚的斯亚贝巴 埃塞俄比亚 ESAR 埃塞俄比亚",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -22763,7 +22798,7 @@
    "title_zh": "重新发布 伙伴关系经理 P-4 临时任命 至2027年8月31日 私营部门筹资与伙伴关系 罗马 意大利 00138811 意大利",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -22782,7 +22817,7 @@
    "title_zh": "社会政策官员 支付 NO-1 定期合同 139406 基辅 乌克兰 ecamena 乌克兰",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -22801,7 +22836,7 @@
    "title_zh": "WASH官员 环境和社会管理计划监测 NO-2 定期合同 00139409 基辅 乌克兰 乌克兰",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -22820,7 +22855,7 @@
    "title_zh": "WASH官员 NO-2 定期合同 139410 基辅 乌克兰 ecamena 乌克兰",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -22839,7 +22874,7 @@
    "title_zh": "免疫顾问 科克斯巴扎尔 孟加拉国 12个月 办公室工作 限孟加拉国国民 req 597641 孟加拉国",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -22858,7 +22893,7 @@
    "title_zh": "营养专家 NO-3 临时任命 10个月 00139140 埃努古 尼日利亚 WCAR 尼日利亚",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -22877,7 +22912,7 @@
    "title_zh": "规划与监测顾问 pf4c团队 曼谷 泰国 18.5个月 远程 无需出差 597643 泰国",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -22896,7 +22931,7 @@
    "title_zh": "教育外地办事处主任 P-3 定期合同 139232 布埃亚 喀麦隆 WCAR 喀麦隆",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -22915,7 +22950,7 @@
    "title_zh": "财务报告顾问 GPD pf4c团队 曼谷 泰国 17.5个月 远程 无需出差 597649 泰国",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -22934,7 +22969,7 @@
    "title_zh": "人员与文化专家 P-3 定期合同 00124717 墨西哥城 墨西哥 LACR 墨西哥",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -22953,7 +22988,7 @@
    "title_zh": "实施伙伴关系助理 gs 6 临时任命 139900 万象 老挝人民民主共和国 限老挝国民 老挝人民民主共和国 老挝人民民主共和国",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -22972,7 +23007,7 @@
    "title_zh": "项目官员 社会保护 NO-2 定期合同 河内 越南 00139438 越南 越南",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -22991,7 +23026,7 @@
    "title_zh": "副代表 运营 P-4 临时任命 3个月 139878 阿克拉 加纳 WCAR 加纳",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -23010,7 +23045,7 @@
    "title_zh": "伙伴关系经理 伙伴关系参与中心负责人 P-4 临时任命 364天 pfp 罗马 意大利 00139720 意大利",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -23029,7 +23064,7 @@
    "title_zh": "项目官员 赠款管理预算与财务报告 P-2 临时任命 6个月 00139783 朱巴 新 南苏丹 东南非区域 ESAR 南苏丹",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -23048,7 +23083,7 @@
    "title_zh": "项目专家 P-3 定期合同 139284 仰光 缅甸 APR 缅甸",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -23067,7 +23102,7 @@
    "title_zh": "财务助理 G-6 定期合同 92290 基辅 乌克兰 乌克兰",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -23086,7 +23121,7 @@
    "title_zh": "数字影响经理 P-4 定期合同 120617 基辅 乌克兰 ecamena 乌克兰",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -23105,7 +23140,7 @@
    "title_zh": "国家顾问 社会行为改变 SBC 达喀尔 塞内加尔 12个月 办公室 远程办公 出差 597662 塞内加尔 达喀尔",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -23124,7 +23159,7 @@
    "title_zh": "采购经理 电子采购 P-4 临时任命 364天 供应司 哥本哈根 丹麦 00139830 丹麦",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -23143,7 +23178,7 @@
    "title_zh": "项目助理 G-6 定期合同 00052141 马塞卢 莱索托 东南非区域 ESAR 莱索托",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -23162,7 +23197,7 @@
    "title_zh": "城市初级卫生保健卫生专家（NO-3，临时协议364天，编号134675，孟加拉国达卡）",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -23181,7 +23216,7 @@
    "title_zh": "国家顾问 评估卡拉莫贾教师教育的机构能力与伙伴关系 儿童基金会学习科 坎帕拉 2.5个月 远程并出差 597675 乌干达",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -23200,7 +23235,7 @@
    "title_zh": "卫生官员（NO-1，临时协议364天，编号134619，孟加拉国科克斯巴扎尔）",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -23219,7 +23254,7 @@
    "title_zh": "紧急情况下儿童保护官员 NO-1 临时任命 10个月 00138855 特古西加尔巴 洪都拉斯 LACR 洪都拉斯 5810a724 55ee 4ef1 8513 1d07a5fa44ac",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -23238,7 +23273,7 @@
    "title_zh": "项目官员 卫生营养与WASH NO-1 定期合同 138742 梅里达 尤卡坦 墨西哥 LACR 墨西哥",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -23257,7 +23292,7 @@
    "title_zh": "WASH官员 NO-1 临时 364天 140006 图斯特拉 恰帕斯 墨西哥 LACR 墨西哥",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -23276,7 +23311,7 @@
    "title_zh": "卫生营养官员 NO-1 临时任命 364天 140005 图斯特拉 恰帕斯 墨西哥 LACR 墨西哥",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -23295,7 +23330,7 @@
    "title_zh": "公共伙伴关系专家 人道主义融资 P-3 临时任命 364天 00139779 公共伙伴关系 资源调动 纽约 美国 美国 纽约",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -23314,7 +23349,7 @@
    "title_zh": "后勤经理 紧急情况 P-4 定期职位 紧急协调中心 供应司 哥本哈根 丹麦 00021455 丹麦",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -23333,7 +23368,7 @@
    "title_zh": "安保经理 P-4 定期合同 128037 仰光 缅甸 限非缅甸国民 APR 缅甸",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -23352,7 +23387,7 @@
    "title_zh": "首席外勤办公室主任，P-4，FT 00082910，哈尔格萨，索马里，东部及南部非洲区域（ESAR），索马里",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -23371,7 +23406,7 @@
    "title_zh": "教育专家 NO-3 定期合同 河内 越南 00139436 越南 越南",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -25521,7 +25556,7 @@
    "title_zh": "性别教育官 NO-2 临时职位 364天 139715 考克斯巴扎尔 孟加拉国 亚太区域 孟加拉国",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -25540,7 +25575,7 @@
    "title_zh": "人员与文化官员 薪酬离职科 P-2 临时任命 6个月 00139717 全球共享服务中心 布达佩斯 匈牙利 不限匈牙利国民 匈牙利",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -25559,7 +25594,7 @@
    "title_zh": "教育官员 幼儿教育评估 NO-1 临时任命 364天 科克斯巴扎尔 孟加拉国 亚洲及太平洋区域 EAPR 00139620 孟加拉国",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -25578,7 +25613,7 @@
    "title_zh": "多语教育专家 国家教学材料修订 远程并实地访问 12个月 拉塔纳基里 柬埔寨",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -25597,7 +25632,7 @@
    "title_zh": "儿童保护专家 紧急情况下儿童保护 caac P-3 定期合同 00139318 彭巴 莫桑比克 ESAR 莫桑比克",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -25616,7 +25651,7 @@
    "title_zh": "WASH官员 NO-2 定期合同 103280 曼德勒 缅甸 APR 仅限缅甸国民 缅甸",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -25635,7 +25670,7 @@
    "title_zh": "全纳优质教育主任 P-5 定期合同 139181 恩贾梅纳 乍得 WCAR 乍得 lac",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -25654,7 +25689,7 @@
    "title_zh": "儿童生存、福祉与发展主任 P-5 定期合同 139182 恩贾梅纳 乍得 WCAR 乍得 lac",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -25673,7 +25708,7 @@
    "title_zh": "个人咨询服务 长期协议 LTA 聘用巴西紧急防备与应对领域高级个人顾问 监测与评价 巴西",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -25692,7 +25727,7 @@
    "title_zh": "能力发展平台顾问 仅限国民 远程 可能进行实地考察 8个月 金边 柬埔寨",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -25711,7 +25746,7 @@
    "title_zh": "营养专家 NO-3 临时任命 364天 00139782 阿布贾 尼日利亚 西非和中非区域 WCAR 尼日利亚",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -25730,7 +25765,7 @@
    "title_zh": "卫生主任 P-5 定期职位 10595 亚的斯亚贝巴 埃塞俄比亚 东南非区域 ESAR 埃塞俄比亚",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -25749,7 +25784,7 @@
    "title_zh": "WASH专家 NO-3 定期合同 00132022 实兑 缅甸 APR 仅限缅甸国民 缅甸",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -25768,7 +25803,7 @@
    "title_zh": "督导 发展辅导顾问 基辅 乌克兰 国家办事处 人员文化科 远程工作 11个月 仅限国家顾问 乌克兰",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -25787,7 +25822,7 @@
    "title_zh": "风险与合规官员 NO-1 定期合同 马尼拉 菲律宾 亚洲及太平洋区域 APR 00139344 菲律宾",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -25806,7 +25841,7 @@
    "title_zh": "项目经理 儿童生存供应 P-4 临时任命 364天 供应融资中心 哥本哈根 丹麦 00139925 丹麦",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -25825,7 +25860,7 @@
    "title_zh": "国家顾问 支持实施Gavi 6.0 2026-2030 儿童基金会卢旺达 卫生与营养科 基加利 办公室工作 11.5个月 597588 卢旺达",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -25844,7 +25879,7 @@
    "title_zh": "国际高级顾问 支持几内亚共和国项目预算实施的战略指导与协调 社会政策 科纳克里 5.5个月 办公室 59",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -25863,7 +25898,7 @@
    "title_zh": "社会政策主任 P-4 定期职位 52248 利隆圭 马拉维 东南非区域 ESAR 马拉维",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -25882,7 +25917,7 @@
    "title_zh": "低价值合同顾问 lvc 亚马孙暴力受害者或目击者儿童和青少年综合援助中心经验系统化",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -25901,7 +25936,7 @@
    "title_zh": "个人咨询服务 长期协议 LTA 聘用巴西紧急防备与应对领域高级个人顾问 WASH 巴西",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -25920,7 +25955,7 @@
    "title_zh": "儿童保护专家 系统强化与战略伙伴关系 P-3 临时任命 6个月 139854 马普托 莫桑比克 莫桑比克",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -25939,7 +25974,7 @@
    "title_zh": "青少年发展官员 NO-2 定期合同 139273 万象 老挝人民民主共和国 限老挝国民 老挝人民民主共和国 老挝人民民主共和国",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -25958,7 +25993,7 @@
    "title_zh": "教育专家 NO-3 临时任命 364天 139976 坎帕拉 乌干达 ESAR 乌干达",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -25977,7 +26012,7 @@
    "title_zh": "信息管理官员 WASH群组 NO-2 定期合同 00128705 苏丹港 苏丹 ESAR 苏丹",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -25996,7 +26031,7 @@
    "title_zh": "儿童公共创新融资主任 p4 定期合同 139197 恩贾梅纳 乍得 WCAR 乍得 lac",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -26015,7 +26050,7 @@
    "title_zh": "儿童保护官员 NO-2 临时任命 364天 131548 曼萨 赞比亚 ESAR 赞比亚",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -26034,7 +26069,7 @@
    "title_zh": "国际家庭保护顾问 远程并可出差 18个月 斐济 太平洋岛国 斐济",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -26053,7 +26088,7 @@
    "title_zh": "教育经理 p4 定期合同 139221 恩贾梅纳 乍得 WCAR 乍得 lac",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -26072,7 +26107,7 @@
    "title_zh": "卫生专家 儿童健康 P-4 定期职位 00133480 全球项目司 卫生 MNAH 内罗毕 肯尼亚 卓越中心 肯尼亚 59c74734 4222 4eea b896 d706767693c2",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -26091,7 +26126,7 @@
    "title_zh": "评价专家 影响评价 P-3 临时任命 364天 00139097 评价办公室 内罗毕 肯尼亚 肯尼亚",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -26110,7 +26145,7 @@
    "title_zh": "营养专家 NO-3 临时任命 364天 00139781 阿布贾 尼日利亚 西非和中非区域 WCAR 尼日利亚",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -26129,7 +26164,7 @@
    "title_zh": "仅限国际招聘 儿童保护专家 保护预防工具包开发 儿童保护 科克斯巴扎尔 孟加拉国 6个月 办公室工作并出差 孟加拉国",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -26148,7 +26183,7 @@
    "title_zh": "人员与文化主任 P-5 定期合同 00064139 亚丁 也门 ecamena 也门",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -26167,7 +26202,7 @@
    "title_zh": "伙伴关系专家 体验 p3 临时任命 364天 pfp 罗马 意大利 00139721 意大利",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -26186,7 +26221,7 @@
    "title_zh": "个人咨询服务 长期协议 LTA 聘用巴西紧急防备与应对领域高级个人顾问 社会救助与儿童保护",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -26205,7 +26240,7 @@
    "title_zh": "重新发布 高级业务助理 G-7 临时任命 364天 00137558 全球项目司 战略业务 曼谷 卓越中心 泰国",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -26224,7 +26259,7 @@
    "title_zh": "WASH专家 NO-3 临时任命 364天 00139926 包奇 尼日利亚 西非和中非区域 WCAR 尼日利亚",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -26243,7 +26278,7 @@
    "title_zh": "传播官员 NO-1 临时任命 364天 139826 东耶路撒冷 巴勒斯坦 MENA 巴勒斯坦国 SOP 巴勒斯坦 巴勒斯坦国",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -26262,7 +26297,7 @@
    "title_zh": "项目官员 气候适应型工程 NO-2 临时任命 364天 138969 万象 老挝 APR 限老挝国民 老挝人民民主共和国 老挝人民民主共和国",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -26281,7 +26316,7 @@
    "title_zh": "预算数据验证与能力建设顾问 gdp pf4c团队 曼谷 泰国 7个月 远程 无需出差 597637 泰国",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -26300,7 +26335,7 @@
    "title_zh": "海湾伙伴关系顾问 伙伴关系与资源调动科 迪拜或阿布扎比 阿联酋 4个月 办公室工作 阿联酋 阿拉伯联合酋长国",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -26319,7 +26354,7 @@
    "title_zh": "倡导与传播官员 捐助方可见度 NO-2 定期合同 00139389 突尼斯 突尼斯 ecamena 突尼斯",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -26338,7 +26373,7 @@
    "title_zh": "营养官员 NO-1 定期合同 00138012 安博沃姆贝 马达加斯加 东南非区域 ESAR 马达加斯加",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -26357,7 +26392,7 @@
    "title_zh": "业务助理 G-5 定期合同 133041 布埃亚 喀麦隆 WCAR 喀麦隆",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -26376,7 +26411,7 @@
    "title_zh": "批量招聘2个职位 最后一公里供应监测解决方案监测官员 P-2 临时职位 364天 哥本哈根 丹麦 丹麦",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -26395,7 +26430,7 @@
    "title_zh": "重新发布 业务经理 NO-3 定期合同 00113920 科伦坡 斯里兰卡 APR 斯里兰卡",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -27344,7 +27379,7 @@
    "org": "IMO",
    "title": "Meeting Services Officer",
    "url": "https://recruit.imo.org/vacancies/1093",
-   "location": "",
+   "location": "IMO Headquarters",
    "grade": "P-4",
    "unit": "Conference Division",
    "posted": "2026-12-16",
@@ -27355,8 +27390,9 @@
    "yoe": "至少 7 年（硕士）；学士需额外 4 年",
    "summary": "领导国际海事组织的会议服务工作，负责各类会议和大会的规划、协调和交付。管理会务团队，保证现场、混合和线上会议顺利运行。",
    "no_jd": false,
-   "languages": "英语（口语和书面，必需）；另一种联合国正式语言（工作知识，加分）",
-   "lang_req": ""
+   "languages": "英语（必需，口语和书面）；另一种联合国正式语言（加分）",
+   "lang_req": "",
+   "duration": "2 年（首年试用，可延长）"
   },
   {
    "id": "IOM:24550",
@@ -28450,8 +28486,9 @@
    "yoe": "至少 5 年",
    "summary": "参与国际海事组织成员国审计计划，管理并开展成员国审计。负责编写审查审计文件和报告，并跟踪整改措施。",
    "no_jd": false,
-   "languages": "英语（书面和口头，必需）；其他联合国语言的工作知识（加分）",
-   "lang_req": ""
+   "languages": "英语（必需，口语和书面）；其他联合国语言（加分）",
+   "lang_req": "",
+   "duration": "2 年（首年试用，可延长）"
   },
   {
    "id": "IOM:24452",
@@ -31336,8 +31373,9 @@
    "yoe": "至少 7 年（硕士）；学士需另加 4 年",
    "summary": "把技术、法律和行政类文本从英文和法文译成西班牙文并修订，供会议文件或出版使用。同时审校自由译员的译稿。",
    "no_jd": false,
-   "languages": "西班牙语（优秀的起草能力，必需）；翻译源语言为英语和法语（工作内容）",
-   "lang_req": "西班牙语"
+   "languages": "西班牙语（母语或主要教育语言，必需）；英语（必需）；法语（工作水平，必需）",
+   "lang_req": "西班牙语和法语",
+   "duration": "2 年（首年试用，可延长）"
   },
   {
    "id": "IOM:24448",
@@ -31938,7 +31976,7 @@
    "title_zh": "内部外部重新发布 伙伴关系官员 高价值 雅加达 印度尼西亚 临时任命 138306 印度尼西亚",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -31957,7 +31995,7 @@
    "title_zh": "国家顾问 p2e genu 办公室工作并出差 12个月 重新发布 孟加拉国",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -31976,7 +32014,7 @@
    "title_zh": "教育官员 基础学习与教师发展 NO-2 临时任命 364天 00139714 科克斯巴扎尔 孟加拉国 东亚及太平洋区域 EAPR 孟加拉国",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -31995,7 +32033,7 @@
    "title_zh": "营养主任 P-4 定期合同 00139504 亚丁 也门 ecamena 也门",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -32014,7 +32052,7 @@
    "title_zh": "区域主任 东南非区域 ESAR D-2 内罗毕 肯尼亚 肯尼亚",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -32033,7 +32071,7 @@
    "title_zh": "外地协调员 地方治理 紧急协调 AAP 项目厅 本地个人承包商协议 第4级 的黎波里 黎巴嫩 12个月 黎巴嫩",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -32052,7 +32090,7 @@
    "title_zh": "人员与文化专家 劳动力规划 P-3 定期合同 00132717 人员与文化司 O.P. 布达佩斯 匈牙利 匈牙利",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -32071,7 +32109,7 @@
    "title_zh": "项目官员 营养 NO-1 临时 364天 00130451 基多 厄瓜多尔 LACR 厄瓜多尔",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -32708,25 +32746,6 @@
    "title_zh": "法律顾问/高级法律顾问（主权业务）",
    "yoe": "律师至少 6 年；高级律师至少 10 年（其中至少 5 年国际机构法律经验）",
    "summary": "为亚行的主权业务提供法律意见和支持，涉及国际融资协议和项目文件。同时指导初级人员并支持总法律顾问办公室的工作。",
-   "no_jd": false,
-   "languages": "",
-   "lang_req": ""
-  },
-  {
-   "id": "ADB:261129",
-   "org": "ADB",
-   "title": "Transaction Support Officer",
-   "url": "https://www.adb.org/careers/261129",
-   "location": "Asian Development Bank Headquarters",
-   "grade": "TL5 (Technical Local (Headquarters))",
-   "unit": "Private Sector Operations Department",
-   "posted": "2026-12-02",
-   "deadline": "2026-12-16",
-   "deadline_at": "2026-12-16T23:59:00+08:00",
-   "first_seen": "2026-12-14T05:19:41Z",
-   "title_zh": "交易支持官员",
-   "yoe": "至少 8 年",
-   "summary": "支持私营部门业务司的公司治理尽职调查工作，处理相关运营和行政事务。同时跟进业务储备项目和项目组合。",
    "no_jd": false,
    "languages": "",
    "lang_req": ""
@@ -36005,15 +36024,16 @@
    "yoe": "至少 4 年；相关大学学历可抵 2 年",
    "summary": "作为名册成员提供语言编辑支持，按语种分配到相应语言组。负责文本的语言润色和编辑工作。",
    "no_jd": false,
-   "languages": "IMO六种官方语言（英语、法语、西班牙语、阿拉伯语、中文、俄语）之一的母语水平（必需）",
-   "lang_req": ""
+   "languages": "IMO 六种官方语言之一（母语水平，必需）；英语（完全熟练，口语和书面，必需）；其他联合国官方语言（加分）",
+   "lang_req": "",
+   "duration": "最长 1 年"
   },
   {
    "id": "IMO:1033",
    "org": "IMO",
    "title": "Administrative Assistant (Roster)",
    "url": "https://recruit.imo.org/vacancies/1033",
-   "location": "",
+   "location": "IMO总部（英国）",
    "grade": "Roster",
    "unit": "Cross-Divisional",
    "posted": "2026-04-16",
@@ -36024,15 +36044,16 @@
    "yoe": "至少 5 年；相关大学学历可抵 2 年",
    "summary": "作为名册临时人员，为各业务领域提供行政和运营支持。负责协调事务、准备会议文件和起草报告。",
    "no_jd": false,
-   "languages": "英语书面和口头精通（必需）；其他任何联合国官方语言的工作知识（加分）",
-   "lang_req": ""
+   "languages": "英语（必需）；其他联合国正式语言的工作知识（加分）",
+   "lang_req": "",
+   "duration": "最长 1 年（可再延长最长 1 年）"
   },
   {
    "id": "IMO:1099",
    "org": "IMO",
    "title": "Principal Project Assistant",
    "url": "https://recruit.imo.org/vacancies/1099",
-   "location": "",
+   "location": "英国（本地身份）",
    "grade": "G-7",
    "unit": "Technical Cooperation And Implementation Division",
    "posted": "2026-12-07",
@@ -36043,7 +36064,7 @@
    "yoe": "至少 7 年（其中至少 3 年项目行政或技术合作支持）",
    "summary": "作为项目高级助理，担任性别平等项目的行政和协调联络人。负责工作计划、活动协调、预算监测和报告支持。",
    "no_jd": false,
-   "languages": "英语书面和口头完全精通（必需）；法语和/或西班牙语（加分）",
+   "languages": "英语（必需，书面和口语完全熟练）；法语和/或西班牙语（加分）",
    "lang_req": ""
   },
   {
@@ -42652,7 +42673,7 @@
    "title_zh": "国家顾问 面对面（F2F）募捐员 克罗地亚国家办事处 男/女 萨格勒布 克罗地亚 仅限克罗地亚国民 克罗地亚",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -42671,7 +42692,7 @@
    "title_zh": "安保经理 P-4 FT 063635 阿布贾 尼日利亚 WCAR 尼日利亚",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -42690,7 +42711,7 @@
    "title_zh": "重新发布 青少年发展官员 NO-2 定期职位 曼谷 泰国 00092273 仅限泰国国民 泰国",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -42709,7 +42730,7 @@
    "title_zh": "国际顾问 孕产妇与青少年营养 马普托 莫桑比克 办公室办公 可出差 11个月 596624 重新发布 莫桑比克",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -42728,7 +42749,7 @@
    "title_zh": "儿童中心的气候变化、灾害与环境行动主管 P4 定期合同 139431 河内 越南 APR",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -42747,7 +42768,7 @@
    "title_zh": "包容性儿童人类发展主管 P-4 定期职位 河内 越南 00139429",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -42766,7 +42787,7 @@
    "title_zh": "高级项目助理 G-7 定期职位 河内 越南 00139449 越南 越南",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -42785,7 +42806,7 @@
    "title_zh": "财务官员 NO-2 定期合同职位 越南河内 00139448 仅限越南国民 越南",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -42804,7 +42825,7 @@
    "title_zh": "善治与儿童保护主管 P-4 定期职位 00139430 河内 越南 APR",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -42823,7 +42844,7 @@
    "title_zh": "供应官员 NO-1 定期职位 00139446 河内 越南 面向越南国籍 越南 越南",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -42842,7 +42863,7 @@
    "title_zh": "卫生营养官员 NO-1 定期合同职位 越南河内 00139433 越南",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -42861,7 +42882,7 @@
    "title_zh": "暴力预防与应对解决方案全球儿童保护顾问人才储备库 VPRS 儿童保护与移民实践 全球方案司 远程办公 req 597153",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -42880,7 +42901,7 @@
    "title_zh": "预防有害习俗全球儿童保护顾问人才储备库 PHP 儿童保护与移民实践 全球方案司 远程办公 req 597155",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -42899,7 +42920,7 @@
    "title_zh": "人道行动中儿童保护全球顾问人才储备库 CPHA 儿童保护与移民实践 全球方案司 远程办公 req 597154",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -42918,7 +42939,7 @@
    "title_zh": "长期协议 LTA 聘用个人顾问担任摄影师、摄像师、视频剪辑师和图形编辑 DGCA 数字参与与故事叙述团队 远程办公 申请号 5",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -42937,7 +42958,7 @@
    "title_zh": "高级数字影响助理 G-7 临时聘用 364天 00139705 科伦坡 斯里兰卡 APR 仅限斯里兰卡国民 斯里兰卡",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -42956,7 +42977,7 @@
    "title_zh": "儿童保护干事 NO-2 定期合同 00137317 圣多明各 多米尼加共和国 LACR",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -42975,7 +42996,7 @@
    "title_zh": "卫生官员（免疫）NO-2 TA 364天 139686 几内亚比绍比绍 WCAR 几内亚比绍",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -42994,7 +43015,7 @@
    "title_zh": "业务经理 P-3 定期 00139396 突尼斯 突尼斯 中东和北非区域 MENAR 突尼斯",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -43013,7 +43034,7 @@
    "title_zh": "重新发布 采购助理 G-5 定期职位 哥本哈根 儿童生存中心 供应司 哥本哈根 21908 丹麦",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -43032,7 +43053,7 @@
    "title_zh": "供应助理 GS 5 临时任命 11个月 哥本哈根 丹麦 00139704 面向欧盟公民或持有效丹麦工作许可者 丹麦",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -43051,7 +43072,7 @@
    "title_zh": "实习 数字公共产品 DPGs OKY与RapidPro AI DID 巴伦西亚 西班牙 3-4个月 混合办公 待商定 西班牙 巴伦西亚",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -43070,7 +43091,7 @@
    "title_zh": "行政助理 规划、报告与执行伙伴关系 G-5 定期合同 139381 曼谷 泰国 APR",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -43089,7 +43110,7 @@
    "title_zh": "伙伴关系专家 P-3 临时 364天 139722 班吉 中非共和国 WCAR 中非共和国",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -43108,7 +43129,7 @@
    "title_zh": "数字影响官员 NO-2 FT 全球共享服务中心 匈牙利布达佩斯 00139725 仅限匈牙利国民 匈牙利",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -43127,7 +43148,7 @@
    "title_zh": "批量招聘2个职位：创新与替代融资筹资经理 P-4 定期职位 PFP 罗马 意大利",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -43146,7 +43167,7 @@
    "title_zh": "教育经理 P-4 FT 084124 刚果民主共和国金沙萨 WCAR 刚果民主共和国 下刚果",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -43165,7 +43186,7 @@
    "title_zh": "营养经理 P-4 定期 139193 恩贾梅纳 乍得 WCAR 乍得 湖区",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -43184,7 +43205,7 @@
    "title_zh": "数据项目技术与运营支持顾问 OSE数据分析 佛罗伦萨 意大利 远程并出差 14.5个月 597472",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -43203,7 +43224,7 @@
    "title_zh": "行政助理 PSFR与伙伴关系 GS-5 定期合同 00139382 曼谷 泰国 APR",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -43222,7 +43243,7 @@
    "title_zh": "人事与文化协理 不当行为披露机制 G-6 临时 364天 00139098 DPC 伊斯坦布尔 土耳其 土耳其",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -43241,7 +43262,7 @@
    "title_zh": "伙伴关系官员 NO-2 临时 10个月 139629 科托努 贝宁 WCAR 贝宁",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -43260,7 +43281,7 @@
    "title_zh": "批量招聘：数字影响助理（客户服务、业务与技术）G-5 定期合同 BIS科 GSSC 布达佩斯 匈牙利（面向欧盟公民/持有效匈牙利工作许可者）",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -43279,7 +43300,7 @@
    "title_zh": "WASH主管 P-4 定期合同 00139459 亚丁 也门 MENAR",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -43298,7 +43319,7 @@
    "title_zh": "批量招聘：高级数字影响助理 G-7 业务创新解决方案科 GSSC 布达佩斯 匈牙利（面向欧盟公民/持有效匈牙利工作许可者）",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -43317,7 +43338,7 @@
    "title_zh": "数字影响助理（身份与访问管理）G-6 定期合同 业务创新与支持 全球共享服务中心 面向欧盟公民及持匈牙利有效工作许可者 匈牙利",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -43336,7 +43357,7 @@
    "title_zh": "多米尼加共和国学前教育强化进程技术援助（9个月，远程并出差）",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -43355,7 +43376,7 @@
    "title_zh": "行政助理 高级别参与联络支持 G6 定期合同 联合国儿童基金会泰国国家办事处 00139380",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -43374,7 +43395,7 @@
    "title_zh": "反欺诈顾问：实施联合国儿童基金会反欺诈和腐败政策，财务与行政管理司，美国纽约（远程，6个月）597477",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -43393,7 +43414,7 @@
    "title_zh": "人事与文化专家 继任规划与人才流动 P-3 定期 00063075 人事与文化司 布达佩斯 匈牙利",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -43412,7 +43433,7 @@
    "title_zh": "个人咨询：多米尼加共和国拘留中心和收容社区的移民及受影响人群问责受影响人群（AAP）调查咨询（远程）",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -43431,7 +43452,7 @@
    "title_zh": "儿童保护、发展和残疾数据产品撰写与编辑顾问 数据分析办公室 佛罗伦萨 意大利 远程 无需出差 4个月 597507 意大利",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -43450,7 +43471,7 @@
    "title_zh": "数字影响助理 G-6 FT 00139323 莫桑比克马普托 东南非区域 ESAR 莫桑比克",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -43469,7 +43490,7 @@
    "title_zh": "批量招聘3个职位：方案助理 G-5 定期合同 00139383 00139384 00139385 曼谷 泰国 APR",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -43488,7 +43509,7 @@
    "title_zh": "批量招聘：数字影响助理，业务创新与支持，全球共享服务中心，G-6，定期合同（限欧盟公民及持有效匈牙利工作许可者）",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -43507,7 +43528,7 @@
    "title_zh": "社会行为改变干事，NO-2，临时职位（364 天），130625，卢旺达基加利，东南非区域（ESAR）",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -43526,7 +43547,7 @@
    "title_zh": "影响评估专家，P-4，定期合同 00139065，评估办公室外派内罗毕，肯尼亚",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -43545,7 +43566,7 @@
    "title_zh": "资源调动经理 P-4 定期合同 00044779 苏丹 O.P. 前往 内罗毕 肯尼亚 东南非区域 ESAR 肯尼亚",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -43564,7 +43585,7 @@
    "title_zh": "创新经理 公平与包容 P-4 临时任命 364天 00139752 GPD 学习创新中心 O.P. 赫尔辛基 完全远程 芬兰",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -43583,7 +43604,7 @@
    "title_zh": "应急专家，P-3，定期合同，00118604，巴拿马城，巴拿马，LACRO，巴拿马",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -43602,7 +43623,7 @@
    "title_zh": "青年创业顾问 仅限国民 远程并实地访问 11个月 新德里 印度",
    "yoe": "",
    "summary": "",
-   "no_jd": true,
+   "no_jd": false,
    "languages": "",
    "lang_req": ""
   },
@@ -46358,7 +46379,7 @@
    "yoe": "",
    "summary": "在财务控制与养老金业务部门实习，协助财务分析、对账和管理财务报告编制。支持数据核验、流程文档和审计材料准备。",
    "no_jd": false,
-   "languages": "",
+   "languages": "英语（必需，良好的起草和沟通能力）",
    "lang_req": "",
    "duration": "6 个月"
   },
@@ -46378,8 +46399,8 @@
    "yoe": "至少 3 年",
    "summary": "在渔业基金秘书处支持资助申请的设计、资格审查和技术评审，并向指导委员会提出评估建议。为成员提供申请流程的外联与指导，管理项目和资助。",
    "no_jd": false,
-   "languages": "",
-   "lang_req": "",
+   "languages": "英语（必需，书面和口语精通）；法语或西班牙语至少精通一种（必需）；两种都精通为显著加分",
+   "lang_req": "法语或西班牙语",
    "duration": "2 年（可延长）"
   },
   {
