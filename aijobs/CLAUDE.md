@@ -14,6 +14,8 @@ hiring 校招 is not read), TikTok (both over `aijobs.boards.bytedance_ats`), Te
 careers JSON API), plus the user's watch list (about 130 AI labs, AI startups and tech
 companies, most a few lines over a board adapter; Sakana AI, Dream Labs, Fundamental Research
 Labs and Ndea read their own server-rendered careers pages, doubleAI its site's JSON);
+METR (user's request, 2026-12-24) reads the same Lever board as `scraper/sources/metr.py`, so
+its postings are on both tabs (group 「AI 安全研究」 in `GROUPS`);
 `python3 -m aijobs.run openai apple` tests modules without writing files. Big tech
 (`roles.BIG_TECH`) keeps only postings naming AI; every watch-list company, AI or not, keeps all
 its postings (user's rule, 2026-12-22). New companies go in `GROUPS` (and, if renamed, `ORG_ZH`)
