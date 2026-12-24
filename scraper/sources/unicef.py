@@ -19,11 +19,12 @@ from scraper.common import Later, session, job, iso_date, soup, text, html_text,
 
 ORG = "UNICEF"
 SITE = "https://jobs.unicef.org"
-# describe(): the WAF (AWS, 202 + x-amzn-waf-action) blocks this IP for a while after about 8-10
-# quick requests (the search pages get about 8 deep), so posting pages are read slowly, a capped
-# number per run; the rest wait for the next run (common.Later: no try counted).
-PAUSE = 30             # seconds between posting-page requests
-MAX_PAGES = 40         # posting pages per run
+# describe(): the WAF (AWS, 202 + x-amzn-waf-action) blocks this IP for about 15 minutes after a few
+# requests: on 2026-12-24, at one posting page a minute, it let exactly 6 through each time, then
+# refused (the search pages get about 8 deep at 1 a second). So posting pages are read 2 minutes
+# apart, a capped number per run; the rest wait for the next run (common.Later: no try counted).
+PAUSE = 120            # seconds between posting-page requests
+MAX_PAGES = 15         # posting pages per run (30 minutes)
 _LOCK = threading.Lock()
 _state = {"last": 0.0, "pages": 0, "refused": False}
 
