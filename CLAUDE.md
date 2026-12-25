@@ -38,6 +38,12 @@ stay in the file with `phd_required: true` and the page leaves them out (and nam
 「个人工作台」 (`docs/home/index.html`, one self-contained page, first in every page's `.sites` nav) is the
 hub for the three tabs: it reads their data files and this browser's marks (`jobMarks` / `jobStars`,
 `ai:` and `kb:` prefixes) for the figures. The site root is still 国际组织.
+Its 「降价追踪」 section lists clothes the user watches, from `docs/home/data/prices.json` (`items`:
+shop, name, `name_zh`, color, url, currency, `target` or null, `history` of `{date, price, list (the
+crossed-out price while on sale), soldout}`; `checked` = date of the last check). The shops (Massimo
+Dutti, COS, & Other Stories) answer scripts with Akamai bot challenges, so there is no scraper:
+「查一下大衣价格」 means opening each url in the user's Chrome (Claude in Chrome), reading the price
+the page shows, appending one history entry per item, setting `checked`, and committing.
 
 ## Local scheduled run
 

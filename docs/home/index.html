@@ -29,7 +29,28 @@ main.wrap { padding-top: 22px; }
 .sec h2 { margin: 0; font-size: 17px; color: #0f2747; }
 .sec span { font-size: 13px; color: var(--faint); }
 .shortcuts { display: flex; flex-wrap: wrap; gap: 8px; }
-@media (max-width: 860px) { .hubs { grid-template-columns: 1fr; } }
+/* 降价追踪: prices from data/prices.json, checked by hand (the shops' pages refuse scripts) */
+.prices { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.pr { display: flex; flex-direction: column; min-width: 0; padding: 14px 16px 12px; border: 1px solid var(--line);
+  border-radius: 14px; background: var(--panel); box-shadow: var(--shadow); color: var(--text); text-decoration: none;
+  transition: border-color .15s; }
+.pr:hover { border-color: var(--accent); }
+.pr.drop { border-color: #b7e2c9; }
+.pr .eyebrow { flex-wrap: wrap; row-gap: 4px; }
+.pr h3 { margin: 8px 0 0; font-size: 15.5px; line-height: 1.4; color: #0f2747; }
+.pr .en { margin: 1px 0 0; font-size: 12.5px; color: var(--faint); }
+.pr .now { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 8px; margin: 10px 0 8px; }
+.pr .now b { font-size: 22px; font-weight: 700; font-variant-numeric: tabular-nums; color: #0f2747; }
+.pr .now s { font-size: 14px; color: var(--faint); font-variant-numeric: tabular-nums; }
+.pr .now .wait { font-size: 14px; color: var(--faint); }
+.pr .delta { font-size: 13px; font-weight: 650; font-variant-numeric: tabular-nums; }
+.delta.down { color: var(--green); } .delta.up { color: var(--red); }
+.pr .foot { margin-top: auto; font-size: 12.5px; color: var(--faint); }
+.badge { flex: none; padding: 1px 7px; border-radius: 6px; font-size: 12px; font-weight: 700; }
+.badge.g { background: var(--green-soft); color: var(--green); }
+.badge.a { background: var(--amber-soft); color: var(--amber); }
+.badge.r { background: var(--red-soft); color: var(--red); }
+@media (max-width: 860px) { .hubs, .prices { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
@@ -83,6 +104,9 @@ main.wrap { padding-top: 22px; }
     </a>
   </div>
 
+  <div class="sec"><h2>降价追踪</h2><span id="pr-upd">加载中…</span></div>
+  <div class="prices" id="prices"></div>
+
   <div class="sec"><h2>快捷入口</h2></div>
   <div class="shortcuts">
     <a class="hbtn" href="../saved.html">国际组织 · 星标与已申请</a>
@@ -128,6 +152,42 @@ fetch("../kb/data/kb.json", { cache: "no-cache" }).then(r => r.json()).then(d =>
   $("kb-mine").textContent = Object.keys(stars).length;
   $("kb-upd").textContent = `申请情况核查于 ${d.updated}`;
 }).catch(() => { $("kb-upd").textContent = "数据加载失败"; });
+
+// 降价追踪: data/prices.json, items {shop, name, name_zh, color, url, currency, target, history:
+// [{date, price, list (the crossed-out price while on sale), soldout}]}, one entry per check.
+const SHOP_HUE = { "Massimo Dutti": 28, "COS": 215, "& Other Stories": 340 };
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+const money = (v, cur) => new Intl.NumberFormat("en-US", { style: "currency", currency: cur || "USD",
+  minimumFractionDigits: Number.isInteger(v) ? 0 : 2 }).format(v);
+fetch("data/prices.json", { cache: "no-cache" }).then(r => r.json()).then(d => {
+  let drops = 0;
+  $("prices").innerHTML = d.items.map(it => {
+    const h = (it.history || []).filter(e => typeof e.price === "number").sort((a, b) => a.date.localeCompare(b.date));
+    const last = h[h.length - 1], prev = h[h.length - 2], cur = it.currency;
+    const badges = [], hue = SHOP_HUE[it.shop] ?? 200;
+    let now = '<span class="wait">待查价</span>', foot = "还没有价格记录";
+    if (last) {
+      const low = Math.min(...h.map(e => e.price));
+      const diff = prev ? last.price - prev.price : 0;
+      if (diff < 0) badges.push('<span class="badge g">降价</span>');
+      if (last.list > last.price) badges.push(`<span class="badge a">折扣 ${Math.round((1 - last.price / last.list) * 100)}%</span>`);
+      if (it.target != null && last.price <= it.target) badges.push('<span class="badge g">到目标价</span>');
+      if (last.soldout) badges.push('<span class="badge r">售罄</span>');
+      if (diff < 0 || last.list > last.price) drops++;
+      now = `<b>${money(last.price, cur)}</b>` + (last.list > last.price ? `<s>${money(last.list, cur)}</s>` : "") +
+        (diff ? `<span class="delta ${diff < 0 ? "down" : "up"}">比上次 ${diff < 0 ? "↓" : "↑"} ${money(Math.abs(diff), cur)}</span>` : "");
+      foot = [h.length > 1 ? `最低 ${money(low, cur)}` : "", it.target != null ? `目标 ${money(it.target, cur)}` : "",
+        `${last.date} 查价` + (h.length > 1 ? `（共 ${h.length} 次）` : "")].filter(Boolean).join(" · ");
+    }
+    return `<a class="pr${badges.some(b => b.includes("badge g")) ? " drop" : ""}" href="${esc(it.url)}" target="_blank" rel="noopener">
+      <div class="eyebrow"><span class="org" style="--h:${hue}">${esc(it.shop)}</span>${it.color ? `<span>${esc(it.color)}</span>` : ""}${badges.join("")}</div>
+      <h3>${esc(it.name_zh || it.name)}</h3>${it.name_zh ? `<p class="en">${esc(it.name)}</p>` : ""}
+      <div class="now">${now}</div>
+      <div class="foot">${foot}</div></a>`;
+  }).join("");
+  $("pr-upd").textContent = (d.checked ? `最近查价 ${d.checked}` : "还没查过价") + (drops ? ` · ${drops} 件在打折或降价` : "") +
+    " · 让 Claude「查一下大衣价格」更新";
+}).catch(() => { $("pr-upd").textContent = "数据加载失败"; });
 </script>
 </body>
 </html>
