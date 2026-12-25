@@ -699,17 +699,17 @@
    "title": "Senior/Principal Operational Assistant",
    "url": "https://erecruitment.eib.org/psc/hr/EIBJOBS/CAREERS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&focus=Applicant&SiteId=1&JobOpeningId=112027&PostingSeq=1",
    "location": "Luxembourg",
-   "grade": "",
+   "grade": "2/3",
    "unit": "EIF",
    "posted": "2026-12-23",
    "deadline": "2027-01-11",
    "deadline_at": "",
    "first_seen": "2026-12-24T12:08:53Z",
    "title_zh": "高级/首席运营助理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 5 年（毕业后相关专业经验）",
+   "summary": "该岗位负责协助欧洲投资基金人事办公室学习与发展部门，协调和管理学习项目的实施、行政工作及跟进，并维护学习管理系统和培训记录。同时支持SPARK系统的测试与实施、报告与监测工作，以及数字化学习内容的开发与发布。",
    "no_jd": false,
-   "languages": "",
+   "languages": "英语（必需）；其他欧盟语言（加分）",
    "lang_req": ""
   },
   {
@@ -3376,11 +3376,11 @@
    "first_seen": "2026-12-24T12:08:53Z",
    "deadline_assumed": true,
    "title_zh": "外勤助理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年（高中学历）；或 2 年（学士或以上学历）",
+   "summary": "该岗位负责实地监测局势、收集数据并向主管报告，定期走访各站点评估受益人需求（尤其是弱势群体），并跟进项目实施情况。同时与地方当局和执行伙伴保持联络，担任口译，协助编写报告并处理行政事务。",
    "no_jd": false,
-   "languages": "",
-   "lang_req": ""
+   "languages": "法语（必需，整体能力至少 B2）；阿拉伯语、英语（优先）",
+   "lang_req": "法语"
   },
   {
    "id": "UNHCR:JR2670800-1",
@@ -3396,11 +3396,11 @@
    "first_seen": "2026-12-24T12:08:53Z",
    "deadline_assumed": true,
    "title_zh": "高级数据管理助理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 年（高中学历）；或 1 年（学士或以上学历）",
+   "summary": "该岗位负责将难民、寻求庇护者等受益人数据录入数据库，并对录入的数据作出决定。同时负责编制报告、汇总和解读统计数据，协助设计数据收集表格，并在需要时收集GIS数据及更新地图。",
    "no_jd": false,
-   "languages": "",
-   "lang_req": ""
+   "languages": "法语（必需，整体能力至少 B2）；阿拉伯语（优先）；英语和当地语言（加分）",
+   "lang_req": "法语"
   },
   {
    "id": "UNHCR:JR2670808-1",
@@ -3417,7 +3417,7 @@
    "deadline_assumed": true,
    "title_zh": "生计与经济包容官员",
    "yoe": "",
-   "summary": "",
+   "summary": "该岗位负责牵头区域生计与经济融入项目的技术协调，推动难民融入经济，并与政府部门、私营部门及发展伙伴开展合作。同时负责支持基于数据的项目设计与监测、推进生计信息系统（LIS）的使用，并开展社会经济评估。",
    "no_jd": false,
    "languages": "",
    "lang_req": ""
@@ -3436,11 +3436,11 @@
    "first_seen": "2026-12-24T12:08:53Z",
    "deadline_assumed": true,
    "title_zh": "对外关系助理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年（高中学历）；或 2 年（学士或以上学历）",
+   "summary": "该岗位负责支持区域传播与捐助者关系工作，包括管理区域社交媒体账号、编辑和分发内容，并记录和宣传项目成果。同时协助协调与Mastercard基金会的合作，汇总捐助方报告，并跟踪捐助者的可见度承诺。",
    "no_jd": false,
-   "languages": "",
-   "lang_req": ""
+   "languages": "英语和法语（必需）",
+   "lang_req": "法语"
   },
   {
    "id": "UNHCR:JR2670718-1",
@@ -3456,8 +3456,8 @@
    "first_seen": "2026-12-24T12:08:53Z",
    "deadline_assumed": true,
    "title_zh": "保护领域协调官",
-   "yoe": "",
-   "summary": "",
+   "yoe": "6 年（本科学历）；或 5 年（硕士学历）；或 4 年（博士学历）",
+   "summary": "该岗位负责促进索马里保护集群的协调与联合行动，包括制定集群战略、组织符合合作伙伴原则的协商会议，并与政府及其他机构协调。同时负责资源动员与分配、保护能力建设、报告撰写以及面向高层的倡导工作。",
    "no_jd": false,
    "languages": "",
    "lang_req": ""
@@ -3476,8 +3476,8 @@
    "first_seen": "2026-12-24T12:08:53Z",
    "deadline_assumed": true,
    "title_zh": "高级传播助理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "4 年（高中学历）；或 2 年（学士或以上学历）",
+   "summary": "该岗位在中国私营部门伙伴关系团队中负责策划并本地化品牌传播与筹款活动，管理本地筹款网站及UNHCR品牌应用。同时负责维护媒体与合作伙伴关系、开展舆情监测与声誉风险管理，并支持紧急募捐的传播工作。",
    "no_jd": false,
    "languages": "",
    "lang_req": ""
@@ -3596,11 +3596,12 @@
    "first_seen": "2026-12-24T12:08:53Z",
    "deadline_assumed": true,
    "title_zh": "PSP 助理（电子商务）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年（高中学历）；或 2 年（学士或以上学历）",
+   "summary": "该岗位负责运营UNHCR慈善电商店铺的全流程，包括产品上架、供应链与库存管理、产品页面文案与视觉设计。同时负责数据分析与转化率优化，并协调供应商、合作伙伴及内部团队开展营销活动。",
    "no_jd": false,
-   "languages": "",
-   "lang_req": ""
+   "languages": "中文和英语（必需）",
+   "lang_req": "中文",
+   "duration": "每个日历年可续"
   },
   {
    "id": "UNICEF:deputy-representative-operations-p-4-fixed-term-guinea-bissau-9284-guinea-bissau",
@@ -3786,11 +3787,12 @@
    "deadline_at": "2026-12-31T23:59:00+01:00",
    "first_seen": "2026-12-24T12:08:53Z",
    "title_zh": "海洋污染监测顾问",
-   "yoe": "",
-   "summary": "",
+   "yoe": "7 年（硕士学位）；学士学位需 9 年",
+   "summary": "该岗位担任Blueing the Caspian Sea项目第1部分（海洋污染监测）的首席技术顾问，负责确定技术方向、制定区域统一监测方法与标准，并指导技术协商。同时对合同方的交付成果、预可行性研究及年度污染报告进行技术审核与签批。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "duration": "12 个月（可延长）"
   },
   {
    "id": "UNOPS:5483",
@@ -3805,11 +3807,12 @@
    "deadline_at": "2026-12-28T23:59:00+01:00",
    "first_seen": "2026-12-24T12:08:53Z",
    "title_zh": "传播与数字平台高级官员（顾问聘用岗位）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "4 年相关经验；或硕士学位（任何专业）需 2 年相关经验",
+   "summary": "该岗位负责EU PRO Plus和EU INTEGRA项目的战略传播与可见度工作，包括编写新闻稿、故事和社交媒体内容，并协调媒体关系。同时负责ISTD门户网站的维护与拓展（含LMS整合和双语AI助手），并支持研讨会和活动的组织。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "duration": "最多 50 个工作日，截至 2027 年 6 月底（可延长）"
   },
   {
    "id": "UNOPS:5610",
@@ -3824,11 +3827,12 @@
    "deadline_at": "2027-01-13T23:59:00+01:00",
    "first_seen": "2026-12-24T12:08:53Z",
    "title_zh": "数据工程师",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 5 年相关专业经验",
+   "summary": "负责端到端管理 UNICEF 数字包容项目的设施与连接性数据，包括 Giga Sync 数据上传平台、设施主数据集及其质量检查。同时运营和优化基于 Azure 的数据平台（Dagster、Spark、Delta Lake、Trino、Superset）及分析管道，并负责数据访问权限管理以及对工程师的技术指导和培训。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "duration": "12 个月（可续，视资金可用性和绩效表现）"
   },
   {
    "id": "UNOPS:5625",
@@ -3843,11 +3847,12 @@
    "deadline_at": "2027-01-02T23:59:00+01:00",
    "first_seen": "2026-12-24T12:08:53Z",
    "title_zh": "人力资源助理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "中学学历（或同等学历）需 4 年相关经验；学士学位（或同等学历，任何专业）需 0 年相关经验",
+   "summary": "负责为办公室人员提供人力资源服务，包括审核国际顾问招聘申请、起草聘用通知、跟踪招聘进度，并协助办理签证和许可申请。同时维护人事档案、考勤和休假记录，录入和提取人力资源信息系统数据，并协助合同续签和人事行动表格等工作。",
    "no_jd": false,
-   "languages": "",
-   "lang_req": ""
+   "languages": "英语（流利，必需）；僧伽罗语（中级，必需）；泰米尔语（基础，优先）",
+   "lang_req": "僧伽罗语",
+   "duration": "无固定期限（视组织需要、资金可用性和绩效表现）"
   },
   {
    "id": "UNOPS:5649",
@@ -3862,11 +3867,12 @@
    "deadline_at": "2027-01-17T23:59:00+01:00",
    "first_seen": "2026-12-24T12:08:53Z",
    "title_zh": "监测、评估、问责与学习官（圣地亚哥网络）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "学士学位需 7 年相关经验；硕士学位需 5 年相关经验（MEAL 领域）",
+   "summary": "负责管理 Santiago Network 年度项目组合汇总周期的日常运作，维护网络的权威数据库（如 MPD 和 IET），并协调调查工具的实施与数据分析。同时为年度综合报告准备数据，支持 MEAL 框架的实施、审查及数据质量保证工作。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "duration": "长期（持续）"
   },
   {
    "id": "UNOPS:5585",
@@ -3881,11 +3887,12 @@
    "deadline_at": "2027-01-06T23:59:00+01:00",
    "first_seen": "2026-12-24T12:08:53Z",
    "title_zh": "高级项目管理官（司法与暴力预防领域）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "学士学位（或同等学历，优先社会科学）需 4 年相关专业经验；或硕士学位（或同等学历，优先心理社会关怀、公共管理、发展或相关专业）需 2 年相关专业经验",
+   "summary": "为区域协调人提供支持，负责所分配组件下各项目活动的管理与跟踪，协助规划、执行和报告工作，并协助识别与管理风险。同时确保与合作伙伴、捐助方及国家对口机构的及时沟通。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "duration": "至 2027 年 6 月 30 日（可续，视资金可用性、组织需要、项目期限和绩效表现）"
   },
   {
    "id": "UNOPS:5660",
@@ -3900,11 +3907,12 @@
    "deadline_at": "2027-01-03T23:59:00+01:00",
    "first_seen": "2026-12-24T12:08:53Z",
    "title_zh": "采购官",
-   "yoe": "",
-   "summary": "",
+   "yoe": "学士学位（任何专业）需 2 年相关经验；硕士学位（任何专业）需 0 年相关经验",
+   "summary": "负责在巴基斯坦提供采购服务，依据 UNOPS 采购规则执行采购活动，协调询价、投标和征求建议书等招标流程，并参与评标和合同谈判。同时制定采购计划、监督承包商绩效，并为项目经理提供采购方面的建议与解决方案。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "duration": "无固定期限（视绩效和资金可用性）"
   },
   {
    "id": "UNOPS:5631",
@@ -3920,10 +3928,11 @@
    "first_seen": "2026-12-24T12:08:53Z",
    "title_zh": "项目管理支持实习生",
    "yoe": "",
-   "summary": "",
+   "summary": "协助项目管理办公室收集、整理和审核项目与方案数据，并维护 M&E 和 MIS 管理平台。同时协助制作基础数据仪表板和简要分析，并为月度、季度和年度报告及简报提供数据支持。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "duration": "1 年"
   },
   {
    "id": "UNOPS:5594",
@@ -3938,11 +3947,12 @@
    "deadline_at": "2027-01-10T23:59:00+01:00",
    "first_seen": "2026-12-24T12:08:53Z",
    "title_zh": "项目管理支持专员",
-   "yoe": "",
-   "summary": "",
+   "yoe": "学士学位（任何专业）需 2 年相关经验；硕士学位（任何专业）需 0 年相关经验",
+   "summary": "为项目团队提供运营、分析和行政支持，负责收集、清理和验证项目数据，并开发维护数据库和仪表板。同时协调项目团队、支助服务部门和外部合作伙伴之间的沟通，跟踪项目里程碑与交付成果，并协助采购、预算和报告工作。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "duration": "长期（持续）"
   },
   {
    "id": "UNOPS:5629",
@@ -3957,11 +3967,12 @@
    "deadline_at": "2027-01-17T23:59:00+01:00",
    "first_seen": "2026-12-24T12:08:53Z",
    "title_zh": "秘书处行政与执行助理（圣地亚哥网络）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "中学学历需 5 年相关经验；学士学位（或同等学历，优先行政、管理、公共行政或相关专业）需 1 年相关经验；另要求至少 5 年相关经验",
+   "summary": "负责为 Santiago Network 秘书处主任提供行政与执行支持，包括管理日程、安排会议、处理函件和礼仪事务。同时协助秘书处的行政协调、会议与活动组织、差旅安排、文件管理及顾问委员会会议的组织工作。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "duration": "1 年（初始），可续，视绩效和资金可用性"
   },
   {
    "id": "UNOPS:5491",
@@ -3976,11 +3987,12 @@
    "deadline_at": "2026-12-31T23:59:00+01:00",
    "first_seen": "2026-12-24T12:08:53Z",
    "title_zh": "高级顾问，数字技术与信息（方案设计）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "硕士学位需 10 年相关经验；学士学位需 12 年相关经验；另要求至少 5 年支持国别方案设计的经验",
+   "summary": "与 DCO 开发团队共同构建新的《合作框架数字与智能平台》，负责产品发现、功能设计、系统架构、数据迁移路径及与联合国实体系统的互操作性设计。同时开发平台智能层的原型、连接器和 API 沙盒，将 DIT 的 AI 分析与设计能力嵌入平台。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "duration": "至 2027 年 12 月 31 日"
   },
   {
    "id": "UNOPS:5484",
@@ -3995,11 +4007,12 @@
    "deadline_at": "2026-12-31T23:59:00+01:00",
    "first_seen": "2026-12-24T12:08:53Z",
    "title_zh": "高级顾问，数字技术与信息（技术创新）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "硕士学位需 10 年相关经验；学士学位需 12 年相关经验；另要求至少 5 年支持国别方案设计的经验",
+   "summary": "作为 DCO 项目的高级顾问，就合作框架分析与设计中的 AI 辅助方法提供战略与方法论指导，制定相关的方法标准和负责任 AI 框架。同时为 DCO 管理层、驻地协调员和国家联合国团队提供按需咨询，并定期审查 DIT 分析输出的质量。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "duration": "至 2027 年 12 月 31 日"
   },
   {
    "id": "UNRWA:290844",
@@ -4014,11 +4027,12 @@
    "deadline_at": "2027-01-11T04:59:59+00:00",
    "first_seen": "2026-12-24T12:08:53Z",
    "title_zh": "风险管理官 P-3",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 5 年；学士学位需额外 2 年",
+   "summary": "该岗位支持落实近东救济工程处的风险管理政策与框架，推动总部各部门和外地办事处的风险登记、风险文化建设及风险管理培训。同时担任风险管理网络秘书处，协助编制年度内部控制声明、跟踪监督建议，并为伙伴尽职调查和捐助方咨询提供风险分析支持。",
    "no_jd": false,
-   "languages": "",
-   "lang_req": ""
+   "languages": "英语（必需）；阿拉伯语（优先）",
+   "lang_req": "",
+   "duration": "364 天"
   },
   {
    "id": "UN Women:38800",
@@ -4033,8 +4047,8 @@
    "deadline_at": "2027-01-06T04:59:00+00:00",
    "first_seen": "2026-12-24T12:08:53Z",
    "title_zh": "联合国妇女署危地马拉：专业技术顾问服务 — 治理与政治参与领域 — 国际个人聘用合同（retainer）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 5 年；学士学位需额外 2 年",
+   "summary": "该职位为国际顾问（SSA 保留合同），向联合国妇女署危地马拉办事处的治理与政治参与领域提供高级专业技术咨询和支持。主要工作包括就妇女政治参与、选举进程和民主治理提供专业分析，并在需要时支持与政府机构、选举机构及政治组织的沟通协作。",
    "no_jd": false,
    "languages": "",
    "lang_req": ""
@@ -4052,11 +4066,12 @@
    "deadline_at": "2027-01-06T23:59:00+01:00",
    "first_seen": "2026-12-24T12:08:53Z",
    "title_zh": "IG 定期捐赠协调员",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 3 年",
+   "summary": "该职位负责协调定期捐款（Regular Giving）项目的捐助者留存与培育工作，包括支持留存策略、协调多渠道捐助者旅程和内容制作。同时负责电话营销等日常运营协调、A/B 测试、捐款数据监测及留存报告，确保各项活动按时交付。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "duration": "11 个月"
   },
   {
    "id": "WFP:JR129563",
@@ -4071,8 +4086,8 @@
    "deadline_at": "2026-12-28T23:59:00+03:00",
    "first_seen": "2026-12-24T12:08:53Z",
    "title_zh": "顾问 – 社会与行为改变（SBC）专家",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 2 年",
+   "summary": "该职位为社会与行为改变（SBC）技术专家，在肯尼亚国别办事处和东南非区域办事处指导营养、学校餐和食品强化等项目的行为改变干预设计、实施与监测。主要工作包括协调盖茨基金会资助的随机对照试验、为资源动员提供支持，并为多国 SBC 项目提供技术支持。",
    "no_jd": false,
    "languages": "",
    "lang_req": ""
@@ -4090,11 +4105,11 @@
    "deadline_at": "2027-01-06T23:59:00+03:00",
    "first_seen": "2026-12-24T12:08:53Z",
    "title_zh": "项目助理（粮食系统与韧性）SC-5 — 贝莱多韦内",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 5 年（中学学历）；大学学位需至少 2 年",
+   "summary": "该职位协助 Hirshabelle 州粮食体系与韧性项目的规划、实施、监测和报告，重点支持气候智能型和再生农业、灌溉管理、农民田间学校及合作社与市场体系发展。同时负责组织农民、推广人员和合作社的培训与能力建设，并开展实地监测和社区动员。",
    "no_jd": false,
-   "languages": "",
-   "lang_req": ""
+   "languages": "英语和索马里语（必需）",
+   "lang_req": "索马里语"
   },
   {
    "id": "WFP:JR129586",
@@ -4109,11 +4124,12 @@
    "deadline_at": "2027-01-11T23:59:00+09:00",
    "first_seen": "2026-12-24T12:08:53Z",
    "title_zh": "性别、保护与包容（GPI）官员",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 3 年（硕士）；学士学位需 5 年",
+   "summary": "该职位负责在东帝汶推动性别、保护与包容（GPI）主流化，覆盖国别战略计划和紧急响应中的保护风险分析、性别平等与残障包容，以及受影响人群问责（AAP）机制，包括社区反馈机制（CFM）和 PSEA 工作。同时负责制定政策与标准、开展能力建设培训，并代表粮食署参与协调机制。",
    "no_jd": false,
-   "languages": "",
-   "lang_req": ""
+   "languages": "英语和德顿语（必需）；葡萄牙语或 Bahasa（加分）",
+   "lang_req": "德顿语",
+   "duration": "6 个月（视资金情况而定）"
   },
   {
    "id": "WFP:JR129141",
@@ -4128,11 +4144,12 @@
    "deadline_at": "2027-01-06T23:59:00-05:00",
    "first_seen": "2026-12-24T12:08:53Z",
    "title_zh": "项目政策官 NOA",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 7 年（原文括号标注为 5 年，前后不一致）",
+   "summary": "该职位负责协调 Gonaives 外地办事处的项目单位，监督项目人员，并统筹粮食分发计划、合作伙伴能力建设和项目监测。同时负责编写周报和月报、开展研究分析，并参与紧急响应协调和合作伙伴评估。",
    "no_jd": false,
    "languages": "",
-   "lang_req": ""
+   "lang_req": "",
+   "duration": "12 个月"
   },
   {
    "id": "WFP:JR129520-1",
@@ -4147,11 +4164,12 @@
    "deadline_at": "2027-01-19T23:59:00+01:00",
    "first_seen": "2026-12-24T12:08:53Z",
    "title_zh": "Microsoft 365 产品支持专员",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 4 年（其中至少 3 年支持 Microsoft 365）",
+   "summary": "该职位负责支持粮食署的 Microsoft 365 协作与生产力服务（及 DocuSign），包括处理事件和服务请求、配置与日常管理，并为用户提供一对一及集体培训。同时负责维护文档与标准操作流程、设计 Power Automate 工作流与 Power BI 仪表板，并协调 IT 团队与供应商。",
    "no_jd": false,
-   "languages": "",
-   "lang_req": ""
+   "languages": "英语（必需，流利）；其他联合国正式语言或葡萄牙语（中级，优先）",
+   "lang_req": "",
+   "duration": "11 个月"
   },
   {
    "id": "WHO:2603903",
@@ -4167,10 +4185,10 @@
    "duration": "24 个月",
    "first_seen": "2026-12-24T12:08:53Z",
    "title_zh": "项目官员",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 7 年",
+   "summary": "该职位负责为 HRP 秘书处和主任提供预算规划、财务管理和行政支持，包括监测部门预算、审核合同与捐助方协议、编制财务报告并管理 HRP 信托基金的捐助方报告。同时协助资源动员、开展财务风险分析，并管理与国家研究机构的联络及年度行政服务协议。",
    "no_jd": false,
-   "languages": "",
+   "languages": "英语（必需）；法语（优先）",
    "lang_req": ""
   },
   {
@@ -4187,11 +4205,11 @@
    "duration": "1 year with possibility of extension depending on the availability of funds and project extension.",
    "first_seen": "2026-12-24T12:08:53Z",
    "title_zh": "性与生殖健康及权利（SRHR）官员 — 联邦级",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 2 年",
+   "summary": "该职位为世卫组织尼泊尔国家办事处提供生殖健康与权利（SRHR）、性别暴力（GBV）及孕产妇和新生儿健康服务相关的技术支持与协调，包括协助规划综合服务体系建设、编写技术报告，并协调省级和地方层面工作。同时支持国家能力建设材料与协议的更新、危机管理中心的加强工作，并协助与政府部门和合作伙伴协调。",
    "no_jd": false,
-   "languages": "",
-   "lang_req": ""
+   "languages": "英语和尼泊尔语（必需）",
+   "lang_req": "尼泊尔语"
   },
   {
    "id": "WHO:2605676",
@@ -4207,11 +4225,11 @@
    "duration": "10 months 20 days",
    "first_seen": "2026-12-24T12:08:53Z",
    "title_zh": "国内顾问 — 国际技术援助与伙伴协调",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 3 年",
+   "summary": "该顾问为乌克兰卫生部国际关系司提供技术和分析支持，负责国际技术援助项目的监测、维护项目档案并更新进展，同时审阅谅解备忘录、活动计划、合作协议等相关文件。另一方面，其还协助与发展伙伴、执行机构及卫生健康战略2030相关机构的沟通协调，并为国际活动、世界卫生大会等准备简报、信函及分析材料。",
    "no_jd": false,
-   "languages": "",
-   "lang_req": ""
+   "languages": "英语（必需，专家级）；乌克兰语（必需，专家级）",
+   "lang_req": "乌克兰语"
   },
   {
    "id": "WHO:2605672",
@@ -4227,10 +4245,10 @@
    "duration": "6 Month (Subject to availability of funds, satisfactory performance, and continuing need for the position)",
    "first_seen": "2026-12-24T12:08:53Z",
    "title_zh": "国际顾问 — 区域虫媒病毒病流行病学家",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 7–10 年",
+   "summary": "该顾问为世卫组织东地中海区域提供虫媒病毒病（登革热、基孔肯雅热、寨卡等）的流行病学技术支持，重点加强监测、早期发现、实验室确诊、风险评估和防备应对能力。其主要工作还包括开展区域形势分析与国家优先排序、评估监测系统和数据流，并支持数据分析、仪表板和疫情通报的开发。",
    "no_jd": false,
-   "languages": "",
+   "languages": "阿拉伯语（加分）；法语（额外优势）",
    "lang_req": ""
   },
   {
@@ -4246,11 +4264,12 @@
    "deadline_at": "2027-01-06T23:59:00+01:00",
    "first_seen": "2026-12-24T12:08:53Z",
    "title_zh": "文化与参与研究员",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 2 年",
+   "summary": "该研究员在世界知识产权组织员工体验处参与文化与员工敬业度计划，从设计、实施到影响评估全程工作，并分析数据以形成可执行的洞察。其还负责支持内部沟通与参与活动，研究工作文化和员工体验的新趋势，并为高级管理层起草简报、讲话要点和报告。",
    "no_jd": false,
-   "languages": "",
-   "lang_req": ""
+   "languages": "英语（必需，书面和口语流利）；其他联合国正式语言（优先）",
+   "lang_req": "",
+   "duration": "最长 12 个月（可延长，累计不超过 3 年）"
   },
   {
    "id": "CGIAR:cimmyt-E2A5B321A8",
@@ -24857,7 +24876,7 @@
    "yoe": "至少 2 年（高中）；学士或以上需 1 年",
    "summary": "大量时间在外勤，直接与社区合作识别风险并发挥其自我保护能力。支持社区保护标准和程序在一线落地，并与政府及非政府伙伴协调。",
    "no_jd": false,
-   "languages": "",
+   "languages": "英语和/或办事处所在地的联合国工作语言（必需）",
    "lang_req": ""
   },
   {
@@ -24877,8 +24896,8 @@
    "yoe": "至少 2 年（高中）；学士或以上需 1 年",
    "summary": "为难民署私营部门伙伴关系的支持者互动部门提供项目规划、协调、监测和报告支持，跟踪交付成果和行动事项。协调自主媒体采购的财务与运营流程，并协助预算和资源规划。",
    "no_jd": false,
-   "languages": "",
-   "lang_req": "",
+   "languages": "英语（必需，流利）；另一种联合国语言或当地语言（必需，工作水平）；其他联合国语言（期望具备）",
+   "lang_req": "另一种联合国语言或当地语言",
    "duration": "产假顶替至 2027 年 8 月 31 日（可根据预算和绩效延长）"
   },
   {
@@ -24960,8 +24979,8 @@
    "yoe": "1 年（本科）；研究生或博士无需经验",
    "summary": "大量时间在外勤，与受关注社区合作识别风险并发挥其自我保护能力。支持社区保护标准在一线落地，并可能管理部分保护或支持人员。",
    "no_jd": false,
-   "languages": "",
-   "lang_req": ""
+   "languages": "英语和当地语言（必需）",
+   "lang_req": "当地语言"
   },
   {
    "id": "UNHCR:JR2670258-1",
@@ -25324,8 +25343,8 @@
    "yoe": "至少 1 年（高中）；学士或以上无需经验",
    "summary": "为香港私营部门伙伴关系组提供行政和财务支持，使筹款项目得到及时、准确的财务处理。承担日常财务与行政事务。",
    "no_jd": false,
-   "languages": "",
-   "lang_req": ""
+   "languages": "粤语（必需）；英语和中文（普通话）（优先；能力要求中列为需具备书面和口语熟练度）",
+   "lang_req": "粤语"
   },
   {
    "id": "UNHCR:JR2670412-1",
@@ -34500,63 +34519,6 @@
    "lang_req": ""
   },
   {
-   "id": "ADB:261117",
-   "org": "ADB",
-   "title": "Senior Regional Cooperation Specialist",
-   "url": "https://www.adb.org/careers/261117",
-   "location": "Asian Development Bank Headquarters",
-   "grade": "TI2 (Technical International)",
-   "unit": "Climate Change and Sustainable Development Department",
-   "posted": "2026-12-03",
-   "deadline": "2026-12-17",
-   "deadline_at": "2026-12-17T23:59:00+08:00",
-   "first_seen": "2026-12-14T05:19:41Z",
-   "title_zh": "高级区域合作专家",
-   "yoe": "至少 10 年",
-   "summary": "牵头开展区域合作与一体化项目的政策和业务分析，开发促进区域合作的项目，并监督技术性本地员工。",
-   "no_jd": false,
-   "languages": "",
-   "lang_req": ""
-  },
-  {
-   "id": "ADB:261141",
-   "org": "ADB",
-   "title": "Human Resource Specialist",
-   "url": "https://www.adb.org/careers/261141",
-   "location": "Asian Development Bank Headquarters",
-   "grade": "TI1 (Technical International)",
-   "unit": "Budget, People, and Management Systems Department",
-   "posted": "2026-12-03",
-   "deadline": "2026-12-17",
-   "deadline_at": "2026-12-17T23:59:00+08:00",
-   "first_seen": "2026-12-14T05:19:41Z",
-   "title_zh": "人力资源专家",
-   "yoe": "至少 6 年",
-   "summary": "负责亚行人力资源政策和项目的制定、实施与改进，承担多项人力资源管理职能。同时指导初级团队成员。",
-   "no_jd": false,
-   "languages": "",
-   "lang_req": ""
-  },
-  {
-   "id": "ADB:261145",
-   "org": "ADB",
-   "title": "Senior Planning and Policy Specialist",
-   "url": "https://www.adb.org/careers/261145",
-   "location": "Asian Development Bank Headquarters",
-   "grade": "TI2 (Technical International)",
-   "unit": "Strategy, Policy and Partnerships Department",
-   "posted": "2026-12-03",
-   "deadline": "2026-12-17",
-   "deadline_at": "2026-12-17T23:59:00+08:00",
-   "first_seen": "2026-12-14T05:19:41Z",
-   "title_zh": "高级规划与政策专家",
-   "yoe": "至少 10 年",
-   "summary": "支持 2025—2030 年公司成果框架的落实，确保它衡量亚行战略目标的进展。同时负责规划与政策方面的分析并指导初级同事。",
-   "no_jd": false,
-   "languages": "",
-   "lang_req": ""
-  },
-  {
    "id": "ADB:261148",
    "org": "ADB",
    "title": "Remedial Management Specialist",
@@ -34666,82 +34628,6 @@
    "title_zh": "法律顾问/高级法律顾问（主权业务）",
    "yoe": "律师至少 6 年；高级律师至少 10 年（其中至少 5 年国际机构法律经验）",
    "summary": "为亚行的主权业务提供法律意见和支持，涉及国际融资协议和项目文件。同时指导初级人员并支持总法律顾问办公室的工作。",
-   "no_jd": false,
-   "languages": "",
-   "lang_req": ""
-  },
-  {
-   "id": "ADB:261137",
-   "org": "ADB",
-   "title": "Senior Human Resource Officer",
-   "url": "https://www.adb.org/careers/261137",
-   "location": "Asian Development Bank Headquarters",
-   "grade": "TL6 (Technical Local (Headquarters))",
-   "unit": "Budget, People, and Management Systems Department",
-   "posted": "2026-12-03",
-   "deadline": "2026-12-17",
-   "deadline_at": "2026-12-17T23:59:00+08:00",
-   "first_seen": "2026-12-14T05:19:41Z",
-   "title_zh": "高级人力资源官员",
-   "yoe": "至少 8 年；另需 4 年监督经验",
-   "summary": "提供人力资源福利和服务事务的技术、协调和督导支持，推进客户导向的人力资源服务。同时可能管理初级人员。",
-   "no_jd": false,
-   "languages": "",
-   "lang_req": ""
-  },
-  {
-   "id": "ADB:261136",
-   "org": "ADB",
-   "title": "Evaluation Assistant",
-   "url": "https://www.adb.org/careers/261136",
-   "location": "Asian Development Bank Headquarters",
-   "grade": "TL1 (Technical Local (Headquarters))",
-   "unit": "Independent Evaluation Department",
-   "posted": "2026-12-03",
-   "deadline": "2026-12-17",
-   "deadline_at": "2026-12-17T23:59:00+08:00",
-   "first_seen": "2026-12-14T05:19:41Z",
-   "title_zh": "评价助理",
-   "yoe": "至少 5 年（项目管理与研究相关工作）",
-   "summary": "协助评估团队产出严谨可信的评估成果，承担分配的工作。同时参与团队和跨部门的评估活动。",
-   "no_jd": false,
-   "languages": "",
-   "lang_req": ""
-  },
-  {
-   "id": "ADB:261106",
-   "org": "ADB",
-   "title": "Operations Assistant",
-   "url": "https://www.adb.org/careers/261106",
-   "location": "Asian Development Bank Headquarters",
-   "grade": "TL1 (Technical Local (Headquarters))",
-   "unit": "Office of Safeguards",
-   "posted": "2026-12-03",
-   "deadline": "2026-12-17",
-   "deadline_at": "2026-12-17T23:59:00+08:00",
-   "first_seen": "2026-12-14T05:19:41Z",
-   "title_zh": "业务助理",
-   "yoe": "至少 5 年（行政或运营支持）",
-   "summary": "为保障办公室提供行政支持，安排主管日程、会议和差旅。同时确保部门工作计划顺利完成。",
-   "no_jd": false,
-   "languages": "",
-   "lang_req": ""
-  },
-  {
-   "id": "ADB:261139",
-   "org": "ADB",
-   "title": "Operations Assistant",
-   "url": "https://www.adb.org/careers/261139",
-   "location": "Asian Development Bank Headquarters",
-   "grade": "TL1 (Technical Local (Headquarters))",
-   "unit": "Economic Research and Development Impact Department",
-   "posted": "2026-12-03",
-   "deadline": "2026-12-17",
-   "deadline_at": "2026-12-17T23:59:00+08:00",
-   "first_seen": "2026-12-14T05:19:41Z",
-   "title_zh": "业务助理",
-   "yoe": "至少 5 年",
-   "summary": "提供技术、运营和分析支持，收集整合信息，支持技术援助的处理和实施。同时协调相关事务。",
    "no_jd": false,
    "languages": "",
    "lang_req": ""
