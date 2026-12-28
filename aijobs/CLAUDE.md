@@ -48,8 +48,8 @@ Engineer", `roles.as_engineer()`, and a bare "Member of Technical Staff" is engi
 corporate support functions (finance, HR and people teams, recruiting, …) and hardware.
 Machine-learning and algorithm engineers count as engineering and are dropped too (user's rule,
 2026-12-23, `roles.ML_ENGINEER`: "Machine Learning Engineer", "ML Systems Engineer", "Radar
-Algorithms Engineer", 算法工程师 / 机器学习工程师); research engineers, applied-AI / AI engineers,
-算法专家 and 算法研究员 stay, as do titles that also name a scientist role. Chinese titles (ByteDance China, Tencent) have their own
+Algorithms Engineer", 算法工程师 / 机器学习工程师, and 算法专家 since 2026-12-27); research engineers, applied-AI / AI
+engineers and 算法研究员 stay, as do titles that also name a scientist role. Chinese titles (ByteDance China, Tencent) have their own
 `ZH_*` patterns, applied to the role part of the title without the team names around it
 (`roles.role()`: "微信搜索-AI Infra 工程师-大模型推理方向" → "AI Infra 工程师"); ByteDance's own job categories (研发 ·
 后端/前端/客户端/测试/运维) count as software engineering (`SWE_UNIT`). Each job gets `track` (research, eng,
@@ -68,7 +68,9 @@ Postings whose JD **requires a PhD** (or being a PhD student) with no alternativ
 ("…博士（必需）" counts; "博士，或硕士加 4 年经验", "博士或同等经验", "（优先）" do not; J.D./M.D./
 postdoc are not a PhD). `run.py` applies it after the details merge, so the caches keep those
 postings (no re-reads) and a posting not read yet stays until its degree is known; per-source
-counts go to `sources[org]["phd"]`, shown on the site. Deadlines: most tech boards state none;
+counts go to `sources[org]["phd"]`, shown on the site. Postings that require **8+ years** of
+experience are left out the same way (user's rule, 2026-12-27; `scraper.run.min_years` on `yoe`,
+the reading 国际组织 uses). Deadlines: most tech boards state none;
 the site shows 「未注明截止日期」 then. Postings **closed more than 7 days** ago are removed from the
 data (user's rule, `run.CLOSED_KEEP`; boards often leave them up), before Claude reads them when
 the board gives the deadline; within those 7 days the site hides them. Marked and starred jobs

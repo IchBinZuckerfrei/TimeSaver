@@ -55,11 +55,11 @@ SOLUTIONS_ENG = re.compile(r"(?i)\b(solutions?|sales|forward[- ]deployed|custome
                            r"deployment|partner|support|specialist|SA)\b" + _ENG_END +
                            r"|\b(specialist )?SA\b|solutions? architect|\bFDE\b|applied AI architect")
 # ... except machine-learning and algorithm engineers (user's rule, 2026-12-23): "Machine Learning
-# Engineer", "ML Systems Engineer", "Radar Algorithms Engineer", 算法工程师; research engineers and
-# titles that also name a scientist or researcher role stay
+# Engineer", "ML Systems Engineer", "Radar Algorithms Engineer", 算法工程师, and 算法专家 (user's rule,
+# 2026-12-27); research engineers, 算法研究员 and titles that also name a scientist or researcher role stay
 ML_ENGINEER = re.compile(r"(?i)\b(machine[- ]learning|ML|MLE|algorithms?)\b[\w ,/&()+-]{0,30}"
                          r"\bengineer(s|ing)?\b|\bMLE\b")
-ZH_ML_ENGINEER = re.compile(r"(机器学习|算法)[^-–]{0,8}工程师")
+ZH_ML_ENGINEER = re.compile(r"(机器学习|算法)[^-–]{0,8}(工程师|专家)")
 # a non-engineering role named in an engineering title, e.g. "Software Engineer (AI Product Manager)"
 OTHER_ROLE = re.compile(r"(?i)\b(product manager|program manager|scientist|researcher|"
                         r"policy|counsel|designer|analyst)\b")

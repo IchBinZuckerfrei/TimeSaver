@@ -41,14 +41,23 @@ OWN_P_SCALE = {"IsDB"}  # not UN; its P grades are its own scale
 LANG_OK = re.compile(r"英语|中文|汉语|普通话|粤语|法语|德语")
 # can be met with Chinese, French or German: another UN official language, an EU language, the office's
 LANG_OPEN = re.compile(r"联合国(正式|官方|工作)?语言|欧盟|办事处官方语言|亚洲语言")
+# "当地语言" (the local language) is fine where that is Chinese (the user's rule), French or German
+LOCAL = re.compile(r"当地|工作地|本地|所在国|所在地|所在省|驻地|驻在国")
+LOCAL_OK = re.compile(r"(?i)\b(China|Beijing|Shanghai|Hong Kong|Macao|Macau|Taiwan|Taipei|France|Paris|Lyon|"
+                      r"Strasbourg|Monaco|Germany|Bonn|Berlin|Hamburg|Munich|Frankfurt|Austria|Vienna|"
+                      r"Switzerland|Geneva|Gen[eè]ve|Bern|Berne|Zurich|Lausanne|Luxembourg|Liechtenstein)\b|"
+                      r"中国|北京|上海|香港|澳门|台湾")
 ONE_OF = re.compile(r"之一|至少一种|其中一种|任一|任何一种|中的?一种")
 MAX_YOE = 8
-YEARS = re.compile(r"(\d+(?:\.\d+)?)(?:\s*[–\-~至到]\s*\d+(?:\.\d+)?)?\s*年")
+YEARS = re.compile(r"(\d+(?:\.\d+)?)\+?(?:\s*[–\-~至到/]\s*\d+(?:\.\d+)?)?\s*\+?\s*年")
+ZH_NUM = dict(zip("一二三四五六七八九", range(1, 10)), 两=2)
 DEGREE = re.compile(r"硕士|学士|博士|学位|高中|中学|研究生|本科|文凭|职业教育|减至|减为")  # another path
 MODIFIER = re.compile(r"(额外|另加|另需|另要求|多|可抵|抵|加|再|减少)\s*(至少\s*)?$")  # extra / substitute years
 PART = re.compile(r"其中|含|包括|另需|另要求|此外")  # part of the main requirement, or a further one
 SOFT = re.compile(r"(?i)优先|加分|最好|理想|更佳|preferred|desirable")
 SOFT_AFTER = re.compile(r"\s*以?上?\s*[（(]?\s*(优先|加分|最好|理想|更佳)")
+# a clause ending in a note like "（优先）" or "（…列为理想条件）" is a preference as a whole
+SOFT_NOTE = re.compile(r"[（(][^（()）\d]*?(优先|加分项?|理想条件|优先条件)\s*[）)]\s*$")
 
 
 def senior_un(j: dict) -> bool:
@@ -60,15 +69,18 @@ def senior_un(j: dict) -> bool:
     return bool(levels) and levels <= DROP_LEVELS
 
 
-def other_language_required(lang_req: str) -> bool:
+def other_language_required(lang_req: str, location: str = "") -> bool:
     """lang_req (details.py: the required languages besides English, in Chinese, e.g. "法语和西班牙语或俄语")
-    needs a language other than Chinese, French or German. "或" / "之一" are alternatives, "和" / "、" both."""
+    needs a language other than Chinese, French or German. "或" / "之一" are alternatives, "和" / "、" both;
+    "当地语言" counts as another language unless the duty station speaks Chinese, French or German."""
     s = re.sub(r"（[^）]*）|\([^)]*\)", "", lang_req or "").strip()
     if not s or re.search(r"籍(的)?(候选人|申请人)", s):  # asked only of candidates of some nationality
         return False
 
+    local_ok = bool(LOCAL_OK.search(location or ""))
+
     def ok(alt):
-        return bool(LANG_OK.search(alt) or LANG_OPEN.search(alt))
+        return bool(LANG_OK.search(alt) or LANG_OPEN.search(alt) or (local_ok and LOCAL.search(alt)))
     if ONE_OF.search(s):
         return not any(ok(a) for a in re.split(r"[、，,或和/]|及", s))
     s = s.replace("和/或", "或").replace("及/或", "或")
@@ -76,8 +88,21 @@ def other_language_required(lang_req: str) -> bool:
                for c in re.split(r"以及|和|及|、|，|,|；|;", s))
 
 
+def _zh_numbers(s: str) -> str:
+    """'八年以上' -> '8年以上', '十二年' -> '12年' (Chinese numerals before 年)."""
+    def num(m):
+        t = m.group(1)
+        if "十" in t:
+            a, _, b = t.partition("十")
+            return str(ZH_NUM.get(a, 1) * 10 + ZH_NUM.get(b, 0)) + m.group(2)
+        return str(ZH_NUM[t]) + m.group(2)
+    return re.sub(r"([一二两三四五六七八九]?十[一二三四五六七八九]?|[一二两三四五六七八九])(\s*个?\s*年)", num, s)
+
+
 def _years(seg: str):
     """The first required number of years in one clause of yoe."""
+    if SOFT_NOTE.search(seg):
+        return None
     for m in YEARS.finditer(seg):
         n = float(m.group(1))
         ctx = re.split(r"[（(，,：:]", seg[:m.start()])[-1]
@@ -93,7 +118,7 @@ def min_years(yoe: str):
     -> 5): the first clause's figure, lowered by later clauses only where they are another degree path;
     extra, partial, substitute and preferred years don't count. None if no requirement is stated."""
     best = None
-    for i, seg in enumerate(x for x in re.split(r"[；;]|[，,]\s*或", yoe or "") if x.strip()):
+    for i, seg in enumerate(x for x in re.split(r"[；;]|[，,]\s*或", _zh_numbers(yoe or "")) if x.strip()):
         if i and not DEGREE.search(seg):
             continue  # a further requirement (another kind of experience), not another path
         n = _years(seg)
@@ -111,7 +136,7 @@ def wanted(j: dict) -> bool:
     years = min_years(j.get("yoe") or "")
     return (not UNWANTED.search(j.get("title") or "") and not desa_intern
             and not india_only(j.get("location") or "") and not senior_un(j)
-            and not other_language_required(j.get("lang_req") or "")
+            and not other_language_required(j.get("lang_req") or "", j.get("location") or "")
             and not (years is not None and years >= MAX_YOE))
 
 

@@ -15,6 +15,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from aijobs import details, roles, sources, translate
+from scraper.run import MAX_YOE, min_years
 
 RETRY_PAUSE = 90  # seconds
 DATA = Path(__file__).resolve().parent.parent / "docs" / "ai" / "data" / "jobs.json"
@@ -114,11 +115,15 @@ def main(argv):
     jobs = [j for j in jobs if not closed_long_ago(j, t)]
     phd = [j for j in jobs if roles.phd_required(j.get("degree", ""))]
     jobs = [j for j in jobs if not roles.phd_required(j.get("degree", ""))]
+    # nor those that require 8+ years of experience (user's rule, 2026-12-27; same reading as 国际组织)
+    senior = [j for j in jobs if (min_years(j.get("yoe") or "") or 0) >= MAX_YOE]
+    jobs = [j for j in jobs if (min_years(j.get("yoe") or "") or 0) < MAX_YOE]
     for org, s in status.items():
         s["phd"] = sum(1 for j in phd if j["org"] == org)
     DATA.write_text(json.dumps({"updated": now, "sources": status, "jobs": jobs},
                                ensure_ascii=False, indent=1))
-    print(f"{len(jobs)} jobs ({len(phd)} requiring a PhD left out, {closed} closed more than "
+    print(f"{len(jobs)} jobs ({len(phd)} requiring a PhD and {len(senior)} requiring 8+ years left out, "
+          f"{closed} closed more than "
           f"{CLOSED_KEEP.days} days ago removed); "
           f"failing: {[o for o, s in status.items() if not s['ok']]}")
 
