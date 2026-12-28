@@ -55,14 +55,20 @@ def run_source(name):
         return name, mod.ORG, [], f"{type(e).__name__}: {e}"[:300]
 
 
-def main(argv):
+def org_of(name) -> str:
+    return importlib.import_module(f"aijobs.sources.{name}").ORG
+
+
+def main(argv, only=None):
+    """argv: module names to test (nothing is written). only: module names to re-run (scraper.retry);
+    every other source keeps its postings, status and extras as they are."""
     names = argv or sorted(m.name for m in pkgutil.iter_modules(sources.__path__))
     with ThreadPoolExecutor(max_workers=8) as pool:
-        results = list(pool.map(run_source, names))
+        results = list(pool.map(run_source, [n for n in names if not only or n in only]))
 
     # rate limits (HTTP 429) and flaky WAFs often clear after a short pause
     failed = [i for i, r in enumerate(results) if r[3] is not None]
-    if failed and not argv:
+    if failed and not argv and not only:
         time.sleep(RETRY_PAUSE)
         for i in failed:
             print(f"retrying {results[i][0]}")
@@ -81,6 +87,16 @@ def main(argv):
     prev = {j["id"]: j for j in old["jobs"]}
 
     jobs, status = [], {}
+    if only:  # the sources not re-run stay as they are
+        fresh_orgs = {org for _, org, _, _ in results}
+        for name in names:
+            mod = importlib.import_module(f"aijobs.sources.{name}")
+            if name in only or mod.ORG in fresh_orgs:
+                continue
+            DESCRIBERS[mod.ORG] = getattr(mod, "describe", None)
+            if mod.ORG in old["sources"]:
+                status[mod.ORG] = old["sources"][mod.ORG]
+            jobs += [j for j in old["jobs"] if j["org"] == mod.ORG]
     for name, org, fetched, err in results:
         status[org] = {"ok": err is None, "error": err, "count": len(fetched),
                        "fetched": FETCHED.get(org, 0), "checked": now,
@@ -104,9 +120,12 @@ def main(argv):
     closed = sum(1 for j in jobs if closed_long_ago(j, t))
     jobs = [j for j in jobs if not closed_long_ago(j, t)]
     DATA.parent.mkdir(parents=True, exist_ok=True)
-    zh = translate.update(j["title"] for j in jobs)
-    extra = details.update(jobs, DESCRIBERS)
-    for j in jobs:
+    # a partial run (only=) reads and merges only the postings of the re-run sources that answered
+    back = {org for _, org, _, err in results if err is None}
+    todo = [j for j in jobs if j["org"] in back] if only else jobs
+    zh = translate.update(j["title"] for j in todo)
+    extra = details.update(todo, DESCRIBERS)
+    for j in todo:
         j["title_zh"] = zh.get(j["title"], "")
         details.merge(j, extra.get(j["id"], {}))
     # postings whose JD requires a PhD are left out (the caches above keep them, so they are not read
@@ -119,8 +138,10 @@ def main(argv):
     senior = [j for j in jobs if (min_years(j.get("yoe") or "") or 0) >= MAX_YOE]
     jobs = [j for j in jobs if (min_years(j.get("yoe") or "") or 0) < MAX_YOE]
     for org, s in status.items():
-        s["phd"] = sum(1 for j in phd if j["org"] == org)
-    DATA.write_text(json.dumps({"updated": now, "sources": status, "jobs": jobs},
+        if not only or org in back:  # the others keep their counts
+            s["phd"] = sum(1 for j in phd if j["org"] == org)
+    updated = old.get("updated", now) if only else now  # the time of the last full run
+    DATA.write_text(json.dumps({"updated": updated, "sources": status, "jobs": jobs},
                                ensure_ascii=False, indent=1))
     print(f"{len(jobs)} jobs ({len(phd)} requiring a PhD and {len(senior)} requiring 8+ years left out, "
           f"{closed} closed more than "

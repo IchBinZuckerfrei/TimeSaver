@@ -71,10 +71,11 @@ the page shows, appending one history entry per item, setting `checked`, and com
   (macOS notification) → commit `docs/data/{jobs,details,zh}.json` → push. Log:
   `~/Library/Logs/job-tracker/daily.log`. `--no-push` for testing.
 - launchd job `local.job-tracker.retry` (`launchd/local.job-tracker.retry.plist`, every hour) runs
-  `python3 -m scraper.retry`: when `jobs.json` marks sources failing and the daily lock is free, it
-  pulls, re-runs only those (`run.main(only=...)`: every other source keeps its postings, status and
-  extras; Claude reads only the returning sources' postings, `RETRY_BUDGET` 200k), and commits
-  (「Retry: … back」) and pushes when any came back, else restores the data files. Same log.
+  `python3 -m scraper.retry`: when either tab's `jobs.json` marks sources failing and the daily lock
+  is free, it pulls, re-runs only those (`run.main(only=...)` / `aijobs.run.main(only=...)`: every other
+  source keeps its postings, status and extras; Claude reads only the returning sources' postings,
+  `RETRY_BUDGET` 200k for both tabs), and commits (「Retry: … back」) and pushes a tab's files when any
+  came back, else restores them. Same log.
 - Claude is called through the local `claude` CLI (the user's Claude Code login; no API key), in
   `scraper/llm.py`: `details.py` writes experience (`yoe`), two-sentence Chinese `summary`, and
   `grade` / `location` / `deadline` from the JD (used only where the scraper left them empty), and
