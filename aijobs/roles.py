@@ -18,6 +18,8 @@ named in the title without the team names around it (role()).
 """
 import re
 
+from scraper.boards import NOT_A_ROLE
+
 # Every source's postings count, minus software engineering, support functions, hardware and
 # internships: the watch list's (AI labs, AI startups, other tech companies; user's rule) and, since
 # 2026-12-27, big tech's too (user's rule; until then AI_ONLY held them and kept only postings
@@ -316,7 +318,8 @@ def select(org: str, jobs: list) -> list:
     for j in jobs:
         kind = j["title"] + " " + j.get("grade", "")
         if not is_ai(org, j) or is_swe(j["title"], j.get("unit") or "") or is_support(j) \
-                or INTERN.search(kind) or india_only(j.get("location") or ""):
+                or INTERN.search(kind) or india_only(j.get("location") or "") \
+                or NOT_A_ROLE.search(j["title"]):  # EOIs / talent pools (also for boards without roles())
             continue
         j["track"] = track(j["title"])
         j["kind"] = "program" if PROGRAM.search(kind) else ""

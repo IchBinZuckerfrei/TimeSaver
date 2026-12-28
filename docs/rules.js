@@ -10,19 +10,25 @@
     { tab: "un", title: "国际组织", items: [
       "司机、保安岗位",
       "联合国 DESA（经社部）实习",
-      "联合国 P4、P5、D1、D2 职级（P3/P4 这类区间保留）",
+      "联合国 P4、P5、D1、D2 职级（P3/P4 这类区间保留；IsDB 自己的 P 级不算）",
       "英语、中文、法语、德语以外的语言是必需的（只写「当地语言」的也算，除非工作地说中文、法语或德语；「另一种联合国正式语言」这类可用中文或法语满足的保留）",
-      "硬性要求 8 年及以上工作经验（按要求最低的学历路径算，「优先」「最好」不算）",
+      "硬性要求 8 年及以上工作经验（按要求最低的学历路径算，「优先」「最好」这类不算）",
+      "常年开放、不是具体岗位的条目：意向登记（Expression of Interest）、人才库（Talent pool）、自荐投递（Spontaneous application）、WHO 的 General Profile，以及 CGIAR、ICAO 的常年专家库（Roster）",
     ] },
     { tab: "ai", title: "Private Sector", items: [
-      "工程师岗：软件、机器学习 / 算法、研究工程师、应用 AI 工程师等（面向客户的解决方案工程师、FDE 保留），以及算法专家、算法研究员",
-      "财务、HR、招聘等职能支持岗，以及硬件岗",
-      "实习（Fellowship、Residency、轮岗项目保留）",
+      "工程师岗：软件、机器学习 / 算法、研究工程师、应用 AI 工程师、工程经理，以及只写「Member of Technical Staff」没写具体职能的（面向客户的解决方案工程师、FDE 保留）；中文的算法工程师、算法专家、算法研究员",
+      "职能支持岗：财务、会计、税务、审计、HR、招聘、薪酬福利、采购、行政 / 助理、IT 支持、办公场地、数据中心、供应链 / 物流、投资者关系、法务助理等（科学家、研究员做这些领域的保留）",
+      "硬件岗：芯片、硬件、固件、电路、光学、机械、制造等",
+      "实习，含学生岗、Co-op、学徒（Fellowship、Residency、轮岗、管培项目保留）",
       "硬性要求博士学位的岗位",
-      "硬性要求 8 年及以上工作经验（按要求最低的学历路径算，「优先」不算）",
+      "硬性要求 8 年及以上工作经验（按要求最低的学历路径算，「优先」「最好」这类不算）",
+      "意向登记（Expression of Interest）、人才库（Talent pool）、通用申请（General / Open application）这类不是具体岗位的条目",
     ] },
   ];
-  const TIMES = "截止时间只写日期、没写时区时：UNHCR 按日内瓦、AIIB 按北京时间、IWMI 按印度标准时间（IST），都算当天 23:59。";
+  const NOTES = {
+    un: "截止时间只写日期、没写时区时：UNHCR 按日内瓦、AIIB 按北京时间、IWMI 按印度标准时间（IST），都算当天 23:59。",
+    ai: "抓取范围：字节跳动只抓全球站和国内社招，国内校招不抓；Tripo 也只抓社招门户；EvolutionaryScale 已并入 Biohub，只看 Biohub 的 AI 部门。",
+  };
   const KEY = "rulesOpen";
 
   const box = document.getElementById("rules");
@@ -56,6 +62,6 @@
     `<details class="rules"${open ? " open" : ""}><summary>过滤规则<span>以下岗位不会出现在列表里</span></summary>` +
     `<div class="rules-body">` +
     groups.map(g => `<section><h3>${esc(g.title)}</h3><ul>${g.items.map(i => `<li>${esc(i)}</li>`).join("")}</ul></section>`).join("") +
-    (tab === "un" ? `<p class="times">${esc(TIMES)}</p>` : "") + `</div></details>`;
+    (NOTES[tab] ? `<p class="times">${esc(NOTES[tab])}</p>` : "") + `</div></details>`;
   box.querySelector("details").addEventListener("toggle", e => localStorage.setItem(KEY, e.target.open ? "1" : "0"));
 })();

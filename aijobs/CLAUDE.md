@@ -63,7 +63,9 @@ so only new postings cost calls).
 **Internships** (intern, internship, student researcher, co-op, apprentice, 实习) are left out
 (user's rule, `roles.INTERN`); fellowships, residencies and rotational programs stay. Postings based
 **only in India** are left out too (user's rule, `roles.india_only()`: every place named is in
-India; "United States; India" stays).
+India; "United States; India" stays). Expressions of interest, talent pools and general / open
+applications are not vacancies (`scraper.boards.NOT_A_ROLE`: `boards.roles()` in most sources, and
+`select()` for the big-tech and DeepMind sources that don't call it).
 
 Postings whose JD **requires a PhD** (or being a PhD student) with no alternative are left out
 (user's rule): `roles.phd_required()` reads the Chinese `degree` text from the Claude extras

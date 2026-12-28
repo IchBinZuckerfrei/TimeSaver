@@ -16,9 +16,10 @@ they close): IFAD (job.ifad.org, no feed anywhere) and ADB behind Cloudflare, an
 Incapsula wall now also refuses the r.jina.ai reader (not on careers.un.org or ReliefWeb either).
 ADB falls back to its own vacancy feed (`adb.FEED`: no grade, location or closing time, so known
 postings keep theirs) and `adb.describe` raises `common.Later` while its posting pages are challenged.
-Workday (UNHCR, WEF, WTO, WFP, IMF, …) is a rate limit shared by every tenant, not a challenge:
-`common` sends Workday requests 1.5 s apart, waits out 429s (Retry-After up to 5 min, else backoff),
-then leaves Workday alone for 15 min (`common.WorkdayBusy`, a `Later`). UNICEF's WAF blocks the IP for
+Some Workday tenants (UNHCR, WEF, WTO, IMF, RMI, …) answer with a Cloudflare challenge served as HTTP
+429 (`cf-mitigated: challenge`, no Retry-After), not a rate limit: `common` sends Workday requests 1.5 s
+apart, never retries a challenge (other 429s / 5xx get a backoff), raises `common.Challenged` (a
+`Later`) and leaves that host alone for 15 min; sources that swallow detail errors re-raise it. UNICEF's WAF blocks the IP for
 ~15 min after a few requests (6 posting pages at one a minute), so `unicef.describe` reads posting
 pages 2 min apart, 15 a run, and raises `common.Later` once refused (details.py then holds the
 posting without counting a try).
