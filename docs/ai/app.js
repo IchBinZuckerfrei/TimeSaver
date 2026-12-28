@@ -45,7 +45,7 @@ const GROUPS = [
   ]],
 ];
 // tracks are assigned by scraper/roles.py; software-engineering titles are not in the data at all
-const TRACK_ZH = { research: "研究", eng: "ML·研究工程", solutions: "解决方案", product: "产品·项目",
+const TRACK_ZH = { research: "研究", eng: "工程（旧）", solutions: "解决方案", product: "产品·项目",
   policy: "政策·安全", data: "数据", business: "商务·运营", other: "其他" };
 const STATUS_ZH = { applied: "已申请", archived: "已归档" };
 const TAB_ZH = { starred: "星标", ...STATUS_ZH };  // tabs of saved.html

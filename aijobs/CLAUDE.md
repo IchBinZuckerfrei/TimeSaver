@@ -42,20 +42,20 @@ No bot-protection workarounds.
 
 ## What counts as an AI job (`aijobs/roles.py`)
 
-`roles.select()` keeps every watch-list posting and big-tech postings naming AI in the title or
-team, drops software engineering (titles saying Software / SDE / SWE / Developer, and other
-engineering except ML / research / applied-AI engineering and customer-facing solutions roles;
+`roles.select()` keeps every posting but engineering (titles saying Software / SDE / SWE /
+Developer, and every other engineering role except customer-facing solutions roles, `SOLUTIONS_ENG`:
+solutions engineers / architects, FDE; since 2026-12-27 research, ML and applied-AI engineers go too;
 "Member of Technical Staff, Post-Training" is judged by its specialty like "Post-Training
 Engineer", `roles.as_engineer()`, and a bare "Member of Technical Staff" is engineering),
 corporate support functions (finance, HR and people teams, recruiting, …) and hardware.
-Machine-learning and algorithm engineers count as engineering and are dropped too (user's rule,
-2026-12-23, `roles.ML_ENGINEER`: "Machine Learning Engineer", "ML Systems Engineer", "Radar
-Algorithms Engineer", 算法工程师 / 机器学习工程师, and 算法专家 since 2026-12-27); research engineers, applied-AI / AI
-engineers and 算法研究员 stay, as do titles that also name a scientist role. Chinese titles (ByteDance China, Tencent) have their own
+User's rules: machine-learning and algorithm engineers (2026-12-23, `roles.ML_ENGINEER`), then
+算法专家, 算法研究员 (`roles.ZH_ML_ENGINEER`, checked before the other-role names), research engineers
+and applied-AI / AI engineers (2026-12-27); titles that also name a scientist role stay, and so do
+other researchers (大模型研究员). Chinese titles (ByteDance China, Tencent) have their own
 `ZH_*` patterns, applied to the role part of the title without the team names around it
 (`roles.role()`: "微信搜索-AI Infra 工程师-大模型推理方向" → "AI Infra 工程师"); ByteDance's own job categories (研发 ·
-后端/前端/客户端/测试/运维) count as software engineering (`SWE_UNIT`). Each job gets `track` (research, eng,
-solutions, product, policy, data, business, other), `kind` ("program" for fellowships, residencies
+后端/前端/客户端/测试/运维) count as software engineering (`SWE_UNIT`). Each job gets `track` (research,
+solutions, product, policy, data, business, other; "eng" was dropped with the engineers), `kind` ("program" for fellowships, residencies
 and rotational programs, or "") and `regions` (us, europe, china, apac, other) for the site's
 filters. After changing rules, re-run `python3 -m aijobs.run` (Claude extras are cached by job id,
 so only new postings cost calls).

@@ -3,10 +3,10 @@
 aijobs/run.py calls select(org, jobs) on every source's fetch() result. A posting is kept when
   - its company is not in AI_ONLY, or the posting names AI in the title or team (AI); since
     2026-12-27 AI_ONLY is empty: big tech counts like the watch list (user's rule), and
-  - it is not software engineering (is_swe): titles saying Software / SDE / SWE / Developer /
-    Programmer, or another engineering role, except ML / AI / research engineering (ML_ENG) and
-    customer-facing technical roles (SOLUTIONS_ENG), which get their own tracks; machine-learning
-    and algorithm engineers (ML_ENGINEER, ZH_ML_ENGINEER) count as engineering, and
+  - it is not engineering (is_swe): titles saying Software / SDE / SWE / Developer / Programmer,
+    or any other engineering role (ML, research, applied-AI and algorithm engineers included, and
+    算法专家 / 算法研究员, ZH_ML_ENGINEER; user's rules), except customer-facing technical roles
+    (SOLUTIONS_ENG), which get their own track, and
   - it is not a corporate support function (SUPPORT: finance, HR and people teams, recruiting,
     facilities, data-center build-out, IT ...), which AI labs post in large numbers, nor hardware,
   - it is not an internship (INTERN),
@@ -60,7 +60,7 @@ SOLUTIONS_ENG = re.compile(r"(?i)\b(solutions?|sales|forward[- ]deployed|custome
 # 2026-12-27); research engineers, 算法研究员 and titles that also name a scientist or researcher role stay
 ML_ENGINEER = re.compile(r"(?i)\b(machine[- ]learning|ML|MLE|algorithms?)\b[\w ,/&()+-]{0,30}"
                          r"\bengineer(s|ing)?\b|\bMLE\b")
-ZH_ML_ENGINEER = re.compile(r"(机器学习|算法)[^-–]{0,8}(工程师|专家)")
+ZH_ML_ENGINEER = re.compile(r"(机器学习|算法)(?:(?!产品)[^-–]){0,8}(工程师|专家|研究员)")
 # a non-engineering role named in an engineering title, e.g. "Software Engineer (AI Product Manager)"
 OTHER_ROLE = re.compile(r"(?i)\b(product manager|program manager|scientist|researcher|"
                         r"policy|counsel|designer|analyst)\b")
@@ -129,7 +129,7 @@ TRACKS = [
     ("solutions", SOLUTIONS_ENG, ZH_SOLUTIONS),
     ("product", r"product manag\w*|program manag\w*|\bTPM\b|\bPMT\b|\bPM\b|project manag\w*",
                 r"产品经理|项目经理|项目管理|产品(负责人|总监|主管|专家|策划|架构师|(?i:leader))|PMO"),
-    ("eng", ML_ENG, r"算法|工程师|架构师|研发|技术专家|技术负责人|模型|训练|评测"),
+    # no "eng" track since 2026-12-27: every engineering role but the customer-facing ones is left out
     ("product", r"product (lead|owner|director|operations)|head of product|designer|\bUX\b|"
                 r"product\b", r"产品(?!运营)|设计|交互|体验|策划"),
     ("policy", POLICY, r"政策|治理|合规|法务|法律|律师|公共事务|政府事务|政府关系|伦理|隐私|信任与安全"),
@@ -244,10 +244,11 @@ def as_engineer(title: str) -> str:
 def is_swe(title: str, unit: str = "") -> bool:
     if is_zh(title):
         r = role(title)
+        if ZH_ML_ENGINEER.search(r):
+            return True  # 算法工程师 / 算法专家 / 算法研究员 (before the other roles: 研究员 is one)
         if ZH_OTHER_ROLE.search(bare(r)):
             return False  # "客户端产品经理", "AI应用交付架构师"
-        return bool(ZH_SOFTWARE.search(r) or SWE_UNIT.search(unit) or ZH_ML_ENGINEER.search(r)
-                    or ZH_ENGINEER.search(r) and not ZH_ML.search(r))
+        return bool(ZH_SOFTWARE.search(r) or SWE_UNIT.search(unit) or ZH_ENGINEER.search(r))
     title = as_engineer(title)
     if OTHER_ROLE.search(title) and not re.search(r"(?i)(engineering|software) manager", title):
         return False  # "Software Engineer (AI Solutions Product Manager)"
@@ -255,7 +256,7 @@ def is_swe(title: str, unit: str = "") -> bool:
         return True
     if ML_ENGINEER.search(title) and not re.search(r"(?i)\bresearch engineer", title):
         return True
-    return bool(ENGINEER.search(title)) and not (ML_ENG.search(title) or SOLUTIONS_ENG.search(title))
+    return bool(ENGINEER.search(title)) and not SOLUTIONS_ENG.search(title)
 
 
 def is_support(j: dict) -> bool:
