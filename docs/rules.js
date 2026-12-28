@@ -1,9 +1,9 @@
-// The user's filter rules, shown at the top of both job pages (国际组织 and Private Sector) in
-// <div id="rules" data-tab="un|ai">. Keep in step with scraper/run.py wanted() / CLOSED_KEEP,
+// The user's filter rules, shown at the top of each job page in <div id="rules" data-tab="un|ai">:
+// that tab's rules plus the shared ones (the user's wish: each page shows only its own). Keep in step with scraper/run.py wanted() / CLOSED_KEEP,
 // aijobs/roles.py and aijobs/run.py, and the DEADLINE_TZ of scraper/sources/*.py.
 (function () {
   const GROUPS = [
-    { tab: "", title: "两个岗位页", items: [
+    { tab: "", title: "通用", items: [
       "只在印度工作的岗位（同时列了印度以外地点的保留）",
       "截止超过 7 天的岗位"
     ] },
@@ -29,7 +29,7 @@
   if (!box) return;
   const tab = box.dataset.tab;
   const esc = s => s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-  const groups = GROUPS.slice().sort((a, b) => (b.tab === tab) - (a.tab === tab));  // this page's group first
+  const groups = GROUPS.filter(g => g.tab === tab).concat(GROUPS.filter(g => !g.tab));  // this page's, then shared
 
   const style = document.createElement("style");
   style.textContent = `
@@ -42,7 +42,7 @@
   border-width: 0 1.6px 1.6px 0; transform: rotate(-45deg); transition: transform .15s; margin: 0 2px 0 1px; }
 .rules[open] > summary::before { transform: rotate(45deg); }
 .rules > summary span { font-weight: 400; color: var(--muted); }
-.rules-body { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px 22px;
+.rules-body { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 4px 22px;
   padding: 0 14px 12px; border-top: 1px solid var(--line); }
 .rules h3 { margin: 10px 0 4px; font-size: 12.5px; font-weight: 600; color: var(--accent-strong); }
 .rules ul { margin: 0; padding-left: 17px; }
@@ -56,6 +56,6 @@
     `<details class="rules"${open ? " open" : ""}><summary>过滤规则<span>以下岗位不会出现在列表里</span></summary>` +
     `<div class="rules-body">` +
     groups.map(g => `<section><h3>${esc(g.title)}</h3><ul>${g.items.map(i => `<li>${esc(i)}</li>`).join("")}</ul></section>`).join("") +
-    `<p class="times">${esc(TIMES)}</p></div></details>`;
+    (tab === "un" ? `<p class="times">${esc(TIMES)}</p>` : "") + `</div></details>`;
   box.querySelector("details").addEventListener("toggle", e => localStorage.setItem(KEY, e.target.open ? "1" : "0"));
 })();

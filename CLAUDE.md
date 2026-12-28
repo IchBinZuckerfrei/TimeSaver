@@ -10,7 +10,7 @@ rules): drivers and security guards, UN DESA internships, postings based only in
 shared by both tabs), UN P4 / D1 / D2 posts (P5 stays; a range like P3/P4 stays), and, by the Claude extras, a
 required language other than English, Chinese, French or German (`lang_req`, `run.other_language_required`)
 or a requirement of 8+ years of experience (`yoe`, `run.min_years`: the lowest degree path). `docs/rules.js`
-lists every filter rule of both tabs at the top of both job pages: keep it in step when a rule changes.
+shows each job page's own filter rules (plus the shared ones) at its top: keep it in step when a rule changes.
 Answering bot challenges (checked 2026-12-27; a failing source keeps its last postings until
 they close): IFAD (job.ifad.org, no feed anywhere) and ADB behind Cloudflare, and UNFCCC, whose
 Incapsula wall now also refuses the r.jina.ai reader (not on careers.un.org or ReliefWeb either).
