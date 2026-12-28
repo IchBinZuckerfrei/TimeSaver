@@ -7,6 +7,10 @@ department and posted date. A cookie-less request to a posting deep link renders
 the variant of that grid that also has the Close Date column, so we use that.
 Rows include IFAD's standing rosters ("Register as a Consultant", internship
 programme), which the site lists alongside vacancies.
+
+Since 2026-12 job.ifad.org answers scripts with a Cloudflare challenge (403) as well. IFAD publishes
+no vacancy feed and posts nowhere else (checked 2026-12-27: no RSS, not on careers.un.org or
+ReliefWeb), so while it lasts the source fails and keeps its last postings.
 """
 import re
 

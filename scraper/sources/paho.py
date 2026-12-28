@@ -10,7 +10,7 @@ and a zone listed in ZONES.
 import re
 import time
 
-from scraper.common import (TIMEOUT, WORKDAY_LOCK, _hhmm, html_text, iso_date, job,
+from scraper.common import (TIMEOUT, WORKDAY_LOCK, Challenged, _hhmm, html_text, iso_date, job,
                             local_instant, session, workday)
 from scraper.common import workday_describe as describe  # noqa: F401 (postings whose JSON failed)
 
@@ -72,6 +72,8 @@ def fetch():
     for j in workday(ORG, HOST, TENANT, SITE):
         try:
             info = _info(j["url"])
+        except Challenged:  # bot challenge: fail the source, it keeps its last postings
+            raise
         except Exception:
             info = {}  # keep the listing without details
         desc = info.get("jobDescription") or ""

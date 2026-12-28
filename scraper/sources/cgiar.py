@@ -48,6 +48,9 @@ from scraper.common import (get, html_text, iso_date, job, page_describe, pdf_te
                             text, workable)
 
 ORG = "CGIAR"
+# The user's rule (2026-12-27): an IWMI closing date with no stated time zone is read in IST (India
+# Standard Time, UTC+5:30, as at IWMI's Colombo HQ); run.zone_deadline sets deadline_at to 23:59 there.
+DEADLINE_TZ = {"IWMI": "Asia/Kolkata"}
 
 # code -> (display name, pattern naming the center)
 CENTERS = {

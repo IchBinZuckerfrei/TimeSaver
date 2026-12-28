@@ -26,20 +26,93 @@ DATA = Path(__file__).resolve().parent.parent / "docs" / "data" / "jobs.json"
 # "grade", "unit"}]. They join that org's postings, get the Claude extras and go 7 days after closing.
 EXTRA = Path(__file__).resolve().parent / "extra.json"
 # postings the user doesn't want listed (by title): drivers, incl. Driver/Clerk and Spanish/French/Portuguese
+# and security guards (保安; not security assistants / officers, who coordinate security)
 UNWANTED = re.compile(r"(?i)\bdrivers?\b(?! of\b)|\bchofer|\bmotorista|\bconduct(or|ora|or\(a\)) vehicular|"
-                      r"\bchauffeur")
+                      r"\bchauffeur|\bguards?\b|\bguardia\b|\bvigilante|\bagente de seguridad|"
+                      r"\bagent(s)? de s[ée]curit[ée]|\bgardien|\bwatch(man|men)\b")
 # nor UN DESA internships (UN Careers gives the department as unit; grade "Intern")
 DESA = re.compile(r"(?i)\beconomic and social affairs\b|\bDESA\b")
 INTERN = re.compile(r"(?i)\bintern(ship)?s?\b")
+# The user's rules of 2026-12-27: no UN P4, D1 or D2 posts (P5 stays); nothing that requires a
+# language other than English, Chinese, French or German; nothing that requires 8+ years of experience.
+UN_LEVEL = re.compile(r"(?i)(?<![A-Z0-9])([PD])\s*-?\s*(\d)(?!\d)")  # P-4, P4, ISA-P4, D-2 ...
+DROP_LEVELS = {"P4", "D1", "D2"}
+OWN_P_SCALE = {"IsDB"}  # not UN; its P grades are its own scale
+LANG_OK = re.compile(r"英语|中文|汉语|普通话|粤语|法语|德语")
+# can be met with Chinese, French or German: another UN official language, an EU language, the office's
+LANG_OPEN = re.compile(r"联合国(正式|官方|工作)?语言|欧盟|办事处官方语言|亚洲语言")
+ONE_OF = re.compile(r"之一|至少一种|其中一种|任一|任何一种|中的?一种")
+MAX_YOE = 8
+YEARS = re.compile(r"(\d+(?:\.\d+)?)(?:\s*[–\-~至到]\s*\d+(?:\.\d+)?)?\s*年")
+DEGREE = re.compile(r"硕士|学士|博士|学位|高中|中学|研究生|本科|文凭|职业教育|减至|减为")  # another path
+MODIFIER = re.compile(r"(额外|另加|另需|另要求|多|可抵|抵|加|再|减少)\s*(至少\s*)?$")  # extra / substitute years
+PART = re.compile(r"其中|含|包括|另需|另要求|此外")  # part of the main requirement, or a further one
+SOFT = re.compile(r"(?i)优先|加分|最好|理想|更佳|preferred|desirable")
+SOFT_AFTER = re.compile(r"\s*以?上?\s*[（(]?\s*(优先|加分|最好|理想|更佳)")
+
+
+def senior_un(j: dict) -> bool:
+    """Every UN grade the posting states (grade, else title) is P4, D1 or D2."""
+    if j.get("org") in OWN_P_SCALE:
+        return False
+    levels = ({a.upper() + b for a, b in UN_LEVEL.findall(j.get("grade") or "")}
+              or {a.upper() + b for a, b in UN_LEVEL.findall(j.get("title") or "")})
+    return bool(levels) and levels <= DROP_LEVELS
+
+
+def other_language_required(lang_req: str) -> bool:
+    """lang_req (details.py: the required languages besides English, in Chinese, e.g. "法语和西班牙语或俄语")
+    needs a language other than Chinese, French or German. "或" / "之一" are alternatives, "和" / "、" both."""
+    s = re.sub(r"（[^）]*）|\([^)]*\)", "", lang_req or "").strip()
+    if not s or re.search(r"籍(的)?(候选人|申请人)", s):  # asked only of candidates of some nationality
+        return False
+
+    def ok(alt):
+        return bool(LANG_OK.search(alt) or LANG_OPEN.search(alt))
+    if ONE_OF.search(s):
+        return not any(ok(a) for a in re.split(r"[、，,或和/]|及", s))
+    s = s.replace("和/或", "或").replace("及/或", "或")
+    return any(c.strip() and not any(ok(a) for a in c.split("或"))
+               for c in re.split(r"以及|和|及|、|，|,|；|;", s))
+
+
+def _years(seg: str):
+    """The first required number of years in one clause of yoe."""
+    for m in YEARS.finditer(seg):
+        n = float(m.group(1))
+        ctx = re.split(r"[（(，,：:]", seg[:m.start()])[-1]
+        if (n > 40 or MODIFIER.search(ctx) or PART.search(ctx) or SOFT.search(ctx)
+                or SOFT_AFTER.match(seg[m.end():])):
+            continue
+        return n
+    return None
+
+
+def min_years(yoe: str):
+    """Years of experience the posting requires (details.py's yoe, e.g. "至少 5 年（硕士）；学士需 7 年"
+    -> 5): the first clause's figure, lowered by later clauses only where they are another degree path;
+    extra, partial, substitute and preferred years don't count. None if no requirement is stated."""
+    best = None
+    for i, seg in enumerate(x for x in re.split(r"[；;]|[，,]\s*或", yoe or "") if x.strip()):
+        if i and not DEGREE.search(seg):
+            continue  # a further requirement (another kind of experience), not another path
+        n = _years(seg)
+        if n is not None:
+            best = n if best is None else min(best, n)
+    return best
 
 
 def wanted(j: dict) -> bool:
-    """Not a driver posting, not a UN DESA internship, and not based only in India (the user asked
-    for all three)."""
+    """Not a driver or security guard posting, not a UN DESA internship, not based only in India, not a
+    UN P4 / D1 / D2 post, and (once Claude has read the JD) no required language besides English,
+    Chinese, French and German and no requirement of 8+ years of experience (the user's rules)."""
     desa_intern = (DESA.search(j.get("unit") or "")
                    and (INTERN.search(j.get("title") or "") or INTERN.search(j.get("grade") or "")))
+    years = min_years(j.get("yoe") or "")
     return (not UNWANTED.search(j.get("title") or "") and not desa_intern
-            and not india_only(j.get("location") or ""))
+            and not india_only(j.get("location") or "") and not senior_un(j)
+            and not other_language_required(j.get("lang_req") or "")
+            and not (years is not None and years >= MAX_YOE))
 
 
 def extras() -> list:
@@ -59,9 +132,12 @@ def extras() -> list:
 
 def zone_deadline(j: dict) -> None:
     """A date-only deadline of an org whose module sets DEADLINE_TZ (the user's rule for orgs that
-    state no closing time, e.g. UNHCR: Geneva) closes at 23:59 on that day in that zone. Also used
-    for a deadline Claude read from the JD. deadline_assumed tells the site the time isn't stated."""
+    state no closing time, e.g. UNHCR: Geneva; a dict maps units to zones) closes at 23:59 on that
+    day in that zone. Also used for a deadline Claude read from the JD. deadline_assumed tells the
+    site the time isn't stated."""
     tz = ZONES.get(j.get("org"))
+    if isinstance(tz, dict):  # per unit, e.g. CGIAR's centers
+        tz = tz.get(j.get("unit", ""))
     if tz and j.get("deadline") and not j.get("deadline_at"):
         j["deadline_at"] = local_instant(j["deadline"], "23:59", tz)
         j["deadline_assumed"] = bool(j["deadline_at"])
@@ -181,7 +257,8 @@ def main(argv):
         j["title_zh"] = zh.get(j["title"], "")
         details.merge(j, extra.get(j["id"], {}))
         zone_deadline(j)
-    # closed, or only in India, by what only the JD states: their cache entries stay, so they aren't read again
+    # closed, only in India, too senior or a required language, by what only the JD states: their
+    # cache entries stay, so they aren't read again
     jobs = [j for j in jobs if not closed_long_ago(j, t) and wanted(j)]
     print(f"{n - len(jobs)} postings closed more than {CLOSED_KEEP.days} days ago dropped")
     DATA.write_text(json.dumps({"updated": now, "sources": status, "jobs": jobs},

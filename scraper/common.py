@@ -13,9 +13,11 @@ import threading
 import time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
+from urllib.parse import urlparse
 from zoneinfo import ZoneInfo
 
 import requests
+import urllib3
 from bs4 import BeautifulSoup
 
 TIMEOUT = 40
@@ -26,18 +28,70 @@ session.headers.update({
     "Accept": "application/json, text/html;q=0.9, */*;q=0.8",
     "Accept-Language": "en-US,en;q=0.9",
 })
-adapter = requests.adapters.HTTPAdapter(pool_connections=32, pool_maxsize=32,
-                                        max_retries=requests.adapters.Retry(
-                                            total=4, backoff_factor=3,
-                                            status_forcelist=(429, 500, 502, 503, 504),
-                                            allowed_methods=None))
-session.mount("https://", adapter)
-session.mount("http://", adapter)
 
 
 class Later(Exception):
     """Raised by a describe() when the site refuses for now (a WAF's rate limit): details.py leaves
     the posting for the next run without counting a try, so it isn't given up as "no description"."""
+
+
+# A Cloudflare challenge (header cf-mitigated: challenge; Workday serves it with HTTP 429 and no
+# Retry-After) is not retried: it doesn't clear within a run's backoff, and asking again only keeps the
+# client flagged. The host is then left alone for CHALLENGE_REST: later requests to it raise Challenged
+# at once, so a fetch() fails (the source keeps its last postings) and a describe() leaves the posting
+# for the next run without counting a try. Other hosts carry on (on 2026-12-27 UNHCR's and WEF's Workday
+# tenants were challenged from their first request while WFP, WRI and WTO answered).
+# Workday requests also go out WORKDAY_GAP seconds apart, across all tenants: plain politeness.
+CHALLENGE_REST = 15 * 60
+WORKDAY_HOSTS = (".myworkdayjobs.com", ".myworkdaysite.com")
+WORKDAY_GAP = 1.5
+_clock = threading.Lock()
+_state = {"workday_next": 0.0, "challenged": {}}  # host -> monotonic time it may be asked again
+
+
+class Challenged(requests.exceptions.RetryError, Later):
+    """The host answered with a bot challenge (see CHALLENGE_REST)."""
+
+
+def challenged(r) -> bool:
+    return (r.headers.get("cf-mitigated") or "").lower() == "challenge"
+
+
+class _Retry(requests.adapters.Retry):
+    def increment(self, method=None, url=None, response=None, error=None, _pool=None, _stacktrace=None):
+        if response is not None and challenged(response):
+            raise urllib3.exceptions.MaxRetryError(
+                _pool, url, urllib3.exceptions.ResponseError("Cloudflare challenge (HTTP %d)" % response.status))
+        return super().increment(method, url, response, error, _pool, _stacktrace)
+
+
+class _Adapter(requests.adapters.HTTPAdapter):
+    def send(self, request, **kwargs):
+        host = urlparse(request.url).hostname or ""
+        with _clock:
+            now = time.monotonic()
+            if now < _state["challenged"].get(host, 0):
+                raise Challenged("%s answered with a Cloudflare challenge; not asking again for %d min"
+                                 % (host, (_state["challenged"][host] - now) // 60 + 1), request=request)
+            if host.endswith(WORKDAY_HOSTS):
+                if now < _state["workday_next"]:
+                    time.sleep(_state["workday_next"] - now)
+                _state["workday_next"] = time.monotonic() + WORKDAY_GAP
+        try:
+            return super().send(request, **kwargs)
+        except requests.exceptions.RetryError as e:
+            if "Cloudflare challenge" not in str(e):
+                raise
+            with _clock:
+                _state["challenged"][host] = time.monotonic() + CHALLENGE_REST
+            print("%s answered with a Cloudflare challenge; leaving it for %d min" % (host, CHALLENGE_REST // 60))
+            raise Challenged(str(e), request=request) from e
+
+
+adapter = _Adapter(pool_connections=32, pool_maxsize=32, max_retries=_Retry(
+    total=4, backoff_factor=3, status_forcelist=(429, 500, 502, 503, 504), allowed_methods=None))
+session.mount("https://", adapter)
+session.mount("http://", adapter)
 
 
 def job(org: str, id: str, title: str, url: str,

@@ -7,7 +7,7 @@ posting date and the WTO grade ("Grade 7" etc.).
 """
 import re
 
-from scraper.common import TIMEOUT, WORKDAY_LOCK, _hhmm, iso_date, job, local_instant, session
+from scraper.common import TIMEOUT, WORKDAY_LOCK, Challenged, _hhmm, iso_date, job, local_instant, session
 from scraper.common import workday_describe as describe  # noqa: F401 (used by details.py)
 
 ORG = "WTO"
@@ -77,6 +77,8 @@ def _fetch():
             d = session.get(API + path, timeout=TIMEOUT)
             d.raise_for_status()
             info = d.json().get("jobPostingInfo") or {}
+        except Challenged:  # bot challenge: fail the source, it keeps its last postings
+            raise
         except Exception:
             pass
         desc = _text(info.get("jobDescription"))

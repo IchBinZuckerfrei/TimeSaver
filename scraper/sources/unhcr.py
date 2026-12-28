@@ -11,7 +11,7 @@ the end of that day in Geneva (HQ), so DEADLINE_TZ makes run.py set deadline_at 
 import re
 from datetime import datetime, timedelta, timezone
 
-from scraper.common import TIMEOUT, WORKDAY_LOCK, iso_date, job, pmap, session
+from scraper.common import TIMEOUT, WORKDAY_LOCK, Challenged, iso_date, job, pmap, session
 from scraper.common import workday_describe as describe  # noqa: F401 (used by details.py)
 
 ORG = "UNHCR"
@@ -78,6 +78,8 @@ def _label(data, param, api):
             continue
         try:
             posts, _ = _search(api, {param: [v["id"]]})
+        except Challenged:  # bot challenge: fail the source, it keeps its last postings
+            raise
         except Exception:
             continue
         for p in posts:
@@ -92,6 +94,8 @@ def _deadline(api, path):
         r = session.get(api.rsplit("/", 1)[0] + path, timeout=TIMEOUT)
         r.raise_for_status()
         desc = (r.json().get("jobPostingInfo") or {}).get("jobDescription") or ""
+    except Challenged:  # bot challenge: fail the source, it keeps its last postings
+        raise
     except Exception:
         return ""
     t = " ".join(re.sub(r"<[^>]+>", " ", desc).replace("&nbsp;", " ").split())

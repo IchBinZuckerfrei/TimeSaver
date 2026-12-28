@@ -5,16 +5,25 @@ Everything runs on the user's Mac; GitHub only hosts the results (no Actions wor
 Sources: one module per organization in `scraper/sources/` (`ORG` + `fetch()`, optional
 `describe(job)`; shared adapters in `scraper/common.py`); `python3 -m scraper.run who unicef` tests a
 few modules without writing files. Postings the user finds outside those career sites (e.g. a call on
-an organization's own page) go by hand into `scraper/extra.json`. Driver postings, UN DESA internships and
-postings based only in India are left out (`run.wanted`; the India rule is `aijobs/roles.india_only`, shared by both tabs).
-Answering bot challenges (checked 2026-12-24; a failing source keeps its last postings until
-they close): ADB, IFAD (job.ifad.org), WEF and UNHCR (their Workday tenants) behind Cloudflare, and
-UNFCCC, whose Incapsula wall now also refuses the r.jina.ai reader. UNICEF's WAF blocks the IP for
+an organization's own page) go by hand into `scraper/extra.json`. Left out (`run.wanted`, the user's
+rules): drivers and security guards, UN DESA internships, postings based only in India (`aijobs/roles.india_only`,
+shared by both tabs), UN P4 / D1 / D2 posts (P5 stays; a range like P3/P4 stays), and, by the Claude extras, a
+required language other than English, Chinese, French or German (`lang_req`, `run.other_language_required`)
+or a requirement of 8+ years of experience (`yoe`, `run.min_years`: the lowest degree path). `docs/rules.js`
+lists every filter rule of both tabs at the top of both job pages: keep it in step when a rule changes.
+Answering bot challenges (checked 2026-12-27; a failing source keeps its last postings until
+they close): IFAD (job.ifad.org, no feed anywhere) and ADB behind Cloudflare, and UNFCCC, whose
+Incapsula wall now also refuses the r.jina.ai reader (not on careers.un.org or ReliefWeb either).
+ADB falls back to its own vacancy feed (`adb.FEED`: no grade, location or closing time, so known
+postings keep theirs) and `adb.describe` raises `common.Later` while its posting pages are challenged.
+Workday (UNHCR, WEF, WTO, WFP, IMF, …) is a rate limit shared by every tenant, not a challenge:
+`common` sends Workday requests 1.5 s apart, waits out 429s (Retry-After up to 5 min, else backoff),
+then leaves Workday alone for 15 min (`common.WorkdayBusy`, a `Later`). UNICEF's WAF blocks the IP for
 ~15 min after a few requests (6 posting pages at one a minute), so `unicef.describe` reads posting
 pages 2 min apart, 15 a run, and raises `common.Later` once refused (details.py then holds the
 posting without counting a try).
-Where an org states a closing date but no time, its module may set `DEADLINE_TZ` (the user's rule:
-UNHCR → Geneva); `run.zone_deadline` then sets `deadline_at` to 23:59 there and `deadline_assumed`.
+Where an org states a closing date but no time, its module may set `DEADLINE_TZ` (the user's rules:
+UNHCR → Geneva, AIIB → Beijing; a dict maps units: CGIAR's IWMI → IST); `run.zone_deadline` then sets `deadline_at` to 23:59 there and `deadline_assumed`.
 
 The site's second tab, 「Private Sector」 (AI roles at big tech, all roles at AI labs and the other
 watch-list companies; no software, ML or algorithm engineering, no HR), is `aijobs/` → `docs/ai/`; see `aijobs/CLAUDE.md`
