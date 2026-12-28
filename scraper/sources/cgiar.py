@@ -29,7 +29,7 @@ and title once reference codes, recruitment notes, center names and its location
 removed), preferring a board that returned a description; identical titles on one board are
 separate postings.
 
-Dropped: standing calls (spontaneous applications, expressions of interest, general calls,
+Marked "standing" (kept; the user's rule of 2026-12-27): standing calls (spontaneous applications, expressions of interest, general calls,
 rosters, talent pools, a bare "<Center> Internship" entry; English/Spanish/French wording) and
 postings whose stated closing date has passed; fetch() prints how many. A board that fails
 prints a warning and is skipped; fetch() raises only if every board fails.
@@ -377,9 +377,9 @@ def fetch():
     kept, best = [], {}  # best: (owner, normalized title) -> indexes in kept
     for jobs, _ in results:
         for j in jobs:
-            if STANDING.search(j["title"]):
+            if STANDING.search(j["title"]):  # kept, marked (the user's rule: run.standing_deadline)
                 standing += 1
-                continue
+                j["standing"] = True
             if j["deadline"] and j["deadline"] < today:
                 past += 1
                 continue
@@ -400,7 +400,7 @@ def fetch():
                 continue
             best.setdefault(key, []).append(len(kept))
             kept.append((rank, j))
-    print("CGIAR: dropped %d standing calls/EOIs, %d past deadline, %d cross-posted duplicates"
+    print("CGIAR: %d standing calls/EOIs (kept), dropped %d past deadline, %d cross-posted duplicates"
           % (standing, past, dups))
     return [j for _, j in kept]
 

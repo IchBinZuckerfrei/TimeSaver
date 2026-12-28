@@ -2,11 +2,11 @@
 
 epoch.ai/about/careers links each role to jobs.lever.co/epoch-ai/<id>. The API returns every
 published posting with its full description; Lever has no closing date. The standing
-"Expression of Interest" posting is dropped (boards.roles)."""
-from scraper.boards import lever, roles
+"Expression of Interest" posting is kept, marked standing (boards.standing)."""
+from scraper.boards import lever, standing
 
 ORG = "Epoch AI"
 
 
 def fetch():
-    return roles(ORG, lever(ORG, "epoch-ai"))
+    return standing(lever(ORG, "epoch-ai"))

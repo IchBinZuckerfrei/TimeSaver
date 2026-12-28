@@ -26,6 +26,15 @@ def roles(org: str, jobs: list) -> list:
     return keep
 
 
+def standing(jobs: list, rx=NOT_A_ROLE) -> list:
+    """国际组织 tab: standing calls (EOIs, talent pools, ...) stay, marked "standing"; the user's rule
+    of 2026-12-27: run.standing_deadline closes them two months after posting."""
+    for j in jobs:
+        if rx.search(j["title"]):
+            j["standing"] = True
+    return jobs
+
+
 def _ms_date(ms) -> str:
     """Epoch milliseconds -> 'YYYY-MM-DD' (UTC)."""
     try:

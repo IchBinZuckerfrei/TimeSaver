@@ -97,7 +97,7 @@ SWE_UNIT = re.compile(r"(研发|R&D) · (后端|前端|客户端|测试|运维|B
 ZH_HARDWARE = re.compile(r"硬件|芯片|电路|射频|嵌入式|固件|光学|机械|结构(设计|工程)|减速|电机|传感器|"
                          r"模组|封装|量产|制造|PCB|SoC|服务器|网络设备")
 ZH_SUPPORT = re.compile(r"招聘|HRBP|(?<![A-Za-z])HR(?![A-Za-z])|人力资源|人才发展|组织发展|员工关系|薪酬|福利|财务|会计|税务|审计|内审|内控|采购|行政|前台|"
-                        r"IT支持|桌面支持|供应链|物流|仓储|投资者关系|秘书|出纳|司库|数据中心|机房|IDC")
+                        r"IT支持|桌面支持|秘书|出纳|司库")
 ZH_SUPPORT_UNIT = re.compile(r"(研发|R&D) · (硬件|Hardware)$|职能 / 支持 · (人力|财务|采购|IT支持|内审|"
                              r"行政|内控)$|Corporate Function / Support · (HR|Finance|Procurement|"
                              r"IT support|Facilities|Internal Approval)$|· (行政支持|人力资源|财务)( · |$)")
@@ -113,10 +113,15 @@ SUPPORT = re.compile(
     r"accounting|accountant|accounts (payable|receivable)|tax|treasury|"
     r"controller\w*|audit|FP&A|procurement|sourcing lead|order[- ]to[- ]cash|"
     r"revenue (accounting|operations)|facilities|workplace|real estate|office manager|"
-    r"executive assistant|administrative|receptionist|data ?cent(er|re)|construction|electrician|"
-    r"technician|supply chain|logistics|IT (support|operations|systems|service)|help ?desk|"
-    r"paralegal|legal operations|investor relations|corporate development|deal desk|"
+    r"executive assistant|administrative|receptionist|construction|electrician|"
+    r"technician|IT (support|operations|systems|service)|help ?desk|"
+    r"paralegal|legal operations|corporate development|deal desk|"
     r"transaction (manager|principal))\b")
+# the user keeps these (2026-12-27): data centres, supply chain / logistics, investor relations,
+# also when the title names a trade the SUPPORT list drops ("Data Center Technician")
+KEPT_FUNCTIONS = re.compile(r"(?i)\bdata ?cent(er|re)s?\b|\bsupply chain|\blogistic|\binvestor relations|"
+                            r"数据中心|机房|IDC|供应链|物流|仓储|投资者关系")
+TRADES = re.compile(r"(?i)\b(construction|electricians?|technicians?|facilit(y|ies)|workplace)\b")
 SUPPORT_UNIT = re.compile(r"(?i)^(finance|strategic finance|people|people · .*|workplace|IT|"
                           r"scaling · hardware|hardware)$")
 
@@ -250,7 +255,8 @@ def is_swe(title: str, unit: str = "") -> bool:
             return True  # 算法工程师 / 算法专家 / 算法研究员 (before the other roles: 研究员 is one)
         if ZH_OTHER_ROLE.search(bare(r)):
             return False  # "客户端产品经理", "AI应用交付架构师"
-        return bool(ZH_SOFTWARE.search(r) or SWE_UNIT.search(unit) or ZH_ENGINEER.search(r))
+        sw = re.sub(r"运维", "", r) if KEPT_FUNCTIONS.search(r) else r  # 数据中心运维: facility operations
+        return bool(ZH_SOFTWARE.search(sw) or SWE_UNIT.search(unit) or ZH_ENGINEER.search(r))
     title = as_engineer(title)
     if OTHER_ROLE.search(title) and not re.search(r"(?i)(engineering|software) manager", title):
         return False  # "Software Engineer (AI Solutions Product Manager)"
@@ -266,6 +272,8 @@ def is_support(j: dict) -> bool:
     # ML and research roles stay when they work on a support domain ("Applied Scientist, Supply Chain")
     ml = re.search(r"(?i)\b(scientists?|researchers?|(machine learning|ML|AI|algorithm|research) "
                    r"engineers?)\b", t)
+    if KEPT_FUNCTIONS.search(t):  # judge the rest of the title: "Accountant, Supply Chain" still goes
+        t = TRADES.sub("", KEPT_FUNCTIONS.sub("", t))
     return bool(SUPPORT.search(t) and not ml or HARDWARE.search(t) or SUPPORT_UNIT.match(unit)
                 or ZH_SUPPORT_UNIT.search(unit)
                 or is_zh(t) and (ZH_SUPPORT.search(t) or ZH_HARDWARE.search(t)))

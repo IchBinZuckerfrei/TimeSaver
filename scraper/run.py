@@ -3,6 +3,7 @@
     python -m scraper.run               # all sources
     python -m scraper.run imf undp      # only these modules (for testing; prints, doesn't save)
 """
+import calendar
 import importlib
 import json
 import pkgutil
@@ -11,10 +12,10 @@ import sys
 import time
 import traceback
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
-from aijobs.roles import india_only  # same rule on both tabs (re only, no other imports)
+from aijobs.roles import india_only  # same rule on both tabs
 from scraper import details, sources, translate
 from scraper.common import get, html_text, job, local_instant
 
@@ -186,6 +187,31 @@ def closed_long_ago(j: dict, now: datetime) -> bool:
 
 
 DESCRIBERS = {}  # org -> the source module's describe(job), if it has one
+STANDING_MONTHS = 2
+
+
+def _add_months(day: str, months: int) -> str:
+    d = date.fromisoformat(day)
+    y, m = divmod(d.month - 1 + months, 12)
+    y, m = d.year + y, m + 1
+    return date(y, m, min(d.day, calendar.monthrange(y, m)[1])).isoformat()
+
+
+def standing_deadline(j: dict) -> None:
+    """Standing calls (expressions of interest, talent pools, rosters, ...: "standing", set by their
+    modules) are kept and close two months after posting (the user's rule of 2026-12-27), or on the
+    date first seen when no posting date is given; a stated earlier deadline stays."""
+    if not j.get("standing"):
+        return
+    base = j.get("posted") or (j.get("first_seen") or "")[:10]
+    if not re.match(r"\d{4}-\d\d-\d\d$", base):
+        return
+    due = _add_months(base, STANDING_MONTHS)
+    if j.get("deadline") and j["deadline"] <= due:
+        return
+    j.update(deadline=due, deadline_at="", deadline_assumed=False, deadline_standing=True)
+
+
 ZONES = {}      # org -> the source module's DEADLINE_TZ, if it has one (see zone_deadline)
 MODS = {}       # module name -> module, or (ORG, error) when it does not import
 
@@ -272,6 +298,7 @@ def main(argv):
     t = datetime.now(timezone.utc)
     n = len(jobs)
     for j in jobs:
+        standing_deadline(j)
         zone_deadline(j)
     jobs = [j for j in jobs if not closed_long_ago(j, t)]
     jobs.sort(key=lambda j: j["first_seen"], reverse=True)
@@ -281,6 +308,7 @@ def main(argv):
     for j in jobs:
         j["title_zh"] = zh.get(j["title"], "")
         details.merge(j, extra.get(j["id"], {}))
+        standing_deadline(j)
         zone_deadline(j)
     # closed, only in India, too senior or a required language, by what only the JD states: their
     # cache entries stay, so they aren't read again

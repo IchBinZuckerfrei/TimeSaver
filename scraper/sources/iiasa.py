@@ -5,10 +5,10 @@ The list page is server-rendered: one a[data-testid=job-card] per posting, with 
 (h3) and a "Location | Employment type | Deadline-or-'Open year-round'" line. A count line
 ("1-10 out of N jobs") tells whether more pages exist (?page=N). Posting pages render in the
 browser, but their meta description carries the whole job text, which describe() returns.
-The standing talent-pool posting is dropped (boards.roles)."""
+The standing talent-pool posting is kept, marked standing (boards.standing)."""
 import re
 
-from scraper.boards import roles
+from scraper.boards import standing
 from scraper.common import get, iso_date, job, soup, text
 
 ORG = "IIASA"
@@ -40,7 +40,7 @@ def fetch():
         if not new or len(seen) >= total:
             break
         page += 1
-    return roles(ORG, out)
+    return standing(out)
 
 
 def describe(job):

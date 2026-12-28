@@ -6,10 +6,10 @@ descriptions and no deadlines. Below that, a Webflow list (.careers-card-wrapper
 advertised on Civil Service Jobs: title, team, location and a one-paragraph summary. Civil
 Service Jobs answers scripted requests with a "real person" check, so those postings are never
 fetched; describe() returns the card summary instead. The many standing "Expression of
-Interest" postings are dropped (boards.roles)."""
+Interest" postings are kept, marked standing (boards.standing)."""
 import re
 
-from scraper.boards import greenhouse, roles
+from scraper.boards import greenhouse, standing
 from scraper.common import get, job, soup, text
 
 ORG = "UK AISI"
@@ -41,4 +41,4 @@ def describe(job):
 
 
 def fetch():
-    return roles(ORG, greenhouse(ORG, "aisi", tz="Europe/London") + _civil_service())
+    return standing(greenhouse(ORG, "aisi", tz="Europe/London") + _civil_service())

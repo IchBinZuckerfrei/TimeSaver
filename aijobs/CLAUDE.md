@@ -63,7 +63,9 @@ so only new postings cost calls).
 **Internships** (intern, internship, student researcher, co-op, apprentice, 实习) are left out
 (user's rule, `roles.INTERN`); fellowships, residencies and rotational programs stay. Postings based
 **only in India** are left out too (user's rule, `roles.india_only()`: every place named is in
-India; "United States; India" stays). Expressions of interest, talent pools and general / open
+India; "United States; India" stays). Data-centre, supply-chain / logistics and investor-relations
+roles stay (user's rule, `roles.KEPT_FUNCTIONS`: the rest of the title still decides, so "Accountant,
+Supply Chain" goes; a data-centre technician or electrician stays). Expressions of interest, talent pools and general / open
 applications are not vacancies (`scraper.boards.NOT_A_ROLE`: `boards.roles()` in most sources, and
 `select()` for the big-tech and DeepMind sources that don't call it).
 

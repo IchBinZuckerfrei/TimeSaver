@@ -35,12 +35,14 @@ def fetch():
             f = {labels[i]: text(td) for i, td in enumerate(cells) if i < len(labels)}
             title = f.get("job title", "")
             ref = f.get("vacancy reference", "")
-            if not title or not ref or re.search(r"(?i)spontaneous|expressions? of interest", title):
+            if not title or not ref:
                 continue
             company = f.get("company", "")
             out.append(job(ORG, ref, title, URL,
                            location=ENTITY.get(company, company),
                            unit=f.get("department", ""),
                            deadline=iso_date(f.get("close date", ""))))  # M/D/YYYY
+            if re.search(r"(?i)spontaneous|expressions? of interest", title):
+                out[-1]["standing"] = True  # kept (the user's rule): run.standing_deadline
         break
     return out

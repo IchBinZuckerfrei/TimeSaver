@@ -7,7 +7,8 @@ server-rendered table: Vacancy No, Job Title, Location, Close Date. Each posting
 (Gavi's grade) and the full Job Description, so it is fetched too (a handful of postings).
 The list states "the deadline for submission is midnight Geneva, Switzerland time-zone on the
 closing date", so deadline_at is 23:59 Geneva time on the Close Date.
-The standing "Spontaneous application? Please register your CV" entry is skipped.
+The standing "Spontaneous application? Please register your CV" entry is kept, marked "standing"
+(the user's rule of 2026-12-27: run.standing_deadline).
 """
 import re
 
@@ -51,8 +52,6 @@ def fetch():
             continue
         m = re.search(r"vacancyNo=([^&]+)", a["href"])
         no = m.group(1) if m else cells[0]
-        if no == "VN2550" or SKIP.search(cells[1]):
-            continue
         rows.append((no, cells))
 
     out = []
@@ -67,4 +66,6 @@ def fetch():
                        deadline=deadline,
                        deadline_at=local_instant(deadline, "23:59", TZ),
                        description=d.get("description", "")))
+        if no == "VN2550" or SKIP.search(cells[1]):
+            out[-1]["standing"] = True  # kept (the user's rule): run.standing_deadline
     return out

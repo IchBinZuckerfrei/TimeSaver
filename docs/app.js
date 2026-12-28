@@ -147,7 +147,9 @@ function deadlineHtml(j) {
     const d = new Date(j.deadline + "T00:00:00Z");
     when = `${fUtcMonthDay.format(d)} <span class="wk">${fUtcWeekday.format(d)}</span>`;
   }
-  const tip = j.deadline_assumed
+  const tip = j.deadline_standing
+    ? `常年开放的条目，没写截止日期（或写得更晚）：按发布后两个月算，${j.deadline} 截止`
+    : j.deadline_assumed
     ? `截止日期 ${j.deadline}，机构未注明时刻，按总部所在地当天 23:59 计（${fmtOrgLocal(j.deadline_at)}）；这里按你的时区（${TZ}）显示`
     : j.deadline_at
     ? `机构公布的截止时间：${fmtOrgLocal(j.deadline_at)}；这里按你的时区（${TZ}）显示`
@@ -272,9 +274,10 @@ function cardHtml(j) {
   const gone = VIEW === "saved" && !state.live.has(j.id) && isOpen(j, Date.now()) ? '<span class="gone">已从招聘网站下线</span>' : "";
   const marked = j.mark ? `<span class="marked ${j.mark.status}">${STATUS_ZH[j.mark.status]} ${esc(fMark.format(new Date(j.mark.at)))}</span>` : "";
   const posted = postedText(j.posted);
+  const standing = j.standing ? '<span class="standing" title="常年开放的意向登记 / 人才库 / 专家库，不是具体岗位；截止日期按发布后两个月算">常年开放</span>' : "";
   return `<article class="job" data-id="${esc(j.id)}">
       <div class="main">
-        <div class="eyebrow"><span class="org" style="--h:${hue(j.org)}" title="${esc(ORG_ZH[j.org] || j.org)}">${esc(j.org)}</span>${fresh ? '<span class="new" title="上次访问之后新出现">新</span>' : ""}${marked}${gone}<span class="meta" title="${esc(metaParts.join(" · "))}">${meta}</span></div>
+        <div class="eyebrow"><span class="org" style="--h:${hue(j.org)}" title="${esc(ORG_ZH[j.org] || j.org)}">${esc(j.org)}</span>${fresh ? '<span class="new" title="上次访问之后新出现">新</span>' : ""}${standing}${marked}${gone}<span class="meta" title="${esc(metaParts.join(" · "))}">${meta}</span></div>
         <h3 class="title"><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a></h3>
         ${zh}
         ${factsHtml(j)}

@@ -30,7 +30,7 @@ ORG = "WHO"
 HOST = "careers.who.int"
 SECTION = "ex"
 PORTAL = "101430233"
-SKIP = {"1700001"}  # standing "General Profile" talent-pool entry, not a vacancy
+STANDING = {"1700001"}  # standing "General Profile" talent-pool entry: kept, marked (the user's rule)
 
 
 # ---- generic Taleo helpers (kept local so this module is self-contained) ----
@@ -193,8 +193,7 @@ def _details(args):
 
 
 def _crawl():
-    reqs = [(lang, q) for lang, q in taleo_list(HOST, SECTION, PORTAL)
-            if q["contestNo"] not in SKIP]
+    reqs = list(taleo_list(HOST, SECTION, PORTAL))
     with ThreadPoolExecutor(max_workers=4) as pool:
         details = list(pool.map(_details, [
             (lang, q["contestNo"], ((q.get("column") or []) + ["", "", ""])[2])
@@ -239,7 +238,13 @@ def is_iarc(p):
 
 
 def jobs(org, iarc):
-    return [job(org, **p) for p in postings() if is_iarc(p) == iarc]
+    out = []
+    for p in postings():
+        if is_iarc(p) == iarc:
+            out.append(job(org, **p))
+            if p["id"] in STANDING:
+                out[-1]["standing"] = True  # run.standing_deadline
+    return out
 
 
 def fetch():

@@ -180,6 +180,8 @@ h1 { margin: 0; font-size: clamp(25px, 3.4vw, 34px); line-height: 1.12; font-wei
 .marked.archived { background: var(--field); color: var(--muted); }
 .gone { flex: none; padding: 1px 8px; border-radius: 6px; background: var(--amber-soft); color: var(--amber);
   font-size: 12.5px; }
+.standing { flex: none; padding: 1px 8px; border-radius: 6px; background: var(--accent-soft); color: var(--accent-strong);
+  font-size: 12.5px; }
 .meta { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .meta .sep { margin: 0 6px; color: var(--faint); }
 .title { margin: 6px 0 0; font-size: 16.5px; line-height: 1.4; font-weight: 600; overflow-wrap: anywhere; }

@@ -6,7 +6,7 @@ The Oracle list has no grade or closing date, so each requisition's detail recor
 as well: flexfield "Grade" (P5, G6, CS = consultant, IN = intern), "ICAO Practice Area", and
 ExternalPostedEndDate, the exact closing instant (04:59 UTC = 23:59 Montreal time).
 The ~95 standing "ICAO Roster-..." expert rosters (technical cooperation, open all year)
-are dropped.
+are kept, marked "standing" (the user's rule of 2026-12-27: run.standing_deadline).
 
 Careful: an unknown siteNumber on this tenant returns every site's jobs, so SITE must be right.
 """
@@ -92,7 +92,7 @@ def describe(job):
 
 
 def fetch():
-    reqs = [q for q in _list() if not ROSTER.match(q.get("Title") or "")]
+    reqs = _list()
     with ThreadPoolExecutor(max_workers=4) as pool:
         details = list(pool.map(_safe_detail, [q["Id"] for q in reqs]))
     out = []
@@ -113,4 +113,6 @@ def fetch():
                        deadline=local_date(at, TZ) if at else "",
                        deadline_at=at,
                        description=_description(d)))
+        if ROSTER.match(title):
+            out[-1]["standing"] = True  # kept (the user's rule): run.standing_deadline
     return out + un_careers_jobs(ORG, lambda o: o == ORG)
