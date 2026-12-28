@@ -57,8 +57,15 @@ MODIFIER = re.compile(r"(额外|另加|另需|另要求|多|可抵|抵|加|再|�
 PART = re.compile(r"其中|含|包括|另需|另要求|此外")  # part of the main requirement, or a further one
 SOFT = re.compile(r"(?i)优先|加分|最好|理想|更佳|preferred|desirable")
 SOFT_AFTER = re.compile(r"\s*以?上?\s*[（(]?\s*(优先|加分|最好|理想|更佳)")
-# a clause ending in a note like "（优先）" or "（…列为理想条件）" is a preference as a whole
-SOFT_NOTE = re.compile(r"[（(][^（()）\d]*?(优先|加分项?|理想条件|优先条件)\s*[）)]\s*$")
+# a clause ending in a note that is only a preference ("（优先）", "（…，列为理想条件）", "（优先，非必需）") is a
+# preference as a whole; "（…复杂硬件行业优先）" prefers an industry, not the years
+SOFT_NOTE = re.compile(r"[（(](?:[^（()）]*[，,、；;])?\s*(?:列为|属于|均为|为|系)?\s*(?:优先|优选|加分项?|理想条件|优先条件)"
+                       r"(?:[，,、]?\s*非必需)?\s*[）)]\s*$")
+PATH = re.compile(DEGREE.pattern + r"|高级|资深|初级|级别|职级|(?i:senior)")  # another path to the post (degree, level)
+# a later clause that is a preference ("优先：8 年…", "10 年以上为优选", "多数人具备 10 年…", "…者优先")
+SOFT_ITEM = re.compile(r"(?i)^\s*[（(]?(优先|优选|加分|理想|preferred|desirable|nice)|更佳|为佳|越多越好|多数|大多|通常|"
+                       r"非必需|理想条件|优选|优先\s*[。.]?\s*$")
+SUBSTITUTE = re.compile(r"替代|代替|可抵|抵扣|取代")  # years that stand in for a degree
 
 
 def senior_un(j: dict) -> bool:
@@ -114,18 +121,44 @@ def _years(seg: str):
     return None
 
 
+def _alternatives(clause: str) -> list:
+    """One clause of yoe split on 或 outside brackets ("学士加 4 年，或 8 年相关经验"), not on 和/或 or 或者."""
+    out, depth, cur = [], 0, ""
+    for k, ch in enumerate(clause):
+        depth += (ch in "（(") - (ch in "）)")
+        if ch == "或" and depth == 0 and clause[k - 1:k] not in ("/", "／") and clause[k + 1:k + 2] != "者":
+            out.append(cur)
+            cur = ""
+        else:
+            cur += ch
+    return [a.strip(" ，,") for a in out + [cur] if a.strip(" ，,")]
+
+
 def min_years(yoe: str):
-    """Years of experience the posting requires (details.py's yoe, e.g. "至少 5 年（硕士）；学士需 7 年"
-    -> 5): the first clause's figure, lowered by later clauses only where they are another degree path;
-    extra, partial, substitute and preferred years don't count. None if no requirement is stated."""
-    best = None
-    for i, seg in enumerate(x for x in re.split(r"[；;]|[，,]\s*或", _zh_numbers(yoe or "")) if x.strip()):
-        if i and not DEGREE.search(seg):
-            continue  # a further requirement (another kind of experience), not another path
-        n = _years(seg)
-        if n is not None:
-            best = n if best is None else min(best, n)
-    return best
+    """Years of experience the posting requires, from details.py's yoe (clauses split by "；"). The first
+    clause, and later ones that are another path to the post (another degree or level, or starting with 或),
+    give the lowest path: "至少 5 年（硕士）；学士需 7 年" -> 5, "律师至少 6 年；高级律师至少 10 年" -> 6. Every
+    other later clause is a further requirement, and the highest counts too: "管理经验 5 年以上；关键设施经验 10
+    年以上" -> 10. Within a clause the lowest 或 alternative counts; extra, partial, substitute and preferred
+    years don't. None if no requirement is stated."""
+    base = further = None
+    clauses = [x for x in re.split(r"[；;]", _zh_numbers(yoe or "")) if x.strip()]
+    for i, clause in enumerate(clauses):
+        alt = bool(re.match(r"\s*或", clause))
+        path = i == 0 or alt or bool(PATH.search(clause))
+        if SOFT_NOTE.search(clause) or (not path and SOFT_ITEM.search(clause)):
+            continue  # a preference, not a requirement
+        found = [n for n in (_years(a) for a in _alternatives(clause) if not SUBSTITUTE.search(a)) if n is not None]
+        if not found:
+            continue
+        n = min(found)
+        if path:
+            base = n if base is None else min(base, n)
+        else:
+            further = n if further is None else max(further, n)
+    if base is None:
+        return further
+    return base if further is None else max(base, further)
 
 
 def wanted(j: dict) -> bool:

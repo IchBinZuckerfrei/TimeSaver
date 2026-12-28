@@ -9,7 +9,8 @@ an organization's own page) go by hand into `scraper/extra.json`. Left out (`run
 rules): drivers and security guards, UN DESA internships, postings based only in India (`aijobs/roles.india_only`,
 shared by both tabs), UN P4 / P5 / D1 / D2 posts (a range like P3/P4 stays), and, by the Claude extras, a
 required language other than English, Chinese, French or German (`lang_req`, `run.other_language_required`)
-or a requirement of 8+ years of experience (`yoe`, `run.min_years`: the lowest degree path). Standing calls
+or a requirement of 8+ years of experience (`yoe`, `run.min_years`: the lowest degree / level path, raised by any further
+requirement stated alongside it, e.g. 5 years of management and 10 of critical facilities → 10). Standing calls
 (EOIs, talent pools, spontaneous applications, WHO's General Profile, CGIAR / ICAO rosters) stay, marked
 `standing` by their modules (`boards.standing` for the board sources); `run.standing_deadline` gives them
 a deadline two months after posting (first seen if no posting date; an earlier stated one stays) and
