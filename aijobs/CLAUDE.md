@@ -93,6 +93,7 @@ experience filter (「5 年以下」 / 「5 年及以上」 / 「未注明年限
 
 ## Scheduled run
 
+`scraper/retry.py` (hourly, launchd) re-runs this tab's failing sources too (`main(only=...)`).
 `scraper/daily.py` calls `aijobs.daily.update()` after its own commit and before the push:
 scrape (child process, killed after 45 min) → Claude extras → health alerts → commit only
 `docs/ai/data/{jobs,details,zh}.json`. `python3 -m aijobs.daily` does the same by hand under the
