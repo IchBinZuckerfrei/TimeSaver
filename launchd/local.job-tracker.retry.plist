@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<!-- Job tracker: every hour, re-run the 国际组织 sources that failed (scraper/retry.py; the user's rule:
+     bot checks come and go, so a refused source is tried again each hour). Does nothing while the
+     daily run is on or when no source is failing; commits and pushes only when one came back.
+     Install:  cp launchd/local.job-tracker.retry.plist ~/Library/LaunchAgents/
+               launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/local.job-tracker.retry.plist -->
+<dict>
+  <key>Label</key>
+  <string>local.job-tracker.retry</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/Users/fermi/miniforge3/bin/python3</string>
+    <string>-m</string>
+    <string>scraper.retry</string>
+  </array>
+  <key>WorkingDirectory</key>
+  <string>/Users/fermi/job-tracker</string>
+  <key>StartInterval</key>
+  <integer>3600</integer>
+  <key>Nice</key>
+  <integer>10</integer>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <!-- miniforge python3 first; ~/.local/bin for the claude CLI -->
+    <key>PATH</key>
+    <string>/Users/fermi/miniforge3/bin:/Users/fermi/.local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+    <key>LANG</key>
+    <string>en_US.UTF-8</string>
+    <key>PYTHONUTF8</key>
+    <string>1</string>
+    <key>PYTHONUNBUFFERED</key>
+    <string>1</string>
+  </dict>
+  <key>StandardOutPath</key>
+  <string>/Users/fermi/Library/Logs/job-tracker/daily.log</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/fermi/Library/Logs/job-tracker/daily.log</string>
+</dict>
+</plist>

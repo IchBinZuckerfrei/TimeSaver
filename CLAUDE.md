@@ -23,7 +23,9 @@ postings keep theirs) and `adb.describe` raises `common.Later` while its posting
 Some Workday tenants (UNHCR, WEF, WTO, IMF, RMI, …) answer with a Cloudflare challenge served as HTTP
 429 (`cf-mitigated: challenge`, no Retry-After), not a rate limit: `common` sends Workday requests 1.5 s
 apart, never retries a challenge (other 429s / 5xx get a backoff), raises `common.Challenged` (a
-`Later`) and leaves that host alone for 15 min; sources that swallow detail errors re-raise it. UNICEF's WAF blocks the IP for
+`Later`) and leaves that host alone for 15 min; sources that swallow detail errors re-raise it.
+The challenges come and go (the user's rule of 2026-12-28): `scraper/retry.py` re-runs the failing
+sources every hour (see below). UNICEF's WAF blocks the IP for
 ~15 min after a few requests (6 posting pages at one a minute), so `unicef.describe` reads posting
 pages 2 min apart, 15 a run, and raises `common.Later` once refused (details.py then holds the
 posting without counting a try).
@@ -68,6 +70,11 @@ the page shows, appending one history entry per item, setting `checked`, and com
   Python (`/Users/fermi/miniforge3/bin/python3`): pull → scrape → Claude extras → health check
   (macOS notification) → commit `docs/data/{jobs,details,zh}.json` → push. Log:
   `~/Library/Logs/job-tracker/daily.log`. `--no-push` for testing.
+- launchd job `local.job-tracker.retry` (`launchd/local.job-tracker.retry.plist`, every hour) runs
+  `python3 -m scraper.retry`: when `jobs.json` marks sources failing and the daily lock is free, it
+  pulls, re-runs only those (`run.main(only=...)`: every other source keeps its postings, status and
+  extras; Claude reads only the returning sources' postings, `RETRY_BUDGET` 200k), and commits
+  (「Retry: … back」) and pushes when any came back, else restores the data files. Same log.
 - Claude is called through the local `claude` CLI (the user's Claude Code login; no API key), in
   `scraper/llm.py`: `details.py` writes experience (`yoe`), two-sentence Chinese `summary`, and
   `grade` / `location` / `deadline` from the JD (used only where the scraper left them empty), and

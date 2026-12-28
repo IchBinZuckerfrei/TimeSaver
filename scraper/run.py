@@ -229,13 +229,22 @@ def load(names):
             MODS[name] = (m.group(1) if m else name, f"import failed: {type(e).__name__}: {e}"[:300])
 
 
+def register(mod):
+    DESCRIBERS[mod.ORG] = getattr(mod, "describe", None)
+    if getattr(mod, "DEADLINE_TZ", ""):
+        ZONES[mod.ORG] = mod.DEADLINE_TZ
+
+
+def org_of(name) -> str:
+    mod = MODS[name]
+    return mod[0] if isinstance(mod, tuple) else mod.ORG
+
+
 def run_source(name):
     mod = MODS[name]
     if isinstance(mod, tuple):
         return name, mod[0], [], mod[1]
-    DESCRIBERS[mod.ORG] = getattr(mod, "describe", None)
-    if getattr(mod, "DEADLINE_TZ", ""):
-        ZONES[mod.ORG] = mod.DEADLINE_TZ
+    register(mod)
     try:
         jobs = mod.fetch()
         return name, mod.ORG, jobs, None
@@ -244,15 +253,17 @@ def run_source(name):
         return name, mod.ORG, [], f"{type(e).__name__}: {e}"[:300]
 
 
-def main(argv):
+def main(argv, only=None):
+    """argv: module names to test (nothing is written). only: module names to re-run (scraper.retry);
+    every other source keeps its postings, status and extras as they are."""
     names = argv or sorted(m.name for m in pkgutil.iter_modules(sources.__path__))
     load(names)
     with ThreadPoolExecutor(max_workers=8) as pool:
-        results = list(pool.map(run_source, names))
+        results = list(pool.map(run_source, [n for n in names if not only or n in only]))
 
     # rate limits (HTTP 429) and flaky WAFs often clear after a short pause
     failed = [i for i, r in enumerate(results) if r[3] is not None]
-    if failed and not argv:
+    if failed and not argv and not only:
         time.sleep(RETRY_PAUSE)
         for i in failed:
             print(f"retrying {results[i][0]}")
@@ -272,6 +283,17 @@ def main(argv):
     prev_url = {j["url"]: j for j in old["jobs"]}  # a posting moved to another org keeps its URL
 
     jobs, status = [], {}
+    if only:  # the sources not re-run stay as they are
+        fresh_orgs = {org for _, org, _, _ in results}
+        for name in names:
+            org = org_of(name)
+            if name in only or org in fresh_orgs:
+                continue
+            if not isinstance(MODS[name], tuple):
+                register(MODS[name])
+            if org in old["sources"]:
+                status[org] = old["sources"][org]
+            jobs += [j for j in old["jobs"] if j["org"] == org]
     for name, org, fetched, err in results:
         status[org] = {"ok": err is None, "error": err, "count": len(fetched),
                        "checked": now,
@@ -303,9 +325,13 @@ def main(argv):
     jobs = [j for j in jobs if not closed_long_ago(j, t)]
     jobs.sort(key=lambda j: j["first_seen"], reverse=True)
     DATA.parent.mkdir(parents=True, exist_ok=True)
-    zh = translate.update(j["title"] for j in jobs)
-    extra = details.update(jobs, DESCRIBERS)
-    for j in jobs:
+    # a partial run (only=) reads and merges only the postings of the re-run sources that answered
+    # (the others hold theirs; a still-failing source's posting pages would only fail again)
+    back = {org for _, org, _, err in results if err is None}
+    todo = [j for j in jobs if j["org"] in back] if only else jobs
+    zh = translate.update(j["title"] for j in todo)
+    extra = details.update(todo, DESCRIBERS)
+    for j in todo:
         j["title_zh"] = zh.get(j["title"], "")
         details.merge(j, extra.get(j["id"], {}))
         standing_deadline(j)
@@ -314,7 +340,8 @@ def main(argv):
     # cache entries stay, so they aren't read again
     jobs = [j for j in jobs if not closed_long_ago(j, t) and wanted(j)]
     print(f"{n - len(jobs)} postings closed more than {CLOSED_KEEP.days} days ago dropped")
-    DATA.write_text(json.dumps({"updated": now, "sources": status, "jobs": jobs},
+    updated = old.get("updated", now) if only else now  # the time of the last full run
+    DATA.write_text(json.dumps({"updated": updated, "sources": status, "jobs": jobs},
                                ensure_ascii=False, indent=1))
     print(f"{len(jobs)} jobs; failing: {[o for o, s in status.items() if not s['ok']]}")
 
