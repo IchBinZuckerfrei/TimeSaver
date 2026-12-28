@@ -123,8 +123,8 @@ def main(argv, only=None):
     # a partial run (only=) reads and merges only the postings of the re-run sources that answered
     back = {org for _, org, _, err in results if err is None}
     todo = [j for j in jobs if j["org"] in back] if only else jobs
-    zh = translate.update(j["title"] for j in todo)
-    extra = details.update(todo, DESCRIBERS)
+    zh = translate.update((j["title"] for j in todo), prune=not only)  # a partial run keeps every entry
+    extra = details.update(todo, DESCRIBERS, prune=not only)
     for j in todo:
         j["title_zh"] = zh.get(j["title"], "")
         details.merge(j, extra.get(j["id"], {}))

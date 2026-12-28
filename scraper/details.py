@@ -142,8 +142,10 @@ def _ask(batch) -> dict:
     return {d["id"]: clean(d) for d in reply["postings"] if d.get("id") in wanted}
 
 
-def update(jobs: list, describers: dict) -> dict:
-    """describers: org -> describe(job) or None. Pops job["description"] from every job."""
+def update(jobs: list, describers: dict, prune: bool = True) -> dict:
+    """describers: org -> describe(job) or None. Pops job["description"] from every job.
+    prune: drop the cache entries of jobs not given (closed postings); False for a partial run
+    (scraper.retry), which gives only some."""
     cache = load()
     todo = [j for j in jobs if needs(j, cache.get(j["id"], {}))][:MAX_PER_RUN]
     if todo and llm.available() and not llm.stopped():
@@ -222,6 +224,6 @@ def update(jobs: list, describers: dict) -> dict:
     for j in jobs:
         j.pop("description", None)
     live = {j["id"] for j in jobs}
-    cache = {k: v for k, v in sorted(cache.items()) if k in live}  # drop closed postings
+    cache = {k: v for k, v in sorted(cache.items()) if k in live or not prune}  # drop closed postings
     CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=0))
     return cache

@@ -46,8 +46,9 @@ def _translate_batch(titles: list) -> dict:
     return out
 
 
-def update(titles) -> dict:
-    """Translate titles missing from the cache, save, and return the full cache."""
+def update(titles, prune: bool = True) -> dict:
+    """Translate titles missing from the cache, save, and return the full cache. prune: drop the
+    titles not given (closed postings); False for a partial run (scraper.retry), which gives only some."""
     titles = list(titles)
     cache = load()
     missing = sorted({t for t in titles if t and t not in cache})
@@ -72,6 +73,6 @@ def update(titles) -> dict:
     elif missing:
         print(f"translate: {len(missing)} titles untranslated (claude CLI not found)")
     live = set(titles)
-    cache = {k: v for k, v in sorted(cache.items()) if k in live}  # drop closed postings
+    cache = {k: v for k, v in sorted(cache.items()) if k in live or not prune}  # drop closed postings
     CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=0))
     return cache
