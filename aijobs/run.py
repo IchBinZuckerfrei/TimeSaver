@@ -15,7 +15,9 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from aijobs import details, roles, sources, translate
-from scraper.run import MAX_YOE, min_years
+from scraper.run import min_years
+
+MAX_YOE = 5  # postings requiring 5+ years of experience go (user's rules: 8 on 2026-12-27, 5 on 2026-12-28)
 
 RETRY_PAUSE = 90  # seconds
 DATA = Path(__file__).resolve().parent.parent / "docs" / "ai" / "data" / "jobs.json"
@@ -134,7 +136,7 @@ def main(argv, only=None):
     jobs = [j for j in jobs if not closed_long_ago(j, t)]
     phd = [j for j in jobs if roles.phd_required(j.get("degree", ""))]
     jobs = [j for j in jobs if not roles.phd_required(j.get("degree", ""))]
-    # nor those that require 8+ years of experience (user's rule, 2026-12-27; same reading as 国际组织)
+    # nor those that require MAX_YOE+ years of experience (user's rule; same reading as 国际组织)
     senior = [j for j in jobs if (min_years(j.get("yoe") or "") or 0) >= MAX_YOE]
     jobs = [j for j in jobs if (min_years(j.get("yoe") or "") or 0) < MAX_YOE]
     for org, s in status.items():
@@ -143,7 +145,7 @@ def main(argv, only=None):
     updated = old.get("updated", now) if only else now  # the time of the last full run
     DATA.write_text(json.dumps({"updated": updated, "sources": status, "jobs": jobs},
                                ensure_ascii=False, indent=1))
-    print(f"{len(jobs)} jobs ({len(phd)} requiring a PhD and {len(senior)} requiring 8+ years left out, "
+    print(f"{len(jobs)} jobs ({len(phd)} requiring a PhD and {len(senior)} requiring {MAX_YOE}+ years left out, "
           f"{closed} closed more than "
           f"{CLOSED_KEEP.days} days ago removed); "
           f"failing: {[o for o, s in status.items() if not s['ok']]}")

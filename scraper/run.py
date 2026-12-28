@@ -35,7 +35,7 @@ UNWANTED = re.compile(r"(?i)\bdrivers?\b(?! of\b)|\bchofer|\bmotorista|\bconduct
 DESA = re.compile(r"(?i)\beconomic and social affairs\b|\bDESA\b")
 INTERN = re.compile(r"(?i)\bintern(ship)?s?\b")
 # The user's rules of 2026-12-27: no UN P4, P5, D1 or D2 posts; nothing that requires a
-# language other than English, Chinese, French or German; nothing that requires 8+ years of experience.
+# language other than English, Chinese, French or German; nothing that requires MAX_YOE+ years of experience.
 UN_LEVEL = re.compile(r"(?i)(?<![A-Z0-9])([PD])\s*-?\s*(\d)(?!\d)")  # P-4, P4, ISA-P4, D-2 ...
 DROP_LEVELS = {"P4", "P5", "D1", "D2"}
 OWN_P_SCALE = {"IsDB"}  # not UN; its P grades are its own scale
@@ -49,7 +49,7 @@ LOCAL_OK = re.compile(r"(?i)\b(China|Beijing|Shanghai|Hong Kong|Macao|Macau|Taiw
                       r"Switzerland|Geneva|Gen[eè]ve|Bern|Berne|Zurich|Lausanne|Luxembourg|Liechtenstein)\b|"
                       r"中国|北京|上海|香港|澳门|台湾")
 ONE_OF = re.compile(r"之一|至少一种|其中一种|任一|任何一种|中的?一种")
-MAX_YOE = 8
+MAX_YOE = 6  # 国际组织 (user's rules: 8 on 2026-12-27, 6 on 2026-12-28); Private Sector has its own
 YEARS = re.compile(r"(\d+(?:\.\d+)?)\+?(?:\s*[–\-~至到/]\s*\d+(?:\.\d+)?)?\s*\+?\s*年")
 ZH_NUM = dict(zip("一二三四五六七八九", range(1, 10)), 两=2)
 DEGREE = re.compile(r"硕士|学士|博士|学位|高中|中学|研究生|本科|文凭|职业教育|减至|减为")  # another path
@@ -164,7 +164,7 @@ def min_years(yoe: str):
 def wanted(j: dict) -> bool:
     """Not a driver or security guard posting, not a UN DESA internship, not based only in India, not a
     UN P4 / P5 / D1 / D2 post, and (once Claude has read the JD) no required language besides English,
-    Chinese, French and German and no requirement of 8+ years of experience (the user's rules)."""
+    Chinese, French and German and no requirement of MAX_YOE (6)+ years of experience (the user's rules)."""
     desa_intern = (DESA.search(j.get("unit") or "")
                    and (INTERN.search(j.get("title") or "") or INTERN.search(j.get("grade") or "")))
     years = min_years(j.get("yoe") or "")

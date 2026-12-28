@@ -144,7 +144,7 @@ const yoeOk = j => {
   const v = yoeSel();
   if (v === "all") return true;
   const n = yoeYears(j.yoe);
-  return v === "none" ? n === null : n !== null && (v === "lt5" ? n < 5 : n >= 5);  // "5 年以上" includes 5
+  return v === "none" ? n === null : n !== null && (v === "lt3" ? n < 3 : n >= 3);  // "3 年以上" includes 3; 5+ are gone (some "优先" ones stay)
 };
 // "new" = first seen after the visit before this data update; stays put when the page is reloaded
 const isNew = j => !!state.newSince && j.first_seen > state.newSince;
