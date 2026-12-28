@@ -18,6 +18,8 @@ shows each job page's own filter rules (plus the shared ones) at its top: keep i
 Answering bot challenges (checked 2026-12-27; a failing source keeps its last postings until
 they close): IFAD (job.ifad.org, no feed anywhere) and ADB behind Cloudflare, and UNFCCC, whose
 Incapsula wall now also refuses the r.jina.ai reader (not on careers.un.org or ReliefWeb either).
+AfDB is not a source: all of afdb.org (even robots.txt) answers scripts with a Cloudflare challenge
+and it posts nowhere else (checked 2026-12-28, when the user asked for AfDB, BIS and NDB).
 ADB falls back to its own vacancy feed (`adb.FEED`: no grade, location or closing time, so known
 postings keep theirs) and `adb.describe` raises `common.Later` while its posting pages are challenged.
 Some Workday tenants (UNHCR, WEF, WTO, IMF, RMI, …) answer with a Cloudflare challenge served as HTTP

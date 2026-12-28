@@ -25,7 +25,7 @@
     ] },
   ];
   const NOTES = {
-    un: "常年开放、不是具体岗位的条目（意向登记、人才库、自荐投递、WHO 的 General Profile、CGIAR 和 ICAO 的专家库 Roster）保留，标「常年开放」，截止日期按发布后两个月算（没写发布日期的按首次抓到的日期算；写了更早截止日期的按写的）。" +
+    un: "常年开放、不是具体岗位的条目（意向登记、人才库、自荐投递、WHO 的 General Profile、CGIAR 和 ICAO 的专家库 Roster、AIIB 的 Future Opportunity 人才储备）保留，标「常年开放」，截止日期按发布后两个月算（没写发布日期的按首次抓到的日期算；写了更早截止日期的按写的）。" +
       "截止时间只写日期、没写时区时：UNHCR 按日内瓦、AIIB 按北京时间、IWMI 按印度标准时间（IST），都算当天 23:59。",
     ai: "抓取范围：字节跳动只抓全球站和国内社招，国内校招不抓；Tripo 也只抓社招门户；EvolutionaryScale 已并入 Biohub，只看 Biohub 的 AI 部门。",
   };
