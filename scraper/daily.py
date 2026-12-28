@@ -167,10 +167,13 @@ def main(argv) -> None:
                 print("pushed")
             return
         old = json.loads(run.DATA.read_text()) if run.DATA.exists() else {}
+        total = llm.TOKEN_BUDGET
+        llm.TOKEN_BUDGET = int(total * llm.MAIN_SHARE)  # 国际组织's share; the AI tab gets the rest
         run.main([])
         new = json.loads(run.DATA.read_text())
         print(f"claude: {llm.spent():,} tokens this run (budget {llm.TOKEN_BUDGET:,})"
               + (f"; stopped: {llm.stopped()}" if llm.stopped() else ""))
+        llm.TOKEN_BUDGET = total  # the AI tab (aijobs.daily) gets what is left of the whole budget
         alert(problems(old, new))
 
         must("add", *FILES)

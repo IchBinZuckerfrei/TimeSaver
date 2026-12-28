@@ -80,7 +80,8 @@ the page shows, appending one history entry per item, setting `checked`, and com
   each card, so every posting should have them.
 - Claude usage is the user's own, so keep it small: Haiku by default (Sonnet only as fallback,
   never Opus for bulk reads); each posting is read once (no re-reads to backfill a new field);
-  `CLAUDE_TOKEN_BUDGET` (default 500,000 per run, shared with the AI tab) caps a run, and once a
+  `CLAUDE_TOKEN_BUDGET` (default 2,000,000 per run since 2026-12-28, the user's choice; 国际组织 may use
+`CLAUDE_MAIN_SHARE` = 40% of it, the AI tab gets the rest) caps a run, and once a
   call shows Claude's usage limit, every later call raises `llm.Stopped` without starting the CLI.
   Callers leave stopped postings for the next run without counting a try.
 

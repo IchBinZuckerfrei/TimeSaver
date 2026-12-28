@@ -31,7 +31,7 @@ TIME_LIMIT = 45 * 60  # seconds
 
 def _scrape() -> None:
     """python -m aijobs.run in its own process group, killed with its claude calls at TIME_LIMIT."""
-    left = 0 if llm.stopped() else max(0, llm.TOKEN_BUDGET - llm.spent())
+    left = 0 if llm.unavailable() else max(0, llm.TOKEN_BUDGET - llm.spent())
     env = dict(os.environ, CLAUDE_TOKEN_BUDGET=str(left))
     print(f"AI: Claude token budget for this run {left:,}")
     p = subprocess.Popen([sys.executable, "-m", "aijobs.run"], cwd=REPO, env=env, start_new_session=True)

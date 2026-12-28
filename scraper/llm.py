@@ -6,7 +6,7 @@ Same approach as ~/astro-daily/tldr.py.
 
 Usage is capped per process (TOKEN_BUDGET, counted from the CLI's reported usage). The AI tab's
 scrape runs in a child process; aijobs.daily passes it what is left of this process's budget, so a
-daily run shares one budget. Once the budget is spent, or once
+daily run shares one budget; scraper.daily caps its own 国际组织 part at MAIN_SHARE of it. Once the budget is spent, or once
 Claude answers without reaching the API (the user's usage limit, or a logged-out CLI), every later
 call raises Stopped at once instead of starting the CLI. Callers leave those postings for the next
 run without counting a failed try.
@@ -23,7 +23,9 @@ from pathlib import Path
 MODEL = os.environ.get("CLAUDE_MODEL", "claude-haiku-5-5")
 FALLBACK = os.environ.get("CLAUDE_FALLBACK_MODEL", "claude-sonnet-5-5")  # when the main model declines or fails twice
 TIMEOUT = 900  # seconds per call
-TOKEN_BUDGET = int(os.environ.get("CLAUDE_TOKEN_BUDGET", "500000"))  # per run; up to WORKERS calls may overshoot it
+TOKEN_BUDGET = int(os.environ.get("CLAUDE_TOKEN_BUDGET", "2000000"))  # per run; up to WORKERS calls may overshoot it
+# scraper.daily lets its 国际组织 part use only this share of TOKEN_BUDGET, so the AI tab always gets the rest
+MAIN_SHARE = float(os.environ.get("CLAUDE_MAIN_SHARE", "0.4"))
 
 _lock = threading.Lock()
 _spent = 0
@@ -37,6 +39,11 @@ class Stopped(Exception):
 def spent() -> int:
     """Tokens used by this process so far."""
     return _spent
+
+
+def unavailable() -> str:
+    """Why Claude can't be reached this run (usage limit, logged out), or ''; unlike stopped(), not the budget."""
+    return _unavailable
 
 
 def stopped() -> str:
