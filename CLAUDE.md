@@ -7,7 +7,7 @@ Sources: one module per organization in `scraper/sources/` (`ORG` + `fetch()`, o
 few modules without writing files. Postings the user finds outside those career sites (e.g. a call on
 an organization's own page) go by hand into `scraper/extra.json`. Left out (`run.wanted`, the user's
 rules): drivers and security guards, UN DESA internships, postings based only in India (`aijobs/roles.india_only`,
-shared by both tabs), UN P4 / D1 / D2 posts (P5 stays; a range like P3/P4 stays), and, by the Claude extras, a
+shared by both tabs), UN P4 / P5 / D1 / D2 posts (a range like P3/P4 stays), and, by the Claude extras, a
 required language other than English, Chinese, French or German (`lang_req`, `run.other_language_required`)
 or a requirement of 8+ years of experience (`yoe`, `run.min_years`: the lowest degree path). `docs/rules.js`
 shows each job page's own filter rules (plus the shared ones) at its top: keep it in step when a rule changes.

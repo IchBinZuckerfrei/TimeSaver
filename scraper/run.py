@@ -33,10 +33,10 @@ UNWANTED = re.compile(r"(?i)\bdrivers?\b(?! of\b)|\bchofer|\bmotorista|\bconduct
 # nor UN DESA internships (UN Careers gives the department as unit; grade "Intern")
 DESA = re.compile(r"(?i)\beconomic and social affairs\b|\bDESA\b")
 INTERN = re.compile(r"(?i)\bintern(ship)?s?\b")
-# The user's rules of 2026-12-27: no UN P4, D1 or D2 posts (P5 stays); nothing that requires a
+# The user's rules of 2026-12-27: no UN P4, P5, D1 or D2 posts; nothing that requires a
 # language other than English, Chinese, French or German; nothing that requires 8+ years of experience.
 UN_LEVEL = re.compile(r"(?i)(?<![A-Z0-9])([PD])\s*-?\s*(\d)(?!\d)")  # P-4, P4, ISA-P4, D-2 ...
-DROP_LEVELS = {"P4", "D1", "D2"}
+DROP_LEVELS = {"P4", "P5", "D1", "D2"}
 OWN_P_SCALE = {"IsDB"}  # not UN; its P grades are its own scale
 LANG_OK = re.compile(r"英语|中文|汉语|普通话|粤语|法语|德语")
 # can be met with Chinese, French or German: another UN official language, an EU language, the office's
@@ -52,7 +52,7 @@ SOFT_AFTER = re.compile(r"\s*以?上?\s*[（(]?\s*(优先|加分|最好|理想|�
 
 
 def senior_un(j: dict) -> bool:
-    """Every UN grade the posting states (grade, else title) is P4, D1 or D2."""
+    """Every UN grade the posting states (grade, else title) is P4, P5, D1 or D2."""
     if j.get("org") in OWN_P_SCALE:
         return False
     levels = ({a.upper() + b for a, b in UN_LEVEL.findall(j.get("grade") or "")}
@@ -104,7 +104,7 @@ def min_years(yoe: str):
 
 def wanted(j: dict) -> bool:
     """Not a driver or security guard posting, not a UN DESA internship, not based only in India, not a
-    UN P4 / D1 / D2 post, and (once Claude has read the JD) no required language besides English,
+    UN P4 / P5 / D1 / D2 post, and (once Claude has read the JD) no required language besides English,
     Chinese, French and German and no requirement of 8+ years of experience (the user's rules)."""
     desa_intern = (DESA.search(j.get("unit") or "")
                    and (INTERN.search(j.get("title") or "") or INTERN.search(j.get("grade") or "")))
