@@ -577,6 +577,7 @@ UN_DEPT_ORG = {
     "International Trade Centre": "ITC",
     "United Nations Relief and Works Agency (UNRWA)": "UNRWA",
     "United Nations Interregional Crime and Justice Research Institute": "UNICRI",
+    "United Nations Institute for Disarmament Research": "UNIDIR",
 }
 
 
