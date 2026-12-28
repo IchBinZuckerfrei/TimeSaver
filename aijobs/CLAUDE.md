@@ -87,7 +87,10 @@ keep their snapshot in the browser.
 `aijobs/details.py` writes `yoe`, two-sentence Chinese `summary`, `degree` (Chinese, required vs.
 preferred), and `location` / `deadline` / `salary` from the JD (only where the board left them
 empty); `aijobs/translate.py` writes Chinese titles (titles already in Chinese are skipped). yoe
-and degree **only as stated in the text**, "" otherwise. At most 400 postings per run. The site's
+and degree **only as stated in the text**, "" otherwise. At most 400 postings per run. A big
+backlog (2026-12-28: ~19,600 after big tech was opened up) is read by `aijobs/backlog.py` (user's
+wish: as fast as possible): one fetch, then chunks of 1,000 under the daily lock, each merged,
+committed and pushed; waits an hour at Claude's usage limit; log `~/Library/Logs/job-tracker/backlog.log`. The site's
 experience filter (「5 年以下」 / 「5 年及以上」 / 「未注明年限」, user's choice) reads the years from the yoe text in the browser
 (`yoeYears()` in `docs/ai/app.js`: the first "N 年", the lower end of a range).
 
