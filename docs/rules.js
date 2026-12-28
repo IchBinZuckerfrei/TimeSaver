@@ -20,7 +20,6 @@
       "实习（Fellowship、Residency、轮岗项目保留）",
       "硬性要求博士学位的岗位",
       "硬性要求 8 年及以上工作经验（按要求最低的学历路径算，「优先」不算）",
-      "大厂（Google、Microsoft、Amazon、Apple、字节跳动、TikTok、腾讯）的非 AI 岗位（你给的关注列表里的 AI 实验室和公司不受这条限制，岗位不必和 AI 相关）",
     ] },
   ];
   const TIMES = "截止时间只写日期、没写时区时：UNHCR 按日内瓦、AIIB 按北京时间、IWMI 按印度标准时间（IST），都算当天 23:59。";

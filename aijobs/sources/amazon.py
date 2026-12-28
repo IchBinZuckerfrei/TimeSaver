@@ -1,18 +1,16 @@
 """Amazon (incl. AWS) - amazon.jobs search JSON (search.json, up to 100 results a request).
 
-Amazon has well over 10,000 openings and the search pages no further than 10,000, so only the
-queries below are read (q=AI alone matches ~6,000, since most AWS descriptions mention it); their
-union holds every AI-titled role, and scraper/roles.py filters the titles. Each result carries the
-full description and qualifications."""
+Every opening is read (the user's rule since 2026-12-27: big tech is no longer limited to AI roles).
+The search pages no further than 10,000 results (~20,400 openings), so it is read one business
+category at a time (the business_category facet gives their slugs; the largest, aws, has ~6,600);
+a posting found in two categories is kept once. Each result carries the full description and
+qualifications."""
 import json
 
 from scraper.common import get, iso_date, job
 
 ORG = "Amazon"
 API = "https://www.amazon.jobs/en/search.json"
-QUERIES = ({"base_query": "AI"}, {"base_query": "machine learning"},
-           {"base_query": "", "category[]": "machine-learning-science"},
-           {"base_query": "", "category[]": "research-science"})
 PER_PAGE = 100
 
 
@@ -42,10 +40,23 @@ def _query(params: dict) -> list:
     return out
 
 
+def _categories() -> list:
+    """Business-category slugs from the search facets."""
+    d = get(API, params=[("base_query", ""), ("result_limit", 1), ("facets[]", "business_category")]).json()
+    facet = (d.get("facets") or {}).get("business_category_facet") or []
+    cats = [k for v in facet for k in (v.keys() if isinstance(v, dict) else [v])]
+    if not cats:
+        raise RuntimeError("amazon.jobs returned no business categories")
+    return cats
+
+
 def fetch():
     out, seen = [], set()
-    for params in QUERIES:
-        for p in _query(params):
+    for cat in _categories():
+        posts = _query({"base_query": "", "business_category[]": cat})
+        if len(posts) >= 10000:
+            print("Amazon: business category %s hit the 10,000-result cap; some postings are missed" % cat)
+        for p in posts:
             jid = p.get("id_icims") or p["id"]
             if jid in seen:
                 continue

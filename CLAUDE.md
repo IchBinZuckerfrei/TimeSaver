@@ -25,8 +25,8 @@ posting without counting a try).
 Where an org states a closing date but no time, its module may set `DEADLINE_TZ` (the user's rules:
 UNHCR → Geneva, AIIB → Beijing; a dict maps units: CGIAR's IWMI → IST); `run.zone_deadline` then sets `deadline_at` to 23:59 there and `deadline_assumed`.
 
-The site's second tab, 「Private Sector」 (AI roles at big tech, all roles at AI labs and the other
-watch-list companies; no software, ML or algorithm engineering, no HR), is `aijobs/` → `docs/ai/`; see `aijobs/CLAUDE.md`
+The site's second tab, 「Private Sector」 (all roles at big tech, AI labs and the other watch-list
+companies; no software, ML or algorithm engineering, no HR), is `aijobs/` → `docs/ai/`; see `aijobs/CLAUDE.md`
 (also for 「处理 AI 新岗位」). `scraper/daily.py` runs it via `aijobs.daily.update()` after its own
 commit.
 

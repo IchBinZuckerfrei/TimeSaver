@@ -36,7 +36,7 @@ const GROUPS = [
     "Typesafe", "Unconventional AI", "Wispr Flow"
   ]],
   ["AI 安全研究", ["METR"]],
-  ["科技大厂（只收 AI 岗位）", ["Google", "Microsoft", "Amazon", "Apple", "ByteDance", "TikTok", "Tencent"]],
+  ["科技大厂", ["Google", "Microsoft", "Amazon", "Apple", "ByteDance", "TikTok", "Tencent"]],
   ["其他科技公司", [
     "Anduril", "Applied Intuition", "Baba", "Canva", "ClickHouse", "Crusoe", "Databricks", "Deel",
     "Discord", "Erebor", "Fluidstack", "LatchBio", "Merge Labs", "NewLimit", "Notion", "Nscale",
@@ -426,7 +426,7 @@ function renderOrgs(sources) {
   const chip = o => {
     const bad = !sources[o].ok;
     const s = sources[o];
-    const tip = (ORG_ZH[o] || o) + (s.fetched ? ` · 招聘网站共 ${s.fetched} 个岗位，其中 AI 相关、非软件工程 ${s.count} 个` : "") +
+    const tip = (ORG_ZH[o] || o) + (s.fetched ? ` · 招聘网站共 ${s.fetched} 个岗位，按过滤规则保留 ${s.count} 个` : "") +
       (s.phd ? `，另有 ${s.phd} 个硬性要求博士学位的已排除` : "") +
       (bad ? " · 最近一次抓取失败：" + s.error : "");
     return `<button type="button" class="chip${bad ? " bad" : ""}" style="--h:${hue(o)}" data-org="${esc(o)}" aria-pressed="false"

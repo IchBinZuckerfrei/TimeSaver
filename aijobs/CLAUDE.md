@@ -16,9 +16,11 @@ companies, most a few lines over a board adapter; Sakana AI, Dream Labs, Fundame
 Labs and Ndea read their own server-rendered careers pages, doubleAI its site's JSON);
 METR (user's request, 2026-12-24) reads the same Lever board as `scraper/sources/metr.py`, so
 its postings are on both tabs (group 「AI 安全研究」 in `GROUPS`);
-`python3 -m aijobs.run openai apple` tests modules without writing files. Big tech
-(`roles.BIG_TECH`) keeps only postings naming AI; every watch-list company, AI or not, keeps all
-its postings (user's rule, 2026-12-22). New companies go in `GROUPS` (and, if renamed, `ORG_ZH`)
+`python3 -m aijobs.run openai apple` tests modules without writing files. Every company keeps all
+its postings (minus the rules below): the watch list since 2026-12-22 and big tech
+(`roles.BIG_TECH`) since 2026-12-27 (user's rules; before that big tech kept only postings naming
+AI, `roles.AI_ONLY`). Amazon is read one business category at a time (its search stops at 10,000),
+Apple across all teams (mostly Apple Retail). New companies go in `GROUPS` (and, if renamed, `ORG_ZH`)
 in `docs/ai/app.js`. Board slugs are often not the company name ("Gray Swan
 AI", "mistral.ai", "skildai-careers", Nscale's "nscaleoperationsukltd"): start from the company's
 careers page. Renamed or merged:

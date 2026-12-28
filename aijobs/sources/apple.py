@@ -1,8 +1,8 @@
-"""Apple - jobs.apple.com search pages, team "Machine Learning and AI" (MLAI, ~300 roles).
+"""Apple - jobs.apple.com search pages, every team (~6,800 openings, most of them Apple Retail;
+the user's rule since 2026-12-27: big tech is no longer limited to AI roles).
 
-The pages are server-rendered; window.__staticRouterHydrationData holds 20 results a page. Apple's
-other ~2,600 openings are mostly retail, hardware and operations, and the site's free-text search
-is not applied server-side, so only this team is read. describe() reads the same hydration JSON
+The pages are server-rendered; window.__staticRouterHydrationData holds 20 results a page.
+describe() reads the same hydration JSON
 on the details page (summary, description, responsibilities, qualifications, pay footer)."""
 import json
 import re
@@ -11,7 +11,6 @@ from scraper.common import get, html_text, iso_date, job
 
 ORG = "Apple"
 BASE = "https://jobs.apple.com/en-us/"
-TEAM = "machine-learning-and-ai-SFTWR-MCHLN"
 PER_PAGE = 20
 DATA = re.compile(r'__staticRouterHydrationData = JSON\.parse\((".*?")\);', re.S)
 
@@ -26,7 +25,7 @@ def _data(url: str, **params) -> dict:
 def fetch():
     out, seen, page, total = [], set(), 1, None
     while total is None or len(seen) < total:
-        d = _data(BASE + "search", team=TEAM, page=page)["search"]
+        d = _data(BASE + "search", page=page)["search"]
         total = d.get("totalRecords") or 0
         rows = d.get("searchResults") or []
         if not rows:

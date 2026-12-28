@@ -1,9 +1,8 @@
 """Which postings count as AI jobs, minus software engineering, and how they are grouped.
 
 aijobs/run.py calls select(org, jobs) on every source's fetch() result. A posting is kept when
-  - it is a watch-list company's posting (every company but BIG_TECH: AI labs, AI startups and
-    the other companies the user follows, all postings), or a big-tech posting naming AI in
-    the title or team (AI), and
+  - its company is not in AI_ONLY, or the posting names AI in the title or team (AI); since
+    2026-12-27 AI_ONLY is empty: big tech counts like the watch list (user's rule), and
   - it is not software engineering (is_swe): titles saying Software / SDE / SWE / Developer /
     Programmer, or another engineering role, except ML / AI / research engineering (ML_ENG) and
     customer-facing technical roles (SOLUTIONS_ENG), which get their own tracks; machine-learning
@@ -19,10 +18,12 @@ named in the title without the team names around it (role()).
 """
 import re
 
-# Big tech keeps only postings naming AI (AI, ORG_AI). Every other source is a company on the
-# user's watch list (AI labs, AI startups, other tech companies), and all its postings count
-# (user's rule), still minus software engineering, support functions, hardware and internships.
+# Every source's postings count, minus software engineering, support functions, hardware and
+# internships: the watch list's (AI labs, AI startups, other tech companies; user's rule) and, since
+# 2026-12-27, big tech's too (user's rule; until then AI_ONLY held them and kept only postings
+# naming AI, AI / ORG_AI).
 BIG_TECH = {"Google", "Microsoft", "Amazon", "Apple", "ByteDance", "TikTok", "Tencent"}
+AI_ONLY = set()  # orgs that keep only postings naming AI
 
 AI = re.compile(
     r"(?<![A-Za-z])(AI|ML(?!RO)|LLMs?|AGI|NLP|GenAI|AI/ML)(?![a-z])|"
@@ -224,7 +225,7 @@ def bare(text: str) -> str:
 
 
 def is_ai(org: str, j: dict) -> bool:
-    if org not in BIG_TECH:
+    if org not in AI_ONLY:
         return True
     text = j["title"] + "\n" + (j.get("unit") or "")
     return bool(AI.search(text) or ZH_AI.search(text) or (org in ORG_AI and ORG_AI[org].search(text)))
