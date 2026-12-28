@@ -1277,7 +1277,7 @@
    "fetched": 3531,
    "checked": "2026-12-28T21:01:58Z",
    "last_ok": "2026-12-28T21:01:58Z",
-   "phd": 49
+   "phd": 53
   },
   "Together AI": {
    "ok": true,
@@ -284933,7 +284933,7 @@
    "title_zh": "",
    "yoe": "",
    "summary": "",
-   "no_jd": false,
+   "no_jd": true,
    "degree": ""
   },
   {
@@ -285005,7 +285005,7 @@
    "title_zh": "",
    "yoe": "",
    "summary": "",
-   "no_jd": false,
+   "no_jd": true,
    "degree": ""
   },
   {
@@ -285101,7 +285101,7 @@
    "title_zh": "",
    "yoe": "",
    "summary": "",
-   "no_jd": false,
+   "no_jd": true,
    "degree": ""
   },
   {
@@ -285605,7 +285605,7 @@
    "title_zh": "",
    "yoe": "",
    "summary": "",
-   "no_jd": false,
+   "no_jd": true,
    "degree": ""
   },
   {
@@ -285749,7 +285749,7 @@
    "title_zh": "",
    "yoe": "",
    "summary": "",
-   "no_jd": false,
+   "no_jd": true,
    "degree": ""
   },
   {
@@ -285797,7 +285797,7 @@
    "title_zh": "",
    "yoe": "",
    "summary": "",
-   "no_jd": false,
+   "no_jd": true,
    "degree": ""
   },
   {
@@ -286133,7 +286133,7 @@
    "title_zh": "",
    "yoe": "",
    "summary": "",
-   "no_jd": false,
+   "no_jd": true,
    "degree": ""
   },
   {
@@ -287501,7 +287501,7 @@
    "title_zh": "",
    "yoe": "",
    "summary": "",
-   "no_jd": false,
+   "no_jd": true,
    "degree": ""
   },
   {
@@ -288221,7 +288221,7 @@
    "title_zh": "",
    "yoe": "",
    "summary": "",
-   "no_jd": false,
+   "no_jd": true,
    "degree": ""
   },
   {
@@ -316323,32 +316323,8 @@
    "salary": "",
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "名人直播运营经理 - TikTok LIVE AMS 营销",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "TikTok:7686715581380479237",
-   "org": "TikTok",
-   "title": "APAC Partnerships Strategy & Operations Manager (12-month contract) (Third-Party Associate)",
-   "url": "https://lifeattiktok.com/search/7686715581380479237",
-   "location": "Singapore",
-   "grade": "Third-party Associate",
-   "unit": "Marketing · Business development",
-   "posted": "2026-09-18",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-28T04:32:42Z",
-   "title_zh": "APAC合作伙伴战略与运营经理（12个月合同）（第三方助理）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上（直播运营、娱乐营销、咨询、艺人经纪或相关领域）",
+   "summary": "负责主导名人直播活动（如全球问答、首映、演唱会系列）的端到端运营，并搭建可复用的运营模型与执行标准。同时需优化峰值同时在线、独立观众和曝光等直播核心指标，并协调艺人方、代理机构及产品、流量等团队。",
    "no_jd": false,
    "degree": ""
   },
@@ -316372,79 +316348,7 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "项目经理 - 北欧与中欧（12 个月固定期限合同）",
    "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "TikTok:7686071491471984949",
-   "org": "TikTok",
-   "title": "Client Solutions Manager, Financial Services - Global Business Solutions - Hamburg",
-   "url": "https://lifeattiktok.com/search/7686071491471984949",
-   "location": "Hamburg",
-   "grade": "Regular",
-   "unit": "Sales · Sales",
-   "posted": "2026-09-16",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "other"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-28T04:32:42Z",
-   "title_zh": "Client Solutions Manager，金融服务 - 全球商业解决方案 - 汉堡",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "TikTok:7686071467244013877",
-   "org": "TikTok",
-   "title": "Client Solutions Manager, Financial Services- Global Business Solutions - Berlin - GBS",
-   "url": "https://lifeattiktok.com/search/7686071467244013877",
-   "location": "Berlin",
-   "grade": "Regular",
-   "unit": "Sales · Sales",
-   "posted": "2026-09-16",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "europe"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-28T04:32:42Z",
-   "title_zh": "Client Solutions Manager，金融服务 - 全球商业解决方案 - 柏林 - GBS",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "TikTok:7686070862281869621",
-   "org": "TikTok",
-   "title": "Client Solutions Manager, Financial Services- Global Business Solutions - Munich - GBS",
-   "url": "https://lifeattiktok.com/search/7686070862281869621",
-   "location": "Munich",
-   "grade": "Regular",
-   "unit": "Sales · Sales",
-   "posted": "2026-09-16",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "europe"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-28T04:32:42Z",
-   "title_zh": "Client Solutions Manager，金融服务 - 全球商业解决方案 - 慕尼黑 - GBS",
-   "yoe": "",
-   "summary": "",
+   "summary": "负责 Nordics 与中欧 GBS 团队的销售项目和运营流程优化，推动跨团队的端到端执行。同时输出项目进展报告，并与分析团队共同设计衡量指标与 ROI 评估。",
    "no_jd": false,
    "degree": ""
   },
@@ -316468,9 +316372,9 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "全球高级制裁合规法律顾问",
    "yoe": "",
-   "summary": "",
+   "summary": "负责全球制裁合规项目的持续完善与维护，重点覆盖美国、英国、欧盟、联合国及新加坡的制裁法规。作为团队主要法律顾问，为业务部门提供制裁相关法律意见，并开展合规风险评估与培训。",
    "no_jd": false,
-   "degree": ""
+   "degree": "法学学位或法律硕士（必需），且需具备普通法司法管辖区执业资格；美国法律博士（JD）优先"
   },
   {
    "id": "TikTok:7685692226129250565",
@@ -316492,9 +316396,9 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "创作者机构经理应届生 - TikTok LIVE 日本 - 2027 入职",
    "yoe": "",
-   "summary": "",
+   "summary": "负责拓展和维护 TikTok LIVE 日本地区的创作者经纪机构合作关系，识别并签约新的机构与艺人经纪公司。同时制定机构策略、编写操作手册与社区指南、组织培训，并负责 KPI 管理与数据分析。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士（应届或刚毕业，商科、市场营销、传播或相关专业，必需）"
   },
   {
    "id": "TikTok:7685678850177042741",
@@ -316516,9 +316420,9 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "高级公共政策经理，日本",
    "yoe": "",
-   "summary": "",
+   "summary": "负责研究日本相关立法与监管动态，制定面向政府的公共政策策略，并与政府部门（如数字厅、总务省、经济产业省）沟通协商。同时撰写向政府机构提交的报告与意见，并与法务、公关、信任与安全等团队协作。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士（公共政策、政治、法律或其他文科及相关专业，必需）"
   },
   {
    "id": "TikTok:7685462011490617605",
@@ -316540,9 +316444,9 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "风险经理，墨西哥 - 全球支付 - 全球支付",
    "yoe": "",
-   "summary": "",
+   "summary": "负责墨西哥实体（IFPE）的企业风险管理框架，涵盖运营、流动性、业务连续性及交易对手风险，并牵头制定获牌申请所需的风险政策。同时担任 CNBV 与 Banxico 的风险联络人，主持风险委员会并向董事会报告风险状况。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士或同等学历（金融、风险管理、经济、工程或相关专业，优先）；硕士更受青睐（优先）"
   },
   {
    "id": "TikTok:7685341854846814469",
@@ -316564,7 +316468,7 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "TikTok Shop 合作（代理）运营支持专员，TSP/CAP/TAP（第三方助理，日本）",
    "yoe": "",
-   "summary": "",
+   "summary": "负责处理合作机构的一线咨询，涵盖系统操作、达人招募、政策、合同、活动、直播及短视频等问题。协助线上线下培训与研讨会的筹备和协调，并负责数据收集、分机构绩效报表整理及跨团队行政支持。",
    "no_jd": false,
    "degree": ""
   },
@@ -316588,7 +316492,7 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "TikTok Shop 社交媒体内容与营销运营（第三方助理，日本）",
    "yoe": "",
-   "summary": "",
+   "summary": "负责官方 SNS 账号的短视频策划、拍摄、剪辑与文案制作，并管理发布排期与内容日历。监测帖子数据（播放、互动、粉丝增长），撰写周报和月报并据此优化内容，同时支持营销信息与素材整理。",
    "no_jd": false,
    "degree": ""
   },
@@ -316612,7 +316516,7 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "TikTok Shop 商家社区运营专员（MAI）（第三方助理，日本）",
    "yoe": "",
-   "summary": "",
+   "summary": "负责卖家社区（Lark）的日常运营，包括邀请活跃、新卖家入驻引导、帖子与公告管理，以及 Oncall 一线答复。处理卖家 GNE 与政策类咨询并升级跟进，协助卖家中心成长任务的配置与进度检查，同时支持活动通知与基础办公事务。",
    "no_jd": false,
    "degree": ""
   },
@@ -316635,8 +316539,8 @@
    "salary": "",
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "TikTok Shop 业务运营（BPO）专员（第三方助理，日本）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "1 年以上（使用 BI 工具进行数据分析的经验，必需）",
+   "summary": "负责收集与分析销售及收入相关数据，支持业务材料准备并提供团队日常行政支持。制作内部培训材料，并通过内部工具配置和发放面向卖家与达人的激励。",
    "no_jd": false,
    "degree": ""
   },
@@ -316660,153 +316564,9 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "全球高级制裁合规法律顾问",
    "yoe": "",
-   "summary": "",
+   "summary": "负责维护和完善 ByteDance 与 TikTok 全球制裁合规项目（重点为美、英、欧盟、联合国及新加坡制裁法规），并为各方提供制裁相关法律咨询。开展合规法律风险评估并制定整改计划，协助优化制裁筛查机制，参与内部调查并组织合规培训。",
    "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "TikTok:7684325336444537141",
-   "org": "TikTok",
-   "title": "Global Export Compliance Counsel",
-   "url": "https://lifeattiktok.com/search/7684325336444537141",
-   "location": "New York",
-   "grade": "Regular",
-   "unit": "Corporate Function / Support · Legal",
-   "posted": "2026-09-11",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "policy",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-28T04:32:42Z",
-   "title_zh": "全球出口合规法律顾问",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "TikTok:7684323910394595589",
-   "org": "TikTok",
-   "title": "Global Export Compliance Counsel",
-   "url": "https://lifeattiktok.com/search/7684323910394595589",
-   "location": "San Jose",
-   "grade": "Regular",
-   "unit": "Corporate Function / Support · Legal",
-   "posted": "2026-09-11",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "policy",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-28T04:32:42Z",
-   "title_zh": "全球出口合规法律顾问",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "TikTok:7684323865801853189",
-   "org": "TikTok",
-   "title": "Global Export Compliance Counsel",
-   "url": "https://lifeattiktok.com/search/7684323865801853189",
-   "location": "Washington D.C.",
-   "grade": "Regular",
-   "unit": "Corporate Function / Support · Legal",
-   "posted": "2026-09-11",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "policy",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-28T04:32:42Z",
-   "title_zh": "全球出口合规法律顾问",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "TikTok:7684267801532123397",
-   "org": "TikTok",
-   "title": "TikTok Shop - Head of Listing Quality - US",
-   "url": "https://lifeattiktok.com/search/7684267801532123397",
-   "location": "Seattle",
-   "grade": "Regular",
-   "unit": "Operations",
-   "posted": "2026-09-11",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-28T04:32:42Z",
-   "title_zh": "TikTok Shop - 商品详情质量负责人 - 美国",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "TikTok:7682746114823194933",
-   "org": "TikTok",
-   "title": "Brand Partnerships Manager, Commerce- Global Business Solutions - Hamburg - GBS",
-   "url": "https://lifeattiktok.com/search/7682746114823194933",
-   "location": "Hamburg",
-   "grade": "Regular",
-   "unit": "Sales · Sales",
-   "posted": "2026-09-07",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "other"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-28T04:32:42Z",
-   "title_zh": "品牌合作经理，电商 - 全球商业解决方案 - 汉堡 - GBS",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "TikTok:7682745199503935749",
-   "org": "TikTok",
-   "title": "Brand Partnerships Manager, Commerce - Global Business Solutions - Berlin - GBS",
-   "url": "https://lifeattiktok.com/search/7682745199503935749",
-   "location": "Berlin",
-   "grade": "Regular",
-   "unit": "Sales · Sales",
-   "posted": "2026-09-07",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "europe"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-28T04:32:42Z",
-   "title_zh": "品牌合作经理，电商 - 全球商业解决方案 - 柏林 - GBS",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
+   "degree": "法律学位或法律硕士，并具备普通法司法管辖区现行执业资格（必需）；美国 JD 优先"
   },
   {
    "id": "TikTok:7681138144419236101",
@@ -316828,9 +316588,9 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "内容质量与评估专员（应届毕业生）（尼泊尔语）- SMO - 2027 入职",
    "yoe": "",
-   "summary": "",
+   "summary": "负责为 LLM 训练与评估数据设计并迭代质量标准、判断规则和验收标准，审核数据输出并推动纠错闭环。同时处理复杂边缘案例，跟踪质量指标并与生产、产品、算法及政策团队协作。",
    "no_jd": false,
-   "degree": ""
+   "degree": "正在攻读或近期完成数据、统计、计算机、法律、语言学或社会科学等专业的学士学位（优先）"
   },
   {
    "id": "TikTok:7681137233690052869",
@@ -316852,7 +316612,7 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "内容质量专员 - 尼泊尔语",
    "yoe": "",
-   "summary": "",
+   "summary": "负责构建和迭代内容安全的核心黄金数据集（Golden Set），制定高风险案例的标准答案。同时分析高争议安全案例，将宏观政策转化为可执行的操作规程，并推动人工审核与 AI 模型拦截效果的双向提升。",
    "no_jd": false,
    "degree": ""
   },
@@ -316875,10 +316635,10 @@
    "salary": "",
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "本地商家运营经理 - TikTok Commerce",
-   "yoe": "",
-   "summary": "",
+   "yoe": "4+ 年相关经验（学士或以上）",
+   "summary": "负责中东本地市场商家的开发与入驻，制定并执行分阶段的商家经营与选品计划。同时以数据驱动管理订单、供给、内容营销和转化等核心指标，并协调类目、内容、营销、产品等团队推动商家成功。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士或以上（必需）"
   },
   {
    "id": "TikTok:7680858208105335093",
@@ -316900,9 +316660,9 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "内容质量与评估专员（应届毕业生）（意大利语 - SMO）- 2027 入职",
    "yoe": "",
-   "summary": "",
+   "summary": "负责设计并迭代意大利语 LLM 训练与评估数据的质量标准、判断规则和验收标准，审核数据输出并推动纠错闭环。同时处理复杂与模糊案例，跟踪质量指标并与生产、产品、算法及政策团队协作。",
    "no_jd": false,
-   "degree": ""
+   "degree": "正在攻读或近期完成数据、统计、计算机、法律、语言学或社会科学等专业的学士学位（优先）"
   },
   {
    "id": "TikTok:7680857606873958661",
@@ -316924,9 +316684,9 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "内容质量与评估专员（应届毕业生）（他加禄语 - SMO）- 2027 入职",
    "yoe": "",
-   "summary": "",
+   "summary": "负责设计并迭代他加禄语（Tagalog）LLM 训练与评估数据的质量标准、判断规则和验收标准，审核数据输出并推动纠错闭环。同时处理复杂与模糊案例，跟踪质量指标并与生产、产品、算法及政策团队协作。",
    "no_jd": false,
-   "degree": ""
+   "degree": "正在攻读或近期完成数据、统计、计算机、法律、语言学或社会科学等专业的学士学位（优先）"
   },
   {
    "id": "TikTok:7680857366220441909",
@@ -316948,9 +316708,9 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "内容质量与评估专员（应届毕业生）（德语 - SMO）- 2027 入职",
    "yoe": "",
-   "summary": "",
+   "summary": "负责设计并迭代德语 LLM 训练与评估数据的质量标准、判断规则和验收标准，审核数据输出并推动纠错闭环。同时处理复杂与模糊案例，跟踪质量指标并与生产、产品、算法及政策团队协作。",
    "no_jd": false,
-   "degree": ""
+   "degree": "正在攻读或近期完成数据、统计、计算机、法律、语言学或社会科学等专业的学士学位（优先）"
   },
   {
    "id": "TikTok:7680857095923484981",
@@ -316972,9 +316732,9 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "内容质量与评估专员（应届毕业生）（葡萄牙语 - SMO）- 2027 入职",
    "yoe": "",
-   "summary": "",
+   "summary": "负责设计并迭代葡萄牙语 LLM 训练与评估数据的质量标准、判断规则和验收标准，审核数据输出并推动纠错闭环。同时处理复杂与模糊案例，跟踪质量指标并与生产、产品、算法及政策团队协作。",
    "no_jd": false,
-   "degree": ""
+   "degree": "正在攻读或近期完成数据、统计、计算机、法律、语言学或社会科学等专业的学士学位（优先）"
   },
   {
    "id": "TikTok:7680856744387741957",
@@ -316996,9 +316756,9 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "内容质量与评估专员（应届毕业生）（法语 - SMO）- 2027 入职",
    "yoe": "",
-   "summary": "",
+   "summary": "负责设计并迭代法语 LLM 训练与评估数据的质量标准、判断规则和验收标准，审核数据输出并推动纠错闭环。同时处理复杂与模糊案例，跟踪质量指标并与生产、产品、算法及政策团队协作。",
    "no_jd": false,
-   "degree": ""
+   "degree": "正在攻读或近期完成数据、统计、计算机、法律、语言学或社会科学等专业的学士学位（优先）"
   },
   {
    "id": "TikTok:7680855252220528901",
@@ -317020,9 +316780,9 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "内容质量与评估专员（应届毕业生）（阿拉伯语 - SMO）- 2027 入职",
    "yoe": "",
-   "summary": "",
+   "summary": "负责设计并迭代阿拉伯语 LLM 训练与评估数据的质量标准、判断规则和验收标准，审核数据输出并推动纠错闭环。同时处理复杂与模糊案例，跟踪质量指标并与生产、产品、算法及政策团队协作。",
    "no_jd": false,
-   "degree": ""
+   "degree": "正在攻读或近期完成数据、统计、计算机、法律、语言学或社会科学等专业的学士学位（优先）"
   },
   {
    "id": "TikTok:7680840909927827717",
@@ -317044,7 +316804,7 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "内容质量专员 - 意大利语",
    "yoe": "",
-   "summary": "",
+   "summary": "负责构建和迭代内容安全黄金数据集（Golden Set），为平台安全政策、AI模型评估及全球执行团队提供高精度的标注标准。同时分析高风险案例，将宏观政策转化为可执行的标准操作规程，并与运营、算法、产品等团队协作提升人工审核与AI拦截效果。",
    "no_jd": false,
    "degree": ""
   },
@@ -317068,7 +316828,7 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "内容质量专员 - 德语",
    "yoe": "",
-   "summary": "",
+   "summary": "负责构建和迭代内容安全黄金数据集（Golden Set），为平台安全政策、AI模型评估及全球执行团队提供高精度的标注标准。同时分析高风险案例，将宏观政策转化为可执行的标准操作规程，并与运营、算法、产品等团队协作提升人工审核与AI拦截效果。",
    "no_jd": false,
    "degree": ""
   },
@@ -317092,7 +316852,7 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "内容质量专员 - 葡萄牙语",
    "yoe": "",
-   "summary": "",
+   "summary": "负责构建和迭代内容安全黄金数据集（Golden Set），为平台安全政策、AI模型评估及全球执行团队提供高精度的标注标准。同时分析高风险案例，将宏观政策转化为可执行的标准操作规程，并与运营、算法、产品等团队协作提升人工审核与AI拦截效果。",
    "no_jd": false,
    "degree": ""
   },
@@ -317116,7 +316876,7 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "内容质量与评估专员 - 西班牙语",
    "yoe": "",
-   "summary": "",
+   "summary": "负责执行全面的质量保证工作，包括详细审核、复杂根因分析（RCA）、监控项目KPI的质量表现与合规性。同时识别流程与指南中的趋势和风险，向中央项目团队提出改进建议，并持续优化工作流程、工具和评估方法。",
    "no_jd": false,
    "degree": ""
   },
@@ -317140,55 +316900,7 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "内容质量专员 - 西班牙语",
    "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "TikTok:7678243480835049733",
-   "org": "TikTok",
-   "title": "Client Solutions Manager, Fashion - Global Business Solutions - Munich - GBS",
-   "url": "https://lifeattiktok.com/search/7678243480835049733",
-   "location": "Munich",
-   "grade": "Regular",
-   "unit": "Sales · Sales",
-   "posted": "2026-08-26",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "europe"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-28T04:32:42Z",
-   "title_zh": "Client Solutions Manager，时尚 - 全球商业解决方案 - 慕尼黑 - GBS",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "TikTok:7677979686920603957",
-   "org": "TikTok",
-   "title": "Client Solutions Manager, Commerce - Global Business Solutions - Munich - GBS",
-   "url": "https://lifeattiktok.com/search/7677979686920603957",
-   "location": "Munich",
-   "grade": "Regular",
-   "unit": "Sales · Sales",
-   "posted": "2026-08-25",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "europe"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-28T04:32:42Z",
-   "title_zh": "Client Solutions Manager，电商 - 全球商业解决方案 - 慕尼黑 - GBS",
-   "yoe": "",
-   "summary": "",
+   "summary": "负责构建和迭代内容安全黄金数据集（Golden Set），为平台安全政策、AI模型评估及全球执行团队提供高精度的标注标准。同时分析高风险案例，将宏观政策转化为可执行的标准操作规程，并与运营、算法、产品等团队协作提升人工审核与AI拦截效果。",
    "no_jd": false,
    "degree": ""
   },
@@ -317212,33 +316924,9 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "活动经理应届生（TikTok LIVE 日本）- 2027 年入职",
    "yoe": "",
-   "summary": "",
+   "summary": "负责设计以内容为驱动的直播活动形式，整合内容规划、活动机制与资源协调，提升创作者的流量、互动和收入表现。同时负责活动的端到端策划、执行与推广，跟踪活动指标并开展复盘分析，并持续探索新的直播活动模式。",
    "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "TikTok:7675780415143332101",
-   "org": "TikTok",
-   "title": "EMEA Regional Crisis Manager",
-   "url": "https://lifeattiktok.com/search/7675780415143332101",
-   "location": "London",
-   "grade": "Regular",
-   "unit": "Corporate Function / Support",
-   "posted": "2026-08-19",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "europe"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-28T04:32:42Z",
-   "title_zh": "EMEA区域危机管理经理",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
+   "degree": "学士学位在读或近期毕业，专业为商科、市场营销、传播或相关学科（必需）"
   },
   {
    "id": "TikTok:7674946460887599413",
@@ -317260,7 +316948,7 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "活动经理 - 创作者教育方向 - TikTok LIVE 日本",
    "yoe": "",
-   "summary": "",
+   "summary": "基于创作者细分、内容洞察和业务目标，设计可规模化复制的直播活动策略与机制，以提升创作者的流量、互动和收入表现。同时负责端到端的活动策划、执行与推广，监控活动指标并进行复盘分析，并持续探索新的直播活动形式。",
    "no_jd": false,
    "degree": ""
   },
@@ -317284,33 +316972,9 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "内容经理 - 群组直播方向 - TikTok LIVE 日本",
    "yoe": "",
-   "summary": "",
+   "summary": "负责日本市场集团直播机构的入驻、业务启动与持续运营，推动优质机构稳定开播并实现商业化增长。通过内容策略、业务支持和标杆案例，提升集团直播供给规模、内容质量与变现效率，并对开播数和收入增长负责。",
    "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "TikTok:7673089687531063557",
-   "org": "TikTok",
-   "title": "TikTok LIVE Operations Manager (Japan)",
-   "url": "https://lifeattiktok.com/search/7673089687531063557",
-   "location": "Tokyo",
-   "grade": "Regular",
-   "unit": "Operations · Product ops",
-   "posted": "2026-08-12",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-28T04:32:42Z",
-   "title_zh": "TikTok 直播运营经理（日本）",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
+   "degree": "学士或以上（必需）"
   },
   {
    "id": "TikTok:7673020807694141749",
@@ -317331,34 +316995,10 @@
    "salary": "",
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "品牌活动项目经理 – TikTok Shop（第三方助理）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 年以上",
+   "summary": "负责 TikTok Shop 大型品牌营销活动的端到端策略与执行，涵盖流量获取、达人合作、补贴机制、选品规划与转化优化。同时搭建可复用的活动方法论与运营手册，并基于 GMV、ROI 等数据提出优化建议。",
    "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "TikTok:7672760052810909957",
-   "org": "TikTok",
-   "title": "Agency Partnership Manager - Scaled Growth, TikTok Japan",
-   "url": "https://lifeattiktok.com/search/7672760052810909957",
-   "location": "Tokyo",
-   "grade": "Regular",
-   "unit": "Sales",
-   "posted": "2026-08-11",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-28T04:32:42Z",
-   "title_zh": "代理商合作经理 - 规模化增长，TikTok 日本",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
+   "degree": "学士或以上，咨询、商科、电商、营销、金融或相关专业（必需）"
   },
   {
    "id": "TikTok:7672700048980723973",
@@ -317379,10 +317019,10 @@
    "salary": "",
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "TikTok Shop - 卖家与创作者自动化项目经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上",
+   "summary": "将卖家和达人的服务场景转化为可执行的 Skill 契约，明确智能体可处理的范围、可执行的操作及需要停止的边界，并与产品、工程团队共同定义工具层。负责通过受控实验上线并验证自动化能力，监控生产环境解决质量并推动跨市场扩展。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士或以上（必需）"
   },
   {
    "id": "TikTok:7672614207657855285",
@@ -317404,33 +317044,9 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "代理商管理应届生（TikTok LIVE - 泰国）- 2026 入职",
    "yoe": "",
-   "summary": "",
+   "summary": "负责为 TikTok LIVE 泰国市场寻找并签约优质创作者网络，制定增长计划并提供流量、营销等资源支持。同时开展创作者培训，参与直播生态活动以达成核心 KPI，并为创作者提供封禁与解封等政策和账号支持。",
    "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "TikTok:7670964087437822261",
-   "org": "TikTok",
-   "title": "E-Commerce Privacy Counsel",
-   "url": "https://lifeattiktok.com/search/7670964087437822261",
-   "location": "San Jose",
-   "grade": "Regular",
-   "unit": "Corporate Function / Support · Legal",
-   "posted": "2026-08-06",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "policy",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-28T04:32:42Z",
-   "title_zh": "电商隐私法律顾问",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
+   "degree": "正在攻读或近期完成市场营销或相关专业的学士学位（必需）"
   },
   {
    "id": "TikTok:7669988262778063157",
@@ -317452,9 +317068,9 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "首席信息安全官（CISO），墨西哥 - Global Payment",
    "yoe": "",
-   "summary": "",
+   "summary": "作为墨西哥实体 IFPE 的指定首席信息安全官，对网络安全与技术风险承担治理责任，并担任 CNBV、Banxico 及外部审计的主要联络人。负责制定并持续完善技术风险管理策略与控制框架，统筹监管检查与审计整改，并向董事会和高管层汇报风险。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士或同等学位，计算机科学、信息安全、系统/软件工程、电信或相关专业（优先）；硕士（优先）"
   },
   {
    "id": "TikTok:7669558287268563253",
@@ -317476,81 +317092,9 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "品类储备培训生（TikTok Shop - 电子产品、图书、硬品与虚拟商品）- 2027 届入职（MBA）",
    "yoe": "",
-   "summary": "",
+   "summary": "协助跟进 TikTok Shop 品类与品牌活动的执行，参与线上资源分配、商家沟通和营销规划。参与活动玩法设计与数据分析，协调内外部资源推动跨团队项目落地，并优化活动 SOP 流程。",
    "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "TikTok:7668697125723375925",
-   "org": "TikTok",
-   "title": "Client Solutions Manager (Beauty & Health Care) - Munich - GBS",
-   "url": "https://lifeattiktok.com/search/7668697125723375925",
-   "location": "Munich",
-   "grade": "Regular",
-   "unit": "Sales · Sales",
-   "posted": "2026-07-31",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "europe"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-28T04:32:42Z",
-   "title_zh": "Client Solutions Manager（美妆与医疗保健）- 慕尼黑 - GBS",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "TikTok:7668696895233968437",
-   "org": "TikTok",
-   "title": "Client Solutions Manager (Beauty & Health Care) - Hamburg - GBS",
-   "url": "https://lifeattiktok.com/search/7668696895233968437",
-   "location": "Hamburg",
-   "grade": "Regular",
-   "unit": "Sales · Sales",
-   "posted": "2026-07-31",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "other"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-28T04:32:42Z",
-   "title_zh": "Client Solutions Manager（美妆与医疗保健）- 汉堡 - GBS",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "TikTok:7668540520799144197",
-   "org": "TikTok",
-   "title": "TikTok Shop - Category Strategist Lead, Electronics (Thailand)",
-   "url": "https://lifeattiktok.com/search/7668540520799144197",
-   "location": "Bangkok",
-   "grade": "Regular",
-   "unit": "Operations · Commerce ops",
-   "posted": "2026-07-31",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-28T04:32:42Z",
-   "title_zh": "TikTok Shop - 品类策略负责人（电子产品，泰国）",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
+   "degree": "正在攻读或近期完成 MBA 学位（必需）"
   },
   {
    "id": "TikTok:7668351586914224437",
@@ -317571,10 +317115,10 @@
    "salary": "",
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "TikTok Shop - 数据科学家（EMEA）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 4 年数据分析和/或数据科学工作经验",
+   "summary": "独立为电商运营策略（商家策略、达人策略、业务表现与报告）开展数据分析，设计业务监控体系并解释业务波动。 与运营、产品及研发团队合作，评估 LTV 与增长策略，推动优化方案落地并跟进欧洲各市场的运营效果。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士或以上，专业为数学、统计学、计算机科学或数据科学（必需）"
   },
   {
    "id": "TikTok:7667632279388997941",
@@ -317596,9 +317140,9 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "高级内容设计经理，广告",
    "yoe": "",
-   "summary": "",
+   "summary": "领导内容设计团队，负责广告产品界面文案的质量与策略，管理项目资源并推动团队成员的成长与发展。 与产品、设计、用研、工程及本地化团队协作，制定内容设计流程与风格指南，确保产品文案体验符合 TikTok 标准。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士或同等实践经验（优先）"
   },
   {
    "id": "TikTok:7667400866737801477",
@@ -317619,58 +317163,10 @@
    "salary": "",
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "企业内控合伙人 - 电子商务（伦敦）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上内部控制、内部审计、风险管理、业务咨询或业务分析等相关工作经验（优先）",
+   "summary": "作为全球电商业务的内部控制业务伙伴，主导政策审查、内控评估与风险识别，并提出管理建议与流程优化方案。 运用数据分析工具持续监控风险，参与物流服务采购等重大项目的风险评估与流程监督。",
    "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "TikTok:7667066403480176949",
-   "org": "TikTok",
-   "title": "Partner Manager, Celebrities, Content Operations, TikTok Japan",
-   "url": "https://lifeattiktok.com/search/7667066403480176949",
-   "location": "Tokyo",
-   "grade": "Regular",
-   "unit": "Operations · User ops",
-   "posted": "2026-07-27",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-28T04:32:42Z",
-   "title_zh": "合作伙伴经理，名人、内容运营，TikTok Japan",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "TikTok:7666082367443290373",
-   "org": "TikTok",
-   "title": "TikTok Shop - Head of Content Governance",
-   "url": "https://lifeattiktok.com/search/7666082367443290373",
-   "location": "San Jose",
-   "grade": "Regular",
-   "unit": "Operations",
-   "posted": "2026-07-24",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "policy",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-28T04:32:42Z",
-   "title_zh": "TikTok Shop - 内容治理负责人",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
+   "degree": "学士或以上（必需）"
   },
   {
    "id": "TikTok:7665601179846625541",
@@ -317691,56 +317187,8 @@
    "salary": "",
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "创作者项目专员 - TikTok Shop - 德国（第三方专员）",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "TikTok:7665132576701647157",
-   "org": "TikTok",
-   "title": "Strategic Operations Lead, Monetization",
-   "url": "https://lifeattiktok.com/search/7665132576701647157",
-   "location": "San Jose",
-   "grade": "Regular",
-   "unit": "Product · Commercial product (ads)",
-   "posted": "2026-07-21",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-28T04:32:42Z",
-   "title_zh": "战略运营负责人，变现",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "TikTok:7664665276139964725",
-   "org": "TikTok",
-   "title": "TikTok Shop - Carrier Performance Manager",
-   "url": "https://lifeattiktok.com/search/7664665276139964725",
-   "location": "Seattle",
-   "grade": "Regular",
-   "unit": "Operations",
-   "posted": "2026-07-20",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-28T04:32:42Z",
-   "title_zh": "TikTok Shop - 承运商履约表现经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 2 年（电商、创作者运营、项目管理、客户服务或相关领域）",
+   "summary": "作为德国创作者社群的日常联络人，回答创作者问题，及时同步应用功能、促销活动及品牌日等信息。 制作教育性演示与网络研讨会，协助处理创作者工单并引导合规操作，同时进行简单数据分析以制作畅销品海报。",
    "no_jd": false,
    "degree": ""
   },
@@ -317763,56 +317211,8 @@
    "salary": "",
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "TikTok Shop - 家居生活客户经理（会普通话）",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "TikTok:7662425531761363253",
-   "org": "TikTok",
-   "title": "TikTok Shop - Home and Living Key Account Manager",
-   "url": "https://lifeattiktok.com/search/7662425531761363253",
-   "location": "Paris",
-   "grade": "Regular",
-   "unit": "Operations",
-   "posted": "2026-07-14",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "europe"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-28T04:32:42Z",
-   "title_zh": "TikTok Shop - 家居生活大客户经理",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "TikTok:7660922224337553669",
-   "org": "TikTok",
-   "title": "Product Operation Manager - Trust and Safety",
-   "url": "https://lifeattiktok.com/search/7660922224337553669",
-   "location": "Singapore",
-   "grade": "Regular",
-   "unit": "Product",
-   "posted": "2026-07-10",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "product",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-28T04:32:42Z",
-   "title_zh": "产品运营经理 - 信任与安全",
-   "yoe": "",
-   "summary": "",
+   "yoe": "1 年以上相关工作经验（商务拓展/销售/客户管理/新商家或用户获取等领域）",
+   "summary": "负责家居与生活品类在 TikTok Shop 的商家拓展与入驻，识别潜在合作伙伴并制定其中长期账户计划。同时负责品类地图梳理、类目结构与路线图规划，以及长尾商家管理和品类表现维护。",
    "no_jd": false,
    "degree": ""
   },
@@ -317836,7 +317236,7 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "OGS 专员－LMO－新加坡－日语",
    "yoe": "",
-   "summary": "",
+   "summary": "负责将政策转化为一线及外包团队可执行的操作流程、指引和 SOP，并管理运营知识库与政策更新流程。同时通过质量指标、升级与申诉数据发现执行差距，并向政策团队反馈。",
    "no_jd": false,
    "degree": ""
   },
@@ -317859,8 +317259,8 @@
    "salary": "",
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "TikTok Shop - 品类经理 - 食品饮料",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上电商业务经验",
+   "summary": "负责美国食品饮料品类的企业级商家拓展与孵化，推动品类营收增长。为商家提供内容、运营、达人、物流等咨询式解决方案，并协调跨部门资源。",
    "no_jd": false,
    "degree": ""
   },
@@ -317883,8 +317283,8 @@
    "salary": "",
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "TikTok Shop - 品类经理 - 护肤",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上电商业务经验",
+   "summary": "负责美国护肤品类的企业级商家拓展与孵化，推动品类营收增长。为商家提供内容、运营、达人、物流等咨询式解决方案，并协调跨部门资源。",
    "no_jd": false,
    "degree": ""
   },
@@ -317907,10 +317307,10 @@
    "salary": "",
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "营销活动变现专员 – TikTok Shop（第三方助理）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上（电商、变现、增长策略、效果营销、广告业务、收入运营、咨询或相关互联网业务领域）",
+   "summary": "负责英国平台大促活动的变现策略与执行，包括 ShopAds 套餐和 BAP 等项目，并建立预算管理与 ROI 衡量框架。同时制定商家分层、价值主张与 GTM 方案，并协调多部门推动落地。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士或以上（商业、经济、市场营销、金融、工程、数据或相关专业）（必需）"
   },
   {
    "id": "TikTok:7659760821653178677",
@@ -317932,9 +317332,9 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "安全模型数据质量保证分析师 - 芬兰语（第三方助理）",
    "yoe": "",
-   "summary": "",
+   "summary": "负责芬兰语安全数据标注的日常质量检查与审核，监控标注员质量分数并进行根因分析。同时负责指引本地化、培训设计与数据报告，确保项目按时上线。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士或同等学历/经验（必需）"
   },
   {
    "id": "TikTok:7659760373558495541",
@@ -317956,9 +317356,9 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "安全模型数据质量保证分析师 - 斯瓦希里语（第三方助理）",
    "yoe": "",
-   "summary": "",
+   "summary": "负责斯瓦希里语安全数据标注的日常质量检查与审核，监控标注员质量分数并进行根因分析。同时负责指引本地化、培训设计与数据报告，确保项目按时上线。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士或同等学历/经验（必需）"
   },
   {
    "id": "TikTok:7658143671682648373",
@@ -317980,7 +317380,7 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "TikTok Shop - 业务管理经理",
    "yoe": "",
-   "summary": "",
+   "summary": "负责分析德国及欧洲卖家获取渠道与品类动态，识别高潜力卖家群体并制定 BD 优先级。同时设计卖家激励与拓展项目，执行线上线下活动，并搭建指标看板追踪效果。",
    "no_jd": false,
    "degree": ""
   },
@@ -318004,9 +317404,9 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "安全模型数据质量保证分析师 - 波兰语（第三方助理）",
    "yoe": "",
-   "summary": "",
+   "summary": "负责波兰语市场的内容安全数据质量保障工作，包括质量检查、升级问题处理、评估员质量分数监控及根因分析。同时负责指南本地化、新员工培训、产品知识测试，并编制和校验数据报告。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士或同等学历/经验（必需）"
   },
   {
    "id": "TikTok:7658084113788029189",
@@ -318028,9 +317428,9 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "安全模型数据质量保证分析师 - 希腊语（第三方助理）",
    "yoe": "",
-   "summary": "",
+   "summary": "负责希腊语市场的内容安全数据质量保障工作，包括质量检查、升级问题处理、评估员质量分数监控及根因分析。同时负责指南本地化、新员工培训、产品知识测试，并编制和校验数据报告。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士或同等学历/经验（必需）"
   },
   {
    "id": "TikTok:7658083774370990341",
@@ -318052,9 +317452,9 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "安全模型数据质量保证分析师 - 捷克语（第三方助理）",
    "yoe": "",
-   "summary": "",
+   "summary": "负责捷克语市场的内容安全数据质量保障工作，包括质量检查、升级问题处理、评估员质量分数监控及根因分析。同时负责指南本地化、新员工培训、产品知识测试，并编制和校验数据报告。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士或同等学历/经验（必需）"
   },
   {
    "id": "TikTok:7658082636226431237",
@@ -318076,9 +317476,9 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "安全模型数据质量保证分析师 - 匈牙利语（第三方助理）",
    "yoe": "",
-   "summary": "",
+   "summary": "负责匈牙利语市场的内容安全数据质量保障工作，包括质量检查、升级问题处理、评估员质量分数监控及根因分析。同时负责指南本地化、新员工培训、产品知识测试，并编制和校验数据报告。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士或同等学历/经验（必需）"
   },
   {
    "id": "TikTok:7658081425876699397",
@@ -318100,9 +317500,9 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "安全模型数据质量保证分析师 - 库尔德语（第三方助理）",
    "yoe": "",
-   "summary": "",
+   "summary": "负责库尔德语市场的内容安全数据质量保障工作，包括质量检查、升级问题处理、评估员质量分数监控及根因分析。同时负责指南本地化、新员工培训、产品知识测试，并编制和校验数据报告。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士或同等学历/经验（必需）"
   },
   {
    "id": "TikTok:7658044127750834437",
@@ -318124,9 +317524,9 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "安全模型数据质量保证分析师 - 英语（第三方助理）",
    "yoe": "",
-   "summary": "",
+   "summary": "负责英语市场的内容安全数据质量保障工作，包括质量检查、升级问题处理、评估员质量分数监控及根因分析。同时负责指南本地化、新员工培训、产品知识测试，并编制和校验数据报告。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士或同等学历/经验（必需）"
   },
   {
    "id": "TikTok:7658042187573577989",
@@ -318148,9 +317548,9 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "安全模型数据质量保证分析师 - 丹麦语（第三方助理）",
    "yoe": "",
-   "summary": "",
+   "summary": "负责丹麦语市场的内容安全数据质量保障工作，包括质量检查、升级问题处理、评估员质量分数监控及根因分析。同时负责指南本地化、新员工培训、产品知识测试，并编制和校验数据报告。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士或同等学历/经验（必需）"
   },
   {
    "id": "TikTok:7657950743195273525",
@@ -318171,10 +317571,10 @@
    "salary": "",
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "内容生态运营经理 - TikTok LIVE - 伊斯坦布尔（土耳其语）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 3 年",
+   "summary": "负责土耳其市场的直播内容生态运营，制定内容与创作者运营策略，识别、招募并培养本地创作者，统筹线上线下活动。同时依托数据洞察识别内容机会、优化运营方案，推动创作者规模与收入增长。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士及以上（必需）"
   },
   {
    "id": "TikTok:7656783664159967493",
@@ -318195,10 +317595,10 @@
    "salary": "",
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "平台活动商品经理 – TikTok Shop（第三方助理）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 1 年",
+   "summary": "负责英国及爱尔兰平台大促（如 mega 及发薪日活动）的选品策略与商家激励方案制定，并通过补贴 A/B 测试优化补贴投入产出比。同时统筹商家招募与跨团队协作，推动 GMV、转化率与客单价增长。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士及以上（必需）；优先市场营销、工商管理、数据分析、统计或经济等相关专业"
   },
   {
    "id": "TikTok:7656665525057194293",
@@ -318219,10 +317619,10 @@
    "salary": "",
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "平台活动项目经理 – TikTok Shop（第三方助理）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 3 年",
+   "summary": "负责英国及爱尔兰平台大型促销活动的端到端策略与执行，包括时间线、执行里程碑、风险管理及预算与损益（P&L）管理。同时开展绩效与趋势分析，协调跨部门团队，推动 GMV 与投资回报率增长。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士及以上（必需）；优先商科、经济、电子商务、市场营销、传播等相关专业"
   },
   {
    "id": "TikTok:7655032453191043381",
@@ -318243,8 +317643,8 @@
    "salary": "",
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "TikTok Shop - 品类经理，个人护理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上（优先，电商业务经验）",
+   "summary": "负责拓展和孵化商家，推动品类增长，并带动美国电商业务的营收增长。 以顾问式服务为卖家提供内容、运营、达人、联盟、商品陈列和物流等解决方案，并同步平台新品与促销机会。",
    "no_jd": false,
    "degree": ""
   },
@@ -318267,10 +317667,10 @@
    "salary": "",
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "政策质量与执行团队负责人 - 新加坡",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 2 年团队管理经验",
+   "summary": "负责管理多个工作流的质量表现，推动持续改进，确保效率与质量目标达成，并领导质量团队的日常运营与人才发展。 与内外部利益相关方对齐质量预期，识别并缓解运营风险，保障交付稳定。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士或以上（必需）"
   },
   {
    "id": "TikTok:7652753589068728629",
@@ -318292,79 +317692,7 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "TikTok Shop - 品类经理，个人护理与生活",
    "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "TikTok:7652201138691459381",
-   "org": "TikTok",
-   "title": "Global Commercial Partnership Solutions Specialist, GMPT, TikTok Korea",
-   "url": "https://lifeattiktok.com/search/7652201138691459381",
-   "location": "Seoul",
-   "grade": "Regular",
-   "unit": "Operations",
-   "posted": "2026-06-17",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-28T04:32:42Z",
-   "title_zh": "全球商务合作解决方案专员，GMPT，TikTok 韩国",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "TikTok:7651795514150734085",
-   "org": "TikTok",
-   "title": "TikTok Shop - Experienced Project Manager, Fulfillment Center",
-   "url": "https://lifeattiktok.com/search/7651795514150734085",
-   "location": "Fontana",
-   "grade": "Regular",
-   "unit": "Operations",
-   "posted": "2026-06-16",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "product",
-   "kind": "",
-   "regions": [
-    "other"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-28T04:32:42Z",
-   "title_zh": "TikTok Shop - 资深项目经理，履约中心",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "TikTok:7650414309629528325",
-   "org": "TikTok",
-   "title": "Client Solutions Manager, Conglomerate and Emerging Vertical",
-   "url": "https://lifeattiktok.com/search/7650414309629528325",
-   "location": "Bangkok",
-   "grade": "Regular",
-   "unit": "Sales · Sales",
-   "posted": "2026-06-12",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-28T04:32:42Z",
-   "title_zh": "Client Solutions Manager，综合企业与新兴垂直领域",
-   "yoe": "",
-   "summary": "",
+   "summary": "负责拓展和孵化商家，推动品类增长，并带动美国电商业务的营收增长。 以顾问式服务为卖家提供内容、运营、达人、联盟、商品陈列和物流等解决方案，并同步平台新品与促销机会。",
    "no_jd": false,
    "degree": ""
   },
@@ -318388,9 +317716,9 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "TikTok Shop - 内容审核人力管理项目经理",
    "yoe": "",
-   "summary": "",
+   "summary": "负责为 BPO 站点制定人力规划与劳动力管理，包括业务量与人力预测、容量模型搭建及排班，确保达成 SLA 目标。 监控站点运营表现，优化 WFM 流程与工具，并协调版主团队、产品与运营等利益相关方的支持计划。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士学位或同等学历/经验（必需）"
   },
   {
    "id": "TikTok:7647599502486735109",
@@ -318411,10 +317739,10 @@
    "salary": "",
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "TikTok Shop - S&OP经理，CBT",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 3 年相关经验（生产计划、需求计划、供应计划、S&OP 或供应链运营）",
+   "summary": "负责 TikTok 运输业务的 S&OP 管理，基于历史数据、业务目标和促销计划做短中长期业务量预测，并向内外部利益相关方同步预测结果。 与网络规划、仓储运营及营销团队对齐产能与促销排期，持续监控预测准确率并制定应急预案。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士或以上（必需），优先供应链、物流、数据分析、统计或相关专业"
   },
   {
    "id": "TikTok:7647018049850607925",
@@ -318436,57 +317764,9 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "运营专员（红队评估）– TikTok Safety Products",
    "yoe": "",
-   "summary": "",
+   "summary": "负责制定并优化风险评估框架、工作流程与 SOP，推动风险分类体系演进，并通过主动威胁狩猎和深入调查输出风险评估报告。 负责设计与优化 AI 驱动的风险评估工作流（包括提示词设计与人机协同框架），并与工程、机器学习团队合作推进风险评估平台。",
    "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "TikTok:7642653059721742597",
-   "org": "TikTok",
-   "title": "TikTok Shop - Agency Partnership Manager",
-   "url": "https://lifeattiktok.com/search/7642653059721742597",
-   "location": "Munich",
-   "grade": "Regular",
-   "unit": "Operations",
-   "posted": "2026-05-22",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "europe"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-28T04:32:42Z",
-   "title_zh": "TikTok Shop - 机构合作经理",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "TikTok:7642458564099344693",
-   "org": "TikTok",
-   "title": "TikTok Local Services - Governance Lead",
-   "url": "https://lifeattiktok.com/search/7642458564099344693",
-   "location": "Los Angeles",
-   "grade": "Regular",
-   "unit": "Operations",
-   "posted": "2026-05-21",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "policy",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-28T04:32:42Z",
-   "title_zh": "TikTok 本地服务 - 治理负责人",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
+   "degree": "学士或以上，专业为计算机科学、信息安全、风险管理或相关领域（必需）"
   },
   {
    "id": "TikTok:7641311351277979957",
@@ -318507,32 +317787,8 @@
    "salary": "",
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "TikTok Shop - 达人经理，健康",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "TikTok:7639006319282751749",
-   "org": "TikTok",
-   "title": "Commercial Partnerships and Creative Lead, Thailand",
-   "url": "https://lifeattiktok.com/search/7639006319282751749",
-   "location": "Bangkok",
-   "grade": "Regular",
-   "unit": "Operations",
-   "posted": "2026-05-12",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-28T04:32:42Z",
-   "title_zh": "商务合作与创意负责人，泰国",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上电商行业经验",
+   "summary": "负责健康品类创作者生态的增长策略，聚焦 GMV 和创作者渗透率提升，并管理创作者与代理机构的合作关系。同时推进创作者孵化、教育与商家匹配效率优化，并与品类、产品和运营团队协作落地。",
    "no_jd": false,
    "degree": ""
   },
@@ -318555,10 +317811,10 @@
    "salary": "",
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "POI 运营经理 – TikTok Local Services",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上（互联网公司产品运营、策略、运营管理或相关岗位）",
+   "summary": "负责丰富海外兴趣点（POI）的旅游信息，包括景点亮点、导览地图和子景点等，并对数据丰富度和下游使用指标负责。同时制定数据标准与质量评估体系，协同算法与标注团队优化数据生产，并推动 C 端内容和商户详情页转化。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上（必需）"
   },
   {
    "id": "TikTok:7637294742291843381",
@@ -318580,9 +317836,9 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "搜索运营质量保证分析师 - 阿拉伯语（第三方助理）",
    "yoe": "",
-   "summary": "",
+   "summary": "负责阿拉伯语市场搜索运营的质量检查，包括每日审核、错误分析与反馈，并监控评估员的质量分数。同时负责指南本地化、培训安排、数据报表制作，以及与研发和产品团队协作确保项目按时上线。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士或同等学历/经验（必需）"
   },
   {
    "id": "TikTok:7637294742288746805",
@@ -318604,9 +317860,9 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "搜索运营质量保证分析师 - 西班牙语（第三方助理）",
    "yoe": "",
-   "summary": "",
+   "summary": "负责西班牙语市场搜索运营的质量检查，包括每日审核、错误分析与反馈，并监控评估员的质量分数。同时负责指南本地化、培训安排、数据报表制作，以及与研发和产品团队协作确保项目按时上线。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士或同等学历/经验（必需）"
   },
   {
    "id": "TikTok:7634338498565409077",
@@ -318628,9 +317884,9 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "TikTok Shop - 履约中心运营专员（商家支持）",
    "yoe": "",
-   "summary": "",
+   "summary": "负责美国中西部、东南部及南部地区履约中心的入库与出库异常日常处理，协调第三方物流合作伙伴与内部团队，在 SLA 时限内解决商户和物流问题。同时优化操作 SOP，监控站点退货滞留与服务指标，并进行现场日常督导。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士及以上（必需）"
   },
   {
    "id": "TikTok:7633320437431224629",
@@ -318652,7 +317908,7 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "质量保证专员 - 安全模型运营",
    "yoe": "",
-   "summary": "",
+   "summary": "负责安全模型运营团队的质量保证工作，包括详细复核、复杂根因分析（RCA）、每日审核与错误反馈，以确保标注准确性和一致性。同时组织校准会议、传达政策更新、制作绩效报告，并参与培训计划设计与队列审核。",
    "no_jd": false,
    "degree": ""
   },
@@ -318675,10 +317931,10 @@
    "salary": "",
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "技术项目经理（分销合作）- TikTok",
-   "yoe": "",
-   "summary": "",
+   "yoe": "1 年以上（科技、电信、OEM 或消费电子行业的项目管理经验）",
+   "summary": "负责分销合作项目的技术项目管理，推动复杂的国际化项目端到端交付并按期完成。将业务与合作方需求转化为技术需求，并与用户增长、产品、工程、法务和运营等团队协作推进合作计划落地。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士或以上（必需）"
   },
   {
    "id": "TikTok:7633274699388291333",
@@ -318700,7 +317956,7 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "TikTok Shop - 品类经理/高级经理（二手与奥莱）- 日本",
    "yoe": "",
-   "summary": "",
+   "summary": "负责日本二手及奥特莱斯品类的长期战略与损益（P&L），拓展并培育二手商家、品牌、分销商等合作伙伴。推动直播、拍卖及短视频等运营能力落地，并统筹跨部门项目以应对监管与政策变化。",
    "no_jd": false,
    "degree": ""
   },
@@ -318724,7 +317980,7 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "高级项目经理 - 广告变现产品与技术",
    "yoe": "",
-   "summary": "",
+   "summary": "负责支持 TikTok 变现业务的战略规划，并统筹重点项目的有序执行，包括厘清模糊问题的范围、设计详细项目计划。另需与高层及跨部门利益相关方沟通协作，并推动团队流程与效率的持续改进。",
    "no_jd": false,
    "degree": ""
   },
@@ -318747,10 +318003,10 @@
    "salary": "",
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "安全质量保证分析师 - 高棉语",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 1 年质量保证分析师工作经验（优先项）",
+   "summary": "负责每日审核内部系统的标注结果，分析错误并向相关团队反馈，同时与培训团队统一对质检与标注员的政策理解。另需管理 Khmer 语内容的产能与准确率，指导新人并组织质量会议。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士或同等学历/经验（必需）；更高学位（优先）"
   },
   {
    "id": "TikTok:7631867908964059445",
@@ -318772,9 +318028,9 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "风险策略产品负责人 - TikTok BRIC 直播生态安全 - 新加坡",
    "yoe": "",
-   "summary": "",
+   "summary": "负责 TikTok LIVE 内容生态的风险策略，通过分析用户行为、内容与反馈数据，识别风险模式与欺诈团伙并设计自动化对抗策略。同时与技术、业务及算法团队协作，建设可规模化的风险控制产品并对成效负责。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士或以上（必需）；计算机科学、信息安全、统计、数学或相关专业（优先）"
   },
   {
    "id": "TikTok:7626315180515707189",
@@ -318796,9 +318052,9 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "SRE 技术负责人 - 云基础设施",
    "yoe": "",
-   "summary": "",
+   "summary": "带领并培养一支负责构建与运维可扩展、高可靠基础设施平台的工程师团队，同时保持动手实践。负责超大规模集群运维平台、自动化运维与智能运维的技术架构优化，并推动跨团队协作与创新。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机科学或涉及软件开发、系统工程的相关技术领域学士/硕士（必需）"
   },
   {
    "id": "TikTok:7621344326480808197",
@@ -318819,8 +318075,8 @@
    "salary": "",
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "TikTok Shop - 品类经理，奢侈品转售",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上电商业务经验（高度优先）",
+   "summary": "负责招募、孵化并管理企业商家合作伙伴，推动所负责品类的营收与 GMV 增长。通过跨部门协作为商家提供内容、运营、达人及物流等解决方案，并向活跃卖家同步平台产品与促销机会。",
    "no_jd": false,
    "degree": ""
   },
@@ -318844,9 +318100,9 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "社区运营专员 - EU-CAI - 讲德语/西班牙语/意大利语/法语 -（第三方助理）",
    "yoe": "",
-   "summary": "",
+   "summary": "负责欧盟地区 TikTok Shop 达人社群的日常运营，招募并转化潜在达人，通过 WhatsApp 等私域渠道完成入驻与数据收集。另需设计分层管理与激励方案推动达人升级，发布创作素材并收集本地反馈。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士或以上（必需）"
   },
   {
    "id": "TikTok:7618554288378775813",
@@ -318868,9 +318124,9 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "搜索运营专员 - 意大利语（第三方助理）",
    "yoe": "",
-   "summary": "",
+   "summary": "负责搜索功能的内容运营与策略优化，确保产能与准确率达标，并对搜索质量进行定期评估、提出政策改进建议。另需开展政策与 SOP 培训，跟踪搜索趋势与算法变化并调整搜索表现。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士及以上或同等学历（优先）"
   },
   {
    "id": "TikTok:7618554103302441221",
@@ -318892,9 +318148,9 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "搜索运营专员 - 法语（第三方助理）",
    "yoe": "",
-   "summary": "",
+   "summary": "负责搜索功能的内容运营与策略优化，确保产能与准确率达标，并对搜索质量进行定期评估、提出政策改进建议。另需开展政策与 SOP 培训，跟踪搜索趋势与算法变化并调整搜索表现。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士及以上或同等学历（优先）"
   },
   {
    "id": "TikTok:7617712718967736581",
@@ -318916,7 +318172,7 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "新业务与卖家增长专员 - TikTok Shop - 都柏林（第三方助理）",
    "yoe": "",
-   "summary": "",
+   "summary": "负责开拓并筛选爱尔兰的潜在商家，通过邮件、电话和社交渠道进行外呼与初次沟通，并完成商家入驻与账户激活。后续协助这些商家在平台上提升 GMV，并与内部团队协作达成目标。",
    "no_jd": false,
    "degree": ""
   },
@@ -318940,9 +318196,9 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "多品类储备培训生（TikTok Shop 日本）- 2027 届入职（学士/硕士）",
    "yoe": "",
-   "summary": "",
+   "summary": "负责日本市场多行业（快消、3C、家居生活等）品类的长期策略与损益，并招募、开发平台商家伙伴。另需推动商家借助直播与短视频增长，并主导品类内的营销活动、产品发布等项目。",
    "no_jd": false,
-   "degree": ""
+   "degree": "大学本科或研究生在读，2027 年毕业（必需）"
   },
   {
    "id": "TikTok:7611432597465368885",
@@ -318964,9 +318220,9 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "大客户孵化经理应届生（TikTok Shop 日本）- 2027 入职（学士/硕士）",
    "yoe": "",
-   "summary": "",
+   "summary": "负责针对中小卖家的大规模账户孵化管理，通过电话、即时通讯和卖家社区等渠道处理问题、升级事项并开展卖家教育。需要设计可规模化的方案来提升中小卖家在 TikTok 电商上的表现，并分析卖家群体与问题根因，为产品和流程改进提供输入。",
    "no_jd": false,
-   "degree": ""
+   "degree": "大学本科或研究生在读，2027 年毕业（必需）"
   },
   {
    "id": "TikTok:7608135312065792309",
@@ -318987,10 +318243,10 @@
    "salary": "",
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "日本体育内容创作经理，内容运营 - TikTok Japan",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上（人才管理、创作者管理、合作伙伴管理或相关领域）",
+   "summary": "为体育和新闻类创作者提供一对一或多对多的培训与支持，包括内容审核和成长规划，并负责运营 NPB、J.League 等俱乐部、经纪机构和媒体的合作关系。同时负责运营顶级运动员和记者创作者的入驻与日常账号咨询，并基于数据优化创作者成长策略。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士或同等实践经验（必需）"
   },
   {
    "id": "TikTok:7607492493479446837",
@@ -319012,7 +318268,7 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "TikTok Shop - 电子/3C客户经理（巴黎）",
    "yoe": "",
-   "summary": "",
+   "summary": "负责在法国开拓并入驻电子产品类（3C）高潜力商家，设计其成长计划并对 GMV 和收入目标负责。同时分析电子产品市场趋势，并牵头推动电子品类生态相关的内部项目。",
    "no_jd": false,
    "degree": ""
   },
@@ -319036,9 +318292,9 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "搜索运营质量保证分析师 - 意大利语（第三方助理）",
    "yoe": "",
-   "summary": "",
+   "summary": "负责意大利语市场搜索运营的质量检查、审核与错误分析，监控评估员质量分数并组织根因分析。同时负责指南本地化、培训新员工，并编制项目数据报告。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士学位或同等学历/经验（必需）"
   },
   {
    "id": "TikTok:7605644041384298805",
@@ -319060,9 +318316,9 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "搜索运营质量保证分析师 - 法语（第三方助理）",
    "yoe": "",
-   "summary": "",
+   "summary": "负责法语市场搜索运营的质量检查、每日审核与错误分析，监控评估员质量分数并组织根因分析。同时负责指南本地化、新员工培训，并编制项目数据报告。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士学位或同等学历/经验（必需）"
   },
   {
    "id": "TikTok:7605635176118896901",
@@ -319084,7 +318340,7 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "搜索运营质量保证分析师 - 法语（第三方助理）",
    "yoe": "",
-   "summary": "",
+   "summary": "负责法语市场评估数据和专员日常工作的质量检查，并进行政策本地化与培训。通过申诉校准会议分析案例、提出改进建议，并与研发和产品经理协作反馈数据质量。",
    "no_jd": false,
    "degree": ""
   },
@@ -319108,7 +318364,7 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "搜索运营质量保证分析师 - 阿拉伯语（第三方助理）",
    "yoe": "",
-   "summary": "",
+   "summary": "负责阿拉伯语市场评估数据和专员日常工作的质量检查，并进行政策本地化与培训。通过申诉校准会议分析案例、提出改进建议，并与研发和产品经理协作反馈数据质量。",
    "no_jd": false,
    "degree": ""
   },
@@ -319132,9 +318388,9 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "搜索评估专员 - 德语（第三方助理）",
    "yoe": "",
-   "summary": "",
+   "summary": "负责按照评估标准文件完成德语市场的搜索质量定期评估，判断用户搜索需求并对搜索结果质量评级。同时整理搜索不良案例，提供理想结果并为政策改进提出反馈建议。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士或以上（必需）"
   },
   {
    "id": "TikTok:7602510454128249141",
@@ -319155,10 +318411,10 @@
    "salary": "",
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "TikTok Shop 英国 - 卖家孵化 账户策略师（第三方助理）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "1 年以上（BD/销售/客户管理工作经验）",
+   "summary": "负责英国高潜力中小卖家的孵化，识别其成长路径并支持达成关键业务里程碑，通过一对一诊断与规模化培训项目提供方案。同时管理沟通渠道开展日常卖家管理，并端到端主导一项孵化项目及绩效追踪。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士或以上（必需）"
   },
   {
    "id": "TikTok:7602510331500480773",
@@ -319179,10 +318435,10 @@
    "salary": "",
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "TikTok Shop 英国 - 卖家孵化 - 定向卖家激活与增长经理（第三方助理）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "1 年以上（数据分析、商业智能或战略运营经验）",
+   "summary": "负责英国卖家从入驻到早期激活（GMV 约 4.5K 英镑）的全流程，作为孵化阶段的主要联系人提供运营支持，并通过网络研讨会和大规模激活项目推动增长。同时对早期卖家进行分层，实施针对性孵化策略，追踪激活指标并与客户策略经理交接，将洞察沉淀为可复用的方法论。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士或以上（必需）"
   },
   {
    "id": "TikTok:7600412662137325829",
@@ -319203,58 +318459,10 @@
    "salary": "",
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "客户解决方案经理 - TikTok Shop（意大利语/荷兰语/土耳其语/西班牙语/波兰语）（第三方合作）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "优先 3 年以上（学士或以上）",
+   "summary": "担任客户解决方案经理（第三方助理），作为商家的可信技术顾问，指导其完成 TikTok Shop 与 Shopify 等第一方应用、第三方应用及 API 的集成与上线。负责协调账户管理、技术支持和工程团队诊断并解决问题，同时把市场反馈反映到产品路线图中。",
    "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "TikTok:7600205592140974389",
-   "org": "TikTok",
-   "title": "Sanctions Compliance Regulatory Manager - Global Payment - Global Payment",
-   "url": "https://lifeattiktok.com/search/7600205592140974389",
-   "location": "San Jose",
-   "grade": "Regular",
-   "unit": "Corporate Function / Support",
-   "posted": "2026-01-28",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "policy",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-28T04:32:42Z",
-   "title_zh": "制裁合规监管经理 - Global Payment - Global Payment",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "TikTok:7597456393612331269",
-   "org": "TikTok",
-   "title": "Strategy Lead - US Governance & Experience - TikTok Shop",
-   "url": "https://lifeattiktok.com/search/7597456393612331269",
-   "location": "Seattle",
-   "grade": "Regular",
-   "unit": "Corporate Function / Support · Strategy",
-   "posted": "2026-01-20",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "policy",
-   "kind": "",
-   "regions": [
-    "us"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-28T04:32:42Z",
-   "title_zh": "战略负责人 - 美国治理与体验 - TikTok Shop",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
+   "degree": "学士或以上（必需）"
   },
   {
    "id": "TikTok:7597397953023723829",
@@ -319276,7 +318484,7 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "新业务与卖家增长专员 - TikTok Shop，法语（第三方助理）",
    "yoe": "",
-   "summary": "",
+   "summary": "担任新业务与卖家增长执行岗（SDR），通过邮件、电话、社交媒体等多渠道主动外联，寻找并筛选高潜力卖家合作伙伴并进行初步推介。负责卖家入驻、账户设置与激活，并协助其在平台上实现 GMV 增长。",
    "no_jd": false,
    "degree": ""
   },
@@ -319300,7 +318508,7 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "新业务与卖家增长专员 - TikTok Shop，法语（第三方助理）",
    "yoe": "",
-   "summary": "",
+   "summary": "担任新业务与卖家增长执行岗（SDR），通过邮件、电话、社交媒体等多渠道主动外联，寻找并筛选高潜力卖家合作伙伴并进行初步推介。负责卖家入驻、账户设置与激活，并协助其在平台上实现 GMV 增长。",
    "no_jd": false,
    "degree": ""
   },
@@ -319323,8 +318531,8 @@
    "salary": "",
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "新业务与卖家增长专员－TikTok Shop 德语区（第三方合作）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "1 年以上（B2B 销售开发 SDR/BDR 或全周期销售经验）",
+   "summary": "担任新业务与卖家增长专员（SDR），通过邮件、电话、社交媒体等多渠道主动外联，寻找并筛选高潜力卖家合作伙伴并进行初步推介。负责卖家入驻、账户设置与激活，并协助其在平台上实现 GMV 增长。",
    "no_jd": false,
    "degree": ""
   },
@@ -319347,56 +318555,8 @@
    "salary": "",
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "新业务与卖家增长专员－TikTok Shop 德语区（第三方合作）",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "TikTok:7594759045071554821",
-   "org": "TikTok",
-   "title": "Product Lead, Red Team, Platform Responsibility",
-   "url": "https://lifeattiktok.com/search/7594759045071554821",
-   "location": "Singapore",
-   "grade": "Regular",
-   "unit": "Product",
-   "posted": "2026-01-13",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "product",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-28T04:32:42Z",
-   "title_zh": "产品负责人，红队，平台责任",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "TikTok:7594406912191383813",
-   "org": "TikTok",
-   "title": "TikTok EU/UK Financial Crime Compliance Officer",
-   "url": "https://lifeattiktok.com/search/7594406912191383813",
-   "location": "London",
-   "grade": "Regular",
-   "unit": "Corporate Function / Support",
-   "posted": "2026-01-12",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "policy",
-   "kind": "",
-   "regions": [
-    "europe"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-28T04:32:42Z",
-   "title_zh": "TikTok 欧盟/英国金融犯罪合规官",
-   "yoe": "",
-   "summary": "",
+   "yoe": "1 年以上（B2B 销售开发 SDR/BDR 或全周期销售经验）",
+   "summary": "担任新业务与卖家增长专员（SDR），通过邮件、电话、社交媒体等多渠道主动外联，寻找并筛选高潜力卖家合作伙伴并进行初步推介。负责卖家入驻、账户设置与激活，并协助其在平台上实现 GMV 增长。",
    "no_jd": false,
    "degree": ""
   },
@@ -319420,7 +318580,7 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "新业务与卖家增长专员 - TikTok Shop - 西班牙（第三方助理）",
    "yoe": "",
-   "summary": "",
+   "summary": "担任新业务与卖家增长执行岗（SDR），通过邮件、电话、社交媒体等多渠道主动外联，寻找并筛选高潜力卖家合作伙伴并进行初步推介。负责卖家入驻、账户设置与激活，并协助其在平台上实现 GMV 增长。",
    "no_jd": false,
    "degree": ""
   },
@@ -319444,9 +318604,9 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "产品运营专员",
    "yoe": "",
-   "summary": "",
+   "summary": "负责从用户视角评估搜索产品体验，发现功能与策略的优化机会，并通过用户研究和核心指标监控保障线上体验稳定。同时设计 A/B 测试、迭代搜索策略，并为特殊场景和重大活动制定运营方案。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士或以上，并具备产品运营、数据分析或用户研究相关经验（必需）"
   },
   {
    "id": "TikTok:7592921896411924741",
@@ -319467,8 +318627,8 @@
    "salary": "",
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "新业务与卖家增长专员－TikTok Shop 德国（第三方合作）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "1 年以上 B2B 销售开发（SDR/BDR）或全周期销售经验",
+   "summary": "通过多渠道外联为 TikTok Shop 发掘、筛选并签约高潜力卖家，并主导初次推介和入驻开通。入驻后协助卖家增长 GMV，达成获客与 GMV 目标。",
    "no_jd": false,
    "degree": ""
   },
@@ -319492,7 +318652,7 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "新业务与卖家增长专员 - TikTok Shop - 法国（第三方助理）",
    "yoe": "",
-   "summary": "",
+   "summary": "面向法国市场，通过多渠道外联发掘并筛选高潜力卖家，进行初步推介并评估其适配度。负责卖家入驻开通，并在入驻后协助其提升 GMV，达成获客与 GMV 目标。",
    "no_jd": false,
    "degree": ""
   },
@@ -319515,10 +318675,10 @@
    "salary": "",
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "产品经理 - LIVE直播安全、平台责任",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上 Trust & Safety、平台诚信、风控或滥用防范领域经验（其中至少 1 年为产品管理经验）",
+   "summary": "负责 LIVE 直播安全的产品策略与路线图，定义安全效果和体验相关的成功指标。基于数据与用户反馈识别安全风险和滥用模式，并与工程、数据科学、运营和政策团队推动产品全流程落地。",
    "no_jd": false,
-   "degree": ""
+   "degree": "计算机、信息安全或相关专业学士或以上（必需）"
   },
   {
    "id": "TikTok:7584498150141577477",
@@ -319540,7 +318700,7 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "渠道销售上线合作伙伴经理 - 奥斯汀（第三方外包人员）",
    "yoe": "",
-   "summary": "",
+   "summary": "负责北美渠道合作伙伴从合同签署到首次收入的 0-to-1 上线阶段，推动入驻、运营准备与工作流搭建。同时制定可复用的上线手册与培训材料，加快首次投放，确保合作伙伴高效服务中小商户广告主。",
    "no_jd": false,
    "degree": ""
   },
@@ -319560,11 +318720,11 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$75–$120/小时（按所选城市）",
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "渠道销售业务拓展经理 - 纽约（第三方外包人员）",
    "yoe": "",
-   "summary": "",
+   "summary": "负责识别、接洽并招募北美重点渠道合作伙伴，制定合作策略与季度目标。主导商务谈判（分成、广告额度、激励机制），并协调法务、财务、产品等团队完成合同签署与入驻交接。",
    "no_jd": false,
    "degree": ""
   },
@@ -319584,35 +318744,11 @@
    "regions": [
     "us"
    ],
-   "salary": "",
+   "salary": "$75–$120/小时（按所选城市）",
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "渠道销售上线合作伙伴经理 - 圣何塞（第三方外包人员）",
    "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "TikTok:7574702281761835317",
-   "org": "TikTok",
-   "title": "Global Operations Lead - Trust & Safety - Account & Youth Safety Operations",
-   "url": "https://lifeattiktok.com/search/7574702281761835317",
-   "location": "Singapore",
-   "grade": "Regular",
-   "unit": "Operations",
-   "posted": "2025-11-20",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "policy",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-28T04:32:42Z",
-   "title_zh": "全球运营负责人 - 信任与安全 - 账户与青少年安全运营",
-   "yoe": "",
-   "summary": "",
+   "summary": "负责北美重点渠道合作伙伴从合同签署到运营就绪、首次收入的 0-to-1 上线阶段，搭建归因、报表、计费与升级等核心工作流。同时制定上线手册与培训材料，推动快速首次投放并建立绩效基线，移交给后续合作伙伴经理。",
    "no_jd": false,
    "degree": ""
   },
@@ -319635,10 +318771,10 @@
    "salary": "",
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "TikTok Shop - 买家服务策略与自动化项目经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上客户服务策略或运营、聊天机器人自动化、AI 产品运营或相关领域经验",
+   "summary": "负责将买家服务政策转化为聊天机器人技能与工作流，并主导测试、灰度发布和上线准备。同时搭建机器人到人工客服的反馈闭环，监控服务质量与回归问题，并依据 CSAT、自动解决率和复联率等指标确定改进优先级。",
    "no_jd": false,
-   "degree": ""
+   "degree": "相关专业学士学位或同等实践经验（必需）"
   },
   {
    "id": "TikTok:7559123493095311634",
@@ -319660,7 +318796,7 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "日本分销合作负责人",
    "yoe": "",
-   "summary": "",
+   "summary": "负责统筹 TikTok 在日本的分销合作战略，制定子区域增长计划并谈判电信、OEM 及生态合作伙伴的复杂合作。同时带领团队，推动增长、互动、信任与价值创造四大目标落地，并协调内部产品、营销、法务等跨部门工作。",
    "no_jd": false,
    "degree": ""
   },
@@ -319683,10 +318819,10 @@
    "salary": "",
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "TikTok Shop - 服务客户管理负责人",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上管理销售及服务团队经验，有电商行业经验（优先）",
+   "summary": "负责管理美国区服务账户团队，统筹外包专员（BPO）与内部类目运营经理，为高价值卖家设计并落地优质支持方案。通过辅导、培训与 OKR 管理提升服务质量与效率，并监控满意度、排班及产能指标，推动根因分析与流程优化。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士学位（BA/BS）或同等实践经验（必需）"
   },
   {
    "id": "TikTok:7548303794150279431",
@@ -319707,58 +318843,10 @@
    "salary": "",
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "TikTok 本地服务 - 商家与商品上架政策经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年平台治理、风险治理、商家/商品治理或内容生态治理经验",
+   "summary": "制定并优化本地服务商家及商品的入驻与发布标准、审核规则、KYB 与 POI 审核机制，以降低风险并改善用户体验。与业务团队开展风险评估并推动治理方案落地，同时与产品及模型团队合作提升治理工具与识别能力。",
    "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "TikTok:7543508719964047624",
-   "org": "TikTok",
-   "title": "Content Design Manager",
-   "url": "https://lifeattiktok.com/search/7543508719964047624",
-   "location": "Singapore",
-   "grade": "Regular",
-   "unit": "Design",
-   "posted": "2025-08-28",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-28T04:32:42Z",
-   "title_zh": "内容设计经理",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "TikTok:7537261845015808263",
-   "org": "TikTok",
-   "title": "Product Manager, Marketplace Listing - TikTok Local Services",
-   "url": "https://lifeattiktok.com/search/7537261845015808263",
-   "location": "Singapore",
-   "grade": "Regular",
-   "unit": "Product",
-   "posted": "2025-08-11",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "product",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-28T04:32:42Z",
-   "title_zh": "产品经理，TikTok本地服务商品列表",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
+   "degree": "学士及以上（必需）；数学、统计、工程、数据分析等相关专业优先"
   },
   {
    "id": "TikTok:7535479282253203730",
@@ -319779,8 +318867,8 @@
    "salary": "",
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "TikTok Shop - 电子产品商务拓展经理",
-   "yoe": "",
-   "summary": "",
+   "yoe": "1 年以上相关工作经验（商务拓展、销售、客户管理、新卖家或用户获取，或同等领域）",
+   "summary": "负责中文和德语商家组合的电子品类业务，梳理品类结构并确定优先发展的细分领域，管理长尾商家。负责商家拓展与入驻，制定包括商业模式建议、达人合作及商家培训在内的方案，并制定中长期账户增长计划。",
    "no_jd": false,
    "degree": ""
   },
@@ -319803,10 +318891,10 @@
    "salary": "",
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "TikTok 本地服务 - 商家治理策略经理（模型策略）",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年数据驱动的治理与体验项目实操经验（涵盖 O2O、本地服务、电商、战略咨询、运营管理、内容风险或卖家风险等领域）",
+   "summary": "制定并推行数据驱动的治理策略，保障本地服务商家生态的合规、信任与健康，同时支持合法商家增长。与算法工程师合作建立风险检测与处置的模型策略，提升自动化水平，并通过数据监控与案例核查应对紧急事件。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士及以上（必需）；数学、统计、工程、数据分析等定量相关专业优先"
   },
   {
    "id": "TikTok:7507569869987023111",
@@ -319827,34 +318915,10 @@
    "salary": "",
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "数据科学家，用户增长 - TikTok Shop",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上数据科学经验（需学士或以上学位）",
+   "summary": "与用户增长产品及运营团队合作，将业务需求转化为数据问题，为业务发展提供支持与指导。负责用户增长策略的 A/B 实验支持与方法沉淀，独立完成分析并为策略迭代提出建议。",
    "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "TikTok:7498253911536077074",
-   "org": "TikTok",
-   "title": "Tech Lead Manager - Data Trust & Safety, TikTok",
-   "url": "https://lifeattiktok.com/search/7498253911536077074",
-   "location": "Singapore",
-   "grade": "Regular",
-   "unit": "R&D",
-   "posted": "2025-04-28",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "policy",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-28T04:32:42Z",
-   "title_zh": "Tech Lead Manager - 数据信任与安全，TikTok",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
+   "degree": "学士或以上学位（必需）"
   },
   {
    "id": "TikTok:7493564856990353671",
@@ -319875,32 +318939,8 @@
    "salary": "",
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "代理商运营经理，德语区 - TikTok LIVE - 慕尼黑",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "TikTok:7465701315584641298",
-   "org": "TikTok",
-   "title": "Tech Lead Solutions Engineer, EUI",
-   "url": "https://lifeattiktok.com/search/7465701315584641298",
-   "location": "London",
-   "grade": "Regular",
-   "unit": "R&D",
-   "posted": "2025-01-30",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "solutions",
-   "kind": "",
-   "regions": [
-    "europe"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-28T04:32:42Z",
-   "title_zh": "Tech Lead Solutions Engineer，EUI",
-   "yoe": "",
-   "summary": "",
+   "yoe": "2 年以上代理、合作伙伴、客户或达人管理，或商务拓展经验（直播、社交媒体、创作者经济或娱乐领域）（优先）",
+   "summary": "负责管理德语区现有达人网络（Creator Networks）组合，通过定期绩效评审诊断问题并推动收入增长。与代理机构共同制定达人招募、互动与变现策略，分享运营最佳实践，并通过数据分析跟踪举措效果。",
    "no_jd": false,
    "degree": ""
   },
@@ -319923,10 +318963,10 @@
    "salary": "",
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "TikTok - 数据科学（数据基础与系统）- 新加坡",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 5 年（大型互联网业务相关工作经验，优先）",
+   "summary": "该岗位负责建立统一的核心指标体系，并保障从数据采集、处理到分析的全链路准确可靠，同时搭建数据监控与告警机制。另外还需优化数据科学团队的工作模式，并通过数据分析识别关键业务问题、推动改进措施落地。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士或以上（必需）；短视频、社交等相关背景及统计、计算机、经济、数据科学、定量分析等专业背景（优先）"
   },
   {
    "id": "TikTok:7457742925276350728",
@@ -319947,10 +318987,10 @@
    "salary": "",
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "TikTok Shop - 大规模账户孵化经理 - 日本",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 3 年（需具备大规模账户管理或大规模孵化经验，并有管理数百名卖家的经验）",
+   "summary": "该岗位负责孵化日本数百名中小卖家，制定其增长策略，并通过电话、即时通讯和卖家社区等渠道开展大规模账户管理与卖家沟通。同时需设计可规模化的孵化方案，分析卖家问题的根本原因，为产品与流程改进提供输入。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士或以上（必需）"
   },
   {
    "id": "TikTok:7437024621495781639",
@@ -319971,8 +319011,8 @@
    "salary": "",
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "全球客户服务专员 - TikTok LIVE - 德语",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 2 年（近期实际客服或支持工作经验，需直接对外服务德语用户或创作者）",
+   "summary": "该岗位负责通过CRM、直接联系等渠道处理德语用户和创作者的咨询，解决复杂问题并及时升级高风险案件。同时需跨团队协调以闭环处理升级工单，并识别重复性问题以降低升级率。",
    "no_jd": false,
    "degree": ""
   },
@@ -319996,79 +319036,7 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "TikTok Shop - 达人运营经理，日本",
    "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "TikTok:7433038001976969522",
-   "org": "TikTok",
-   "title": "TikTok Shop - Category Lead",
-   "url": "https://lifeattiktok.com/search/7433038001976969522",
-   "location": "Munich",
-   "grade": "Regular",
-   "unit": "Operations",
-   "posted": "2024-11-03",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "europe"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-28T04:32:42Z",
-   "title_zh": "TikTok Shop - 品类负责人",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "TikTok:7419992384451184933",
-   "org": "TikTok",
-   "title": "Brand Partnership Manager (Apps, Finance, Automotive, Telco, Gaming), Thailand",
-   "url": "https://lifeattiktok.com/search/7419992384451184933",
-   "location": "Bangkok",
-   "grade": "Regular",
-   "unit": "Sales",
-   "posted": "2024-09-29",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "business",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-28T04:32:42Z",
-   "title_zh": "品牌合作经理（应用、金融、汽车、电信、游戏），泰国",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": ""
-  },
-  {
-   "id": "TikTok:7373991880805402890",
-   "org": "TikTok",
-   "title": "Global Revenue Product Lead - TikTok LIVE",
-   "url": "https://lifeattiktok.com/search/7373991880805402890",
-   "location": "Singapore",
-   "grade": "Regular",
-   "unit": "Product",
-   "posted": "2024-05-28",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "product",
-   "kind": "",
-   "regions": [
-    "apac"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-28T04:32:42Z",
-   "title_zh": "全球收入产品负责人 - TikTok LIVE",
-   "yoe": "",
-   "summary": "",
+   "summary": "该岗位负责发掘日本市场中具有电商潜力的创作者并提供培训，设计其在TikTok上的成长计划。同时需制定联盟营销（Affiliate）策略，组织创作者教育与活动，以规模化提升创作者数量、内容质量和留存率。",
    "no_jd": false,
    "degree": ""
   },
@@ -320091,10 +319059,10 @@
    "salary": "",
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "TikTok 广告，广告衡量数据科学家",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上行业经验",
+   "summary": "该岗位负责设计和分析广告提升（lift）实验，衡量广告主在TikTok上获得的真实商业价值。同时需研究实验设计与因果推断方法以改进实验平台，并与工程、产品等团队合作开发新的广告衡量产品。",
    "no_jd": false,
-   "degree": ""
+   "degree": "定量学科高级学位（统计、生物统计、政治学、经济学、定量社会科学、计算机、数学、物理等）或同等实践经验（必需）"
   },
   {
    "id": "TikTok:7064630263095544077",
@@ -320115,10 +319083,10 @@
    "salary": "",
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "TikTok 广告，垂直解决方案数据科学家",
-   "yoe": "",
-   "summary": "",
+   "yoe": "3 年以上行业经验",
+   "summary": "该岗位负责为关键行业垂直领域的广告解决方案设定产品目标与指标体系，并通过实验设计和框架识别机会与风险。同时需与跨职能团队紧密合作，分析用户转化路径并推动广告产品的采用与效果增长。",
    "no_jd": false,
-   "degree": ""
+   "degree": "定量学科高级学位（统计、运筹学、经济学、计算机、数学、物理等）或同等实践经验（必需）"
   },
   {
    "id": "TikTok:7000975048551729445",
@@ -320140,9 +319108,9 @@
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "TikTok 广告数据科学家",
    "yoe": "",
-   "summary": "",
+   "summary": "该岗位负责使用高级分析方法处理大规模复杂数据，搭建可规模化的分析流程，并研发预测与优化方法以提升广告产品质量。同时需向不同层级的利益相关方呈现分析结果并提出业务建议，推动TikTok广告变现与收入增长。",
    "no_jd": false,
-   "degree": ""
+   "degree": "定量学科硕士学位（统计、运筹学、经济学、计算机、数学、物理等）或同等实践经验（必需）"
   },
   {
    "id": "TikTok:6991660690806065438",
@@ -320163,10 +319131,10 @@
    "salary": "",
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "产品经理，风险策略与运营",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 3 年（互联网产品工作经验，必需）；优先：3–5 年大型互联网业务相关工作经验",
+   "summary": "负责为短视频、直播、电商和广告等业务提供风险评估与风险治理方案，并推动方案落地、保障业务安全发展。通过分析用户行为、内容和反馈等数据制定前瞻性风险控制策略，并与技术团队共同构建风险识别、干预和效果度量体系。",
    "no_jd": false,
-   "degree": ""
+   "degree": "本科及以上，专业为计算机/信息安全/统计/数学或相关专业（优先）；有技术背景（优先）"
   },
   {
    "id": "TikTok:6933421406198237448",
@@ -320187,10 +319155,10 @@
    "salary": "",
    "first_seen": "2026-12-28T04:32:42Z",
    "title_zh": "TikTok 直播 - 机构经理 - 泰国",
-   "yoe": "",
-   "summary": "",
+   "yoe": "至少 3 年（科技与媒体行业的内容、营销或合作类岗位经验，必需）",
+   "summary": "负责招募并入驻新的直播创作者网络，制定其增长计划并提供资源支持、指导与培训。同时推动创作者达成直播核心指标（UV、GLR、时长、收入），并为创作者提供违规封禁与解封等政策和账号支持。",
    "no_jd": false,
-   "degree": ""
+   "degree": "学士或以上（必需）"
   },
   {
    "id": "OpenArt:f2c93643-ed77-4cde-b160-541046dad5b7",
