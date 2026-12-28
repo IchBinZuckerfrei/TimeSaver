@@ -74,9 +74,9 @@ Postings whose JD **requires a PhD** (or being a PhD student) with no alternativ
 ("…博士（必需）" counts; "博士，或硕士加 4 年经验", "博士或同等经验", "（优先）" do not; J.D./M.D./
 postdoc are not a PhD). `run.py` applies it after the details merge, so the caches keep those
 postings (no re-reads) and a posting not read yet stays until its degree is known; per-source
-counts go to `sources[org]["phd"]`, shown on the site. Postings that require **8+ years** of
-experience are left out the same way (user's rule, 2026-12-27; `scraper.run.min_years` on `yoe`,
-the reading 国际组织 uses). Deadlines: most tech boards state none;
+counts go to `sources[org]["phd"]`, shown on the site. Postings that require **5+ years** of
+experience are left out the same way (user's rules: 8+ on 2026-12-27, 5+ on 2026-12-28, `aijobs.run.MAX_YOE`;
+国际组织 drops 6+; `scraper.run.min_years` on `yoe`, the reading 国际组织 uses). Deadlines: most tech boards state none;
 the site shows 「未注明截止日期」 then. Postings **closed more than 7 days** ago are removed from the
 data (user's rule, `run.CLOSED_KEEP`; boards often leave them up), before Claude reads them when
 the board gives the deadline; within those 7 days the site hides them. Marked and starred jobs
@@ -91,7 +91,7 @@ and degree **only as stated in the text**, "" otherwise. At most 400 postings pe
 backlog (2026-12-28: ~19,600 after big tech was opened up) is read by `aijobs/backlog.py` (user's
 wish: as fast as possible): one fetch, then chunks of 1,000 under the daily lock, each merged,
 committed and pushed; waits an hour at Claude's usage limit; log `~/Library/Logs/job-tracker/backlog.log`. The site's
-experience filter (「5 年以下」 / 「5 年及以上」 / 「未注明年限」, user's choice) reads the years from the yoe text in the browser
+experience filter (「3 年以下」 / 「3–4 年」 / 「未注明年限」; 5 / 5+ until 5+ postings were dropped) reads the years from the yoe text in the browser
 (`yoeYears()` in `docs/ai/app.js`: the first "N 年", the lower end of a range).
 
 ## Scheduled run
