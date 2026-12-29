@@ -83,6 +83,16 @@ NATIONAL_TITLE = re.compile(
     r"\bnational\s+(consultants?|consultancy|experts?|coordinator|project|officer|intern|internship|specialist|"
     r"procurement|information)\b|\b(consultant|expert|coordinat\w*)(\(e\)|e)?(/rice)?\s+national|national\(e\)|\(national\)")
 JPO = re.compile(r"(?i)\bJPO\b|junior professional officer|\bassociate expert\b")
+# a stated restriction that a Chinese national meets: nationals of the organization's member states, where
+# China is one (all but NON_CHINA_MEMBER and groups China is not in), "not a national of the duty station's
+# country" away from China, "international staff only"
+MEMBER = re.compile(r"(?i)成员国|会员国|成员|member")
+NON_CHINA_MEMBER = {"OECD", "CEB", "BSTDB", "EIB", "IsDB", "Afreximbank", "OPEC Fund", "CAF", "ICC", "CERN", "ESA",
+                    "EMBL", "OSCE", "NATO", "EU"}
+NON_CHINA_GROUP = re.compile(r"(?i)OECD|CEB|BSTDB|欧盟|欧洲|\bEU\b|CSME|CARICOM|加勒比共同体|东盟|ASEAN|非盟|非洲联盟|"
+                             r"伊斯兰|阿拉伯|海湾|GCC|英联邦|Commonwealth")
+NOT_NATIONAL_OF = re.compile(r"不得为|不能为|不得是|不能是|非(任职|工作|所在|驻在)|仅限非")
+INTERNATIONAL_ONLY = re.compile(r"国际人员|国际招聘|国际候选人")
 # open only to the organization's own staff: UNDP's tiers (Tier 0 UNDP staff, 1 UN staff, 2 …; 3 = everyone
 # else; the user's rule of 2026-12-28: tiers 0-2 only go) and "internal candidates / affected staff only"
 TIERS = re.compile(r"\b[Tt]iers?\s*([0-4IV][\s,&/0-4IVand]*)")
@@ -234,7 +244,15 @@ def nationals_only(j: dict) -> bool:
         return True
     stated = j.get("nationality") or ""
     if stated and not re.search(r"中国|中华人民共和国", stated):
-        return True
+        place = " ".join((j.get("location") or "", title))
+        if NOT_NATIONAL_OF.search(stated) or INTERNATIONAL_ONLY.search(stated):
+            ok = not CHINA.search(place)
+        elif MEMBER.search(stated):
+            ok = j.get("org") not in NON_CHINA_MEMBER and not NON_CHINA_GROUP.search(stated)
+        else:
+            ok = False
+        if not ok:
+            return True
     national = NATIONAL_GRADE.search(grade) or NATIONAL_GRADE_IN_TITLE.search(title) or NATIONAL_TITLE.search(title)
     return bool(national) and not CHINA.search(" ".join((j.get("location") or "", title, j.get("unit") or "")))
 

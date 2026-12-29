@@ -10,7 +10,9 @@ rules): drivers and security guards, UN DESA internships, internships based in B
 shared by both tabs), UN P4 / P5 / D1 / D2 posts (a range like P3/P4 stays), posts open only to staff
 (`run.internal_only`: UNDP tiers 0-2, "internal / affected staff only") or to nationals of a country other
 than China (`run.nationals_only`: NO-A…D, NPSA, NPP, national consultants, "… nationals only", JPOs not
-sponsored by China, or the JD's `nationality`; national posts based in China stay), postdoc / PhD-student
+sponsored by China, or the JD's `nationality`; national posts based in China stay, and so do restrictions
+a Chinese national meets: member states of an organization China belongs to, "not a national of the duty
+station's country" away from China), postdoc / PhD-student
 titles (`aijobs.roles.PHD_TITLE`), postings written in a language other than English, Chinese or German
 (`run.foreign_posting`: the JD's `posting_lang`, else the title), and, by the Claude extras, a required
 language other than English, Chinese or German (`lang_req`, `run.other_language_required`; French went on
