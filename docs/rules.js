@@ -2,39 +2,75 @@
 // that tab's rules plus the shared ones (the user's wish: each page shows only its own). Keep in step with scraper/run.py wanted() / CLOSED_KEEP,
 // aijobs/roles.py and aijobs/run.py, and the DEADLINE_TZ of scraper/sources/*.py.
 (function () {
-  const GROUPS = [
-    { tab: "", title: "通用", items: [
-      "只在印度工作的岗位（同时列了印度以外地点的保留）",
-      "截止超过 7 天的岗位"
-    ] },
-    { tab: "un", title: "国际组织", items: [
-      "司机、保安岗位",
-      "联合国 DESA（经社部）实习",
-      "联合国 P4、P5、D1、D2 职级（P3/P4 这类区间保留；IsDB 自己的 P 级不算）",
-      "英语、中文、德语以外的语言是必需的，法语也算（只写「当地语言」的也算，除非工作地说中文或德语；「另一种联合国正式语言」这类可用中文满足的保留）",
-      "职位描述不是用英语、中文或德语写的（西语、法语、葡语等发布的岗位通常要求会这种语言）",
-      "限制国籍的岗位（中国籍除外）：国家干事（NO-A～D）、NPSA、国家顾问、写明「只招某国公民」的、非中国资助的 JPO，以及职位描述写明限国籍的；工作地在中国的本国岗位保留",
-      "只对内部人员开放的岗位：UNDP 只招 Tier 0 / 1 / 2 的（含 Tier 3 的保留），以及写明只招内部或受影响员工的",
-      "明确要求博士或博士后的岗位（标题是博士后、博士生的，以及职位描述写明博士为必需、没有替代条件的）",
-      "硬性要求 5 年及以上工作经验（按要求最低的学历 / 职级路径算，学位可抵减年限的按抵减后算；同时要求几种经验的，取其中最高的年限；「优先」「最好」这类不算）",
-    ] },
-    { tab: "ai", title: "Private Sector", items: [
-      "工程师岗：软件、机器学习 / 算法、研究工程师、应用 AI 工程师、工程经理，以及只写「Member of Technical Staff」没写具体职能的（面向客户的解决方案工程师、FDE 保留）；中文的算法工程师、算法专家、算法研究员",
-      "职能支持岗：财务、会计、税务、审计、HR、招聘、薪酬福利、采购、行政 / 助理、IT 支持、办公场地、法务助理等（科学家、研究员做这些领域的保留；数据中心、供应链 / 物流、投资者关系岗位保留）",
-      "硬件岗：芯片、硬件、固件、电路、光学、机械、制造等",
-      "实习，含学生岗、Co-op、学徒（Fellowship、Residency、轮岗、管培项目保留）",
-      "硬性要求博士学位或博士后经历的岗位（含标题是博士后的）",
-      "限制国籍的岗位（中国籍除外），包括要求美国安全许可（TS/SCI、Top Secret、Clearance）的",
-      "英语、中文、德语以外的语言是必需的，或职位描述不是用英语、中文或德语写的（日语、西语、葡语等）",
-      "药剂师岗位（Pharmacist，含 Pharmacist in Charge）",
-      "硬性要求 5 年及以上工作经验（按要求最低的学历 / 职级路径算，学位可抵减年限的按抵减后算；同时要求几种经验的，取其中最高的年限；「优先」「最好」这类不算）",
-      "意向登记（Expression of Interest）、人才库（Talent pool）、通用申请（General / Open application）这类不是具体岗位的条目",
-    ] },
-  ];
+  // Each page shows its own sections, then the shared ones. An item is [rule, note]: the rule in a few
+  // words, the details in a smaller line under it.
+  const YEARS = ["硬性要求 5 年及以上工作经验",
+    "按要求最低的学历 / 职级路径算，学位可抵减年限的按抵减后算；同时要求几种经验的，取其中最高的年限；「优先」「最好」这类不算"];
+  const SECTIONS = {
+    un: [
+      ["岗位类型", [
+        ["司机、保安"],
+        ["部分实习", "联合国 DESA（经社部）的实习；工作地在北京的实习"],
+        ["只对内部人员开放的", "UNDP 只招 Tier 0 / 1 / 2 的（写了 Tier 3 的保留）；写明只招内部或受影响员工的"],
+      ]],
+      ["职级", [
+        ["联合国 P4、P5、D1、D2", "P3/P4 这类区间保留；IsDB 自己的 P 级不算"],
+      ]],
+      ["经验与学历", [
+        YEARS,
+        ["明确要求博士或博士后", "标题是博士后、博士生的；职位描述写明博士为必需、没有替代条件的"],
+      ]],
+      ["语言", [
+        ["必需英语、中文、德语以外的语言（法语也算）",
+          "只写「当地语言」的也算，除非工作地说中文或德语；「另一种联合国正式语言」这类可用中文满足的保留"],
+        ["职位描述不是用英语、中文或德语写的", "西语、法语、葡语等发布的岗位通常要求会这种语言"],
+      ]],
+      ["国籍", [
+        ["限制国籍（中国籍除外）",
+          "国家干事（NO-A～D）、NPSA、国家顾问、写明只招某国公民的、非中国资助的 JPO、职位描述写明限国籍的；工作地在中国的本国岗位保留"],
+      ]],
+    ],
+    ai: [
+      ["岗位类型", [
+        ["工程师岗", "软件、机器学习 / 算法、研究工程师、应用 AI 工程师、工程经理、只写「Member of Technical Staff」的；中文的算法工程师、算法专家、算法研究员。面向客户的解决方案工程师、FDE 保留"],
+        ["职能支持岗", "财务、会计、税务、审计、HR、招聘、薪酬福利、采购、行政 / 助理、IT 支持、办公场地、法务助理等。科学家、研究员做这些领域的保留；数据中心、供应链 / 物流、投资者关系保留"],
+        ["硬件岗", "芯片、硬件、固件、电路、光学、机械、制造等"],
+        ["药剂师", "Pharmacist，含 Pharmacist in Charge"],
+        ["门店店员", "Apple 零售店的全部门店岗位（如 SA-Genius Admin、TR - Specialist、Technical Specialist、门店经理），Apple 派驻合作门店的 Store Advisor，以及各家的店员、收银员"],
+        ["实习", "含学生岗、Co-op、学徒；Fellowship、Residency、轮岗、管培项目保留"],
+        ["不是具体岗位的条目", "意向登记（Expression of Interest）、人才库（Talent pool）、通用申请（General / Open application）"],
+      ]],
+      ["经验与学历", [
+        YEARS,
+        ["明确要求博士或博士后", "标题是博士后的；职位描述写明博士学位或博士后经历为必需、没有替代条件的"],
+      ]],
+      ["语言", [
+        ["必需英语、中文、德语以外的语言"],
+        ["职位描述不是用英语、中文或德语写的", "日语、西语、葡语等"],
+      ]],
+      ["国籍", [
+        ["限制国籍（中国籍除外）", "包括要求美国安全许可的（TS/SCI、Top Secret、Clearance）"],
+      ]],
+      ["地点", [
+        ["只在以下国家工作的", "巴西、墨西哥、马来西亚、波兰、罗马尼亚、印尼、泰国、埃及、菲律宾、以色列、越南、哈萨克斯坦、南非；同时列了其他国家地点的保留"],
+      ]],
+    ],
+    shared: [
+      ["地点与时间", [
+        ["只在印度工作的", "同时列了印度以外地点的保留"],
+        ["截止超过 7 天的"],
+      ]],
+    ],
+  };
   const NOTES = {
-    un: "常年开放、不是具体岗位的条目（意向登记、人才库、自荐投递、WHO 的 General Profile、CGIAR 和 ICAO 的专家库 Roster、AIIB 的 Future Opportunity 人才储备）保留，标「常年开放」，截止日期按发布后两个月算（没写发布日期的按首次抓到的日期算；写了更早截止日期的按写的）。" +
-      "截止时间只写日期、没写时区时：UNHCR 按日内瓦、AIIB 按北京时间、IWMI 按印度标准时间（IST），都算当天 23:59。",
-    ai: "抓取范围：字节跳动只抓全球站和国内社招，国内校招不抓；Tripo 也只抓社招门户；EvolutionaryScale 已并入 Biohub，只看 Biohub 的 AI 部门。",
+    un: [
+      "常年开放的条目（意向登记、人才库、自荐投递、WHO 的 General Profile、CGIAR 和 ICAO 的专家库 Roster、AIIB 的 Future Opportunity）保留，标「常年开放」；截止日期按发布后两个月算（没写发布日期的按首次抓到的日期，写了更早截止日期的按写的）",
+      "截止时间只写日期、没写时区时：UNHCR 按日内瓦、AIIB 按北京时间、IWMI 按印度标准时间（IST），都算当天 23:59",
+      "AfDB 一直、IFAD 和 UNFCCC 在官网挡脚本时，从 UNJobNet 的转载读取，链接到 UNJobNet 的岗位页（页上的 Apply 跳到官网）",
+    ],
+    ai: [
+      "抓取范围：字节跳动只抓全球站和国内社招，不抓校招；Tripo 只抓社招门户；EvolutionaryScale 已并入 Biohub，只看 Biohub 的 AI 部门",
+    ],
   };
   const KEY = "rulesOpen";
 
@@ -42,7 +78,7 @@
   if (!box) return;
   const tab = box.dataset.tab;
   const esc = s => s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-  const groups = GROUPS.filter(g => g.tab === tab).concat(GROUPS.filter(g => !g.tab));  // this page's, then shared
+  const sections = (SECTIONS[tab] || []).concat(SECTIONS.shared);  // this page's, then shared
 
   const style = document.createElement("style");
   style.textContent = `
@@ -55,20 +91,26 @@
   border-width: 0 1.6px 1.6px 0; transform: rotate(-45deg); transition: transform .15s; margin: 0 2px 0 1px; }
 .rules[open] > summary::before { transform: rotate(45deg); }
 .rules > summary span { font-weight: 400; color: var(--muted); }
-.rules-body { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 4px 22px;
+.rules-body { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 6px 22px;
   padding: 0 14px 12px; border-top: 1px solid var(--line); }
 .rules h3 { margin: 10px 0 4px; font-size: 12.5px; font-weight: 600; color: var(--accent-strong); }
 .rules ul { margin: 0; padding-left: 17px; }
-.rules li { margin: 3px 0; line-height: 1.5; }
-.rules .times { grid-column: 1 / -1; margin: 8px 0 0; color: var(--muted); }
-@media (max-width: 860px) { .rules-body { grid-template-columns: 1fr; } }`;
+.rules li { margin: 4px 0; line-height: 1.45; color: var(--text); }
+.rules li small { display: block; font-size: 12px; color: var(--muted); line-height: 1.45; }
+.rules .notes { grid-column: 1 / -1; margin: 8px 0 0; padding: 8px 0 0 17px; border-top: 1px dashed var(--line);
+  color: var(--muted); font-size: 12.5px; }
+.rules .notes li { color: var(--muted); }
+@media (max-width: 600px) { .rules-body { grid-template-columns: 1fr; } }`;
   document.head.appendChild(style);
 
   const open = localStorage.getItem(KEY) !== "0";
   box.innerHTML =
     `<details class="rules"${open ? " open" : ""}><summary>过滤规则<span>以下岗位不会出现在列表里</span></summary>` +
     `<div class="rules-body">` +
-    groups.map(g => `<section><h3>${esc(g.title)}</h3><ul>${g.items.map(i => `<li>${esc(i)}</li>`).join("")}</ul></section>`).join("") +
-    (NOTES[tab] ? `<p class="times">${esc(NOTES[tab])}</p>` : "") + `</div></details>`;
+    sections.map(([title, items]) => `<section><h3>${esc(title)}</h3><ul>` +
+      items.map(([rule, note]) => `<li>${esc(rule)}${note ? `<small>${esc(note)}</small>` : ""}</li>`).join("") +
+      `</ul></section>`).join("") +
+    (NOTES[tab] ? `<ul class="notes">${NOTES[tab].map(n => `<li>${esc(n)}</li>`).join("")}</ul>` : "") +
+    `</div></details>`;
   box.querySelector("details").addEventListener("toggle", e => localStorage.setItem(KEY, e.target.open ? "1" : "0"));
 })();

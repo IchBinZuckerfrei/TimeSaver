@@ -169,6 +169,14 @@ PHD_TITLE = re.compile(r"(?i)post-?doc|postdoctoral|博士后|\bph\.?\s?d\.?\s+(
 CLEARANCE = re.compile(r"(?i)\b(TS/SCI|top secret|secret clearance|security clearance|active clearance|"
                        r"clearance required|CTJ|U\.?S\.? citizens?(hip)?)\b")
 PHARMACIST = re.compile(r"(?i)\bpharmacists?\b")  # the user's rule of 2026-12-28 ("Pharmacist in Charge")
+# store staff (the user's rule of 2026-12-28, "SA-Genius Admin", "TR - Specialist"): every Apple Retail
+# store role, Apple's advisors in partner stores, and store clerks anywhere
+STORE_STAFF = re.compile(r"(?i)\bstore advisor\b|\bstore associate\b|\bretail associate\b|\bcashier\b|"
+                         r"店员|营业员")  # not 导购 (e-commerce shopping-guide products) or Google's "Sales Associate"
+
+
+def store_staff(org: str, j: dict) -> bool:
+    return (org == "Apple" and (j.get("unit") or "") == "Apple Retail") or bool(STORE_STAFF.search(j.get("title") or ""))
 PROGRAM = re.compile(r"(?i)\b(residen(t|cy)|fellows?(hip)?|rotational|trainee)\b|管培")
 
 US_STATES = ("AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV "
@@ -219,6 +227,34 @@ def india_only(location: str) -> bool:
     parts = [p for p in PLACES.split(location or "")
              if p.strip() and not re.fullmatch(r"(?i)\s*remote\s*", p)]
     return bool(parts) and all(INDIA.search(p) for p in parts)
+
+
+# Nor postings based only in these countries (user's rules of 2026-12-28; Private Sector only): Brazil,
+# Mexico, Malaysia, Poland, Romania, Indonesia, Thailand, Egypt, the Philippines, Israel, Vietnam,
+# Kazakhstan, South Africa.
+SKIP_COUNTRIES = re.compile(
+    r"(?i)\bBrazil\b|\bBrasil\b|\bBRA\b|S[aã]o Paulo|Rio de Janeiro|Belo Horizonte|Curitiba|Porto Alegre|"
+    r"Campinas|Recife|Bras[ií]lia|Florian[oó]polis|Cajamar|Extrema|"
+    r"(?<!New )\bM[eé]xico\b|\bMEX\b|Guadalajara|Monterrey|Quer[eé]taro|Tijuana|Puebla|Le[oó]n, Gu|CDMX|"
+    r"\bMalaysia\b|\bMYS\b|-MY\b|Kuala Lumpur|Klang|Kulai|Penang|Pulau Pinang|Johor|Cyberjaya|Petaling Jaya|"
+    r"Selangor|Shah Alam|Puchong|巴西|圣保罗|墨西哥|马来西亚|吉隆坡|"
+    r"\bPoland\b|\bPolska\b|\bPOL\b|Warsaw|Warszawa|Krak[oó]w|Wroc[lł]aw|Gda[nń]sk|Pozna[nń]|[ŁL][oó]d[zź]|Katowice|波兰|华沙|"
+    r"\bRomania\b|\bROU\b|Bucharest|Bucure[sș]ti|Ia[sș]i\b|Cluj|Timi[sș]oara|Bra[sș]ov|罗马尼亚|布加勒斯特|"
+    r"\bIndonesia\b|\bIDN\b|Jakarta|Surabaya|Bandung|\bBali\b|Batam|印度尼西亚|印尼|雅加达|"
+    r"\bThailand\b|\bTHA\b|Bangkok|Chiang Mai|Phuket|泰国|曼谷|"
+    r"\bEgypt\b|\bEGY\b|Cairo|Alexandria, Egypt|\bGiza\b|埃及|开罗|"
+    r"\bPhilippines\b|\bPHL\b|Manila|Taguig|Makati|\bCebu\b|Pasig|Quezon|菲律宾|马尼拉|"
+    r"\bIsrael\b|\bISR\b|Tel Aviv|Haifa|Jerusalem|Herzliya|Petah Tikva|Ra.?anana|以色列|特拉维夫|"
+    r"\bViet ?Nam\b|\bVNM\b|Hanoi|Ha Noi|Ho Chi Minh|Saigon|Da Nang|越南|河内|胡志明|"
+    r"\bKazakhstan\b|\bKAZ\b|Almaty|Astana|哈萨克斯坦|阿拉木图|"
+    r"South Africa|\bZAF\b|Johannesburg|Cape Town|Durban|Pretoria|南非|约翰内斯堡|开普敦")
+
+
+def only_in_skipped_countries(location: str) -> bool:
+    """Every place named is in one of SKIP_COUNTRIES; one also open elsewhere stays."""
+    parts = [p for p in PLACES.split(location or "")
+             if p.strip() and not re.fullmatch(r"(?i)\s*remote\s*", p)]
+    return bool(parts) and all(SKIP_COUNTRIES.search(p) for p in parts)
 
 
 def is_zh(title: str) -> bool:
@@ -334,9 +370,11 @@ def select(org: str, jobs: list) -> list:
         kind = j["title"] + " " + j.get("grade", "")
         if not is_ai(org, j) or is_swe(j["title"], j.get("unit") or "") or is_support(j) \
                 or INTERN.search(kind) or india_only(j.get("location") or "") \
+                or only_in_skipped_countries(j.get("location") or "") \
                 or NOT_A_ROLE.search(j["title"]) \
-                or PHD_TITLE.search(j["title"]) or CLEARANCE.search(j["title"]) or PHARMACIST.search(j["title"]):
-            # EOIs / talent pools (also for boards without roles()); postdocs; cleared roles; pharmacists
+                or PHD_TITLE.search(j["title"]) or CLEARANCE.search(j["title"]) or PHARMACIST.search(j["title"]) \
+                or store_staff(org, j):
+            # EOIs / talent pools (also for boards without roles()); postdocs; cleared roles; pharmacists; store staff
             continue
         j["track"] = track(j["title"])
         j["kind"] = "program" if PROGRAM.search(kind) else ""

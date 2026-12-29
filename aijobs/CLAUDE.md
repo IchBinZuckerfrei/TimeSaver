@@ -63,7 +63,8 @@ so only new postings cost calls).
 **Internships** (intern, internship, student researcher, co-op, apprentice, 实习) are left out
 (user's rule, `roles.INTERN`); fellowships, residencies and rotational programs stay. Postings based
 **only in India** are left out too (user's rule, `roles.india_only()`: every place named is in
-India; "United States; India" stays). Data-centre, supply-chain / logistics and investor-relations
+India; "United States; India" stays), and so are postings based only in Brazil, Mexico, Malaysia, Poland,
+Romania, Indonesia, Thailand, Egypt, the Philippines, Israel, Vietnam, Kazakhstan or South Africa (user's rules of 2026-12-28, `roles.only_in_skipped_countries()`). Data-centre, supply-chain / logistics and investor-relations
 roles stay (user's rule, `roles.KEPT_FUNCTIONS`: the rest of the title still decides, so "Accountant,
 Supply Chain" goes; a data-centre technician or electrician stays). Expressions of interest, talent pools and general / open
 applications are not vacancies (`scraper.boards.NOT_A_ROLE`: `boards.roles()` in most sources, and
@@ -79,7 +80,8 @@ counts go to `sources[org]["phd"]`, shown on the site. Postdoc requirements coun
 nationality other than Chinese (`nationality`), a language other than English, Chinese or German
 (`lang_req`), or is written in one (`posting_lang`, else the title: Japanese, Spanish, Portuguese, …; user's
 rules of 2026-12-28, as on 国际组织); `roles.select()` drops postdoc titles, titles naming a U.S. security
-clearance (TS/SCI, Top Secret, Microsoft's "CTJ") and pharmacists. Postings that require **5+ years** of
+clearance (TS/SCI, Top Secret, Microsoft's "CTJ"), pharmacists and store staff (`roles.store_staff()`: every
+Apple Retail store role, "Store Advisor", store clerks). Postings that require **5+ years** of
 experience are left out the same way (user's rules: 8+ on 2026-12-27, 5+ on 2026-12-28, `aijobs.run.MAX_YOE`;
 国际组织 drops 6+; `scraper.run.min_years` on `yoe`, the reading 国际组织 uses). Deadlines: most tech boards state none;
 the site shows 「未注明截止日期」 then. Postings **closed more than 7 days** ago are removed from the

@@ -28,7 +28,6 @@ main.wrap { padding-top: 22px; }
 .sec { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px; margin: 26px 4px 10px; }
 .sec h2 { margin: 0; font-size: 17px; color: #0f2747; }
 .sec span { font-size: 13px; color: var(--faint); }
-.shortcuts { display: flex; flex-wrap: wrap; gap: 8px; }
 /* 降价追踪: prices from data/prices.json, checked by hand (the shops' pages refuse scripts) */
 .prices { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
 .pr { display: flex; flex-direction: column; min-width: 0; padding: 14px 16px 12px; border: 1px solid var(--line);
@@ -106,16 +105,6 @@ main.wrap { padding-top: 22px; }
 
   <div class="sec"><h2>降价追踪</h2><span id="pr-upd">加载中…</span></div>
   <div class="prices" id="prices"></div>
-
-  <div class="sec"><h2>快捷入口</h2></div>
-  <div class="shortcuts">
-    <a class="hbtn" href="../saved.html">国际组织 · 星标与已申请</a>
-    <a class="hbtn" href="../ai/saved.html">Private Sector · 星标与已申请</a>
-    <a class="hbtn" href="../kb/#apply">知识库 · 申请</a>
-    <a class="hbtn" href="../kb/#courses">知识库 · 课程</a>
-    <a class="hbtn" href="../kb/#info">知识库 · 信息</a>
-    <a class="hbtn" href="../kb/#know">知识库 · 知识</a>
-  </div>
 </main>
 
 <script>
