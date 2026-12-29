@@ -74,7 +74,12 @@ Postings whose JD **requires a PhD** (or being a PhD student) with no alternativ
 ("…博士（必需）" counts; "博士，或硕士加 4 年经验", "博士或同等经验", "（优先）" do not; J.D./M.D./
 postdoc are not a PhD). `run.py` applies it after the details merge, so the caches keep those
 postings (no re-reads) and a posting not read yet stays until its degree is known; per-source
-counts go to `sources[org]["phd"]`, shown on the site. Postings that require **5+ years** of
+counts go to `sources[org]["phd"]`, shown on the site. Postdoc requirements count as a PhD since
+2026-12-28. `run.excluded()` (also used by `backlog.py`) also leaves out postings whose JD requires a
+nationality other than Chinese (`nationality`), a language other than English, Chinese or German
+(`lang_req`), or is written in one (`posting_lang`, else the title: Japanese, Spanish, Portuguese, …; user's
+rules of 2026-12-28, as on 国际组织); `roles.select()` drops postdoc titles, titles naming a U.S. security
+clearance (TS/SCI, Top Secret, Microsoft's "CTJ") and pharmacists. Postings that require **5+ years** of
 experience are left out the same way (user's rules: 8+ on 2026-12-27, 5+ on 2026-12-28, `aijobs.run.MAX_YOE`;
 国际组织 drops 6+; `scraper.run.min_years` on `yoe`, the reading 国际组织 uses). Deadlines: most tech boards state none;
 the site shows 「未注明截止日期」 then. Postings **closed more than 7 days** ago are removed from the
@@ -85,7 +90,8 @@ keep their snapshot in the browser.
 ## Claude extras
 
 `aijobs/details.py` writes `yoe`, two-sentence Chinese `summary`, `degree` (Chinese, required vs.
-preferred), and `location` / `deadline` / `salary` from the JD (only where the board left them
+preferred), `lang_req`, `nationality` and `posting_lang` (VERSION 2, 2026-12-28: every posting was read once
+more for these, with the user's leave), and `location` / `deadline` / `salary` from the JD (only where the board left them
 empty); `aijobs/translate.py` writes Chinese titles (titles already in Chinese are skipped). yoe
 and degree **only as stated in the text**, "" otherwise. At most 400 postings per run. A big
 backlog (2026-12-28: ~19,600 after big tech was opened up) is read by `aijobs/backlog.py` (user's

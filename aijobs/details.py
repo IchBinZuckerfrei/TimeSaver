@@ -2,7 +2,9 @@
     {job id: {"yoe": "工作经验要求 as stated in the JD, else ''", "summary": "两句话中文概述",
               "location": ..., "deadline": ..., "salary": ...,  # as stated in the JD, else ''
               "degree": "博士（优先）；硕士或同等经验（必需）",     # as stated in the JD, else ''
-              "v": 1}}
+              "lang_req": "日语", "nationality": "须为美国公民",   # as stated in the JD, else ''
+              "posting_lang": "英语",   # the language the JD is written in
+              "v": 2}}
 
 location / deadline / salary only fill fields the scraper left empty (see merge()). Entries from an
 older VERSION (before newer fields existed) are read once more; their yoe/summary are kept.
@@ -25,16 +27,18 @@ from scraper import llm
 from scraper.common import html_text, page_describe
 
 CACHE = Path(__file__).resolve().parent.parent / "docs" / "ai" / "data" / "details.json"
-VERSION = 1
+VERSION = 2  # 2: lang_req, nationality, posting_lang (the user's rules of 2026-12-28)
 FILL = ("location", "deadline", "salary")  # used only where the scraper left the job's field empty
-READ = FILL + ("degree",)                  # read from the JD besides yoe / summary
+READ = FILL + ("degree", "lang_req", "nationality", "posting_lang")  # read from the JD besides yoe / summary
 MAX_PER_RUN = 400     # postings per run (keeps a run well under daily.TIME_LIMIT); the rest waits
 MAX_TRIES = 3         # runs that may fail on a posting before it is given up
 BATCH = 10            # postings per Claude call
 MIN_TEXT = 300        # characters of JD below which a page is taken as having none ...
 MIN_TEXT_ZH = 100     # ... Chinese JDs (ByteDance China, Tencent) say as much in far fewer
 WORKERS = 4           # Claude calls at a time
-YEARS = re.compile(r"\b(years?|yrs?)\b|\$|€|£|salary|pay range|compensation", re.I)
+YEARS = re.compile(r"\b(years?|yrs?)\b|\$|€|£|salary|pay range|compensation|citizen|nationals?\b|nationalit|"
+                   r"clearance|ITAR|export control|U\.S\. person|ph\.?d|doctora|postdoc|language|fluen|proficien|"
+                   r"native|bilingual", re.I)  # lines kept from a long JD's tail
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 PROMPT = """Below are job postings from technology companies and AI labs, each in a \
@@ -57,8 +61,23 @@ or "£95,000–£130,000/年"; if it gives ranges for several locations, the fir
 saying which degree is required and which is preferred, e.g. "博士（优先）；学士或同等经验（必需）", \
 "博士，或硕士加 4 年以上相关经验（必需）" — keep any alternative the posting accepts instead of a \
 doctorate (a Master's, a Bachelor's, equivalent experience) in the same clause as the doctorate, \
-"计算机、数学或物理等专业硕士及以上（必需）". If the posting states no education requirement, \
-return "" — do not infer it from the title or general knowledge.
+"计算机、数学或物理等专业硕士及以上（必需）", "博士后研究经验（必需）". If the posting states no education \
+requirement, return "" — do not infer it from the title or general knowledge.
+- lang_req: only the languages other than English that the posting REQUIRES (not those it calls \
+desirable, an advantage or a plus), in short Simplified Chinese, e.g. "日语", "法语和阿拉伯语", \
+"法语或西班牙语". Return "" if the posting requires no language besides English, also when English \
+alone meets the requirement.
+- nationality: only when the posting restricts who may apply by nationality or citizenship (e.g. \
+"open to nationals of Uganda only", "JPO programme for Dutch nationals", "must be a U.S. citizen", \
+"requires an active U.S. security clearance" (only citizens can hold one), "must be a U.S. person under \
+ITAR"), that restriction in short Simplified Chinese, e.g. "仅限乌干达国籍", "仅限荷兰国籍（JPO）", \
+"须为美国公民", "须持美国安全许可（仅限美国公民）", "须为 ITAR 美国人员（美国公民或永久居民）". Return "" \
+when anyone may apply: encouraging some nationalities (e.g. "nationals of non- or under-represented \
+member states are encouraged"), requiring a work permit, legal residence or the right to work in a \
+country, or a background check is not a nationality restriction.
+- posting_lang: the language the posting itself is written in, in Simplified Chinese ("英语", "法语", \
+"西班牙语", "葡萄牙语", "中文", "德语", "日语", …); for a posting written in two languages, both, \
+e.g. "英语和法语".
 
 Every field must come only from that posting's own text.
 
@@ -80,7 +99,7 @@ def load() -> dict:
     return json.loads(CACHE.read_text()) if CACHE.exists() else {}
 
 
-def key_text(text: str, head: int = 9000, extra: int = 2000) -> str:
+def key_text(text: str, head: int = 9000, extra: int = 3000) -> str:
     """The start of the description (role and duties) plus every later line that mentions years."""
     if len(text) <= head + extra:
         return text
@@ -117,7 +136,8 @@ def merge(job: dict, entry: dict) -> None:
     job["yoe"] = entry.get("yoe", "")
     job["summary"] = entry.get("summary", "")
     job["no_jd"] = bool(entry.get("na"))
-    job["degree"] = entry.get("degree", "")
+    for k in ("degree", "lang_req", "nationality", "posting_lang"):
+        job[k] = entry.get(k, "")
     for k in FILL:
         if not job.get(k) and entry.get(k):
             job[k] = entry[k]

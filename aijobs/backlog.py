@@ -7,7 +7,7 @@ waiting; the daily run reads aijobs.details.MAX_PER_RUN a day).
 It fetches every source once (for the descriptions the boards return with their lists), then reads the
 waiting postings in chunks of CHUNK (WORKERS Claude calls at a time). Each chunk runs under
 scraper.daily.LOCK and ends with the cache saved, the new extras merged into docs/ai/data/jobs.json
-(with the PhD and years-of-experience rules applied as in aijobs.run) and a commit and push, so nothing read is
+(with aijobs.run.excluded applied) and a commit and push, so nothing read is
 lost if it stops. When Claude reports the usage limit it waits PAUSE and goes on. It starts no chunk
 from 3:00 until the 4:00 daily run has the lock (then waits for it), so the two never write the same
 files and the daily run is never skipped. Stops when nothing
@@ -23,7 +23,6 @@ from datetime import datetime, timezone
 from aijobs import daily as ai_daily, details, roles, run, sources
 from scraper import llm
 from scraper.daily import LOCK, git, must, sync
-from scraper.run import min_years
 
 CHUNK = 1000         # postings per chunk (one commit each)
 WORKERS = 8          # Claude calls at a time
@@ -67,14 +66,15 @@ def chunk(fresh: dict) -> int:
             return 0
         extra = details.update(todo, run.DESCRIBERS, prune=False)
         t = datetime.now(timezone.utc)
-        keep, phd, senior = [], {}, 0
+        keep, phd, out = [], {}, {}
         for j in data["jobs"]:
             if j["id"] in extra:
                 details.merge(j, extra[j["id"]])
-            if roles.phd_required(j.get("degree", "")):
-                phd[j["org"]] = phd.get(j["org"], 0) + 1
-            elif (min_years(j.get("yoe") or "") or 0) >= run.MAX_YOE:
-                senior += 1
+            why = run.excluded(j)
+            if why:
+                out[why] = out.get(why, 0) + 1
+                if why == "phd":
+                    phd[j["org"]] = phd.get(j["org"], 0) + 1
             elif not run.closed_long_ago(j, t):
                 keep.append(j)
         for org, n in phd.items():
@@ -84,8 +84,8 @@ def chunk(fresh: dict) -> int:
         data["jobs"] = keep
         run.DATA.write_text(json.dumps(data, ensure_ascii=False, indent=1))
         left = sum(1 for j in keep if details.needs(j, extra.get(j["id"], {})))
-        print(f"backlog: {len(keep)} jobs ({sum(phd.values())} requiring a PhD and {senior} requiring "
-              f"{run.MAX_YOE}+ years left out); {left} waiting; claude {llm.spent():,} tokens so far", flush=True)
+        print(f"backlog: {len(keep)} jobs (left out by the JD: {out}); {left} waiting; "
+              f"claude {llm.spent():,} tokens so far", flush=True)
         must("add", *FILES)
         if git("diff", "--cached", "--quiet", "--", *FILES).returncode:
             must("commit", "-m", f"AI backlog: {len(todo)} postings read, {left} waiting", "--", *FILES)

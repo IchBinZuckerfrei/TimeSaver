@@ -7,6 +7,7 @@ engineering (aijobs/roles.py), merge into docs/ai/data/jobs.json. Same flow as s
 import importlib
 import json
 import pkgutil
+import re
 import sys
 import time
 import traceback
@@ -15,11 +16,27 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from aijobs import details, roles, sources, translate
-from scraper.run import min_years
+from scraper.run import foreign_posting, min_years, other_language_required
 
 MAX_YOE = 5  # postings requiring 5+ years of experience go (user's rules: 8 on 2026-12-27, 5 on 2026-12-28)
 
 RETRY_PAUSE = 90  # seconds
+
+
+def excluded(j: dict) -> str:
+    """Why a posting Claude has read is left out ('' = kept), by the user's rules: a PhD (or postdoc)
+    required, MAX_YOE+ years required, a nationality other than Chinese required, or a language other
+    than English, Chinese and German required or the JD written in one (as on 国际组织)."""
+    if roles.phd_required(j.get("degree", "")):
+        return "phd"
+    if (min_years(j.get("yoe") or "") or 0) >= MAX_YOE:
+        return "years"
+    nat = j.get("nationality") or ""
+    if nat and not re.search(r"中国|中华人民共和国", nat):
+        return "nationality"
+    if other_language_required(j.get("lang_req") or "", j.get("location") or "") or foreign_posting(j):
+        return "language"
+    return ""
 DATA = Path(__file__).resolve().parent.parent / "docs" / "ai" / "data" / "jobs.json"
 # Postings closed longer than this are removed from the data (user's rule), so jobs.json and the
 # caches don't grow with postings that boards leave up after the deadline; within it, the site
@@ -134,18 +151,18 @@ def main(argv, only=None):
     # again); a posting not read yet stays until its degree requirement is known
     closed += sum(1 for j in jobs if closed_long_ago(j, t))
     jobs = [j for j in jobs if not closed_long_ago(j, t)]
-    phd = [j for j in jobs if roles.phd_required(j.get("degree", ""))]
-    jobs = [j for j in jobs if not roles.phd_required(j.get("degree", ""))]
-    # nor those that require MAX_YOE+ years of experience (user's rule; same reading as 国际组织)
-    senior = [j for j in jobs if (min_years(j.get("yoe") or "") or 0) >= MAX_YOE]
-    jobs = [j for j in jobs if (min_years(j.get("yoe") or "") or 0) < MAX_YOE]
+    # nor those the user's rules leave out by what the JD says (excluded())
+    why = {j["id"]: excluded(j) for j in jobs}
+    phd = [j for j in jobs if why[j["id"]] == "phd"]
+    out = {r: sum(1 for v in why.values() if v == r) for r in ("phd", "years", "nationality", "language")}
+    jobs = [j for j in jobs if not why[j["id"]]]
     for org, s in status.items():
         if not only or org in back:  # the others keep their counts
             s["phd"] = sum(1 for j in phd if j["org"] == org)
     updated = old.get("updated", now) if only else now  # the time of the last full run
     DATA.write_text(json.dumps({"updated": updated, "sources": status, "jobs": jobs},
                                ensure_ascii=False, indent=1))
-    print(f"{len(jobs)} jobs ({len(phd)} requiring a PhD and {len(senior)} requiring {MAX_YOE}+ years left out, "
+    print(f"{len(jobs)} jobs (left out by the JD: {out}, "
           f"{closed} closed more than "
           f"{CLOSED_KEEP.days} days ago removed); "
           f"failing: {[o for o, s in status.items() if not s['ok']]}")

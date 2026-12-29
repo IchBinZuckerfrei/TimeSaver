@@ -7,10 +7,16 @@ Sources: one module per organization in `scraper/sources/` (`ORG` + `fetch()`, o
 few modules without writing files. Postings the user finds outside those career sites (e.g. a call on
 an organization's own page) go by hand into `scraper/extra.json`. Left out (`run.wanted`, the user's
 rules): drivers and security guards, UN DESA internships, postings based only in India (`aijobs/roles.india_only`,
-shared by both tabs), UN P4 / P5 / D1 / D2 posts (a range like P3/P4 stays), and, by the Claude extras, a
-required language other than English, Chinese, French or German (`lang_req`, `run.other_language_required`)
-or a requirement of 6+ years of experience (`run.MAX_YOE`: 8 until the user lowered it on
-2026-12-28; `yoe`, `run.min_years`: the lowest degree / level path, raised by any further
+shared by both tabs), UN P4 / P5 / D1 / D2 posts (a range like P3/P4 stays), posts open only to staff
+(`run.internal_only`: UNDP tiers 0-2, "internal / affected staff only") or to nationals of a country other
+than China (`run.nationals_only`: NO-A…D, NPSA, NPP, national consultants, "… nationals only", JPOs not
+sponsored by China, or the JD's `nationality`; national posts based in China stay), postdoc / PhD-student
+titles (`aijobs.roles.PHD_TITLE`), postings written in a language other than English, Chinese or German
+(`run.foreign_posting`: the JD's `posting_lang`, else the title), and, by the Claude extras, a required
+language other than English, Chinese or German (`lang_req`, `run.other_language_required`; French went on
+2026-12-28), a PhD requirement (`degree`, `aijobs.roles.phd_required`) or a requirement of 5+ years of
+experience (`run.MAX_YOE`: 8, then 6, then 5 on 2026-12-28; `yoe`, `run.min_years`, where a degree that takes
+years off counts at the lower figure: the lowest degree / level path, raised by any further
 requirement stated alongside it, e.g. 5 years of management and 10 of critical facilities → 10). Standing calls
 (EOIs, talent pools, spontaneous applications, WHO's General Profile, CGIAR / ICAO rosters) stay, marked
 `standing` by their modules (`boards.standing` for the board sources); `run.standing_deadline` gives them
@@ -20,8 +26,9 @@ shows each job page's own filter rules (plus the shared ones) at its top: keep i
 Answering bot challenges (checked 2026-12-27; a failing source keeps its last postings until
 they close): IFAD (job.ifad.org, no feed anywhere) and ADB behind Cloudflare, and UNFCCC, whose
 Incapsula wall now also refuses the r.jina.ai reader (not on careers.un.org or ReliefWeb either).
-AfDB is not a source: all of afdb.org (even robots.txt) answers scripts with a Cloudflare challenge
-and it posts nowhere else (checked 2026-12-28, when the user asked for AfDB, BIS and NDB).
+All of afdb.org (even robots.txt) answers scripts with a Cloudflare challenge, so `sources/afdb.py` reads
+UNjobnet's repost of AfDB's openings (`scraper/unjobnet.py`; its robots.txt allows crawlers); IFAD and
+UNFCCC fall back to the same while their own sites refuse (user's wish of 2026-12-28).
 ADB falls back to its own vacancy feed (`adb.FEED`: no grade, location or closing time, so known
 postings keep theirs) and `adb.describe` raises `common.Later` while its posting pages are challenged.
 Some Workday tenants (UNHCR, WEF, WTO, IMF, RMI, …) answer with a Cloudflare challenge served as HTTP
@@ -86,7 +93,9 @@ the page shows, appending one history entry per item, setting `checked`, and com
   required `languages` (Chinese, required vs. desirable, e.g. "英语（必需）；法语（优先）") and
   `lang_req` (only the required languages other than English, e.g. "法语"; shown next to yoe), and the
   contract length `duration` (e.g. "1 年（可续）"; WHO and IAEA list it, so their scrapers set it);
-  `translate.py` writes Chinese titles for every listed posting. Rules: yoe, languages and duration **only as
+  `degree`, `nationality` (a restriction by nationality or citizenship, "" if anyone may apply) and
+`posting_lang` (the JD's language; all since VERSION 5, 2026-12-28, when every listed posting was read once
+more with the user's leave); `translate.py` writes Chinese titles for every listed posting. Rules: yoe, languages and duration **only as
   stated in the text**, never inferred from grade, title, duty station or outside sources; "" when
   the text states no number of years / no language requirement. The site shows all of these on
   each card, so every posting should have them.

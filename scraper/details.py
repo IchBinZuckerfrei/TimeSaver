@@ -4,11 +4,14 @@
               "languages": "英语（必需）；法语（优先）",          # as stated in the JD, else ''
               "lang_req": "法语",   # required languages other than English (shown with yoe), else ''
               "duration": "1 年（可续）",   # contract length as stated in the JD, else ''
-              "v": 4}}
+              "degree": "硕士（必需）；博士（优先）", "nationality": "仅限乌干达国籍",  # as stated, else ''
+              "posting_lang": "英语",   # the language the JD is written in
+              "v": 5}}
 
 grade / location / deadline / duration only fill fields the scraper left empty (see merge()). Each posting is
-read once: entries from an older VERSION keep the fields they have (to save the user's Claude
-usage). Postings whose description can't be fetched get {"na": True} after MAX_TRIES runs. When
+read once, except that entries from before VERSION 5 are read once more for degree, nationality and
+posting_lang (the user's rules of 2026-12-28 on PhDs, nationality and the posting's language, with their
+leave to spend the tokens); such a re-read keeps the yoe and summary shown. Postings whose description can't be fetched get {"na": True} after MAX_TRIES runs. When
 the run's token budget is spent or Claude is unavailable (llm.Stopped), the rest waits for the next
 run without counting a try.
 
@@ -25,14 +28,15 @@ from scraper import llm
 from scraper.common import Later, html_text, page_describe
 
 CACHE = Path(__file__).resolve().parent.parent / "docs" / "data" / "details.json"
-VERSION = 4
+VERSION = 5
 FILL = ("grade", "location", "deadline", "duration")  # used only where the scraper left the job's field empty
-READ = FILL + ("languages", "lang_req")  # read from the JD besides yoe / summary
+READ = FILL + ("languages", "lang_req", "degree", "nationality", "posting_lang")  # read besides yoe / summary
 MAX_PER_RUN = 2000    # postings per run; the rest waits for the next run
 MAX_TRIES = 3         # runs that may fail on a posting before it is given up
 BATCH = 10            # postings per Claude call
 WORKERS = 4           # Claude calls at a time
-YEARS = re.compile(r"\b(years?|ans?|années|años)\b", re.I)
+YEARS = re.compile(r"\b(years?|ans?|années|años)\b|citizen|nationals?\b|nationalit|ph\.?d|doctora|language|langue|idioma|"
+                   r"fluen|proficien", re.I)  # lines kept from a long JD's tail
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 PROMPT = """Below are job postings from international organizations, each in a <posting id="..."> \
@@ -65,6 +69,24 @@ posting states it, with renewal or extension only if the posting says so, e.g. "
 type, the grade or the title ("Fixed-term" or "Temporary" alone gives no length); if the posting \
 states no length, return "".
 
+- degree: the education requirement in Simplified Chinese, exactly as the posting states it, \
+saying which degree is required and which is preferred, e.g. "硕士（必需）；博士（优先）", \
+"博士，或硕士加 4 年以上相关经验（必需）", "博士后研究经验（必需）" — keep any alternative the posting \
+accepts instead of a doctorate (a Master's, a Bachelor's, equivalent experience) in the same clause as \
+the doctorate. If the posting states no education requirement, return "" — do not infer it from the \
+title, the grade or general knowledge.
+- nationality: only when the posting restricts who may apply by nationality or citizenship (e.g. \
+"open to nationals of Uganda only", "JPO programme for Dutch nationals", "must be a U.S. citizen", \
+"requires an active U.S. security clearance" (only citizens can hold one), "must be a U.S. person under \
+ITAR"), that restriction in short Simplified Chinese, e.g. "仅限乌干达国籍", "仅限荷兰国籍（JPO）", \
+"须为美国公民", "须持美国安全许可（仅限美国公民）", "须为 ITAR 美国人员（美国公民或永久居民）". Return "" \
+when anyone may apply: encouraging some nationalities (e.g. "nationals of non- or under-represented \
+member states are encouraged"), requiring a work permit, legal residence or the right to work in a \
+country, or a background check is not a nationality restriction.
+- posting_lang: the language the posting itself is written in, in Simplified Chinese ("英语", "法语", \
+"西班牙语", "葡萄牙语", "中文", "德语", "日语", …); for a posting written in two languages, both, \
+e.g. "英语和法语".
+
 Every field must come only from that posting's own text.
 
 {postings}"""
@@ -85,7 +107,7 @@ def load() -> dict:
     return json.loads(CACHE.read_text()) if CACHE.exists() else {}
 
 
-def key_text(text: str, head: int = 9000, extra: int = 2000) -> str:
+def key_text(text: str, head: int = 9000, extra: int = 3000) -> str:
     """The start of the description (role and duties) plus every later line that mentions years."""
     if len(text) <= head + extra:
         return text
@@ -95,12 +117,15 @@ def key_text(text: str, head: int = 9000, extra: int = 2000) -> str:
 
 
 def needs(job: dict, entry: dict) -> str:
-    """'full' = no summary yet, '' = done. A posting that was read once is never read again, even if
-    it was read before a field (such as languages) existed: re-reading costs the user's Claude usage."""
+    """'full' = no summary yet, 'fill' = read before VERSION 5 (once more, for degree / nationality /
+    posting_lang; keeps its yoe and summary), '' = done. Otherwise a posting is never read again:
+    re-reading costs the user's Claude usage."""
     if entry.get("tries", 0) >= MAX_TRIES:
         return ""
     if "summary" not in entry:
         return "full"
+    if entry.get("v", 1) < VERSION and not entry.get("na"):
+        return "fill"
     return ""
 
 
@@ -123,6 +148,8 @@ def merge(job: dict, entry: dict) -> None:
     job["no_jd"] = bool(entry.get("na"))
     job["languages"] = entry.get("languages", "")
     job["lang_req"] = entry.get("lang_req", "")
+    for k in ("degree", "nationality", "posting_lang"):
+        job[k] = entry.get(k, "")
     for k in FILL:
         if not job.get(k) and entry.get(k):
             job[k] = entry[k]

@@ -162,6 +162,13 @@ TRACKS = [(name, rx if not isinstance(rx, str) else re.compile(r"(?i)\b(" + rx +
 # Internships are left out (user's rule); fixed-term programs (fellowships, residencies,
 # rotational and trainee programs) stay, as kind "program".
 INTERN = re.compile(r"(?i)\b(interns?|internships?|student|co-?op|apprentice\w*)\b|实习")
+# a PhD or postdoc required by the title (the user's rule of 2026-12-28, both tabs; the JD's degree is read by Claude)
+PHD_TITLE = re.compile(r"(?i)post-?doc|postdoctoral|博士后|\bph\.?\s?d\.?\s+(students?|candidates?|fellows?|positions?|"
+                       r"researchers?)\b|\bdoctoral\s+(students?|candidates?|fellows?|researchers?|positions?)\b")
+# a U.S. security clearance in the title: only citizens can hold one (the user's nationality rule, 2026-12-28)
+CLEARANCE = re.compile(r"(?i)\b(TS/SCI|top secret|secret clearance|security clearance|active clearance|"
+                       r"clearance required|CTJ|U\.?S\.? citizens?(hip)?)\b")
+PHARMACIST = re.compile(r"(?i)\bpharmacists?\b")  # the user's rule of 2026-12-28 ("Pharmacist in Charge")
 PROGRAM = re.compile(r"(?i)\b(residen(t|cy)|fellows?(hip)?|rotational|trainee)\b|管培")
 
 US_STATES = ("AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV "
@@ -297,7 +304,7 @@ def track(title: str) -> str:
 PHD_ALT = re.compile(r"硕士|学士|本科|大专|研究生|其他学位|或相当|或.{0,12}经验|"
                      r"同等[^，；]{0,4}(经验|学历|教育|资历)")
 PHD_SOFT = re.compile(r"优先|加分|理想|欢迎|未明确|方向性|非必需|不要求")
-NOT_PHD = re.compile(r"法学博士|医学博士|博士后|\bJ\.?D\.?\b|\bM\.?D\.?\b")
+NOT_PHD = re.compile(r"法学博士|医学博士|\bJ\.?D\.?\b|\bM\.?D\.?\b")  # 博士后 counts since 2026-12-28 (user's rule)
 
 
 def _clauses(degree: str) -> list:
@@ -327,7 +334,9 @@ def select(org: str, jobs: list) -> list:
         kind = j["title"] + " " + j.get("grade", "")
         if not is_ai(org, j) or is_swe(j["title"], j.get("unit") or "") or is_support(j) \
                 or INTERN.search(kind) or india_only(j.get("location") or "") \
-                or NOT_A_ROLE.search(j["title"]):  # EOIs / talent pools (also for boards without roles())
+                or NOT_A_ROLE.search(j["title"]) \
+                or PHD_TITLE.search(j["title"]) or CLEARANCE.search(j["title"]) or PHARMACIST.search(j["title"]):
+            # EOIs / talent pools (also for boards without roles()); postdocs; cleared roles; pharmacists
             continue
         j["track"] = track(j["title"])
         j["kind"] = "program" if PROGRAM.search(kind) else ""

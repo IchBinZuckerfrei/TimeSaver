@@ -15,7 +15,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
-from aijobs.roles import india_only  # same rule on both tabs
+from aijobs.roles import PHD_TITLE, india_only, phd_required  # same rules on both tabs
 from scraper import details, sources, translate
 from scraper.common import get, html_text, job, local_instant
 
@@ -39,21 +39,21 @@ INTERN = re.compile(r"(?i)\bintern(ship)?s?\b")
 UN_LEVEL = re.compile(r"(?i)(?<![A-Z0-9])([PD])\s*-?\s*(\d)(?!\d)")  # P-4, P4, ISA-P4, D-2 ...
 DROP_LEVELS = {"P4", "P5", "D1", "D2"}
 OWN_P_SCALE = {"IsDB"}  # not UN; its P grades are its own scale
-LANG_OK = re.compile(r"英语|中文|汉语|普通话|粤语|法语|德语")
-# can be met with Chinese, French or German: another UN official language, an EU language, the office's
+LANG_OK = re.compile(r"英语|中文|汉语|普通话|粤语|德语")  # French went on 2026-12-28 (user's rule)
+# can be met with Chinese or German: another UN official language, an EU language, the office's
 LANG_OPEN = re.compile(r"联合国(正式|官方|工作)?语言|欧盟|办事处官方语言|亚洲语言")
-# "当地语言" (the local language) is fine where that is Chinese (the user's rule), French or German
+# "当地语言" (the local language) is fine where that is Chinese (the user's rule) or German
 LOCAL = re.compile(r"当地|工作地|本地|所在国|所在地|所在省|驻地|驻在国")
-LOCAL_OK = re.compile(r"(?i)\b(China|Beijing|Shanghai|Hong Kong|Macao|Macau|Taiwan|Taipei|France|Paris|Lyon|"
-                      r"Strasbourg|Monaco|Germany|Bonn|Berlin|Hamburg|Munich|Frankfurt|Austria|Vienna|"
-                      r"Switzerland|Geneva|Gen[eè]ve|Bern|Berne|Zurich|Lausanne|Luxembourg|Liechtenstein)\b|"
+LOCAL_OK = re.compile(r"(?i)\b(China|Beijing|Shanghai|Hong Kong|Macao|Macau|Taiwan|Taipei|"
+                      r"Germany|Bonn|Berlin|Hamburg|Munich|Frankfurt|Austria|Vienna|"
+                      r"Bern|Berne|Zurich|Luxembourg|Liechtenstein)\b|"
                       r"中国|北京|上海|香港|澳门|台湾")
 ONE_OF = re.compile(r"之一|至少一种|其中一种|任一|任何一种|中的?一种")
-MAX_YOE = 6  # 国际组织 (user's rules: 8 on 2026-12-27, 6 on 2026-12-28); Private Sector has its own
+MAX_YOE = 5  # 国际组织 (user's rules: 8 on 2026-12-27, 6 then 5 on 2026-12-28); Private Sector has its own
 YEARS = re.compile(r"(\d+(?:\.\d+)?)\+?(?:\s*[–\-~至到/]\s*\d+(?:\.\d+)?)?\s*\+?\s*年")
 ZH_NUM = dict(zip("一二三四五六七八九", range(1, 10)), 两=2)
 DEGREE = re.compile(r"硕士|学士|博士|学位|高中|中学|研究生|本科|文凭|职业教育|减至|减为")  # another path
-MODIFIER = re.compile(r"(额外|另加|另需|另要求|多|可抵|抵|加|再|减少)\s*(至少\s*)?$")  # extra / substitute years
+MODIFIER = re.compile(r"(额外|另加|另需|另要求|多|可抵|抵|加|再|减少|可减|减免|替代|代替)\s*(至少\s*)?$")  # extra / substitute years
 PART = re.compile(r"其中|含|包括|另需|另要求|此外")  # part of the main requirement, or a further one
 SOFT = re.compile(r"(?i)优先|加分|最好|理想|更佳|preferred|desirable")
 SOFT_AFTER = re.compile(r"\s*以?上?\s*[（(]?\s*(优先|加分|最好|理想|更佳)")
@@ -66,6 +66,26 @@ PATH = re.compile(DEGREE.pattern + r"|高级|资深|初级|级别|职级|(?i:sen
 SOFT_ITEM = re.compile(r"(?i)^\s*[（(]?(优先|优选|加分|理想|preferred|desirable|nice)|更佳|为佳|越多越好|多数|大多|通常|"
                        r"非必需|理想条件|优选|优先\s*[。.]?\s*$")
 SUBSTITUTE = re.compile(r"替代|代替|可抵|抵扣|取代")  # years that stand in for a degree
+# a degree that takes years off the requirement ("博士可抵 3 年", "硕士学位可替代 2 年经验", "持学士学位者可减 2 年";
+# not "可减至 3 年", which is another path): the user's rule of 2026-12-28, such a post counts at the lower figure
+REDUCE = re.compile(r"(硕士|博士|研究生|高级学位|更高学位|学位)[^；;。]*?(可抵扣?|抵扣|抵减|减免|折抵|抵免|可减少?|减少|"
+                    r"可替代|可代替|替代|代替|抵)(?!至|为|到)\D{0,8}?(\d+(?:\.\d+)?)\s*年")
+CHINA = re.compile(r"(?i)\b(China|Chinese|Beijing|Shanghai|Hong Kong|Macao|Macau)\b|中国|北京|上海|香港|澳门")
+# posts open only to nationals of one country (the user's rule of 2026-12-28: unless China): UN national
+# officers (NO-A…D, UNICEF's NO-1…4), UNDP / UN Women NPSA, FAO NPP, national consultants, "… nationals only"
+NATIONAL_GRADE = re.compile(r"(?i)^\s*(NO-?[A-D1-5]|NO[A-D]|ISA-NO[A-D]|NPSA|NPP|National|Nationally Recruited|"
+                            r"Local Consultancy)\b")
+NATIONAL_GRADE_IN_TITLE = re.compile(r"\bNO-?[A-D1-4]\b|\bNO[A-D]\b|\bNPSA[- ]?\d")
+NATIONAL_TITLE = re.compile(
+    r"(?i)\bnationals?\b[^,;\])]{0,20}\bonly\b|\bonly\b[^,;]{0,30}\bnationals\b|\b(open|opened|local post)\s+(to|for)\s+"
+    r"[\w\s'-]{0,30}\bnationals\b|\bfor\s+[\w-]+\s+nationals\b|\bnational\s+(position|post|only)\b|"
+    r"\bnational\s+(consultants?|consultancy|experts?|coordinator|project|officer|intern|internship|specialist|"
+    r"procurement|information)\b|\b(consultant|expert|coordinat\w*)(\(e\)|e)?(/rice)?\s+national|national\(e\)|\(national\)")
+JPO = re.compile(r"(?i)\bJPO\b|junior professional officer|\bassociate expert\b")
+# open only to the organization's own staff: UNDP's tiers (Tier 0 UNDP staff, 1 UN staff, 2 …; 3 = everyone
+# else; the user's rule of 2026-12-28: tiers 0-2 only go) and "internal candidates / affected staff only"
+TIERS = re.compile(r"\b[Tt]iers?\s*([0-4IV][\s,&/0-4IVand]*)")
+INTERNAL = re.compile(r"(?i)\b(internal(ly)?|affected staff)\b[^\])]{0,40}\bonly\b|\bstaff (members )?only\b")
 
 
 def senior_un(j: dict) -> bool:
@@ -140,7 +160,8 @@ def min_years(yoe: str):
     give the lowest path: "至少 5 年（硕士）；学士需 7 年" -> 5, "律师至少 6 年；高级律师至少 10 年" -> 6. Every
     other later clause is a further requirement, and the highest counts too: "管理经验 5 年以上；关键设施经验 10
     年以上" -> 10. Within a clause the lowest 或 alternative counts; extra, partial, substitute and preferred
-    years don't. None if no requirement is stated."""
+    years don't; a degree that takes years off ("博士可抵 3 年") lowers the path figure (the user's rule).
+    None if no requirement is stated."""
     base = further = None
     clauses = [x for x in re.split(r"[；;]", _zh_numbers(yoe or "")) if x.strip()]
     for i, clause in enumerate(clauses):
@@ -148,7 +169,8 @@ def min_years(yoe: str):
         path = i == 0 or alt or bool(PATH.search(clause))
         if SOFT_NOTE.search(clause) or (not path and SOFT_ITEM.search(clause)):
             continue  # a preference, not a requirement
-        found = [n for n in (_years(a) for a in _alternatives(clause) if not SUBSTITUTE.search(a)) if n is not None]
+        found = [n for n in (_years(a) for a in _alternatives(clause)
+                                  if not SUBSTITUTE.search(re.sub(r"（[^）]*）|\([^)]*\)", "", a))) if n is not None]
         if not found:
             continue
         n = min(found)
@@ -158,17 +180,78 @@ def min_years(yoe: str):
             further = n if further is None else max(further, n)
     if base is None:
         return further
+    cut = [float(m[2]) for m in REDUCE.findall(_zh_numbers(yoe or ""))]
+    if cut:
+        base = max(0.0, base - max(cut))
     return base if further is None else max(base, further)
+
+
+# a title written in Spanish, French, Portuguese, Japanese or Korean (for postings Claude has not read yet;
+# then details.py's posting_lang decides)
+FOREIGN_WORDS = re.compile(
+    r"(?i)\b(asistente|asociad[oa]s?|analista|especialista|t[eé]cnic[oa]|consultor[a]?|consultor[ií]a|oficial|"
+    r"coordinador[a]?|gesti[oó]n|proyectos?|apoyo|nacional|associ[ée]e?|charg[ée]e?|sp[ée]cialiste|"
+    r"coordinat(eur|rice)|conseill[eè]re?|projet|gestionnaire|administrat(eur|rice)|associado|assessor[a]?|"
+    r"gest[ãa]o|projeto|apoio|d[ée]veloppement|suivi|stagiaire|pasant[ií]a|est[aá]gio|vagas?)\b")
+FOREIGN_STOP = re.compile(r"(?i)\b(de|del|la|las|los|el|en|para|y|con|du|des|et|pour|le|les|au|aux|da|do|dos|das|em|"
+                          r"ou)\b")
+KANA_HANGUL = re.compile(r"[\u3040-\u30ff\uac00-\ud7af]")
+
+
+def foreign_posting(j: dict) -> bool:
+    """Written in a language other than English, Chinese or German (details.py's posting_lang; before Claude
+    has read the JD, the title's language): such postings usually need that language (the user's rule of
+    2026-12-28)."""
+    lang = j.get("posting_lang") or ""
+    if lang:
+        return not LANG_OK.search(lang)
+    title = j.get("title") or ""
+    if KANA_HANGUL.search(title):
+        return True
+    words = len(FOREIGN_WORDS.findall(title))
+    return words >= 2 or (words >= 1 and bool(FOREIGN_STOP.search(title)))
+
+
+def internal_only(title: str) -> bool:
+    """Open only to the organization's own staff: UNDP tiers 0-2 without 3 ("[Open to Tier 0, 1 & 2 applicants]"),
+    "internal candidates only", "[Open to affected staff and personnel only]"."""
+    m = TIERS.search(title or "")
+    if m:
+        tiers = {{"I": "1", "II": "2", "III": "3", "IV": "4"}.get(t, t)
+                 for t in re.findall(r"\b([0-4]|IV|I{1,3})\b", m.group(1))}
+        if tiers and not tiers & {"3", "4"}:
+            return True
+    return bool(INTERNAL.search(title or ""))
+
+
+def nationals_only(j: dict) -> bool:
+    """Open only to nationals of one country other than China (the user's rule): a national post (grade or
+    title) away from China, a JPO not sponsored by China, or a nationality restriction the JD states
+    (details.py's nationality)."""
+    title, grade = j.get("title") or "", j.get("grade") or ""
+    if JPO.search(title) and not CHINA.search(title):
+        return True
+    stated = j.get("nationality") or ""
+    if stated and not re.search(r"中国|中华人民共和国", stated):
+        return True
+    national = NATIONAL_GRADE.search(grade) or NATIONAL_GRADE_IN_TITLE.search(title) or NATIONAL_TITLE.search(title)
+    return bool(national) and not CHINA.search(" ".join((j.get("location") or "", title, j.get("unit") or "")))
 
 
 def wanted(j: dict) -> bool:
     """Not a driver or security guard posting, not a UN DESA internship, not based only in India, not a
-    UN P4 / P5 / D1 / D2 post, and (once Claude has read the JD) no required language besides English,
-    Chinese, French and German and no requirement of MAX_YOE (6)+ years of experience (the user's rules)."""
+    UN P4 / P5 / D1 / D2 post, not open only to staff (internal_only) or to nationals of a country other than
+    China (nationals_only), no postdoc / PhD student title, not written in a language other than English,
+    Chinese or German (foreign_posting), and (once Claude has read the JD) no required language besides
+    English, Chinese and German, no PhD requirement and no requirement of MAX_YOE (5)+
+    years of experience (the user's rules)."""
     desa_intern = (DESA.search(j.get("unit") or "")
                    and (INTERN.search(j.get("title") or "") or INTERN.search(j.get("grade") or "")))
     years = min_years(j.get("yoe") or "")
     return (not UNWANTED.search(j.get("title") or "") and not desa_intern
+            and not internal_only(j.get("title") or "") and not nationals_only(j)
+            and not PHD_TITLE.search(j.get("title") or "") and not phd_required(j.get("degree") or "")
+            and not foreign_posting(j)
             and not india_only(j.get("location") or "") and not senior_un(j)
             and not other_language_required(j.get("lang_req") or "", j.get("location") or "")
             and not (years is not None and years >= MAX_YOE))

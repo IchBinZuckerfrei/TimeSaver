@@ -9,14 +9,16 @@ Rows include IFAD's standing rosters ("Register as a Consultant", internship
 programme), which the site lists alongside vacancies.
 
 Since 2026-12 job.ifad.org answers scripts with a Cloudflare challenge (403) as well. IFAD publishes
-no vacancy feed and posts nowhere else (checked 2026-12-27: no RSS, not on careers.un.org or
-ReliefWeb), so while it lasts the source fails and keeps its last postings.
+no vacancy feed (checked 2026-12-27: no RSS, not on careers.un.org or ReliefWeb), so while the
+challenge lasts fetch() reads UNjobnet's repost of IFAD's openings instead (scraper/unjobnet.py, the
+user's wish of 2026-12-28; ids "IFAD:unj…", links to UNjobnet).
 """
 import re
 
 import requests
 from bs4 import BeautifulSoup
 
+from scraper import unjobnet
 from scraper.common import TIMEOUT, iso_date, job, session
 
 ORG = "IFAD"
@@ -58,7 +60,18 @@ def _get(url):
     return r.text
 
 
+ROSTER = re.compile(r"(?i)^(register as|apply to the internship)")  # standing calls on the list
+
+
 def fetch():
+    try:
+        return _careers_centre()
+    except Exception as err:  # job.ifad.org's bot challenge: UNjobnet's repost instead
+        print(f"IFAD: Careers Centre unavailable ({type(err).__name__}: {err}); reading UNjobnet")
+        return unjobnet.fetch(ORG, "IFAD", "Europe/Rome", standing=ROSTER)
+
+
+def _careers_centre():
     # A posting deep link with an unknown id falls back to the full results grid
     # (with Close Date); the plain search page is the fallback (no Close Date).
     rows, total = _rows(_get(POSTING % "0"))
@@ -68,7 +81,11 @@ def fetch():
         raise RuntimeError("IFAD Careers Centre returned no job grid")
     if total is not None and total > len(rows):
         raise RuntimeError("IFAD: page says %d jobs but only %d rows parsed" % (total, len(rows)))
-    return [job(ORG, x["id"], x["title"], POSTING % x["id"],
-                location=x["location"].title() if x["location"].isupper() else x["location"],
-                unit=x["unit"], posted=x["posted"], deadline=x["deadline"])
-            for x in rows]
+    out = [job(ORG, x["id"], x["title"], POSTING % x["id"],
+               location=x["location"].title() if x["location"].isupper() else x["location"],
+               unit=x["unit"], posted=x["posted"], deadline=x["deadline"])
+           for x in rows]
+    for j in out:
+        if ROSTER.search(j["title"]):
+            j["standing"] = True
+    return out
