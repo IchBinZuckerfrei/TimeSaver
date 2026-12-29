@@ -2,11 +2,12 @@
 
 application_deadline is a full timestamp with offset (e.g. 2026-12-31T08:00:00-05:00
 = 22:00 KST), matching the ads' "submitted by 10:00 PM (KST) on the closing date";
-deadline is its date in Seoul (HQ).
+deadline is its date in Seoul (HQ). Expressions of interest / talent pools stay, marked standing.
 """
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
+from scraper.boards import standing
 from scraper.common import session, job, iso_date, instant, local_date, TIMEOUT
 
 ORG = "GGGI"
@@ -34,4 +35,4 @@ def fetch():
                        posted=iso_date(j.get("first_published") or ""),
                        deadline=local_date(at, TZ) if at else iso_date(raw),
                        deadline_at=at))
-    return out
+    return standing(out)

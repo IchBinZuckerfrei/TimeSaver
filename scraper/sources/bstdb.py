@@ -1,8 +1,9 @@
 """Black Sea Trade and Development Bank - Drupal page bstdb.org/career, two tables:
 "Current vacancies" (Ref.No, Position, Closing Date, Status) and "Internships" (RefNo,
-Department, Status). Only vacancy rows with Status "Open" are kept; closed, under-review and
-filled rows stay in the table without a link. The internship table is skipped: its rows stay
-"Open" all year (posted January for a June start), so they are standing calls, not openings.
+Department, Status). Only rows with Status "Open" are kept; closed, under-review and
+filled rows stay in the table without a link. Internship rows stay "Open" all year (posted January
+for a June start), so they are kept as standing calls ("Internship - <Department>", marked
+standing: run.standing_deadline); the table is only on the page while the call is open.
 Vacancy pages: /current-vacancies/<slug>. Location, posted date and position type are only on
 those pages (left to the description step; page_describe reads them).
 
@@ -30,6 +31,29 @@ def _cells(table, tr):
     return dict(zip(heads, tr.find_all("td")))
 
 
+def _internships(table, seen):
+    out = []
+    for tr in table.select("tbody tr"):
+        c = _cells(table, tr)
+        status = c.get("status")
+        if status is None or status.get_text(" ", strip=True).lower() != "open":
+            continue
+        dept = c.get("department")
+        dept = dept.get_text(" ", strip=True) if dept is not None else ""
+        ref = c.get("refno") or c.get("ref.no") or c.get("ref no")
+        ref = ref.get_text(" ", strip=True) if ref is not None else ""
+        jid = "intern-" + (ref or re.sub(r"\W+", "-", dept.lower()).strip("-"))
+        if not dept or jid in seen:
+            continue
+        seen.add(jid)
+        a = tr.find("a", href=True)
+        url = (a["href"] if a["href"].startswith("http") else BASE + a["href"]) if a else PAGE
+        j = job(ORG, jid, "Internship - " + dept, url, grade="Intern", unit=dept, location="Thessaloniki, Greece")
+        j["standing"] = True
+        out.append(j)
+    return out
+
+
 def fetch():
     s = BeautifulSoup(get(PAGE).text, "lxml")
     out, seen = [], set()
@@ -38,6 +62,7 @@ def fetch():
         if "status" not in heads:
             continue
         if "closing" not in heads:  # the internship table (see above)
+            out += _internships(table, seen)
             continue
         for tr in table.select("tbody tr"):
             c = _cells(table, tr)

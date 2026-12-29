@@ -41,7 +41,7 @@
         ["职能支持岗", "财务、会计、税务、审计、HR、招聘、薪酬福利、培训发展、员工关系、采购、行政 / 助理、前台、IT 支持 / 运维、办公场地与房地产、职场健康安全（WHS）、施工、电工、技术员、法务助理、法务运营、企业发展 / 交易等，以及 Finance / People / Workplace / IT 部门的岗位。科学家、研究员做这些领域的保留；数据中心、供应链 / 物流、投资者关系保留（数据中心技术员、电工也保留，但其中的采购、财务岗不保留）"],
         ["硬件岗", "芯片、硬件、固件、电路、光学、机械、电气、热设计、制造、封装、验证等，以及 Hardware 部门的岗位；面向制造业客户的销售、解决方案、市场岗保留"],
         ["药剂师", "Pharmacist，含 Pharmacist in Charge"],
-        ["点名不要的岗位", "Shipping Specialist（发货专员）、HelpLine（Apple IS&T 内部 IT 热线，如 HelpLine Supervisor）"],
+        ["点名不要的岗位", "Shipping Specialist（发货专员）、Shipping and Freight Coordinator（发货与货运协调员）、Shipping & Receiving（收发货岗，如 Anduril）、HelpLine（Apple IS&T 内部 IT 热线，如 HelpLine Supervisor）；职场健康安全（WHS）岗按职能支持岗去掉"],
         ["门店店员", "Apple 零售店的全部门店岗位（如 SA-Genius Admin、TR - Specialist、Technical Specialist、门店经理），Apple 派驻合作门店的 Store Advisor 和 Community Specialist（渠道零售），以及各家的店员、收银员"],
         ["实习", "含学生岗、Co-op、学徒，以及德语 Praktikum、Werkstudent、Ausbildung、Duales Studium，法语 Stagiaire、Alternance，西语 Pasante 等；Fellowship、Residency、轮岗、管培项目保留"],
         ["不是具体岗位的条目", "意向登记（Expression of Interest）、人才库（Talent pool）、通用申请（General / Open application）"],
@@ -70,7 +70,7 @@
   };
   const NOTES = {
     un: [
-      "常年开放的条目（意向登记、人才库、自荐投递、WHO 的 General Profile、CGIAR 和 ICAO 的专家库 Roster、AIIB 的 Future Opportunity）保留，标「常年开放」；截止日期按发布后两个月算（没写发布日期的按首次抓到的日期，写了更早截止日期的按写的），到期超过 7 天后和其他岗位一样移除",
+      "常年开放的条目（意向登记、人才库、自荐投递、WHO 的 General Profile、CGIAR、ICAO 和 UNITAR 的专家库 Roster、AIIB 的 Future Opportunity、BSTDB 的实习征集、MIT FutureTech 的意向登记表）保留，标「常年开放」；截止日期按发布后两个月算（没写发布日期的按首次抓到的日期，写了更早截止日期的按写的），到期超过 7 天后和其他岗位一样移除",
       "截止时间只写日期、没写时区时：UNHCR 按日内瓦、AIIB 按北京时间、IWMI 按印度标准时间（IST），都算当天 23:59",
       "AfDB 一直、IFAD 和 UNFCCC 在官网挡脚本时，从 UNJobNet 的转载读取，链接到 UNJobNet 的岗位页（页上的 Apply 跳到官网）",
     ],

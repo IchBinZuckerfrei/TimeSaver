@@ -3,7 +3,8 @@
 airisk.mit.edu/team has no jobs section; the AI Risk Initiative is part of MIT FutureTech, whose
 careers page futuretech.mit.edu/opportunities lists every open role as a Webflow CMS card
 (.opportunity-card: h1 title + "Learn more" link to /opportunities/<slug>). The cards above them
-(.opportunity-pillar-card) are general expression-of-interest forms and are skipped.
+(.opportunity-pillar-card: "AI Risk Focus", "Economics Focus", ..., each a link to a Jira form) are general
+expressions of interest: kept as standing calls ("Expression of Interest - <Focus>", marked standing).
 Detail pages are free text; Location / Application deadline are read when given as labelled lines."""
 import re
 
@@ -53,6 +54,16 @@ def fetch():
         if url not in [u for u, _ in cards]:
             cards.append((url, title))
     out = []
+    for c in s.select(".opportunity-pillar-card"):
+        focus = text(c)
+        a = c if c.name == "a" and c.get("href") else c.find_parent("a", href=True) or c.find("a", href=True)
+        if not focus or not a:
+            continue
+        unit = "MIT AI Risk Initiative" if "ai risk" in focus.lower() else "MIT FutureTech"
+        j = job(ORG, "eoi-" + re.sub(r"\W+", "-", focus.lower()).strip("-"), "Expression of Interest - " + focus,
+                a["href"], location="Cambridge, MA", unit=unit)
+        j["standing"] = True
+        out.append(j)
     for (url, title), d in zip(cards, pmap(_detail, [u for u, _ in cards], workers=4)):
         low = title.lower() + " " + url.lower()
         grade = next((g for k, g in GRADES if k in low), "")

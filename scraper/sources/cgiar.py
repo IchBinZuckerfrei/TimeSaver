@@ -30,8 +30,9 @@ removed), preferring a board that returned a description; identical titles on on
 separate postings.
 
 Marked "standing" (kept; the user's rule of 2026-12-27): standing calls (spontaneous applications, expressions of interest, general calls,
-rosters, talent pools, a bare "<Center> Internship" entry; English/Spanish/French wording) and
-postings whose stated closing date has passed; fetch() prints how many. A board that fails
+rosters, talent pools, a bare "<Center> Internship" entry; English/Spanish/French wording). Postings whose
+stated closing date has passed stay for run.closed_long_ago (gone 7 days later, as on every source);
+fetch() prints how many of each. A board that fails
 prints a warning and is skipped; fetch() raises only if every board fails.
 Alliance of Bioversity International and CIAT is not covered (its careers page is behind a
 Cloudflare challenge); a few of its jobs appear through ILRI's board.
@@ -381,8 +382,7 @@ def fetch():
                 standing += 1
                 j["standing"] = True
             if j["deadline"] and j["deadline"] < today:
-                past += 1
-                continue
+                past += 1  # left to run.closed_long_ago (7 days, like every source); the site hides it meanwhile
             board = _board(j)
             owner = j.pop("_owner") or _behalf(j.get("description")) or board
             j["unit"] = CENTERS[owner][0]
@@ -400,7 +400,7 @@ def fetch():
                 continue
             best.setdefault(key, []).append(len(kept))
             kept.append((rank, j))
-    print("CGIAR: %d standing calls/EOIs (kept), dropped %d past deadline, %d cross-posted duplicates"
+    print("CGIAR: %d standing calls/EOIs (kept), %d past deadline, %d cross-posted duplicates"
           % (standing, past, dups))
     return [j for _, j in kept]
 

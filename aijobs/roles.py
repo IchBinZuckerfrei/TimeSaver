@@ -178,7 +178,8 @@ CLEARANCE = re.compile(r"(?i)\b(TS/SCI|top secret|secret clearance|security clea
                        r"clearance required|CTJ|U\.?S\.? citizens?(hip)?)\b")
 PHARMACIST = re.compile(r"(?i)\bpharmacists?\b")  # the user's rule of 2026-12-28 ("Pharmacist in Charge")
 # single roles the user named (2026-12-28): Apple's "Shipping Specialist" and its IS&T HelpLine (internal IT help desk)
-NAMED = re.compile(r"(?i)\bshipping specialists?\b|\bhelp ?line\b")
+NAMED = re.compile(r"(?i)\bshipping specialists?\b|\bhelp ?line\b|"
+                   r"\bshipping\s*(?:&|and|/)\s*(?:receiving\b|freight coordinators?\b)")
 # store staff (the user's rule of 2026-12-28, "SA-Genius Admin", "TR - Specialist"): every Apple Retail
 # store role, Apple's advisors in partner stores, and store clerks anywhere
 STORE_STAFF = re.compile(r"(?i)\bstore advisor\b|\bstore associate\b|\bretail associate\b|\bcashier\b|"

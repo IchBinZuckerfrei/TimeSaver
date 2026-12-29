@@ -86,7 +86,7 @@ nationality other than Chinese (`nationality`), a language other than English, C
 (`lang_req`), or is written in one (`posting_lang`, else the title: Japanese, Spanish, Portuguese, …; user's
 rules of 2026-12-28, as on 国际组织); `roles.select()` drops postdoc titles, titles naming a U.S. security
 clearance (TS/SCI, Top Secret, Microsoft's "CTJ"), pharmacists, roles the user named (`roles.NAMED`: "Shipping
-Specialist", Apple's IS&T "HelpLine") and store staff (`roles.store_staff()`: every
+Specialist", "Shipping and Freight Coordinator", "Shipping & Receiving", Apple's IS&T "HelpLine"; 2026-12-29) and store staff (`roles.store_staff()`: every
 Apple Retail store role, "Store Advisor", Apple's "Community Specialist, Channel Retail", store clerks). Postings that require **5+ years** of
 experience are left out the same way (user's rules: 8+ on 2026-12-27, 5+ on 2026-12-28, `aijobs.run.MAX_YOE`;
 国际组织 drops 5+ too; `scraper.run.min_years` on `yoe`, the reading 国际组织 uses). Deadlines: most tech boards state none;

@@ -1,7 +1,7 @@
 """UNITAR vacancy announcements (Drupal page, plain HTML).
 
 The page lists open vacancies grouped by category (fixed-term staff, consultant,
-trainee, ...) plus a block of standing rosters.
+trainee, ...) plus a block of standing rosters (marked standing: run.standing_deadline).
 Deadlines are dates only (no closing time or zone on the list or posting pages; the
 e-recruitment site needs a login), so deadline_at is left blank.
 """
@@ -59,6 +59,8 @@ def fetch():
                 grade="Roster" if is_roster and not category else _grade(title, category),
                 unit="Roster" if is_roster else "",
                 deadline=iso_date(dl.get_text(" ", strip=True)) if dl else ""))
+            if is_roster or re.search(r"(?i)\broster\b", title):
+                out[-1]["standing"] = True
         nxt = soup.select_one("li.pager__item--next a, a[rel=next]")
         url = urljoin(url, nxt["href"]) if nxt else None
         pages += 1

@@ -26,7 +26,8 @@ counts (a doctorate-only path lowers nothing; 「学士学位加 12 年」 is 12
 only when below that; clauses starting 另 / 此外 / 同时 and 另需 after a degree are further requirements, and the
 highest of those raises the figure (5 years of management and 10 of critical facilities → 10); 优先 / 理想 /
 preferred clauses and time windows (近五年内) don't count; English "N years" is read too. Standing calls
-(EOIs, talent pools, spontaneous applications, WHO's General Profile, CGIAR / ICAO rosters) stay, marked
+(EOIs, talent pools, spontaneous applications, WHO's General Profile, CGIAR / ICAO / UNITAR rosters, BSTDB's
+internship call, MIT FutureTech's expression-of-interest forms) stay, marked
 `standing` by their modules (`boards.standing` for the board sources); `run.standing_deadline` gives them
 a deadline two months after posting (first seen if no posting date; an earlier stated one stays) and
 `deadline_standing`; the site tags them 常年开放. `docs/rules.js`
