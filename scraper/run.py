@@ -35,6 +35,7 @@ UNWANTED = re.compile(r"(?i)\bdrivers?\b(?! of\b)|\bchofer|\bmotorista|\bconduct
 DESA = re.compile(r"(?i)\beconomic and social affairs\b|\bDESA\b")
 INTERN = re.compile(r"(?i)\bintern(ship)?s?\b")
 BEIJING = re.compile(r"(?i)\bBeijing\b|北京")  # no internships based there (the user's rule of 2026-12-28)
+NO_INTERNS = {"UNESCO", "UNDP"}  # organizations whose internships the user doesn't want (2026-12-28)
 # The user's rules of 2026-12-27: no UN P4, P5, D1 or D2 posts; nothing that requires a
 # language other than English, Chinese, French or German; nothing that requires MAX_YOE+ years of experience.
 UN_LEVEL = re.compile(r"(?i)(?<![A-Z0-9])([PD])\s*-?\s*(\d)(?!\d)")  # P-4, P4, ISA-P4, D-2 ...
@@ -258,7 +259,7 @@ def nationals_only(j: dict) -> bool:
 
 
 def wanted(j: dict) -> bool:
-    """Not a driver or security guard posting, not a UN DESA internship or one based in Beijing, not based
+    """Not a driver or security guard posting, not a UN DESA, UNESCO or UNDP internship or one based in Beijing, not based
     only in India, not a
     UN P4 / P5 / D1 / D2 post, not open only to staff (internal_only) or to nationals of a country other than
     China (nationals_only), no postdoc / PhD student title, not written in a language other than English,
@@ -268,9 +269,11 @@ def wanted(j: dict) -> bool:
     desa_intern = (DESA.search(j.get("unit") or "")
                    and (INTERN.search(j.get("title") or "") or INTERN.search(j.get("grade") or "")))
     years = min_years(j.get("yoe") or "")
-    intern = INTERN.search(j.get("title") or "") or INTERN.search(j.get("grade") or "")
+    intern = (INTERN.search(j.get("title") or "") or INTERN.search(j.get("grade") or "")
+              or (j.get("org") == "UNDP" and (j.get("grade") or "").strip() == "IN"))  # UNDP's intern grade
     beijing_intern = intern and BEIJING.search(j.get("location") or "" if j.get("location") else j.get("title") or "")
-    return (not UNWANTED.search(j.get("title") or "") and not desa_intern and not beijing_intern
+    org_intern = intern and j.get("org") in NO_INTERNS
+    return (not UNWANTED.search(j.get("title") or "") and not desa_intern and not beijing_intern and not org_intern
             and not internal_only(j.get("title") or "") and not nationals_only(j)
             and not PHD_TITLE.search(j.get("title") or "") and not phd_required(j.get("degree") or "")
             and not foreign_posting(j)
