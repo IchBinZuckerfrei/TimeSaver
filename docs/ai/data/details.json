@@ -190370,7 +190370,7 @@
 "v": 2
 },
 "ByteDance:7724623247301347589": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "ByteDance:7724623664021866757": {
@@ -247379,7 +247379,7 @@
 "v": 2
 },
 "Rippling:23482513-d072-48fc-934e-cf425ec721a6": {
-"tries": 1,
+"tries": 2,
 "error": "HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/rippling/jobs/23482513-d072-48fc-934e-cf425ec721a6"
 },
 "Rippling:26361e78-afa0-4fd1-8877-00d1651fdd36": {
@@ -248451,7 +248451,7 @@
 "v": 2
 },
 "Rippling:fe4adea7-049e-4f57-8e76-4c683a84bdeb": {
-"tries": 1,
+"tries": 2,
 "error": "HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/rippling/jobs/fe4adea7-049e-4f57-8e76-4c683a84bdeb"
 },
 "River AI:4249304009": {
@@ -269616,7 +269616,7 @@
 "v": 2
 },
 "Tencent:2132661982413897728": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "Tencent:2132733728982745088": {
