@@ -33,7 +33,8 @@ UNWANTED = re.compile(r"(?i)\bdrivers?\b(?! of\b)|\bchofer|\bmotorista|\bconduct
                       r"\bagent(s)? de s[ée]curit[ée]|\bgardien|\bwatch(man|men)\b")
 # nor UN DESA internships (UN Careers gives the department as unit; grade "Intern")
 DESA = re.compile(r"(?i)\beconomic and social affairs\b|\bDESA\b")
-INTERN = re.compile(r"(?i)\bintern(ship)?s?\b")
+INTERN = re.compile(r"(?i)\bintern(ship)?s?\b|\b(praktik(um|ant\w*)|pasant[ea]s?|pasant[ií]a|becari[oa]s?|stagiaire|"
+                    r"est[aá]gio|estagi[aá]ri[oa]|tirocinio|stagista)\b|インターン|实习")
 BEIJING = re.compile(r"(?i)\bBeijing\b|北京")  # no internships based there (the user's rule of 2026-12-28)
 NO_INTERNS = {"UNESCO", "UNDP", "CTBTO", "UNFPA"}  # organizations whose internships the user doesn't want (2026-12-28)
 UNDP_NB1 = re.compile(r"(?i)^\s*NB-?\s*1\s*$")  # UNDP's NB-1 band (drivers, transport support): the user's rule
@@ -292,9 +293,43 @@ FOREIGN_WORDS = re.compile(
 FOREIGN_STOP = re.compile(r"(?i)\b(de|del|la|las|los|el|en|para|y|con|du|des|et|pour|le|les|au|aux|da|do|dos|das|em|"
                           r"ou)\b")
 KANA_HANGUL = re.compile(r"[\u3040-\u30ff\uac00-\ud7af]")
-# one side of a bilingual title, in plain English: two or more ASCII words
+# one side of a bilingual title, in plain English: two or more ASCII words naming a role ("Project Manager";
+# not a note like "(Multi Duty Station)")
 TITLE_PARTS = re.compile(r"\s*(?:/|\||\[|\]|\(|\)|\s[–-]\s)\s*")
 ENGLISH_PART = re.compile(r"[A-Za-z][A-Za-z&,.']*(?:\s+[A-Za-z&,.'-]+)+")
+ENGLISH_ROLE = re.compile(r"(?i)\b(officer|manager|specialist|assistant|associate|analyst|consultant|coordinator|director|"
+                          r"advis[eo]r|expert|engineer|intern|lead|head|scientist|researcher|administrator|clerk|"
+                          r"technician|representative|economist|chief|supervisor|architect|designer|developer|editor|"
+                          r"writer|translator|interpreter|auditor|accountant|planner|strategist|executive|counsel|"
+                          r"lawyer|nurse|physician|operator|trainee|fellow|volunteer|secretary|attorney|liaison|"
+                          r"controller|treasurer|programmer|statistician|economist|librarian|archivist)s?\b")
+LANG_SPLIT = re.compile(r"和|、|及|与|以及|/|,|，")
+
+
+# a language named in the title ("(Japanese Speaking)", "Bilingual Spanish", "Italian/Dutch speaker"): checked before
+# Claude reads the JD, and also when a source fails and the JD can't be read
+SPOKEN = (r"(?:japanese|spanish|french|arabic|(?:brazilian\s+)?portuguese|russian|korean|italian|dutch|flemish|"
+          r"turkish|hindi|polish|swedish|danish|norwegian|finnish|czech|slovak|hebrew|thai|vietnamese|indonesian|"
+          r"malay|bahasa|greek|hungarian|romanian|ukrainian|tagalog|filipino|urdu|bengali|persian|farsi|swahili|"
+          r"amharic|english|german|mandarin|cantonese|chinese)")
+TITLE_LANG = re.compile(r"(?i)\b" + SPOKEN + r"(?:\s*(?:/|&|,|\band\b|\bor\b)\s*" + SPOKEN + r")*[- ]?(?:speaking|speakers?)\b"
+                        r"|\bbilingual\s*\(?" + SPOKEN + r"(?:\s*(?:/|&|\band\b)\s*" + SPOKEN + r")*")
+SPOKEN_OK = re.compile(r"(?i)english|german|mandarin|cantonese|chinese")
+
+
+def title_language(title: str) -> bool:
+    """The title asks for a language other than English, Chinese or German (a choice of languages counts
+    only when none of them is one of those)."""
+    for m in TITLE_LANG.finditer(title or ""):
+        span = m.group(0)
+        langs = re.findall(SPOKEN, span, flags=re.I)
+        other = [x for x in langs if not SPOKEN_OK.fullmatch(x)]
+        if not other:
+            continue
+        choice = re.search(r"(?i)/|\bor\b", span) and not span.lower().startswith("bilingual")
+        if not choice or not any(SPOKEN_OK.fullmatch(x) for x in langs):
+            return True
+    return False
 
 
 def foreign_posting(j: dict) -> bool:
@@ -302,13 +337,18 @@ def foreign_posting(j: dict) -> bool:
     has read the JD, the title's language): such postings usually need that language (the user's rule of
     2026-12-28)."""
     lang = j.get("posting_lang") or ""
-    if lang:
-        return not LANG_OK.search(lang)
     title = j.get("title") or ""
+    if lang:
+        langs = [x for x in LANG_SPLIT.split(lang) if x.strip()] or [lang]
+        if not LANG_OK.search(langs[0]):
+            return True  # written mainly (named first) in another language: "法语和英语", "西班牙语和英语"
+        if all(LANG_OK.search(x) for x in langs):
+            return False
+        # "英语和法语": English first, another language too; the title decides
     if KANA_HANGUL.search(title):
         return True
-    if any(ENGLISH_PART.fullmatch(p.strip()) and not FOREIGN_WORDS.search(p) and not FOREIGN_STOP.search(p)
-           for p in TITLE_PARTS.split(title)):
+    if any(ENGLISH_PART.fullmatch(p.strip()) and ENGLISH_ROLE.search(p) and not FOREIGN_WORDS.search(p)
+           and not FOREIGN_STOP.search(p) for p in TITLE_PARTS.split(title)):
         return False  # "Gerente de Proyecto / Project Manager": Claude reads the JD's language (posting_lang)
     words = len(FOREIGN_WORDS.findall(title))
     return words >= 2 or (words >= 1 and bool(FOREIGN_STOP.search(title)))
@@ -368,7 +408,7 @@ def wanted(j: dict) -> bool:
             and not nb1
             and not internal_only(j.get("title") or "") and not nationals_only(j)
             and not PHD_TITLE.search(j.get("title") or "") and not phd_required(j.get("degree") or "")
-            and not foreign_posting(j)
+            and not foreign_posting(j) and not title_language(j.get("title") or "")
             and not india_only(j.get("location") or "") and not senior_un(j)
             and not other_language_required(j.get("lang_req") or "", j.get("location") or "")
             and not (years is not None and years >= MAX_YOE))

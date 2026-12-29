@@ -14,7 +14,7 @@ sponsored by China, or the JD's `nationality`; national posts based in China sta
 a Chinese national meets: member states of an organization China belongs to, "not a national of the duty
 station's country" away from China), postdoc / PhD-student
 titles (`aijobs.roles.PHD_TITLE`), postings written in a language other than English, Chinese or German
-(`run.foreign_posting`: the JD's `posting_lang`, else the title; a bilingual title with an English part waits for the JD), and, by the Claude extras, a required
+(`run.foreign_posting`: the JD's `posting_lang`, whose first-named language is taken as the main one, so "法语和英语" goes and "英语和法语" falls back to the title; else the title, where a bilingual title with an English role part waits for the JD), titles asking for another language (`run.title_language`: "(Japanese Speaking)", "Bilingual Spanish"; a choice that includes English, Chinese or German stays; also on the Private Sector tab), and, by the Claude extras, a required
 language other than English, Chinese or German (`lang_req`, `run.other_language_required`; French went on
 2026-12-28; every 以及/；-separated group must be met, 「之一 / 任一 / 其一」 makes a group a choice, and
 "another official language of FAO" counts as open), a PhD requirement (`degree`, `aijobs.roles.phd_required`:

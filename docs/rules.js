@@ -10,7 +10,7 @@
     un: [
       ["岗位类型", [
         ["司机、保安"],
-        ["部分实习", "联合国 DESA（经社部）、UNESCO、UNDP、UNFPA、CTBTO（全面禁核试条约组织）的实习；工作地在北京的实习"],
+        ["部分实习", "联合国 DESA（经社部）、UNESCO、UNDP、UNFPA、CTBTO（全面禁核试条约组织）的实习；工作地在北京的实习（含西语 Pasante、法语 Stagiaire 等写法）"],
         ["只对内部人员开放的", "UNDP 只招 Tier 0 / 1 / 2 的（写了 Tier 3 的保留）；写明只招内部或受影响员工的"],
       ]],
       ["职级", [
@@ -24,7 +24,8 @@
       ["语言", [
         ["必需英语、中文、德语以外的语言（法语也算）",
           "只写「当地语言」的也算，除非工作地说中文或德语；「另一种联合国正式语言」这类可用中文满足的保留"],
-        ["职位描述不是用英语、中文或德语写的", "西语、法语、葡语等发布的岗位通常要求会这种语言；双语标题（如「Gerente de Proyecto / Project Manager」）先读职位描述再定"],
+        ["职位描述不是用英语、中文或德语写的", "西语、法语、葡语等发布的岗位通常要求会这种语言；职位描述用两种语言写的，以主要语言为准；双语标题（如「Gerente de Proyecto / Project Manager」）先读职位描述再定"],
+        ["标题写明要其他语言的", "如「(Japanese Speaking)」「Bilingual Spanish」；几种语言任选一种且含英语、中文或德语的保留"],
       ]],
       ["国籍", [
         ["限制国籍（中国籍除外）",
@@ -42,7 +43,7 @@
         ["药剂师", "Pharmacist，含 Pharmacist in Charge"],
         ["点名不要的岗位", "Shipping Specialist（发货专员）、HelpLine（Apple IS&T 内部 IT 热线，如 HelpLine Supervisor）"],
         ["门店店员", "Apple 零售店的全部门店岗位（如 SA-Genius Admin、TR - Specialist、Technical Specialist、门店经理），Apple 派驻合作门店的 Store Advisor 和 Community Specialist（渠道零售），以及各家的店员、收银员"],
-        ["实习", "含学生岗、Co-op、学徒；Fellowship、Residency、轮岗、管培项目保留"],
+        ["实习", "含学生岗、Co-op、学徒，以及德语 Praktikum、Werkstudent、Ausbildung、Duales Studium，法语 Stagiaire、Alternance，西语 Pasante 等；Fellowship、Residency、轮岗、管培项目保留"],
         ["不是具体岗位的条目", "意向登记（Expression of Interest）、人才库（Talent pool）、通用申请（General / Open application）"],
       ]],
       ["经验与学历", [
@@ -51,7 +52,8 @@
       ]],
       ["语言", [
         ["必需英语、中文、德语以外的语言"],
-        ["职位描述不是用英语、中文或德语写的", "日语、西语、葡语等"],
+        ["职位描述不是用英语、中文或德语写的", "日语、西语、葡语、法语等；用两种语言写的以主要语言为准（如「法语和英语」不要，「英语和韩语」看标题）"],
+        ["标题写明要其他语言的", "如「(French Speaking)」「Turkish Speaker」「Bilingual Spanish」；德语、普通话、粤语保留，几种语言任选一种且含德语的保留"],
       ]],
       ["国籍", [
         ["限制国籍（中国籍除外）", "包括要求美国安全许可的（TS/SCI、Top Secret、Clearance）"],

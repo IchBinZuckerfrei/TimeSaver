@@ -64,7 +64,7 @@ and rotational programs, or "") and `regions` (us, europe, china, apac, other) f
 filters. After changing rules, re-run `python3 -m aijobs.run` (Claude extras are cached by job id,
 so only new postings cost calls).
 
-**Internships** (intern, internship, student researcher, co-op, apprentice, 实习) are left out
+**Internships** (intern, internship, student researcher, co-op, apprentice, 实习, and the German / French / Spanish words: Praktikum, Werkstudent, Ausbildung, Duales Studium, Stagiaire, Alternance, Pasante, …) are left out
 (user's rule, `roles.INTERN`); fellowships, residencies and rotational programs stay. Postings based
 **only in India** are left out too (user's rule, `roles.india_only()`: every place named is in
 India; "United States; India" stays), and so are postings based only in Brazil, Mexico, Malaysia, Poland,

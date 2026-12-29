@@ -16,7 +16,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from aijobs import details, roles, sources, translate
-from scraper.run import foreign_posting, min_years, other_language_required
+from scraper.run import foreign_posting, min_years, other_language_required, title_language
 
 MAX_YOE = 5  # postings requiring 5+ years of experience go (user's rules: 8 on 2026-12-27, 5 on 2026-12-28)
 
@@ -34,7 +34,8 @@ def excluded(j: dict) -> str:
     nat = j.get("nationality") or ""
     if nat and not re.search(r"中国|中华人民共和国", nat):
         return "nationality"
-    if other_language_required(j.get("lang_req") or "", j.get("location") or "") or foreign_posting(j):
+    if other_language_required(j.get("lang_req") or "", j.get("location") or "") or foreign_posting(j) \
+            or title_language(j.get("title") or ""):
         return "language"
     return ""
 DATA = Path(__file__).resolve().parent.parent / "docs" / "ai" / "data" / "jobs.json"
