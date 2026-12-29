@@ -6,7 +6,7 @@ Sources: one module per organization in `scraper/sources/` (`ORG` + `fetch()`, o
 `describe(job)`; shared adapters in `scraper/common.py`); `python3 -m scraper.run who unicef` tests a
 few modules without writing files. Postings the user finds outside those career sites (e.g. a call on
 an organization's own page) go by hand into `scraper/extra.json`. Left out (`run.wanted`, the user's
-rules): drivers and security guards, UN DESA, UNESCO and UNDP internships (`run.NO_INTERNS`), internships based in Beijing, postings based only in India (`aijobs/roles.india_only`,
+rules): drivers and security guards, UN DESA, UNESCO, UNDP and CTBTO internships (`run.NO_INTERNS`), internships based in Beijing, postings based only in India (`aijobs/roles.india_only`,
 shared by both tabs), UN P4 / P5 / D1 / D2 posts (a range like P3/P4 stays), UNDP's NB-1 band, posts open only to staff
 (`run.internal_only`: UNDP tiers 0-2, "internal / affected staff only") or to nationals of a country other
 than China (`run.nationals_only`: NO-A…D, NPSA, NPP, national consultants, "… nationals only", JPOs not

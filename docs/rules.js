@@ -10,7 +10,7 @@
     un: [
       ["岗位类型", [
         ["司机、保安"],
-        ["部分实习", "联合国 DESA（经社部）、UNESCO、UNDP 的实习；工作地在北京的实习"],
+        ["部分实习", "联合国 DESA（经社部）、UNESCO、UNDP、CTBTO（全面禁核试条约组织）的实习；工作地在北京的实习"],
         ["只对内部人员开放的", "UNDP 只招 Tier 0 / 1 / 2 的（写了 Tier 3 的保留）；写明只招内部或受影响员工的"],
       ]],
       ["职级", [
@@ -40,7 +40,8 @@
         ["职能支持岗", "财务、会计、税务、审计、HR、招聘、薪酬福利、采购、行政 / 助理、IT 支持、办公场地、法务助理等。科学家、研究员做这些领域的保留；数据中心、供应链 / 物流、投资者关系保留"],
         ["硬件岗", "芯片、硬件、固件、电路、光学、机械、制造等"],
         ["药剂师", "Pharmacist，含 Pharmacist in Charge"],
-        ["门店店员", "Apple 零售店的全部门店岗位（如 SA-Genius Admin、TR - Specialist、Technical Specialist、门店经理），Apple 派驻合作门店的 Store Advisor，以及各家的店员、收银员"],
+        ["点名不要的岗位", "Shipping Specialist（发货专员）、HelpLine（Apple IS&T 内部 IT 热线，如 HelpLine Supervisor）"],
+        ["门店店员", "Apple 零售店的全部门店岗位（如 SA-Genius Admin、TR - Specialist、Technical Specialist、门店经理），Apple 派驻合作门店的 Store Advisor 和 Community Specialist（渠道零售），以及各家的店员、收银员"],
         ["实习", "含学生岗、Co-op、学徒；Fellowship、Residency、轮岗、管培项目保留"],
         ["不是具体岗位的条目", "意向登记（Expression of Interest）、人才库（Talent pool）、通用申请（General / Open application）"],
       ]],
@@ -95,25 +96,27 @@
   border-width: 0 1.6px 1.6px 0; transform: rotate(-45deg); transition: transform .15s; margin: 0 2px 0 1px; }
 .rules[open] > summary::before { transform: rotate(45deg); }
 .rules > summary span { font-weight: 400; color: var(--muted); }
-.rules-body { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 6px 22px;
-  padding: 0 14px 12px; border-top: 1px solid var(--line); }
+.rules-body { padding: 0 14px 12px; border-top: 1px solid var(--line); }
+.rules-cols { columns: 300px 3; column-gap: 28px; }
+.rules-cols section { break-inside: avoid; -webkit-column-break-inside: avoid; page-break-inside: avoid;
+  padding-top: 2px; }
 .rules h3 { margin: 10px 0 4px; font-size: 12.5px; font-weight: 600; color: var(--accent-strong); }
 .rules ul { margin: 0; padding-left: 17px; }
 .rules li { margin: 4px 0; line-height: 1.45; color: var(--text); }
 .rules li small { display: block; font-size: 12px; color: var(--muted); line-height: 1.45; }
-.rules .notes { grid-column: 1 / -1; margin: 8px 0 0; padding: 8px 0 0 17px; border-top: 1px dashed var(--line);
+.rules .notes { margin: 8px 0 0; padding: 8px 0 0 17px; border-top: 1px dashed var(--line);
   color: var(--muted); font-size: 12.5px; }
 .rules .notes li { color: var(--muted); }
-@media (max-width: 600px) { .rules-body { grid-template-columns: 1fr; } }`;
+`;
   document.head.appendChild(style);
 
   const open = localStorage.getItem(KEY) !== "0";
   box.innerHTML =
     `<details class="rules"${open ? " open" : ""}><summary>过滤规则<span>以下岗位不会出现在列表里</span></summary>` +
-    `<div class="rules-body">` +
+    `<div class="rules-body"><div class="rules-cols">` +
     sections.map(([title, items]) => `<section><h3>${esc(title)}</h3><ul>` +
       items.map(([rule, note]) => `<li>${esc(rule)}${note ? `<small>${esc(note)}</small>` : ""}</li>`).join("") +
-      `</ul></section>`).join("") +
+      `</ul></section>`).join("") + `</div>` +
     (NOTES[tab] ? `<ul class="notes">${NOTES[tab].map(n => `<li>${esc(n)}</li>`).join("")}</ul>` : "") +
     `</div></details>`;
   box.querySelector("details").addEventListener("toggle", e => localStorage.setItem(KEY, e.target.open ? "1" : "0"));
