@@ -238287,11 +238287,14 @@
 "OpenAI:3387b210-e788-4d36-b284-be9fa26b3080": {
 "yoe": "",
 "summary": "招聘、培养并管理 EMEA 地区网络安全方向的应用 AI 架构师团队，统筹售前方案设计与售后落地实施。亲自参与复杂集成的设计与排障，制定架构评审和治理标准，确保 AI 安全解决方案在客户处投产并产生可衡量的安全成果。",
-"location": "",
+"location": "EMEA",
 "deadline": "",
 "salary": "",
 "degree": "",
-"v": 1
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
 },
 "OpenAI:34c2ed3f-840f-4a68-9a00-0a0606660abf": {
 "yoe": "",
@@ -238734,11 +238737,14 @@
 "OpenAI:4dc968e0-933f-4081-a84f-c7597e92ad48": {
 "yoe": "",
 "summary": "负责 EMEA 地区 Applied AI 工程师的技术赋能，讲授如何基于 OpenAI 模型和 API 构建、评估和运维应用。设计并带领动手实验，在评估设计、发布标准和生产就绪等方面辅导工程师。",
-"location": "EMEA（欧洲、中东和非洲）",
+"location": "EMEA",
 "deadline": "",
 "salary": "",
 "degree": "",
-"v": 1
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
 },
 "OpenAI:4e51e1ac-3fe0-46b5-b036-6143826ecfa5": {
 "yoe": "5-7 年以上 PaaS/SaaS 销售经验",
@@ -239218,7 +239224,10 @@
 "deadline": "",
 "salary": "",
 "degree": "",
-"v": 1
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
 },
 "OpenAI:691b5603-a76c-4c74-8abc-9a02aeb7707e": {
 "yoe": "10 年以上（行为威胁评估与针对性暴力预防相关经验）",
@@ -240321,11 +240330,14 @@
 "OpenAI:a4453a40-6853-4361-a7c0-99accafae797": {
 "yoe": "",
 "summary": "负责 EMEA 地区 Applied AI 架构师的技术售前赋能，设计并开展有关技术需求挖掘、架构设计和演示的实践培训。在真实商机中辅导架构师制定评估方案和成功标准，并通过衡量一线工作的变化来改进培训内容。",
-"location": "EMEA（欧洲、中东和非洲）",
+"location": "EMEA",
 "deadline": "",
 "salary": "",
 "degree": "",
-"v": 1
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
 },
 "OpenAI:a49e0044-d261-4286-a789-17ca09b3efab": {
 "yoe": "至少 7 年",
@@ -240610,7 +240622,10 @@
 "deadline": "",
 "salary": "",
 "degree": "",
-"v": 1
+"lang_req": "德语",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
 },
 "OpenAI:b82699a2-5819-4276-a402-fd88f56f9246": {
 "yoe": "",
@@ -240837,11 +240852,14 @@
 "OpenAI:c33a5bc3-208f-4691-9c6d-8c672ea82fc8": {
 "yoe": "",
 "summary": "为消费级智能体构建异构仿真与强化学习环境，主导提升模型完成日常线上任务能力的研究议程。基于人类专业知识设计评测以发现能力缺口和 RL 中的非预期激励，并与产品团队合作将方法部署到实际产品中。",
-"location": "旧金山，美国",
+"location": "San Francisco, CA, USA",
 "deadline": "",
 "salary": "",
 "degree": "",
-"v": 1
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
 },
 "OpenAI:c33c271c-bb15-4b26-b63c-180a23e1d0f1": {
 "yoe": "6 年以上（产品管理或相关行业岗位）",
@@ -241362,11 +241380,14 @@
 "OpenAI:da8aa611-c76f-4a75-a02b-012c57be2ec6": {
 "yoe": "超过 3 年（每年完成超过 200 万美元的收入目标）",
 "summary": "负责管理意大利的重点企业客户，制定并执行客户规划，主导从商机开发到成交和部署的整个销售周期。承担消耗型收入目标和预测，并与解决方案及研究工程团队合作推进复杂的客户项目。",
-"location": "意大利",
+"location": "Italy",
 "deadline": "",
 "salary": "",
 "degree": "",
-"v": 1
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
 },
 "OpenAI:daabc150-f22c-421e-b30d-1a50fb4cede3": {
 "yoe": "至少 8 年（信任与安全运营、调查、事件响应、产品运营、技术项目管理或其他相关领域）",
