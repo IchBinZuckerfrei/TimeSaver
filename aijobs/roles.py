@@ -169,14 +169,21 @@ PHD_TITLE = re.compile(r"(?i)post-?doc|postdoctoral|博士后|\bph\.?\s?d\.?\s+(
 CLEARANCE = re.compile(r"(?i)\b(TS/SCI|top secret|secret clearance|security clearance|active clearance|"
                        r"clearance required|CTJ|U\.?S\.? citizens?(hip)?)\b")
 PHARMACIST = re.compile(r"(?i)\bpharmacists?\b")  # the user's rule of 2026-12-28 ("Pharmacist in Charge")
+# single roles the user named (2026-12-28): Apple's "Shipping Specialist" and its IS&T HelpLine (internal IT help desk)
+NAMED = re.compile(r"(?i)\bshipping specialists?\b|\bhelp ?line\b")
 # store staff (the user's rule of 2026-12-28, "SA-Genius Admin", "TR - Specialist"): every Apple Retail
 # store role, Apple's advisors in partner stores, and store clerks anywhere
 STORE_STAFF = re.compile(r"(?i)\bstore advisor\b|\bstore associate\b|\bretail associate\b|\bcashier\b|"
                          r"店员|营业员")  # not 导购 (e-commerce shopping-guide products) or Google's "Sales Associate"
 
 
+APPLE_CHANNEL = re.compile(r"(?i)\bcommunity specialist\b")  # Apple's in-store staff at partner retailers
+
+
 def store_staff(org: str, j: dict) -> bool:
-    return (org == "Apple" and (j.get("unit") or "") == "Apple Retail") or bool(STORE_STAFF.search(j.get("title") or ""))
+    title = j.get("title") or ""
+    return ((org == "Apple" and ((j.get("unit") or "") == "Apple Retail" or bool(APPLE_CHANNEL.search(title))))
+            or bool(STORE_STAFF.search(title)))
 PROGRAM = re.compile(r"(?i)\b(residen(t|cy)|fellows?(hip)?|rotational|trainee)\b|管培")
 
 US_STATES = ("AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV "
@@ -373,8 +380,8 @@ def select(org: str, jobs: list) -> list:
                 or only_in_skipped_countries(j.get("location") or "") \
                 or NOT_A_ROLE.search(j["title"]) \
                 or PHD_TITLE.search(j["title"]) or CLEARANCE.search(j["title"]) or PHARMACIST.search(j["title"]) \
-                or store_staff(org, j):
-            # EOIs / talent pools (also for boards without roles()); postdocs; cleared roles; pharmacists; store staff
+                or NAMED.search(j["title"]) or store_staff(org, j):
+            # EOIs / talent pools (also for boards without roles()); postdocs; cleared roles; pharmacists; named roles; store staff
             continue
         j["track"] = track(j["title"])
         j["kind"] = "program" if PROGRAM.search(kind) else ""

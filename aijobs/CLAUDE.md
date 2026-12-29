@@ -80,10 +80,11 @@ counts go to `sources[org]["phd"]`, shown on the site. Postdoc requirements coun
 nationality other than Chinese (`nationality`), a language other than English, Chinese or German
 (`lang_req`), or is written in one (`posting_lang`, else the title: Japanese, Spanish, Portuguese, …; user's
 rules of 2026-12-28, as on 国际组织); `roles.select()` drops postdoc titles, titles naming a U.S. security
-clearance (TS/SCI, Top Secret, Microsoft's "CTJ"), pharmacists and store staff (`roles.store_staff()`: every
-Apple Retail store role, "Store Advisor", store clerks). Postings that require **5+ years** of
+clearance (TS/SCI, Top Secret, Microsoft's "CTJ"), pharmacists, roles the user named (`roles.NAMED`: "Shipping
+Specialist", Apple's IS&T "HelpLine") and store staff (`roles.store_staff()`: every
+Apple Retail store role, "Store Advisor", Apple's "Community Specialist, Channel Retail", store clerks). Postings that require **5+ years** of
 experience are left out the same way (user's rules: 8+ on 2026-12-27, 5+ on 2026-12-28, `aijobs.run.MAX_YOE`;
-国际组织 drops 6+; `scraper.run.min_years` on `yoe`, the reading 国际组织 uses). Deadlines: most tech boards state none;
+国际组织 drops 5+ too; `scraper.run.min_years` on `yoe`, the reading 国际组织 uses). Deadlines: most tech boards state none;
 the site shows 「未注明截止日期」 then. Postings **closed more than 7 days** ago are removed from the
 data (user's rule, `run.CLOSED_KEEP`; boards often leave them up), before Claude reads them when
 the board gives the deadline; within those 7 days the site hides them. Marked and starred jobs
