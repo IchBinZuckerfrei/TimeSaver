@@ -100,8 +100,10 @@
 .rules > summary span { font-weight: 400; color: var(--muted); }
 .rules-body { padding: 0 14px 12px; border-top: 1px solid var(--line); }
 .rules-cols { columns: 300px 3; column-gap: 28px; }
-/* Private Sector: long notes, so two wide columns (one on narrow screens); a section may continue in the next column */
-.rules-cols.wide { columns: 460px 2; column-gap: 40px; }
+/* Private Sector: long notes, so the box uses the screen's width beyond the 1120px page column (up to 1560px)
+   with wide columns (3 on a wide screen, 2 on a laptop, 1 on a phone); a section may continue in the next column */
+.rules.wide { width: max(100%, min(1560px, calc(100vw - 40px))); position: relative; left: 50%; transform: translateX(-50%); }
+.rules-cols.wide { columns: 420px 3; column-gap: 40px; }
 .rules-cols.wide section { break-inside: auto; -webkit-column-break-inside: auto; page-break-inside: auto; }
 .rules-cols.wide li { break-inside: avoid; -webkit-column-break-inside: avoid; }
 .rules-cols.wide h3 { break-after: avoid; -webkit-column-break-after: avoid; }
@@ -119,7 +121,7 @@
 
   const open = localStorage.getItem(KEY) !== "0";
   box.innerHTML =
-    `<details class="rules"${open ? " open" : ""}><summary>过滤规则<span>以下岗位不会出现在列表里</span></summary>` +
+    `<details class="rules${tab === "ai" ? " wide" : ""}"${open ? " open" : ""}><summary>过滤规则<span>以下岗位不会出现在列表里</span></summary>` +
     `<div class="rules-body"><div class="rules-cols${tab === "ai" ? " wide" : ""}">` +
     sections.map(([title, items]) => `<section><h3>${esc(title)}</h3><ul>` +
       items.map(([rule, note]) => `<li>${esc(rule)}${note ? `<small>${esc(note)}</small>` : ""}</li>`).join("") +
