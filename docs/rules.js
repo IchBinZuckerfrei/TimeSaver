@@ -38,10 +38,10 @@
     ai: [
       ["岗位类型", [
         ["工程师岗", "所有工程师 / 架构师 / 开发岗：软件、机器学习 / 算法、研究工程师、应用 AI 工程师、数据工程师、工程经理、只写「Member of Technical Staff」的；中文的研发、算法工程师、算法专家、算法研究员。面向客户的保留：解决方案工程师 / 架构师、FDE、AWS 专业服务（ProServe）架构师和顾问、客户技术经理、法律工程师（Legal Engineer）、产品营销工程师；工程项目经理（Engineering Project / Program Manager）也保留"],
-        ["职能支持岗", "财务、会计、税务、审计、HR、招聘、薪酬福利、培训发展、员工关系、采购、行政 / 助理、前台、IT 支持 / 运维、办公场地与房地产、职场健康安全（WHS）、施工、电工、技术员、法务助理、法务运营、企业发展 / 交易等，以及 Finance / People / Workplace / IT 部门的岗位。科学家、研究员做这些领域的保留；数据中心、供应链 / 物流、投资者关系保留（数据中心技术员也保留，但其中的采购、财务岗不保留；体力岗见下）"],
+        ["职能支持岗", "财务、会计、税务、审计、HR、招聘、薪酬福利、培训发展、员工关系、采购、行政 / 助理、前台、IT 支持 / 运维、办公场地与房地产、职场健康安全（EHS / WHS / HSE，如 EHS Specialist、Health & Safety Manager、德语 Arbeitssicherheit；做这方面的律师保留）、施工、电工、技术员、法务助理、法务运营、企业发展 / 交易等，以及 Finance / People / Workplace / IT 部门的岗位。科学家、研究员做这些领域的保留；数据中心、供应链 / 物流、投资者关系保留（数据中心技术员也保留，但其中的采购、财务岗不保留；体力岗见下）"],
         ["硬件岗", "芯片、硬件、固件、电路、光学、机械、电气、热设计、制造、封装、验证等，以及 Hardware 部门的岗位；面向制造业客户的销售、解决方案、市场岗保留"],
         ["药剂师", "Pharmacist，含 Pharmacist in Charge"],
-        ["点名不要的岗位", "Shipping Specialist（发货专员）、Shipping and Freight Coordinator（发货与货运协调员）、Shipping & Receiving（收发货岗，如 Anduril）、HelpLine（Apple IS&T 内部 IT 热线，如 HelpLine Supervisor）；职场健康安全（WHS）岗按职能支持岗去掉"],
+        ["点名不要的岗位", "Shipping Specialist（发货专员）、Shipping and Freight Coordinator（发货与货运协调员）、Shipping & Receiving（收发货岗，如 Anduril）、HelpLine（Apple IS&T 内部 IT 热线，如 HelpLine Supervisor）、光纤网络建设岗（Fiber Deployment、Global Connectivity Infrastructure 等）"],
         ["体力岗", "仓库 / 配送中心现场岗（Warehouse Associate、Fulfillment Associate、Process Assistant）、叉车、物料搬运、Logistics Technician、咖啡师、厨师、保洁、水管工、木工、电工、焊工、机加工 / 生产操作工、设备维修技工（Mechatronics Tech、德语 Instandhaltungstechniker 等）、司机；数据中心技术员暂时保留"],
         ["门店店员", "Apple 零售店的全部门店岗位（如 SA-Genius Admin、TR - Specialist、Technical Specialist、门店经理），Apple 派驻合作门店的 Store Advisor 和 Community Specialist（渠道零售），以及各家的店员、收银员"],
         ["实习", "含学生岗、Co-op、学徒，以及德语 Praktikum、Werkstudent、Ausbildung、Duales Studium，法语 Stagiaire、Alternance，西语 Pasante 等；Fellowship、Residency、轮岗、管培项目保留"],
@@ -100,6 +100,11 @@
 .rules > summary span { font-weight: 400; color: var(--muted); }
 .rules-body { padding: 0 14px 12px; border-top: 1px solid var(--line); }
 .rules-cols { columns: 300px 3; column-gap: 28px; }
+/* Private Sector: long notes, so two wide columns (one on narrow screens); a section may continue in the next column */
+.rules-cols.wide { columns: 460px 2; column-gap: 40px; }
+.rules-cols.wide section { break-inside: auto; -webkit-column-break-inside: auto; page-break-inside: auto; }
+.rules-cols.wide li { break-inside: avoid; -webkit-column-break-inside: avoid; }
+.rules-cols.wide h3 { break-after: avoid; -webkit-column-break-after: avoid; }
 .rules-cols section { break-inside: avoid; -webkit-column-break-inside: avoid; page-break-inside: avoid;
   padding-top: 2px; }
 .rules h3 { margin: 10px 0 4px; font-size: 12.5px; font-weight: 600; color: var(--accent-strong); }
@@ -115,7 +120,7 @@
   const open = localStorage.getItem(KEY) !== "0";
   box.innerHTML =
     `<details class="rules"${open ? " open" : ""}><summary>过滤规则<span>以下岗位不会出现在列表里</span></summary>` +
-    `<div class="rules-body"><div class="rules-cols">` +
+    `<div class="rules-body"><div class="rules-cols${tab === "ai" ? " wide" : ""}">` +
     sections.map(([title, items]) => `<section><h3>${esc(title)}</h3><ul>` +
       items.map(([rule, note]) => `<li>${esc(rule)}${note ? `<small>${esc(note)}</small>` : ""}</li>`).join("") +
       `</ul></section>`).join("") + `</div>` +

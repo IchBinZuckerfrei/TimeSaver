@@ -179,7 +179,15 @@ CLEARANCE = re.compile(r"(?i)\b(TS/SCI|top secret|secret clearance|security clea
 PHARMACIST = re.compile(r"(?i)\bpharmacists?\b")  # the user's rule of 2026-12-28 ("Pharmacist in Charge")
 # single roles the user named (2026-12-28): Apple's "Shipping Specialist" and its IS&T HelpLine (internal IT help desk)
 NAMED = re.compile(r"(?i)\bshipping specialists?\b|\bhelp ?line\b|"
-                   r"\bshipping\s*(?:&|and|/)\s*(?:receiving\b|freight coordinators?\b)")
+                   r"\bshipping\s*(?:&|and|/)\s*(?:receiving\b|freight coordinators?\b)|"
+                   # fiber network build-out (2026-12-29: "Infrastructure Technical Program Manager, ... Fiber Deployment")
+                   r"\bfib(?:er|re)\b|\bglobal connectivity infrastructure\b")
+# occupational health and safety (EHS / WHS / HSE; user's rule of 2026-12-29: "不要 EHS Specialist"); lawyers who
+# advise on it stay, and so do AI safety, trust & safety, product / aviation / robotics safety
+EHS = re.compile(r"(?-i:\b(?:EHS|HSE|EH&S|WHS|HSSE)\b)|(?i:\benvironment(?:al)?,?\s+health,?\s*(?:&|and)\s*safety\b|"
+                 r"\bhealth\s*(?:&|and)\s*safety\b|\boccupational\s+(?:health|safety)\b|\bworkplace\s+(?:health|safety)\b|"
+                 r"arbeitssicherheit|\bergonomists?\b|\bgraduate safety specialists?\b)")
+COUNSEL = re.compile(r"(?i)\bcounsel\b|\battorney\b|\blawyer\b")
 # manual labour (user's rule of 2026-12-29, "明显体力活的都去掉"): warehouse / fulfilment floor, forklift, material
 # handling, food service, cleaning, building trades, machine shop, maintenance trades, drivers; data-centre
 # technicians are not in it (data-centre roles stay, user's rule of 2026-12-27)
@@ -422,7 +430,8 @@ def select(org: str, jobs: list) -> list:
                 or only_in_skipped_countries(j.get("location") or "") \
                 or NOT_A_ROLE.search(j["title"]) \
                 or PHD_TITLE.search(j["title"]) or CLEARANCE.search(j["title"]) or PHARMACIST.search(j["title"]) \
-                or NAMED.search(j["title"]) or PHYSICAL.search(j["title"]) or store_staff(org, j):
+                or NAMED.search(j["title"]) or PHYSICAL.search(j["title"]) or store_staff(org, j) \
+                or EHS.search(j["title"]) and not COUNSEL.search(j["title"]):
             # EOIs / talent pools (also for boards without roles()); postdocs; cleared roles; pharmacists; named roles; manual labour; store staff
             continue
         j["track"] = track(j["title"])
