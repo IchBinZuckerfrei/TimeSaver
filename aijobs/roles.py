@@ -180,6 +180,21 @@ PHARMACIST = re.compile(r"(?i)\bpharmacists?\b")  # the user's rule of 2026-12-2
 # single roles the user named (2026-12-28): Apple's "Shipping Specialist" and its IS&T HelpLine (internal IT help desk)
 NAMED = re.compile(r"(?i)\bshipping specialists?\b|\bhelp ?line\b|"
                    r"\bshipping\s*(?:&|and|/)\s*(?:receiving\b|freight coordinators?\b)")
+# manual labour (user's rule of 2026-12-29, "明显体力活的都去掉"): warehouse / fulfilment floor, forklift, material
+# handling, food service, cleaning, building trades, machine shop, maintenance trades, drivers; data-centre
+# technicians are not in it (data-centre roles stay, user's rule of 2026-12-27)
+PHYSICAL = re.compile(
+    r"(?i)\bwarehouse\s*(?:(?:&|and)\s*inventory\s+)?associates?\b|\binventory\s*(?:&|and)\s*warehouse\s+associates?\b|"
+    r"\bmaterials?\s+associates?,?\s+warehouse\b|\bforklift\b|\bmaterials?\s+handlers?\b|\blogistics\s*(?:/\s*warehouse\s+)?technicians?\b|"
+    r"\b(?:lead\s+)?fulfil+ment\s+(?:operations\s+)?associates?\b|\bon-?site[^)]*warehouse\b|\bprocess assistants?\b|"
+    r"\bfc associates?\b|^\s*technician(?:\s+[ivx]+)?(?:\s*-\s*nights)?,\s*re:cycle\b|"
+    r"\bbaristas?\b|\b(?:prep|line)\s+cooks?\b|\bcooks?\b|\bdishwashers?\b|\bjanitor\w*|\bcustodian\w*|\bcleaners?\b|\bhousekeep\w*|"
+    r"\bplumbers?\b|\bcarpenters?\b|\belectricians?\b|\bwelders?\b|\bmachinists?\b|\bpainters?\b|\bcnc\b|"
+    r"\b(?:machine|machine fabrication|press brake|production)\s+operators?\b|\bfabrication lead\b|\blabou?rers?\b|"
+    r"\bmechatronics?\s*(?:&\s*robotics\s*)?tech(?:nicians?)?\b(?!\s*(?:trainer|learning))|\bmechatroniker\w*|\b(?:industrie)?elektroniker\w*|\belektriker\w*|"
+    r"\b(?:industrie)?mechaniker\w*|\bservicetechniker\w*|\binstandhaltungstechniker\w*|\bvorarbeiter\w*|"
+    r"\btechnicien\.?\w*\s+de\s+maintenance\b|\btechnik údržby\b|\belektromekanisk tekniker\b|"
+    r"\b(?:delivery|truck|van|bus|shuttle|tap)\s+drivers?\b|\bdrivers?\s+(?:trainer|helper)s?\b|\bcouriers?\b|\bmovers?\b")
 # store staff (the user's rule of 2026-12-28, "SA-Genius Admin", "TR - Specialist"): every Apple Retail
 # store role, Apple's advisors in partner stores, and store clerks anywhere
 STORE_STAFF = re.compile(r"(?i)\bstore advisor\b|\bstore associate\b|\bretail associate\b|\bcashier\b|"
@@ -407,8 +422,8 @@ def select(org: str, jobs: list) -> list:
                 or only_in_skipped_countries(j.get("location") or "") \
                 or NOT_A_ROLE.search(j["title"]) \
                 or PHD_TITLE.search(j["title"]) or CLEARANCE.search(j["title"]) or PHARMACIST.search(j["title"]) \
-                or NAMED.search(j["title"]) or store_staff(org, j):
-            # EOIs / talent pools (also for boards without roles()); postdocs; cleared roles; pharmacists; named roles; store staff
+                or NAMED.search(j["title"]) or PHYSICAL.search(j["title"]) or store_staff(org, j):
+            # EOIs / talent pools (also for boards without roles()); postdocs; cleared roles; pharmacists; named roles; manual labour; store staff
             continue
         j["track"] = track(j["title"])
         j["kind"] = "program" if PROGRAM.search(kind) else ""

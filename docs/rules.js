@@ -9,7 +9,7 @@
   const SECTIONS = {
     un: [
       ["岗位类型", [
-        ["司机、保安"],
+        ["司机、保安等体力岗", "含木工、杂工、清洁、厨师、水管工、电工、焊工、机修工、园丁、仓库搬运等"],
         ["部分实习", "联合国 DESA（经社部）、UNESCO、UNDP、UNFPA、CTBTO（全面禁核试条约组织）的实习；工作地在北京的实习（含西语 Pasante、法语 Stagiaire 等写法）"],
         ["只对内部人员开放的", "UNDP 只招 Tier 0 / 1 / 2 的（写了 Tier 3 的保留）；写明只招内部或受影响员工的"],
       ]],
@@ -38,10 +38,11 @@
     ai: [
       ["岗位类型", [
         ["工程师岗", "所有工程师 / 架构师 / 开发岗：软件、机器学习 / 算法、研究工程师、应用 AI 工程师、数据工程师、工程经理、只写「Member of Technical Staff」的；中文的研发、算法工程师、算法专家、算法研究员。面向客户的保留：解决方案工程师 / 架构师、FDE、AWS 专业服务（ProServe）架构师和顾问、客户技术经理、法律工程师（Legal Engineer）、产品营销工程师；工程项目经理（Engineering Project / Program Manager）也保留"],
-        ["职能支持岗", "财务、会计、税务、审计、HR、招聘、薪酬福利、培训发展、员工关系、采购、行政 / 助理、前台、IT 支持 / 运维、办公场地与房地产、职场健康安全（WHS）、施工、电工、技术员、法务助理、法务运营、企业发展 / 交易等，以及 Finance / People / Workplace / IT 部门的岗位。科学家、研究员做这些领域的保留；数据中心、供应链 / 物流、投资者关系保留（数据中心技术员、电工也保留，但其中的采购、财务岗不保留）"],
+        ["职能支持岗", "财务、会计、税务、审计、HR、招聘、薪酬福利、培训发展、员工关系、采购、行政 / 助理、前台、IT 支持 / 运维、办公场地与房地产、职场健康安全（WHS）、施工、电工、技术员、法务助理、法务运营、企业发展 / 交易等，以及 Finance / People / Workplace / IT 部门的岗位。科学家、研究员做这些领域的保留；数据中心、供应链 / 物流、投资者关系保留（数据中心技术员也保留，但其中的采购、财务岗不保留；体力岗见下）"],
         ["硬件岗", "芯片、硬件、固件、电路、光学、机械、电气、热设计、制造、封装、验证等，以及 Hardware 部门的岗位；面向制造业客户的销售、解决方案、市场岗保留"],
         ["药剂师", "Pharmacist，含 Pharmacist in Charge"],
         ["点名不要的岗位", "Shipping Specialist（发货专员）、Shipping and Freight Coordinator（发货与货运协调员）、Shipping & Receiving（收发货岗，如 Anduril）、HelpLine（Apple IS&T 内部 IT 热线，如 HelpLine Supervisor）；职场健康安全（WHS）岗按职能支持岗去掉"],
+        ["体力岗", "仓库 / 配送中心现场岗（Warehouse Associate、Fulfillment Associate、Process Assistant）、叉车、物料搬运、Logistics Technician、咖啡师、厨师、保洁、水管工、木工、电工、焊工、机加工 / 生产操作工、设备维修技工（Mechatronics Tech、德语 Instandhaltungstechniker 等）、司机；数据中心技术员暂时保留"],
         ["门店店员", "Apple 零售店的全部门店岗位（如 SA-Genius Admin、TR - Specialist、Technical Specialist、门店经理），Apple 派驻合作门店的 Store Advisor 和 Community Specialist（渠道零售），以及各家的店员、收银员"],
         ["实习", "含学生岗、Co-op、学徒，以及德语 Praktikum、Werkstudent、Ausbildung、Duales Studium，法语 Stagiaire、Alternance，西语 Pasante 等；Fellowship、Residency、轮岗、管培项目保留"],
         ["不是具体岗位的条目", "意向登记（Expression of Interest）、人才库（Talent pool）、通用申请（General / Open application）"],

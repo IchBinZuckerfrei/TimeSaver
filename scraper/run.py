@@ -30,7 +30,12 @@ EXTRA = Path(__file__).resolve().parent / "extra.json"
 # and security guards (保安; not security assistants / officers, who coordinate security)
 UNWANTED = re.compile(r"(?i)\bdrivers?\b(?! of\b)|\bchofer|\bmotorista|\bconduct(or|ora|or\(a\)) vehicular|"
                       r"\bchauffeur|\bguards?\b|\bguardia\b|\bvigilante|\bagente de seguridad|"
-                      r"\bagent(s)? de s[ée]curit[ée]|\bgardien|\bwatch(man|men)\b")
+                      r"\bagent(s)? de s[ée]curit[ée]|\bgardien|\bwatch(man|men)\b|"
+                      # manual labour (user's rule of 2026-12-29)
+                      r"\bcarpenters?\b|\bcarpintero|\bmenuisier|\blabou?rers?\b|\bman(œ|oe)uvre\b|\bcleaners?\b|\bjanitor\w*|"
+                      r"\bcustodian\w*|\bcooks?\b|\bcocinero|\bplumbers?\b|\bplomero|\belectricians?\b|\belectricista|"
+                      r"\bwelders?\b|\bmechanics?\b|\bmec[aá]nico|\bhandym[ae]n\b|\bgardeners?\b|\bjardinero|\bforklift\b|"
+                      r"\bwarehouse\s+(?:workers?|associates?|hands?|helpers?|labou?rers?)\b|\bloaders?\b|\bpackers?\b|\bporters?\b")
 # nor UN DESA internships (UN Careers gives the department as unit; grade "Intern")
 DESA = re.compile(r"(?i)\beconomic and social affairs\b|\bDESA\b")
 INTERN = re.compile(r"(?i)\bintern(ship)?s?\b|\b(praktik(um|ant\w*)|pasant[ea]s?|pasant[ií]a|becari[oa]s?|stagiaire|"

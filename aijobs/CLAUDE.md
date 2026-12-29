@@ -70,7 +70,7 @@ so only new postings cost calls).
 India; "United States; India" stays), and so are postings based only in Brazil, Mexico, Malaysia, Poland,
 Romania, Indonesia, Thailand, Egypt, the Philippines, Israel, Vietnam, Kazakhstan or South Africa (user's rules of 2026-12-28, `roles.only_in_skipped_countries()`). Data-centre, supply-chain / logistics and investor-relations
 roles stay (user's rule, `roles.KEPT_FUNCTIONS`: the rest of the title still decides, so "Accountant,
-Supply Chain" goes; a data-centre technician or electrician stays). Expressions of interest, talent pools and general / open
+Supply Chain" goes; a data-centre technician stays, an electrician goes as manual labour). Expressions of interest, talent pools and general / open
 applications are not vacancies (`scraper.boards.NOT_A_ROLE`: `boards.roles()` in most sources, and
 `select()` for the big-tech and DeepMind sources that don't call it).
 
@@ -86,7 +86,10 @@ nationality other than Chinese (`nationality`), a language other than English, C
 (`lang_req`), or is written in one (`posting_lang`, else the title: Japanese, Spanish, Portuguese, …; user's
 rules of 2026-12-28, as on 国际组织); `roles.select()` drops postdoc titles, titles naming a U.S. security
 clearance (TS/SCI, Top Secret, Microsoft's "CTJ"), pharmacists, roles the user named (`roles.NAMED`: "Shipping
-Specialist", "Shipping and Freight Coordinator", "Shipping & Receiving", Apple's IS&T "HelpLine"; 2026-12-29) and store staff (`roles.store_staff()`: every
+Specialist", "Shipping and Freight Coordinator", "Shipping & Receiving", Apple's IS&T "HelpLine"; 2026-12-29), manual labour (`roles.PHYSICAL`, user's rule of
+2026-12-29: warehouse / fulfilment floor, forklift, material handlers, logistics technicians, food service, cleaning,
+building trades, machine shop, maintenance trades such as Amazon's Mechatronics & Robotics Tech, drivers; data-centre
+technicians stay for now) and store staff (`roles.store_staff()`: every
 Apple Retail store role, "Store Advisor", Apple's "Community Specialist, Channel Retail", store clerks). Postings that require **5+ years** of
 experience are left out the same way (user's rules: 8+ on 2026-12-27, 5+ on 2026-12-28, `aijobs.run.MAX_YOE`;
 国际组织 drops 5+ too; `scraper.run.min_years` on `yoe`, the reading 国际组织 uses). Deadlines: most tech boards state none;
