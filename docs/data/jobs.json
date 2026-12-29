@@ -1,582 +1,853 @@
 {
- "updated": "2026-12-29T01:14:36Z",
+ "updated": "2026-12-29T02:08:54Z",
  "sources": {
   "ADB": {
    "ok": true,
    "error": null,
    "count": 8,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "AfDB": {
    "ok": true,
    "error": null,
    "count": 4,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "Afreximbank": {
    "ok": true,
    "error": null,
    "count": 15,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "AIIB": {
    "ok": true,
    "error": null,
    "count": 25,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "UK AISI": {
    "ok": true,
    "error": null,
    "count": 12,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "Apollo Research": {
    "ok": true,
    "error": null,
    "count": 8,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "BIS": {
    "ok": true,
    "error": null,
    "count": 5,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "BSTDB": {
    "ok": true,
    "error": null,
    "count": 1,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "CAIS": {
    "ok": true,
    "error": null,
    "count": 8,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "CDB": {
    "ok": true,
    "error": null,
    "count": 4,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "CEB": {
    "ok": true,
    "error": null,
    "count": 4,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "CEPI": {
    "ok": true,
    "error": null,
    "count": 3,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "CGIAR": {
    "ok": true,
    "error": null,
    "count": 162,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "ClimateWorks": {
    "ok": true,
    "error": null,
    "count": 2,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "CPI": {
    "ok": true,
    "error": null,
    "count": 8,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "CTBTO": {
    "ok": true,
    "error": null,
    "count": 10,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "EBRD": {
    "ok": true,
    "error": null,
    "count": 19,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "EIB": {
    "ok": true,
    "error": null,
    "count": 26,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "Ember": {
    "ok": true,
    "error": null,
    "count": 1,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "Epoch AI": {
    "ok": true,
    "error": null,
    "count": 4,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "FAO": {
    "ok": true,
    "error": null,
    "count": 77,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "FAR.AI": {
    "ok": true,
    "error": null,
    "count": 15,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "Gavi": {
    "ok": true,
    "error": null,
    "count": 5,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "GCF": {
    "ok": true,
    "error": null,
    "count": 56,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "GEF": {
    "ok": true,
    "error": null,
    "count": 1,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "GGGI": {
    "ok": true,
    "error": null,
    "count": 28,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "Global Fund": {
-   "ok": false,
-   "error": "Challenged: theglobalfund.wd1.myworkdayjobs.com answered with a Cloudflare challenge; not asking again for 10 min",
-   "count": 0,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-28T20:53:03Z"
+   "ok": true,
+   "error": null,
+   "count": 9,
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "GovAI": {
    "ok": true,
    "error": null,
    "count": 1,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "IAEA": {
    "ok": true,
    "error": null,
    "count": 13,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "IARC": {
    "ok": true,
    "error": null,
    "count": 1,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "ICAO": {
    "ok": true,
    "error": null,
    "count": 103,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "IDB": {
    "ok": true,
    "error": null,
    "count": 19,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "IFAD": {
    "ok": true,
    "error": null,
    "count": 7,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "IIASA": {
    "ok": true,
    "error": null,
    "count": 2,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "ILO": {
    "ok": true,
    "error": null,
    "count": 28,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "IMF": {
    "ok": true,
    "error": null,
    "count": 12,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "IMO": {
    "ok": true,
    "error": null,
    "count": 5,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "IOM": {
    "ok": true,
    "error": null,
    "count": 169,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "IRENA": {
    "ok": true,
    "error": null,
    "count": 1,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "ISA": {
    "ok": true,
    "error": null,
    "count": 1,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "IsDB": {
    "ok": true,
    "error": null,
    "count": 7,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "ITC": {
    "ok": true,
    "error": null,
    "count": 6,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "ITCILO": {
    "ok": true,
    "error": null,
    "count": 0,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "ITU": {
    "ok": true,
    "error": null,
    "count": 46,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "IUCN": {
    "ok": true,
    "error": null,
    "count": 26,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "METR": {
    "ok": true,
    "error": null,
    "count": 7,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "MIT AI Risk": {
    "ok": true,
    "error": null,
    "count": 14,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "NDB": {
    "ok": true,
    "error": null,
    "count": 4,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "OECD": {
    "ok": true,
    "error": null,
    "count": 16,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "OPCW": {
    "ok": true,
    "error": null,
    "count": 1,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "OPEC Fund": {
    "ok": true,
    "error": null,
    "count": 3,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "PAHO": {
    "ok": true,
    "error": null,
    "count": 7,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "RMI": {
    "ok": true,
    "error": null,
    "count": 7,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "Rystad Energy": {
    "ok": true,
    "error": null,
    "count": 2,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "UN Careers": {
    "ok": true,
    "error": null,
    "count": 361,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "UNAIDS": {
    "ok": true,
    "error": null,
    "count": 0,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "UNDP": {
    "ok": true,
    "error": null,
    "count": 126,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "UNEP": {
    "ok": true,
    "error": null,
-   "count": 53,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "count": 52,
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "UNESCO": {
    "ok": true,
    "error": null,
    "count": 81,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "UNFCCC": {
    "ok": true,
    "error": null,
    "count": 9,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "UNFPA": {
    "ok": true,
    "error": null,
    "count": 53,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "UN-Habitat": {
    "ok": true,
    "error": null,
-   "count": 22,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "count": 23,
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "UNHCR": {
    "ok": false,
    "error": "Challenged: unhcr.wd3.myworkdayjobs.com answered with a Cloudflare challenge; not asking again for 11 min",
    "count": 0,
-   "checked": "2026-12-29T01:14:36Z",
+   "checked": "2026-12-29T02:08:54Z",
    "last_ok": "2026-12-26T12:23:51Z"
   },
   "UNICC": {
    "ok": true,
    "error": null,
    "count": 2,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "UNICEF": {
    "ok": true,
    "error": null,
    "count": 194,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "UNICRI": {
    "ok": true,
    "error": null,
    "count": 1,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "UNIDIR": {
    "ok": true,
    "error": null,
    "count": 1,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "UNIDO": {
    "ok": true,
    "error": null,
    "count": 18,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "UNITAR": {
    "ok": true,
    "error": null,
    "count": 14,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "UNOPS": {
    "ok": true,
    "error": null,
    "count": 87,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "UNRWA": {
    "ok": true,
    "error": null,
    "count": 18,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "UNSSC": {
    "ok": true,
    "error": null,
    "count": 1,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "UNU": {
    "ok": true,
    "error": null,
    "count": 8,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "UN Women": {
    "ok": true,
    "error": null,
    "count": 33,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "UPU": {
    "ok": true,
    "error": null,
    "count": 4,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "WEF": {
    "ok": false,
    "error": "Challenged: weforum.wd3.myworkdayjobs.com answered with a Cloudflare challenge; not asking again for 11 min",
    "count": 0,
-   "checked": "2026-12-29T01:14:36Z",
+   "checked": "2026-12-29T02:08:54Z",
    "last_ok": "2026-12-29T00:38:23Z"
   },
   "WFP": {
    "ok": true,
    "error": null,
    "count": 78,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "WHO": {
    "ok": true,
    "error": null,
    "count": 59,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "WIPO": {
    "ok": true,
    "error": null,
    "count": 19,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "WMO": {
    "ok": true,
    "error": null,
    "count": 3,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "WRI": {
    "ok": true,
    "error": null,
    "count": 18,
-   "checked": "2026-12-29T01:14:36Z",
-   "last_ok": "2026-12-29T01:14:36Z"
+   "checked": "2026-12-29T02:08:54Z",
+   "last_ok": "2026-12-29T02:08:54Z"
   },
   "WTO": {
    "ok": false,
    "error": "Challenged: wto.wd103.myworkdayjobs.com answered with a Cloudflare challenge; not asking again for 14 min",
    "count": 0,
-   "checked": "2026-12-29T01:14:36Z",
+   "checked": "2026-12-29T02:08:54Z",
    "last_ok": "2026-12-27T12:09:28Z"
   }
  },
  "jobs": [
+  {
+   "id": "FAO:2602510",
+   "org": "FAO",
+   "title": "Evaluation Data Scientists for OED Data Lab",
+   "url": "https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2602510&lang=en",
+   "location": "Italy-Rome",
+   "grade": "Consultant",
+   "unit": "OED - Office of Evaluation",
+   "posted": "2026-12-11",
+   "deadline": "2026-12-30",
+   "deadline_at": "2026-12-30T23:59:00+01:00",
+   "first_seen": "2026-12-29T02:08:54Z",
+   "title_zh": "OED 数据实验室评价数据科学家",
+   "yoe": "5 年（高级学位；学士需多 2 年）；或 3 年（大学学位）",
+   "summary": "为粮农组织评估办公室数据实验室开展数据分析与数据科学工作，服务于评估。主要使用 Python、SQL 和云计算资源构建分析与大模型应用。",
+   "no_jd": false,
+   "languages": "英语（工作水平，必需）；FAO 其他官方语言有限知识（列为技术技能要求）",
+   "lang_req": "FAO 其他官方语言之一（有限知识）",
+   "degree": "顾问：硕士学位（必需），或学士学位加 2 年相关经验；PSA：大学学位（必需）；学科为数据科学、计算机科学、经济学、统计学或相关领域",
+   "nationality": "",
+   "posting_lang": "英语"
+  },
+  {
+   "id": "ILO:14036",
+   "org": "ILO",
+   "title": "Technical Officer in Social Security - P2",
+   "url": "https://jobs.ilo.org/job/Technical-Officer-in-Social-Security-P2/14036-en_GB/",
+   "location": "Geneva, Switzerland",
+   "grade": "P2",
+   "unit": "",
+   "posted": "2026-12-15",
+   "deadline": "2027-01-18",
+   "deadline_at": "2027-01-18T23:59:00+01:00",
+   "first_seen": "2026-12-29T02:08:54Z",
+   "title_zh": "社会保障技术干事，P2",
+   "yoe": "至少 3 年",
+   "summary": "作为社会保障技术官员，提供社会保障制度和法规方面的技术支持。参与政策研究、咨询和能力建设工作。",
+   "no_jd": false,
+   "languages": "英语和另一种 ISSA 官方语言（法语、德语或西班牙语）（必需）；法语和/或西班牙语（高度优先）",
+   "lang_req": "法语、德语或西班牙语其一",
+   "degree": "第一学位（相关领域）（必需）；高级学位为优势",
+   "nationality": "",
+   "posting_lang": "英语",
+   "duration": "12 个月（可续 2 年）"
+  },
+  {
+   "id": "IOM:23647",
+   "org": "IOM",
+   "title": "Radiology Technologist",
+   "url": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/23647",
+   "location": "Durban, South Africa",
+   "grade": "G-5",
+   "unit": "",
+   "posted": "2026-12-02",
+   "deadline": "2026-12-31",
+   "deadline_at": "2026-12-31T21:59:00+00:00",
+   "first_seen": "2026-12-29T02:08:54Z",
+   "title_zh": "放射技师",
+   "yoe": "学士需 3 年；大专（Diploma）需 5 年",
+   "summary": "负责为移民和难民拍摄筛查用胸片并保证影像质量。同时维护 X 光设备并参与质量保证。",
+   "no_jd": false,
+   "languages": "英语（必需）；区域内通用语言的工作能力（优先）",
+   "lang_req": "",
+   "degree": "放射技术学学士学位或文凭（必需）；须持有有效的放射摄影执业执照（必需）",
+   "nationality": "",
+   "posting_lang": "英语"
+  },
+  {
+   "id": "UN Careers:290062",
+   "org": "UN Careers",
+   "title": "Social Innovation and Data Analysis Intern",
+   "url": "https://careers.un.org/jobSearchDescription/290062?language=en",
+   "location": "New York",
+   "grade": "Intern",
+   "unit": "Department of Peace Operations",
+   "posted": "2026-12-21",
+   "deadline": "2027-01-11",
+   "deadline_at": "2027-01-12T04:59:59+00:00",
+   "first_seen": "2026-12-29T02:08:54Z",
+   "title_zh": "社会创新与数据分析实习生",
+   "yoe": "",
+   "summary": "协助社会创新与语言学习项目团队清理、整理和分析调查及其他来源的定性和定量数据，并编制报告、图表与简报。 同时支持问卷发放与跟进、会议与培训的组织，以及知识管理和沟通材料的起草。",
+   "no_jd": false,
+   "languages": "英语（必需，口语和书面流利）；法语（优先）；另一种联合国正式语言（加分）",
+   "lang_req": "",
+   "degree": "正在攻读或近期完成研究生课程（第二学位或更高），或正在攻读或近期完成本科最后一学年（至少本科学位）（二选一，必需）；政治学、国际发展、数据分析、统计学、经济学等相关领域（优先）",
+   "nationality": "",
+   "posting_lang": "英语",
+   "duration": "全职初始 2 个月，兼职初始 4 个月，最长可延长至 6 个月"
+  },
+  {
+   "id": "UN Careers:290371",
+   "org": "UN Careers",
+   "title": "Workplace and Accessibility Assistant",
+   "url": "https://careers.un.org/jobSearchDescription/290371?language=en",
+   "location": "Bangkok",
+   "grade": "Consultant",
+   "unit": "United Nations Office for Disaster Risk Reduction",
+   "posted": "2026-12-21",
+   "deadline": "2027-01-03",
+   "deadline_at": "2027-01-04T04:59:59+00:00",
+   "first_seen": "2026-12-29T02:08:54Z",
+   "title_zh": "工作场所与无障碍助理",
+   "yoe": "至少 2 年（工作场所协助、客户服务或其他相关岗位经验）",
+   "summary": "为联合国减灾署（UNDRR）曼谷区域办公室的一名视障员工提供全面无障碍支持，包括将材料转换为无障碍格式、协助访问信息系统、会议中的实时口述描述，以及工作场所和出差途中的陪同与定向行动。 同时负责文件校对、记录与数据库管理、日程和差旅安排等行政协助。",
+   "no_jd": false,
+   "languages": "英语（必需）",
+   "lang_req": "",
+   "degree": "高中文凭或同等学历（必需）",
+   "nationality": "",
+   "posting_lang": "英语",
+   "duration": "15 Feb 27 - 14 Aug 27"
+  },
+  {
+   "id": "UNEP:290873",
+   "org": "UNEP",
+   "title": "Communication and graphic design",
+   "url": "https://careers.un.org/jobSearchDescription/290873?language=en",
+   "location": "Geneva",
+   "grade": "Intern",
+   "unit": "United Nations Environment Programme",
+   "posted": "2026-12-21",
+   "deadline": "2027-01-04",
+   "deadline_at": "2027-01-05T04:59:59+00:00",
+   "first_seen": "2026-12-29T02:08:54Z",
+   "title_zh": "传播与平面设计",
+   "yoe": "",
+   "summary": "为全球化学框架（GFC）秘书处的传播工作提供支持，负责执行传播计划，并使用 Canva 设计海报、横幅、传单、信息图表等对外传播材料。 同时协助制作多媒体内容、排版简报和报告、支持活动推广、撰写文章和公告，并建立捐助方联系人数据库以支持资源动员。",
+   "no_jd": false,
+   "languages": "英语（必需）；另一种联合国正式语言（加分）",
+   "lang_req": "",
+   "degree": "研究生课程在读或已完成，或本科最后一学年在读或已完成（必需）；须具备相关专业领域（必需）",
+   "nationality": "",
+   "posting_lang": "英语",
+   "duration": "6 个月"
+  },
+  {
+   "id": "UN-Habitat:290931",
+   "org": "UN-Habitat",
+   "title": "Dirección Académica y Coordinación de Implementación",
+   "url": "https://careers.un.org/jobSearchDescription/290931?language=en",
+   "location": "Rio De Janeiro",
+   "grade": "Consultant",
+   "unit": "United Nations Human Settlements Programme",
+   "posted": "2026-12-21",
+   "deadline": "2026-12-28",
+   "deadline_at": "2026-12-29T04:59:59+00:00",
+   "first_seen": "2026-12-29T02:08:54Z",
+   "title_zh": "学术主任兼实施协调员",
+   "yoe": "至少 3 年（一般专业经验）；至少 1 年（培训项目设计、协调或实施经验）",
+   "summary": "担任 K-NUPP 第二阶段巴拉圭示范项目的学术总监和实施协调员，负责整合并更新“Capacitaciones a Municipios”培训项目的基础和进阶虚拟课程及面授环节，并编写与审核教材、评估工具、选拔标准和欢迎致辞。 同时协调 MUVH 与 INAPP 的虚拟教室实施、学员跟踪与评估，并将操作手册和课程资源移交给 MUVH 以保障机构持续性。",
+   "no_jd": false,
+   "languages": "",
+   "lang_req": "",
+   "degree": "大学学位（建筑、城市规划、区域规划、社会科学、公共行政、教育或相关领域）（必需）；不要求研究生学位",
+   "nationality": "",
+   "posting_lang": "西班牙语和英语",
+   "duration": "7 个月"
+  },
+  {
+   "id": "UNIDO:1378834755",
+   "org": "UNIDO",
+   "title": "Associate Finance Expert",
+   "url": "https://careers.unido.org/job/Vienna-Associate-Finance-Expert/1378834755/",
+   "location": "Vienna, Austria",
+   "grade": "L2",
+   "unit": "",
+   "posted": "",
+   "deadline": "2027-01-04",
+   "deadline_at": "2027-01-04T23:59:00+01:00",
+   "first_seen": "2026-12-29T02:08:54Z",
+   "title_zh": "助理财务专家",
+   "yoe": "学士需 6 年；硕士需 3 年；博士需 1 年",
+   "summary": "协助项目财务管理，包括月度和年度结账等日常工作。同时为财务专家提供核算、报表和支持性事务。",
+   "no_jd": false,
+   "languages": "英语（必需，流利的口语和书面）；其他联合国正式语言的工作能力（加分）",
+   "lang_req": "",
+   "degree": "学士学位（需 6 年以上相关经验）；硕士或同等学位（需 3 年以上相关经验，同领域）；博士学位（需 1 年以上相关经验，同领域）",
+   "nationality": "",
+   "posting_lang": "英语"
+  },
+  {
+   "id": "UNOPS:5505",
+   "org": "UNOPS",
+   "title": "Asociado de soporte en gestión de proyectos (Activos Virtuales)",
+   "url": "https://careers.unops.org/careersmarketplace/JobDetail/Asociado-de-soporte-en-gesti-n-de-proyectos-Activos-Virtuales/5505",
+   "location": "Bogota",
+   "grade": "Associate",
+   "unit": "",
+   "posted": "",
+   "deadline": "2027-01-05",
+   "deadline_at": "2027-01-05T23:59:00+01:00",
+   "first_seen": "2026-12-29T02:08:54Z",
+   "title_zh": "项目管理支持助理（虚拟资产）",
+   "yoe": "6 年（中学教育或同等学历，需相关经验）；或 2 年（学士学位：系统工程、经济、金融、会计、法律或相关专业）",
+   "summary": "担任 UNODC 腐败与经济犯罪领域的项目管理支持人员，负责组织、记录和系统化加密货币、虚拟资产、区块链及其他新兴技术相关的项目资料、方法和分析工具信息。 同时支持项目合作机会与知识产品的整理，协助能力建设材料和公私部门合作相关的文档工作。",
+   "no_jd": false,
+   "languages": "流利（语种未注明）",
+   "lang_req": "",
+   "degree": "中学教育或同等学历（需 6 年相关经验）；或学士学位（系统工程、经济、金融、会计、法律或相关专业，需 2 年相关经验）",
+   "nationality": "",
+   "posting_lang": "西班牙语和英语",
+   "duration": "至 2027 年 6 月 30 日（可续，视资金、组织需要、项目期限和绩效而定）"
+  },
+  {
+   "id": "UNOPS:5454",
+   "org": "UNOPS",
+   "title": "Auxiliar de Gestión de Proyectos (Enlaces Territoriales)",
+   "url": "https://careers.unops.org/careersmarketplace/JobDetail/Auxiliar-de-Gesti-n-de-Proyectos-Enlaces-Territoriales/5454",
+   "location": "Medellin, Monteria, Quibdó",
+   "grade": "Entry Level",
+   "unit": "",
+   "posted": "2026-12-10",
+   "deadline": "2027-01-04",
+   "deadline_at": "2027-01-04T23:59:00+01:00",
+   "first_seen": "2026-12-29T02:08:54Z",
+   "title_zh": "项目管理助理（地方联络）",
+   "yoe": "3 年（中学文凭或同等学历，且需相关经验）；另需 3 年相关经验（人权、儿童保护、机构加强、和平建设或社会发展项目的支持与跟踪）",
+   "summary": "担任 UNODC 司法与暴力预防领域的项目助理，在 Medellin、Monteria、Quibdó 等地为项目提供行政和后勤支持，包括组织会议、活动及外地任务的后勤安排。 同时负责维护项目档案、数据库和跟踪工具，收集整理活动信息用于知识管理，并协助监测与报告工作。",
+   "no_jd": false,
+   "languages": "流利（两种语言，语种未注明）",
+   "lang_req": "",
+   "degree": "中学文凭（bachillerato）或同等学历（必需）",
+   "nationality": "",
+   "posting_lang": "西班牙语和英语",
+   "duration": "至 2027 年 5 月 31 日（可续，视资金、组织需要、项目期限和绩效而定）"
+  },
+  {
+   "id": "WFP:JR129415",
+   "org": "WFP",
+   "title": "Asistente de RAM: Focalización y Seguimiento SC5 (Multi Duty Station)",
+   "url": "https://wd3.myworkdaysite.com/recruiting/wfp/job_openings/job/VEN---Other-cities-Venezuela-The-Republic-Of/Asistente-de-RAM--Focalizacin-y-Seguimiento-SC5--Multi-Duty-Station-_JR129415",
+   "location": "VEN - Other cities, Venezuela, The Republic Of",
+   "grade": "SC L5",
+   "unit": "Ram",
+   "posted": "2026-12-18",
+   "deadline": "2026-12-30",
+   "deadline_at": "2026-12-30T23:59:00-04:00",
+   "first_seen": "2026-12-29T02:08:54Z",
+   "title_zh": "RAM助理：定位与监测（SC5，多工作地点）",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "languages": "",
+   "lang_req": "",
+   "degree": "",
+   "nationality": "",
+   "posting_lang": ""
+  },
+  {
+   "id": "WFP:JR129233",
+   "org": "WFP",
+   "title": "Asociada/o VAM – (Análisis de Datos e Inteligencia de Negocios.)",
+   "url": "https://wd3.myworkdaysite.com/recruiting/wfp/job_openings/job/Bogota-Colombia-The-Republic-Of/Asociada-Asociado-VAM----Anlisis-de-datos-e-inteligencia-de-Negocios-_JR129233",
+   "location": "Bogota, Colombia, The Republic Of",
+   "grade": "G-6",
+   "unit": "Programme & Policy",
+   "posted": "2026-12-12",
+   "deadline": "2026-12-28",
+   "deadline_at": "2026-12-28T23:59:00-05:00",
+   "first_seen": "2026-12-29T02:08:54Z",
+   "title_zh": "VAM助理（数据分析与商业智能）",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "languages": "",
+   "lang_req": "",
+   "degree": "",
+   "nationality": "",
+   "posting_lang": ""
+  },
   {
    "id": "FAO:2601991",
    "org": "FAO",
@@ -864,29 +1135,6 @@
    "posting_lang": "英语"
   },
   {
-   "id": "IDB:3885",
-   "org": "IDB",
-   "title": "Senior Partnership Specialist - Liaison with IDB Invest",
-   "url": "https://jobs.iadb.org/job/Senior-Partnership-Specialist-Liaison-with-IDB-Invest/3885-en_US/",
-   "location": "United States Washington D.C.",
-   "grade": "",
-   "unit": "IDB",
-   "posted": "2026-12-16",
-   "deadline": "2027-01-11",
-   "deadline_at": "2027-01-11T23:59:00-05:00",
-   "first_seen": "2026-12-29T01:14:36Z",
-   "title_zh": "高级伙伴关系专家 - 对接IDB Invest",
-   "yoe": "至少 5 年（优先 10 年）",
-   "summary": "作为全球伙伴关系办公室与 IDB Invest 之间的主要联络人，依据服务水平协议（SLA）协调并监督各项服务的交付。支持 IDB Invest 募集捐助方赠款和优惠资金，管理战略伙伴关系，并为高级管理层参与全球活动做准备。",
-   "no_jd": false,
-   "languages": "英语（必需，口头和书面）；西班牙语、葡萄牙语和/或法语（加分）",
-   "lang_req": "",
-   "degree": "硕士学位、MBA 或同等高级学位（金融、经济学、国际关系或其他相关领域）（必需）",
-   "nationality": "须为 IDB 48 个成员国之一的公民",
-   "posting_lang": "英语",
-   "duration": "36 个月（初始），可经双方同意续签"
-  },
-  {
    "id": "IDB:3877",
    "org": "IDB",
    "title": "Division Chief - Competitiveness, Technology and Innovation (PTI/CTI)",
@@ -1047,29 +1295,6 @@
    "duration": "6 个月"
   },
   {
-   "id": "UN Careers:290940",
-   "org": "UN Careers",
-   "title": "Full-Stack Web Development Consultant",
-   "url": "https://careers.un.org/jobSearchDescription/290940?language=en",
-   "location": "Bangkok",
-   "grade": "Consultant",
-   "unit": "Office of Information and Communications Technology",
-   "posted": "2026-12-23",
-   "deadline": "2026-12-30",
-   "deadline_at": "2026-12-31T04:59:59+00:00",
-   "first_seen": "2026-12-29T01:14:36Z",
-   "title_zh": "全栈网页开发顾问",
-   "yoe": "至少 3 年全栈 Web 开发专业经验（必需）",
-   "summary": "该职位负责基于 Node.js、Next.js 和 React 开发、维护和部署在 Microsoft Azure 上的网络应用，包括新功能开发、测试、CI/CD 与基础设施即代码。同时负责 PostgreSQL 数据库维护、故障处理、安全补丁更新及技术文档编写。",
-   "no_jd": false,
-   "languages": "英语（必需）",
-   "lang_req": "",
-   "degree": "计算机科学、信息技术、软件工程或相关领域的第一级大学学位（必需）",
-   "nationality": "",
-   "posting_lang": "英语",
-   "duration": "4 个月"
-  },
-  {
    "id": "EIB:111725",
    "org": "EIB",
    "title": "Associate Sector Specialist - Critical Raw Materials - based in Luxembourg",
@@ -1189,144 +1414,6 @@
    "duration": "ASAP 至 2027 年 6 月 15 日"
   },
   {
-   "id": "ITU:1970",
-   "org": "ITU",
-   "title": "Roster - Green Digital transformation Consultant",
-   "url": "https://jobs.itu.int/job/Home-Based-Roster-Green-Digital-transformation-Consultant/1152178755/",
-   "location": "Home Based, Remote",
-   "grade": "Consultant",
-   "unit": "BDT / Country of contract:",
-   "posted": "2026-12-19",
-   "deadline": "2027-03-31",
-   "deadline_at": "2027-03-31T23:59:00+02:00",
-   "first_seen": "2026-12-29T00:38:23Z",
-   "title_zh": "人才储备库 - 绿色数字转型顾问",
-   "yoe": "至少 7 年（含至少 3 年国际层面）；博士可抵 3 年",
-   "summary": "作为顾问研究信息通信行业的气候与环境影响，推动绿色数字化转型。同时提供政策建议和技术支持。",
-   "no_jd": false,
-   "languages": "英语（高级，必需）；联盟第二种正式语言（中级，加分）；合同所在地当地语言（加分）",
-   "lang_req": "",
-   "degree": "环境科学、监测与评估或相关领域大学学位，或同等水平文凭（必需）；更高学位（加分）",
-   "nationality": "",
-   "posting_lang": "英语",
-   "duration": "待定"
-  },
-  {
-   "id": "ITU:1950",
-   "org": "ITU",
-   "title": "Roster - Circular Economy Consultant - Africa Region",
-   "url": "https://jobs.itu.int/job/Home-Based-Roster-Circular-Economy-Consultant-Africa-Region/1147955155/",
-   "location": "Home Based, Remote",
-   "grade": "Consultant",
-   "unit": "BDT / DNE",
-   "posted": "2026-12-18",
-   "deadline": "2027-03-31",
-   "deadline_at": "2027-03-31T23:59:00+02:00",
-   "first_seen": "2026-12-29T00:38:23Z",
-   "title_zh": "人才储备库 - 循环经济顾问 - 非洲区域",
-   "yoe": "至少 7 年（含至少 3 年国际层面）；博士可抵 3 年",
-   "summary": "作为非洲区域循环经济顾问，推动电子废弃物管理等工作。同时为各国提供政策建议和能力建设支持。",
-   "no_jd": false,
-   "languages": "英语（高级，必需）；联盟第二种正式语言（中级，加分）；合同所在地当地语言（加分）",
-   "lang_req": "",
-   "degree": "环境科学、监测与评估或相关领域大学学位，或同等水平文凭（必需）；硕士学位（加分）",
-   "nationality": "",
-   "posting_lang": "英语",
-   "duration": "待定"
-  },
-  {
-   "id": "ITU:1951",
-   "org": "ITU",
-   "title": "Roster - Circular Economy Consultant - Latin America",
-   "url": "https://jobs.itu.int/job/Home-Based-Roster-Circular-Economy-Consultant-Latin-America/1147959055/",
-   "location": "Home Based, Remote",
-   "grade": "Consultant",
-   "unit": "BDT / DNE",
-   "posted": "2026-12-18",
-   "deadline": "2027-03-31",
-   "deadline_at": "2027-03-31T23:59:00+02:00",
-   "first_seen": "2026-12-29T00:38:23Z",
-   "title_zh": "人才储备库 - 循环经济顾问 - 拉丁美洲",
-   "yoe": "至少 7 年（含至少 3 年国际层面）；博士可抵 3 年",
-   "summary": "作为拉美区域循环经济顾问，推动电子废弃物管理等工作。同时为各国提供政策建议和能力建设支持。",
-   "no_jd": false,
-   "languages": "英语（高级，必需）；联盟第二种正式语言（中级，加分）；合同所在地当地语言（加分）",
-   "lang_req": "",
-   "degree": "环境科学、监测与评估或相关领域大学学位，或同等水平文凭（必需）；硕士学位（加分）",
-   "nationality": "",
-   "posting_lang": "英语",
-   "duration": "待定"
-  },
-  {
-   "id": "ITU:1949",
-   "org": "ITU",
-   "title": "Roster - Circular Economy Consultant - Asia Region",
-   "url": "https://jobs.itu.int/job/Home-Based-Roster-Circular-Economy-Consultant-Asia-Region/1147953755/",
-   "location": "Home Based, Remote",
-   "grade": "Consultant",
-   "unit": "BDT / DNE",
-   "posted": "2026-12-18",
-   "deadline": "2027-03-31",
-   "deadline_at": "2027-03-31T23:59:00+02:00",
-   "first_seen": "2026-12-29T00:38:23Z",
-   "title_zh": "人才储备库 - 循环经济顾问 - 亚洲区域",
-   "yoe": "至少 7 年（含至少 3 年国际层面）；博士可抵 3 年",
-   "summary": "作为亚洲区域循环经济顾问，推动电子废弃物管理等工作。同时为各国提供政策建议和能力建设支持。",
-   "no_jd": false,
-   "languages": "英语（高级，必需）；联盟第二种正式语言（中级，加分）；合同所在地当地语言（加分）",
-   "lang_req": "",
-   "degree": "环境科学、监测与评估或相关领域大学学位，或同等水平文凭（必需）；硕士学位（加分）",
-   "nationality": "",
-   "posting_lang": "英语",
-   "duration": "待定"
-  },
-  {
-   "id": "ITU:2239",
-   "org": "ITU",
-   "title": "Roster - Senior CIRT Governance and Policy Consultant",
-   "url": "https://jobs.itu.int/job/Home-Based-Roster-Senior-CIRT-Governance-and-Policy-Consultant/1335756755/",
-   "location": "Home Based, Remote",
-   "grade": "Consultant",
-   "unit": "BDT / DNE",
-   "posted": "2026-12-06",
-   "deadline": "2026-12-31",
-   "deadline_at": "2026-12-31T23:59:00+01:00",
-   "first_seen": "2026-12-29T00:38:23Z",
-   "title_zh": "人才储备库 - 高级CIRT治理与政策顾问",
-   "yoe": "至少 7 年（含至少 3 年国际层面）；博士可抵 3 年",
-   "summary": "作为高级顾问为国家计算机事件响应团队的治理与政策提供建议。同时协助制定相关制度和能力建设方案。",
-   "no_jd": false,
-   "languages": "英语（高级，必需）；联盟其他正式语言（阿拉伯语、中文、法语、俄语、西班牙语）（加分）",
-   "lang_req": "",
-   "degree": "网络安全、信息安全政策、计算机科学、公共政策或相关领域高级大学学位，或同等水平文凭（必需）",
-   "nationality": "",
-   "posting_lang": "英语",
-   "duration": "开放"
-  },
-  {
-   "id": "ITU:2240",
-   "org": "ITU",
-   "title": "Roster - Senior CIRT Technical and Operations Consultant",
-   "url": "https://jobs.itu.int/job/Home-Based-Roster-Senior-CIRT-Technical-and-Operations-Consultant/1335794555/",
-   "location": "Home Based, Remote",
-   "grade": "Consultant",
-   "unit": "BDT / DNE",
-   "posted": "2026-12-06",
-   "deadline": "2026-12-31",
-   "deadline_at": "2026-12-31T23:59:00+01:00",
-   "first_seen": "2026-12-29T00:38:23Z",
-   "title_zh": "人才储备库 - 高级CIRT技术与运营顾问",
-   "yoe": "至少 7 年（含至少 3 年国际层面）；博士可抵 3 年",
-   "summary": "作为高级顾问为国家计算机事件响应团队提供技术与运营指导。同时协助建设事件处置流程和人员能力。",
-   "no_jd": false,
-   "languages": "英语（高级，必需）；联盟其他正式语言（阿拉伯语、中文、法语、俄语、西班牙语）（加分）",
-   "lang_req": "",
-   "degree": "计算机科学、工程（电信、系统、网络安全）或相关领域高级大学学位，或同等水平文凭（必需）",
-   "nationality": "",
-   "posting_lang": "英语",
-   "duration": "开放"
-  },
-  {
    "id": "IUCN:7763",
    "org": "IUCN",
    "title": "Finance & Business Operations Intern",
@@ -1348,52 +1435,6 @@
    "nationality": "",
    "posting_lang": "英语",
    "duration": "最长 6 个月"
-  },
-  {
-   "id": "UN Careers:290135",
-   "org": "UN Careers",
-   "title": "INTERN - PUBLIC INFORMATION",
-   "url": "https://careers.un.org/jobSearchDescription/290135?language=en",
-   "location": "New York",
-   "grade": "Intern",
-   "unit": "Department of Global Communications",
-   "posted": "2026-12-28",
-   "deadline": "2027-01-03",
-   "deadline_at": "2027-01-04T04:59:59+00:00",
-   "first_seen": "2026-12-29T00:38:23Z",
-   "title_zh": "实习生——公共信息",
-   "yoe": "",
-   "summary": "在联合国网站中文组的网络服务部门提供支持，负责网络主题内容的研究、中英文翻译与改写，以及网页内容的起草、编辑和发布。同时协助视频剪辑与多媒体制作，并进行网站数据分析和报告编写。",
-   "no_jd": false,
-   "languages": "英语和中文（流利，必需）；另一种联合国正式语言（优先）",
-   "lang_req": "中文",
-   "degree": "研究生课程在读或已完成，或本科课程在读最后一学年/已完成（必需）；所学专业需与实习内容密切相关（必需）",
-   "nationality": "",
-   "posting_lang": "英语",
-   "duration": "3-6 个月"
-  },
-  {
-   "id": "UN Careers:290412",
-   "org": "UN Careers",
-   "title": "Civil Affairs Intern: Research, drafting, data collection and Innovation and analysis",
-   "url": "https://careers.un.org/jobSearchDescription/290412?language=en",
-   "location": "New York",
-   "grade": "Intern",
-   "unit": "Department of Peace Operations",
-   "posted": "2026-12-28",
-   "deadline": "2027-01-10",
-   "deadline_at": "2027-01-11T04:59:59+00:00",
-   "first_seen": "2026-12-29T00:38:23Z",
-   "title_zh": "民政实习生（研究、起草、数据收集与创新分析）",
-   "yoe": "",
-   "summary": "协助民事事务（Civil Affairs）政策、指导文件和实践调查的研究与起草，主题包括地方和平建设、社区参与、冲突动态和快速影响项目。同时负责汇总经验教训和最佳做法，撰写报告和宣传材料，并探索 AI 工具在数据分析与文件摘要中的应用。",
-   "no_jd": false,
-   "languages": "英语（必需，口语和书面流利）；另一种联合国正式语言（优势）",
-   "lang_req": "",
-   "degree": "研究生课程在读或已完成，或本科课程在读最后一学年/已完成（必需）；所学专业需与实习内容密切相关（必需）",
-   "nationality": "",
-   "posting_lang": "英语",
-   "duration": "6 个月"
   },
   {
    "id": "UN Careers:286304",
@@ -1419,27 +1460,50 @@
    "duration": "3 个月（可延长至 6 个月）"
   },
   {
-   "id": "UN Careers:286306",
+   "id": "UN Careers:290412",
    "org": "UN Careers",
-   "title": "Programme Management Intern: Supporting the implementation of the non- staff capacities of the Countering Terrorist Use of Weapons Programme in the UNOCT Office in Madrid",
-   "url": "https://careers.un.org/jobSearchDescription/286306?language=en",
-   "location": "Madrid",
+   "title": "Civil Affairs Intern: Research, drafting, data collection and Innovation and analysis",
+   "url": "https://careers.un.org/jobSearchDescription/290412?language=en",
+   "location": "New York",
    "grade": "Intern",
-   "unit": "Office of Counter-Terrorism",
+   "unit": "Department of Peace Operations",
+   "posted": "2026-12-28",
+   "deadline": "2027-01-10",
+   "deadline_at": "2027-01-11T04:59:59+00:00",
+   "first_seen": "2026-12-29T00:38:23Z",
+   "title_zh": "民政实习生（研究、起草、数据收集与创新分析）",
+   "yoe": "",
+   "summary": "协助民事事务（Civil Affairs）政策、指导文件和实践调查的研究与起草，主题包括地方和平建设、社区参与、冲突动态和快速影响项目。同时负责汇总经验教训和最佳做法，撰写报告和宣传材料，并探索 AI 工具在数据分析与文件摘要中的应用。",
+   "no_jd": false,
+   "languages": "英语（必需，口语和书面流利）；另一种联合国正式语言（优势）",
+   "lang_req": "",
+   "degree": "研究生课程在读或已完成，或本科课程在读最后一学年/已完成（必需）；所学专业需与实习内容密切相关（必需）",
+   "nationality": "",
+   "posting_lang": "英语",
+   "duration": "6 个月"
+  },
+  {
+   "id": "UN Careers:290135",
+   "org": "UN Careers",
+   "title": "INTERN - PUBLIC INFORMATION",
+   "url": "https://careers.un.org/jobSearchDescription/290135?language=en",
+   "location": "New York",
+   "grade": "Intern",
+   "unit": "Department of Global Communications",
    "posted": "2026-12-28",
    "deadline": "2027-01-03",
    "deadline_at": "2027-01-04T04:59:59+00:00",
    "first_seen": "2026-12-29T00:38:23Z",
-   "title_zh": "项目管理实习生——支持反恐怖主义武器使用方案的非员额能力建设，联合国反恐办公室马德里办事处",
+   "title_zh": "实习生——公共信息",
    "yoe": "",
-   "summary": "协助全球防范恐怖分子使用武器方案的管理工作，支持约旦 CBRN 应对能力二期、ICSANT III 及东非简易爆炸装置（IED）反恐等项目。负责起草背景文件、报告和演示材料，参加并整理会议，协助组织会议和边会，并开展数据收集、研究分析与数据库维护。",
+   "summary": "在联合国网站中文组的网络服务部门提供支持，负责网络主题内容的研究、中英文翻译与改写，以及网页内容的起草、编辑和发布。同时协助视频剪辑与多媒体制作，并进行网站数据分析和报告编写。",
    "no_jd": false,
-   "languages": "英语（必需）；法语（加分）",
-   "lang_req": "",
-   "degree": "本科最后一学年在读或已获学士学位，或研究生在读或已毕业（必需）；须具备与实习领域密切相关的专业背景（必需）",
+   "languages": "英语和中文（流利，必需）；另一种联合国正式语言（优先）",
+   "lang_req": "中文",
+   "degree": "研究生课程在读或已完成，或本科课程在读最后一学年/已完成（必需）；所学专业需与实习内容密切相关（必需）",
    "nationality": "",
    "posting_lang": "英语",
-   "duration": "3 个月（可延长至 6 个月）"
+   "duration": "3-6 个月"
   },
   {
    "id": "UN Careers:290622",
@@ -1463,6 +1527,29 @@
    "nationality": "",
    "posting_lang": "英语",
    "duration": "初始 1 年（续聘视岗位和资金情况而定）"
+  },
+  {
+   "id": "UN Careers:286306",
+   "org": "UN Careers",
+   "title": "Programme Management Intern: Supporting the implementation of the non- staff capacities of the Countering Terrorist Use of Weapons Programme in the UNOCT Office in Madrid",
+   "url": "https://careers.un.org/jobSearchDescription/286306?language=en",
+   "location": "Madrid",
+   "grade": "Intern",
+   "unit": "Office of Counter-Terrorism",
+   "posted": "2026-12-28",
+   "deadline": "2027-01-03",
+   "deadline_at": "2027-01-04T04:59:59+00:00",
+   "first_seen": "2026-12-29T00:38:23Z",
+   "title_zh": "项目管理实习生——支持反恐怖主义武器使用方案的非员额能力建设，联合国反恐办公室马德里办事处",
+   "yoe": "",
+   "summary": "协助全球防范恐怖分子使用武器方案的管理工作，支持约旦 CBRN 应对能力二期、ICSANT III 及东非简易爆炸装置（IED）反恐等项目。负责起草背景文件、报告和演示材料，参加并整理会议，协助组织会议和边会，并开展数据收集、研究分析与数据库维护。",
+   "no_jd": false,
+   "languages": "英语（必需）；法语（加分）",
+   "lang_req": "",
+   "degree": "本科最后一学年在读或已获学士学位，或研究生在读或已毕业（必需）；须具备与实习领域密切相关的专业背景（必需）",
+   "nationality": "",
+   "posting_lang": "英语",
+   "duration": "3 个月（可延长至 6 个月）"
   },
   {
    "id": "UN Careers:290632",
@@ -1783,6 +1870,29 @@
    "posting_lang": ""
   },
   {
+   "id": "BIS:JR100535",
+   "org": "BIS",
+   "title": "Chief Ethics and Conduct Officer",
+   "url": "https://www.bis.org/vacancy/jr100535",
+   "location": "Basel, Switzerland",
+   "grade": "",
+   "unit": "Deputy General Manager's Office",
+   "posted": "2026-12-10",
+   "deadline": "2027-01-15",
+   "deadline_at": "",
+   "duration": "3 年",
+   "first_seen": "2026-12-28T21:17:21Z",
+   "title_zh": "首席道德与操守官",
+   "yoe": "",
+   "summary": "领导银行的道德与行为咨询及预防职能，提供标准、培训和非正式解决渠道，并对行为风险进行二线监督。负责道德与行为政策制定和年度报告，向审计委员会和高管层提供保密咨询，并协调人力资源、风险管理等部门的工作。",
+   "no_jd": false,
+   "languages": "",
+   "lang_req": "",
+   "degree": "学士或同等学历（必需）；硕士（加分）",
+   "nationality": "",
+   "posting_lang": "英语"
+  },
+  {
    "id": "BIS:JR100536",
    "org": "BIS",
    "title": "Legal Knowledge Management and Operations Specialist (80%)",
@@ -1825,29 +1935,6 @@
    "languages": "",
    "lang_req": "",
    "degree": "信息技术、商务或相关领域的大学学位，或同等专业经验（必需）",
-   "nationality": "",
-   "posting_lang": "英语"
-  },
-  {
-   "id": "BIS:JR100535",
-   "org": "BIS",
-   "title": "Chief Ethics and Conduct Officer",
-   "url": "https://www.bis.org/vacancy/jr100535",
-   "location": "Basel, Switzerland",
-   "grade": "",
-   "unit": "Deputy General Manager's Office",
-   "posted": "2026-12-10",
-   "deadline": "2027-01-15",
-   "deadline_at": "",
-   "duration": "3 年",
-   "first_seen": "2026-12-28T21:17:21Z",
-   "title_zh": "首席道德与操守官",
-   "yoe": "",
-   "summary": "领导银行的道德与行为咨询及预防职能，提供标准、培训和非正式解决渠道，并对行为风险进行二线监督。负责道德与行为政策制定和年度报告，向审计委员会和高管层提供保密咨询，并协调人力资源、风险管理等部门的工作。",
-   "no_jd": false,
-   "languages": "",
-   "lang_req": "",
-   "degree": "学士或同等学历（必需）；硕士（加分）",
    "nationality": "",
    "posting_lang": "英语"
   },
@@ -1990,6 +2077,29 @@
    "duration": "12 个月"
   },
   {
+   "id": "UN Careers:290492",
+   "org": "UN Careers",
+   "title": "RECEIVING AND INSPECTION ASSISTANT, G5",
+   "url": "https://careers.un.org/jobSearchDescription/290492?language=en",
+   "location": "Port-Au-Prince",
+   "grade": "G-5",
+   "unit": "UN Support Office in Haiti",
+   "posted": "2026-12-28",
+   "deadline": "2027-01-11",
+   "deadline_at": "2027-01-12T04:59:59+00:00",
+   "first_seen": "2026-12-28T20:53:03Z",
+   "title_zh": "收货与验收助理，G5",
+   "yoe": "至少 5 年；持第一级大学学位者可减至 3 年",
+   "summary": "负责对联合国财产进行实物检验和质量控制，处理货物收据并在 Umoja 中录入序列号设备记录，同时编制差异报告和处置报告。同时指导初级人员进行收货和检验工作，协调资产注销和处置流程，并进行统计分析。",
+   "no_jd": false,
+   "languages": "英语（必需）；法语（优先）",
+   "lang_req": "",
+   "degree": "高中毕业文凭（必需）",
+   "nationality": "",
+   "posting_lang": "英语",
+   "duration": "初始 1 年"
+  },
+  {
    "id": "UN Careers:290635",
    "org": "UN Careers",
    "title": "RECEIVING AND INSPECTION ASSISTANT, G4",
@@ -2033,29 +2143,6 @@
    "degree": "高中文凭或同等学历（必需）",
    "nationality": "",
    "posting_lang": "英语"
-  },
-  {
-   "id": "UN Careers:290492",
-   "org": "UN Careers",
-   "title": "RECEIVING AND INSPECTION ASSISTANT, G5",
-   "url": "https://careers.un.org/jobSearchDescription/290492?language=en",
-   "location": "Port-Au-Prince",
-   "grade": "G-5",
-   "unit": "UN Support Office in Haiti",
-   "posted": "2026-12-28",
-   "deadline": "2027-01-11",
-   "deadline_at": "2027-01-12T04:59:59+00:00",
-   "first_seen": "2026-12-28T20:53:03Z",
-   "title_zh": "收货与验收助理，G5",
-   "yoe": "至少 5 年；持第一级大学学位者可减至 3 年",
-   "summary": "负责对联合国财产进行实物检验和质量控制，处理货物收据并在 Umoja 中录入序列号设备记录，同时编制差异报告和处置报告。同时指导初级人员进行收货和检验工作，协调资产注销和处置流程，并进行统计分析。",
-   "no_jd": false,
-   "languages": "英语（必需）；法语（优先）",
-   "lang_req": "",
-   "degree": "高中毕业文凭（必需）",
-   "nationality": "",
-   "posting_lang": "英语",
-   "duration": "初始 1 年"
   },
   {
    "id": "UN Careers:288226",
@@ -2503,29 +2590,6 @@
    "duration": "至少 4 个月（可延长，总计最多 6 个月）"
   },
   {
-   "id": "UN Careers:290587",
-   "org": "UN Careers",
-   "title": "ASSOCIATE PROGRAMME MANAGEMENT OFFICER (TJO), P2",
-   "url": "https://careers.un.org/jobSearchDescription/290587?language=en",
-   "location": "Geneva",
-   "grade": "P-2",
-   "unit": "Office of the High Commissioner for Human Rights",
-   "posted": "2026-12-22",
-   "deadline": "2026-12-28",
-   "deadline_at": "2026-12-29T04:59:59+00:00",
-   "first_seen": "2026-12-28T12:05:42Z",
-   "title_zh": "助理方案管理官员（TJO）（P-2）",
-   "yoe": "至少 2 年（项目/方案管理、行政或相关领域的递进式责任经验）",
-   "summary": "主要协助经济、社会及文化权利科（ESCR）开发、实施和评估项目与方案，并负责监测分析、行政和预算资金协调工作。同时负责设计数据收集工具、开展调查与分析，并为会议、培训和外联活动提供行政支持。",
-   "no_jd": false,
-   "languages": "英语（必需，联合国语言框架 II 级）",
-   "lang_req": "",
-   "degree": "第一学位（一级大学学位）于工商管理、财务、人力资源管理、经济学或相关领域（必需）；数据分析相关学位或非学位课程为加分项",
-   "nationality": "",
-   "posting_lang": "英语",
-   "duration": "3 个月（视经费而定）"
-  },
-  {
    "id": "UN Careers:290787",
    "org": "UN Careers",
    "title": "Associate Humanitarian Affairs Officer, P2",
@@ -2547,6 +2611,29 @@
    "nationality": "",
    "posting_lang": "英语",
    "duration": "1 年（可延长，视任务期限及经费而定）"
+  },
+  {
+   "id": "UN Careers:290587",
+   "org": "UN Careers",
+   "title": "ASSOCIATE PROGRAMME MANAGEMENT OFFICER (TJO), P2",
+   "url": "https://careers.un.org/jobSearchDescription/290587?language=en",
+   "location": "Geneva",
+   "grade": "P-2",
+   "unit": "Office of the High Commissioner for Human Rights",
+   "posted": "2026-12-22",
+   "deadline": "2026-12-28",
+   "deadline_at": "2026-12-29T04:59:59+00:00",
+   "first_seen": "2026-12-28T12:05:42Z",
+   "title_zh": "助理方案管理官员（TJO）（P-2）",
+   "yoe": "至少 2 年（项目/方案管理、行政或相关领域的递进式责任经验）",
+   "summary": "主要协助经济、社会及文化权利科（ESCR）开发、实施和评估项目与方案，并负责监测分析、行政和预算资金协调工作。同时负责设计数据收集工具、开展调查与分析，并为会议、培训和外联活动提供行政支持。",
+   "no_jd": false,
+   "languages": "英语（必需，联合国语言框架 II 级）",
+   "lang_req": "",
+   "degree": "第一学位（一级大学学位）于工商管理、财务、人力资源管理、经济学或相关领域（必需）；数据分析相关学位或非学位课程为加分项",
+   "nationality": "",
+   "posting_lang": "英语",
+   "duration": "3 个月（视经费而定）"
   },
   {
    "id": "UNICEF:temporary-appointment-sr-administrative-finance-associate-process-support-g-7-364-days-global-shared-services-centre-budapest-hungary-00139938-open-to-eu-citizens-valid-hungarian-work-permit-",
@@ -3233,121 +3320,6 @@
    "nationality": "",
    "posting_lang": "葡萄牙语、西班牙语和英语",
    "duration": "长期"
-  },
-  {
-   "id": "UNOPS:5624",
-   "org": "UNOPS",
-   "title": "Country Manager",
-   "url": "https://careers.unops.org/careersmarketplace/JobDetail/Country-Manager/5624",
-   "location": "Kathmandu",
-   "grade": "Senior Level",
-   "unit": "",
-   "posted": "",
-   "deadline": "2027-01-13",
-   "deadline_at": "2027-01-13T23:59:00+01:00",
-   "first_seen": "2026-12-28T04:21:41Z",
-   "title_zh": "国家经理",
-   "yoe": "学士学位（或同等学历，任何专业）加 12 年相关经验；或硕士学位（或同等学历，任何专业）加 10 年相关经验",
-   "summary": "领导尼泊尔项目办公室的国别规划、执行与监测，统筹全部项目及服务交付。负责团队管理、项目组合与财务控制，开拓新业务并建立战略伙伴关系，同时统筹 HSSE 与安保事务。",
-   "no_jd": false,
-   "languages": "流利（必需，语种未注明）",
-   "lang_req": "",
-   "degree": "学士学位（或同等学历）加 12 年相关经验，或硕士学位（或同等学历）加 10 年相关经验（必需）",
-   "nationality": "",
-   "posting_lang": "英语",
-   "duration": "无固定期限（视组织需要、资金可用性及工作表现而定）"
-  },
-  {
-   "id": "UNOPS:5455",
-   "org": "UNOPS",
-   "title": "Director, Multi-Country Office",
-   "url": "https://careers.unops.org/careersmarketplace/JobDetail/Director-Multi-Country-Office/5455",
-   "location": "Panama City",
-   "grade": "Executive Level",
-   "unit": "",
-   "posted": "2026-12-07",
-   "deadline": "2027-01-10",
-   "deadline_at": "2027-01-10T23:59:00+01:00",
-   "first_seen": "2026-12-28T04:21:41Z",
-   "title_zh": "主任，多国办事处",
-   "yoe": "学士学位（或同等学历，任何专业）加 12 年相关经验；或硕士学位（或同等学历，任何专业）加 10 年相关经验",
-   "summary": "统领 UNOPS 巴拿马多国办事处，覆盖巴拿马、阿根廷、乌拉圭、巴拉圭、秘鲁和厄瓜多尔的业务。负责制定区域战略、监督项目组合交付与财务，并代表 UNOPS 参加联合国国家工作队及机构间协调。",
-   "no_jd": false,
-   "languages": "流利（两种语言均必需，语种未注明）",
-   "lang_req": "",
-   "degree": "学士学位（或同等学历）加 12 年相关经验，或硕士学位（或同等学历）加 10 年相关经验（必需）",
-   "nationality": "",
-   "posting_lang": "英语",
-   "duration": "1 年（可延长）"
-  },
-  {
-   "id": "UNOPS:5430",
-   "org": "UNOPS",
-   "title": "Director, Multi-Country Office",
-   "url": "https://careers.unops.org/careersmarketplace/JobDetail/Director-Multi-Country-Office/5430",
-   "location": "Dakar",
-   "grade": "Executive Level",
-   "unit": "",
-   "posted": "2026-12-03",
-   "deadline": "2027-01-07",
-   "deadline_at": "2027-01-07T23:59:00+01:00",
-   "first_seen": "2026-12-28T04:21:41Z",
-   "title_zh": "主任，多国办事处",
-   "yoe": "学士学位（或同等学历，任何专业）加 12 年相关经验；或硕士学位（或同等学历，任何专业）加 10 年相关经验",
-   "summary": "领导西非多国办事处（达喀尔），统筹覆盖 16 个国家的业务交付与运营。负责制定办事处战略、项目组合优先事项和财务管理，并与国际金融机构等伙伴建立合作关系，代表 UNOPS 履行职责。",
-   "no_jd": false,
-   "languages": "流利（两种语言均必需，语种未注明）",
-   "lang_req": "",
-   "degree": "学士学位（或同等学历）加 12 年相关经验，或硕士学位（或同等学历）加 10 年相关经验（必需）",
-   "nationality": "",
-   "posting_lang": "英语",
-   "duration": "1 年（可续）"
-  },
-  {
-   "id": "UNOPS:5431",
-   "org": "UNOPS",
-   "title": "Director, Multi-Country Office",
-   "url": "https://careers.unops.org/careersmarketplace/JobDetail/Director-Multi-Country-Office/5431",
-   "location": "Yaounde",
-   "grade": "Executive Level",
-   "unit": "",
-   "posted": "2026-12-03",
-   "deadline": "2027-01-07",
-   "deadline_at": "2027-01-07T23:59:00+01:00",
-   "first_seen": "2026-12-28T04:21:41Z",
-   "title_zh": "主任，多国办事处",
-   "yoe": "学士学位（或同等学历，任何专业）加 12 年相关经验；或硕士学位（或同等学历，任何专业）加 10 年相关经验",
-   "summary": "领导中非多国办事处（CAMCO）的运营与交付，覆盖中非 15 个国家。负责制定战略、管理项目组合与财务，并与国际金融机构及非洲国家高层政府建立合作，代表区域主任履行职责。",
-   "no_jd": false,
-   "languages": "流利（两种语言均必需，语种未注明）",
-   "lang_req": "",
-   "degree": "学士学位（或同等学历）加 12 年相关经验，或硕士学位（或同等学历）加 10 年相关经验（必需）",
-   "nationality": "",
-   "posting_lang": "英语",
-   "duration": "1 年（可续）"
-  },
-  {
-   "id": "UNOPS:5417",
-   "org": "UNOPS",
-   "title": "Director, Risk and Compliance Group",
-   "url": "https://careers.unops.org/careersmarketplace/JobDetail/Director-Risk-and-Compliance-Group/5417",
-   "location": "Copenhagen",
-   "grade": "Executive Level",
-   "unit": "",
-   "posted": "2026-12-04",
-   "deadline": "2027-01-07",
-   "deadline_at": "2027-01-07T23:59:00+01:00",
-   "first_seen": "2026-12-28T04:21:41Z",
-   "title_zh": "主任，风险与合规组",
-   "yoe": "学士学位（法律、工商管理、政治学或其他相关专业）加 12 年相关经验；或硕士学位（上述或相关专业）加 10 年相关经验",
-   "summary": "领导 UNOPS 风险与合规小组，统筹风险管理、合规、内部控制和尽职调查等职能。负责制定企业风险管理框架和合规计划，并为高级管理层提供战略和政策建议。",
-   "no_jd": false,
-   "languages": "流利（三种语言均必需，语种未注明）",
-   "lang_req": "",
-   "degree": "学士学位（法律、工商管理、政治学或其他相关领域）加 12 年相关经验，或硕士学位（上述或相关领域）加 10 年相关经验（必需）",
-   "nationality": "",
-   "posting_lang": "英语",
-   "duration": "初始 2 年（可续）"
   },
   {
    "id": "UNOPS:5480",
@@ -4629,29 +4601,6 @@
    "posting_lang": ""
   },
   {
-   "id": "UNHCR:JR2670718-1",
-   "org": "UNHCR",
-   "title": "Protection Cluster Coordination Officer",
-   "url": "https://unhcr.wd3.myworkdayjobs.com/en-US/External/job/Mogadishu-Somalia/Protection-Cluster-Coordination-Officer_JR2670718-1",
-   "location": "Mogadishu, Somalia",
-   "grade": "PR3",
-   "unit": "",
-   "posted": "2026-12-22",
-   "deadline": "2027-01-04",
-   "deadline_at": "2027-01-04T23:59:00+01:00",
-   "first_seen": "2026-12-24T12:08:53Z",
-   "deadline_assumed": true,
-   "title_zh": "保护领域协调官",
-   "yoe": "6 年（本科学历）；或 5 年（硕士学历）；或 4 年（博士学历）",
-   "summary": "该岗位负责促进索马里保护集群的协调与联合行动，包括制定集群战略、组织符合合作伙伴原则的协商会议，并与政府及其他机构协调。同时负责资源动员与分配、保护能力建设、报告撰写以及面向高层的倡导工作。",
-   "no_jd": false,
-   "languages": "",
-   "lang_req": "",
-   "degree": "",
-   "nationality": "",
-   "posting_lang": ""
-  },
-  {
    "id": "UNHCR:JR2670764-1",
    "org": "UNHCR",
    "title": "Senior Communications Associate",
@@ -4981,7 +4930,7 @@
    "location": "Geneva",
    "grade": "GL C",
    "unit": "",
-   "posted": "2026-12-23",
+   "posted": "2026-12-24",
    "deadline": "2027-01-06",
    "deadline_at": "",
    "first_seen": "2026-12-23T12:08:29Z",
@@ -4991,10 +4940,10 @@
    "no_jd": false,
    "languages": "",
    "lang_req": "",
-   "duration": "至 2027 年 12 月（临时）",
    "degree": "",
    "nationality": "",
-   "posting_lang": ""
+   "posting_lang": "",
+   "duration": "至 2027 年 12 月（临时）"
   },
   {
    "id": "Global Fund:JR4865",
@@ -5004,7 +4953,7 @@
    "location": "Geneva",
    "grade": "GL D",
    "unit": "",
-   "posted": "2026-12-23",
+   "posted": "2026-12-24",
    "deadline": "2027-01-06",
    "deadline_at": "",
    "first_seen": "2026-12-23T12:08:29Z",
@@ -5014,10 +4963,10 @@
    "no_jd": false,
    "languages": "英语（必需）；法语（优先）；其他语言（加分）",
    "lang_req": "",
-   "duration": "截至 2027 年 12 月（临时）",
    "degree": "",
    "nationality": "",
-   "posting_lang": ""
+   "posting_lang": "",
+   "duration": "截至 2027 年 12 月（临时）"
   },
   {
    "id": "IOM:24407",
@@ -5062,29 +5011,6 @@
    "degree": "完成中学教育（必需）加 5 年相关工作经验；或学士学位加 3 年工作经验",
    "nationality": "",
    "posting_lang": "英语"
-  },
-  {
-   "id": "ITU:2482",
-   "org": "ITU",
-   "title": "Internal Auditor (2 positions)",
-   "url": "https://jobs.itu.int/job/Geneva-Internal-Auditor-%282-positions%29/1382038155/",
-   "location": "Geneva, Switzerland",
-   "grade": "P-3",
-   "unit": "SG / OU",
-   "posted": "2026-12-22",
-   "deadline": "2027-01-12",
-   "deadline_at": "2027-01-12T23:59:00+01:00",
-   "first_seen": "2026-12-23T12:08:29Z",
-   "title_zh": "内部审计师（2个名额）",
-   "yoe": "至少 5 年审计或相关领域的递进式责任经验（其中至少 2 年为国际层面）；博士学位可折抵 2 年工作经验",
-   "summary": "该岗位负责制定审计计划，并按照内部审计准则开展风险导向、财务和运营审计。同时需起草审计报告、与被审计部门商定整改建议，并跟进审计发现的落实情况。",
-   "no_jd": false,
-   "languages": "联合国六种正式语言（阿拉伯语、中文、英语、法语、俄语、西班牙语）之一高级水平，且第二门正式语言中级水平（必需）；第三门正式语言（加分）",
-   "lang_req": "另一种联合国正式语言（中级水平）",
-   "degree": "商业管理、会计、金融或相关领域高级大学学位，或同等水平的高等专科文凭（必需）",
-   "nationality": "",
-   "posting_lang": "英语",
-   "duration": "5 个月（2027 年 3 月起）"
   },
   {
    "id": "IUCN:7782",
@@ -5337,29 +5263,6 @@
    "degree": "",
    "nationality": "",
    "posting_lang": ""
-  },
-  {
-   "id": "UNIDO:1382067355",
-   "org": "UNIDO",
-   "title": "Information Management Expert",
-   "url": "https://careers.unido.org/job/Vienna-Information-Management-Expert/1382067355/",
-   "location": "Vienna, Austria",
-   "grade": "ISA-P3",
-   "unit": "",
-   "posted": "",
-   "deadline": "2027-01-12",
-   "deadline_at": "2027-01-12T23:59:00+01:00",
-   "first_seen": "2026-12-23T12:08:29Z",
-   "title_zh": "信息管理专家",
-   "yoe": "学士学位需 8 年；硕士学位（或同等学历）需 5 年；博士学位需 3 年",
-   "summary": "负责乌克兰绿色工业复苏项目的信息管理和信息安全工作，包括跟踪信息管理与安全风险、事件状况以及访问权限审查结果。需定期向管理层提交进度更新，并在任务结束时提交报告，列明成果进展、未决事项及需管理层关注的问题和建议。",
-   "no_jd": false,
-   "languages": "英语（必需）；另一种联合国正式语言或当地语言，尤其乌克兰语或日语（原文截断，优先级不明）",
-   "lang_req": "",
-   "degree": "学士（需 8 年经验）、硕士（需 5 年经验）或博士（需 3 年经验）学位",
-   "nationality": "",
-   "posting_lang": "英语",
-   "duration": "6 个月"
   },
   {
    "id": "UNITAR:447",
@@ -6024,28 +5927,6 @@
    "duration": "364 天"
   },
   {
-   "id": "UNIDO:1381875855",
-   "org": "UNIDO",
-   "title": "Industrial Development Officer",
-   "url": "https://careers.unido.org/job/Vienna-Industrial-Development-Officer/1381875855/",
-   "location": "Vienna, Austria",
-   "grade": "P3",
-   "unit": "",
-   "posted": "",
-   "deadline": "2027-01-18",
-   "deadline_at": "2027-01-18T23:59:00+01:00",
-   "first_seen": "2026-12-22T12:09:54Z",
-   "title_zh": "工业发展官员",
-   "yoe": "学士学位需至少 8 年；硕士学位需至少 5 年；博士学位需至少 3 年（相关专业经验）",
-   "summary": "负责在化学品和废物管理领域制定和编写技术合作项目，协调项目实施、进度监测和现场任务。同时协助资金动员，与内部其他部门合作，支持可持续化学品管理和循环经济相关工作。",
-   "no_jd": false,
-   "languages": "英语（必需，流利的口笔语）；法语等其他联合国official语言（优先，流利或具备工作能力）",
-   "lang_req": "",
-   "degree": "学士学位（必需），专业为工程、环境科学、自然资源管理、可持续发展或其他与 UNIDO 任务相关领域；循环经济、可持续供应链管理、气候行动、健康与化学品相关专业为优先；同领域硕士或博士学位可接受，并可减少工作年限要求",
-   "nationality": "",
-   "posting_lang": "英语"
-  },
-  {
    "id": "UNOPS:5410",
    "org": "UNOPS",
    "title": "Operations and Logistics Associate",
@@ -6250,29 +6131,6 @@
    "duration": "6 个月"
   },
   {
-   "id": "UN Careers:290789",
-   "org": "UN Careers",
-   "title": "Individual Contractor (Organized Fraud)",
-   "url": "https://careers.un.org/jobSearchDescription/290789?language=en",
-   "location": "Vienna",
-   "grade": "Consultant",
-   "unit": "United Nations Office on Drugs and Crime",
-   "posted": "2026-12-21",
-   "deadline": "2026-12-30",
-   "deadline_at": "2026-12-31T04:59:59+00:00",
-   "first_seen": "2026-12-21T12:07:20Z",
-   "title_zh": "个体承包人（有组织欺诈）",
-   "yoe": "",
-   "summary": "协助组织一次区域公私伙伴关系圆桌会议和虚拟多利益攸关方磋商，并协调民间社会咨询小组，支持有组织欺诈领域的工作。负责支持研究，起草区域政策行动简报、区域建议和标准操作程序（SOP），并协助准备全球公私伙伴关系仪表板及后续报告。",
-   "no_jd": false,
-   "languages": "英语（必需，口语和书面）；另一种联合国正式语言（加分）",
-   "lang_req": "",
-   "degree": "高中文凭或同等学历（必需）",
-   "nationality": "",
-   "posting_lang": "英语",
-   "duration": "2027 年 4 月 1 日至 6 月 30 日"
-  },
-  {
    "id": "UN Careers:290334",
    "org": "UN Careers",
    "title": "Geographic Information Systems Intern",
@@ -6317,6 +6175,29 @@
    "nationality": "",
    "posting_lang": "英语",
    "duration": "至少 3 个月（可延长至 6 个月）"
+  },
+  {
+   "id": "UN Careers:290789",
+   "org": "UN Careers",
+   "title": "Individual Contractor (Organized Fraud)",
+   "url": "https://careers.un.org/jobSearchDescription/290789?language=en",
+   "location": "Vienna",
+   "grade": "Consultant",
+   "unit": "United Nations Office on Drugs and Crime",
+   "posted": "2026-12-21",
+   "deadline": "2026-12-30",
+   "deadline_at": "2026-12-31T04:59:59+00:00",
+   "first_seen": "2026-12-21T12:07:20Z",
+   "title_zh": "个体承包人（有组织欺诈）",
+   "yoe": "",
+   "summary": "协助组织一次区域公私伙伴关系圆桌会议和虚拟多利益攸关方磋商，并协调民间社会咨询小组，支持有组织欺诈领域的工作。负责支持研究，起草区域政策行动简报、区域建议和标准操作程序（SOP），并协助准备全球公私伙伴关系仪表板及后续报告。",
+   "no_jd": false,
+   "languages": "英语（必需，口语和书面）；另一种联合国正式语言（加分）",
+   "lang_req": "",
+   "degree": "高中文凭或同等学历（必需）",
+   "nationality": "",
+   "posting_lang": "英语",
+   "duration": "2027 年 4 月 1 日至 6 月 30 日"
   },
   {
    "id": "UN Careers:290775",
@@ -7665,28 +7546,6 @@
    "duration": "1 年（不可延长或转为长期合同）"
   },
   {
-   "id": "EIB:111692",
-   "org": "EIB",
-   "title": "Digital Infrastructure Engineer - AI Infrastructure and Strategic Technologies - based in Luxembourg",
-   "url": "https://erecruitment.eib.org/psc/hr/EIBJOBS/CAREERS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&focus=Applicant&SiteId=1&JobOpeningId=111692&PostingSeq=2",
-   "location": "Luxembourg",
-   "grade": "Grade 5",
-   "unit": "Engineering",
-   "posted": "2026-11-18",
-   "deadline": "",
-   "deadline_at": "",
-   "first_seen": "2026-12-20T22:20:06Z",
-   "title_zh": "数字基础设施工程师 - AI基础设施与战略技术 - 卢森堡",
-   "yoe": "至少 5 年（理想为 10 年）",
-   "summary": "在多学科团队中评估人工智能数据中心、高性能计算、半导体、量子技术和先进通信网络等数字基础设施投资项目的技术、财务、韧性和可持续性，并监测项目实施。同时撰写行业与政策研究、跟踪技术和市场动态、发掘融资机会并发展对外合作。",
-   "no_jd": false,
-   "languages": "英语和/或法语（必需）；其他欧盟语言（加分）；德语（加分）",
-   "lang_req": "",
-   "degree": "学士学位或同等专业资格（必需）；工程、计算机科学、电信、电气工程、物理或应用科学等相关专业（优先）",
-   "nationality": "",
-   "posting_lang": "英语"
-  },
-  {
    "id": "EIB:111826",
    "org": "EIB",
    "title": "Associate Java / React IT Software Engineer - based in Luxembourg",
@@ -8047,7 +7906,7 @@
    "location": "Geneva",
    "grade": "GL C",
    "unit": "",
-   "posted": "2026-12-11",
+   "posted": "2026-12-12",
    "deadline": "2027-01-05",
    "deadline_at": "",
    "first_seen": "2026-12-20T22:20:06Z",
@@ -8057,10 +7916,10 @@
    "no_jd": false,
    "languages": "英语（必需）；法语（优先）；其他语言（加分）",
    "lang_req": "",
-   "duration": "固定期限至 2029 年 12 月",
    "degree": "",
    "nationality": "",
-   "posting_lang": ""
+   "posting_lang": "",
+   "duration": "固定期限至 2029 年 12 月"
   },
   {
    "id": "Global Fund:JR4796",
@@ -8080,10 +7939,10 @@
    "no_jd": false,
    "languages": "英语（必需）；法语（优先）；其他语言（加分）",
    "lang_req": "",
-   "duration": "固定期限至 2028 年 12 月",
    "degree": "",
    "nationality": "",
-   "posting_lang": ""
+   "posting_lang": "",
+   "duration": "固定期限至 2028 年 12 月"
   },
   {
    "id": "GovAI:eir",
@@ -9425,29 +9284,6 @@
    "posting_lang": ""
   },
   {
-   "id": "UNHCR:JR2670336-2",
-   "org": "UNHCR",
-   "title": "Field Security Officer",
-   "url": "https://unhcr.wd3.myworkdayjobs.com/en-US/External/job/Tripoli-Libya/Field-Security-Officer_JR2670336-2",
-   "location": "Tripoli, Libya",
-   "grade": "PR3",
-   "unit": "3. Operational Delivery > 3.2 Operations",
-   "posted": "2026-12-15",
-   "deadline": "2026-12-29",
-   "deadline_at": "2026-12-29T23:59:00+01:00",
-   "first_seen": "2026-12-18T11:46:52Z",
-   "deadline_assumed": true,
-   "title_zh": "外勤安保官员",
-   "yoe": "至少 6 年（学士）；硕士需 5 年；博士需 4 年",
-   "summary": "就安全风险管理、危机准备和人员设施安全向管理层提供建议。参与安全风险评估，监督合规情况，并制定安全计划。",
-   "no_jd": false,
-   "languages": "英语和工作地联合国工作语言（若非英语）等，依岗位类别要求（必需）；阿拉伯语（优先）",
-   "lang_req": "",
-   "degree": "",
-   "nationality": "",
-   "posting_lang": ""
-  },
-  {
    "id": "UNHCR:JR2670367-2",
    "org": "UNHCR",
    "title": "Associate Field Security Officer",
@@ -10634,50 +10470,6 @@
    "duration": "长期（开放式合同，视组织需要、资金和表现而定）"
   },
   {
-   "id": "WFP:JR129338",
-   "org": "WFP",
-   "title": "Assistant Executive Director, Partnerships and Innovation",
-   "url": "https://wd3.myworkdaysite.com/recruiting/wfp/job_openings/job/Rome-Italy/Assistant-Executive-Director--Partnerships-and-Innovation_JR129338",
-   "location": "Rome, Italy",
-   "grade": "ASG",
-   "unit": "Executive Management",
-   "posted": "2026-12-17",
-   "deadline": "2027-01-27",
-   "deadline_at": "2027-01-27T23:59:00+01:00",
-   "first_seen": "2026-12-16T15:55:38Z",
-   "title_zh": "助理执行主任,伙伴关系与创新",
-   "yoe": "",
-   "summary": "领导世界粮食计划署伙伴关系与创新部门，管理与各国政府、联合国机构、私营部门和基金会的战略伙伴关系。制定筹资与资源动员战略以扩大资金来源。",
-   "no_jd": false,
-   "languages": "英语（流利，C 级）（必需）；第二种联合国官方语言（阿拉伯语、中文、法语、俄语或西班牙语）或葡萄牙语（高度优先）",
-   "lang_req": "",
-   "degree": "硕士或博士（国际关系、工商管理、传播、市场营销或相关领域）（必需）",
-   "nationality": "",
-   "posting_lang": "英语"
-  },
-  {
-   "id": "WFP:JR129343",
-   "org": "WFP",
-   "title": "Assistant Executive Director, Programme and Delivery",
-   "url": "https://wd3.myworkdaysite.com/recruiting/wfp/job_openings/job/Rome-Italy/Assistant-Executive-Director--Programme-and-Delivery_JR129343",
-   "location": "Rome, Italy",
-   "grade": "ASG",
-   "unit": "Executive Management",
-   "posted": "2026-12-17",
-   "deadline": "2027-01-27",
-   "deadline_at": "2027-01-27T23:59:00+01:00",
-   "first_seen": "2026-12-16T15:55:38Z",
-   "title_zh": "助理执行主任,项目与交付",
-   "yoe": "",
-   "summary": "领导世界粮食计划署项目运营部门，统筹全球难民与流离失所者援助、营养不良应对和学校供餐。管理大规模紧急和发展行动及供应链。",
-   "no_jd": false,
-   "languages": "英语（流利，C 级）（必需）；第二种联合国官方语言（阿拉伯语、中文、法语、俄语或西班牙语）或葡萄牙语（高度优先）",
-   "lang_req": "",
-   "degree": "硕士或博士（国际发展、政策、工商管理、供应链管理、农业、粮食安全、经济学、社会科学或相关领域）（必需）",
-   "nationality": "",
-   "posting_lang": "英语"
-  },
-  {
    "id": "WFP:JR129313-1",
    "org": "WFP",
    "title": "Internship - Data Analyst/Scientist, Food Security Assessment and Targeting team in Rome, Italy",
@@ -10788,29 +10580,6 @@
    "nationality": "",
    "posting_lang": "英语",
    "duration": "2 个月"
-  },
-  {
-   "id": "ITU:2476",
-   "org": "ITU",
-   "title": "Talent Acquisition Officer",
-   "url": "https://jobs.itu.int/job/Geneva-Talent-Acquisition-Officer/1381037955/",
-   "location": "Geneva, Switzerland",
-   "grade": "P-3",
-   "unit": "SG / HRMD",
-   "posted": "2026-12-15",
-   "deadline": "2027-02-15",
-   "deadline_at": "2027-02-15T23:59:00+01:00",
-   "first_seen": "2026-12-16T01:04:05Z",
-   "title_zh": "人才招聘干事",
-   "yoe": "至少 5 年，其中至少 2 年在国际层面（高级学位）；内部候选人持学士需 7 年；博士可抵 2 年",
-   "summary": "负责人才招聘工作，包括发布职位、筛选候选人和组织面试。同时协助招聘流程管理并提供咨询。",
-   "no_jd": false,
-   "languages": "六种官方语言（阿拉伯语、中文、英语、法语、俄语、西班牙语）之一达高级水平，另一种官方语言达中级水平（必需）；第三种官方语言（加分）",
-   "lang_req": "另一种联合国正式语言",
-   "degree": "人力资源管理、工商、公共行政或相关领域的高级大学学位（硕士或同等学位，必需）；或同等水平的高等教育学院文凭；内部候选人可用第一学位加 7 年合格经验替代（用于晋升或轮换）",
-   "nationality": "",
-   "posting_lang": "英语",
-   "duration": "2 年（可续）"
   },
   {
    "id": "UN Careers:289676",
@@ -11407,29 +11176,6 @@
    "duration": "6 个月"
   },
   {
-   "id": "UNEP:290217",
-   "org": "UNEP",
-   "title": "CITES Intern - Administrative and Finance Unit (2 positions)",
-   "url": "https://careers.un.org/jobSearchDescription/290217?language=en",
-   "location": "Geneva",
-   "grade": "Intern",
-   "unit": "United Nations Environment Programme",
-   "posted": "2026-12-14",
-   "deadline": "2027-01-09",
-   "deadline_at": "2027-01-10T04:59:59+00:00",
-   "first_seen": "2026-12-14T16:37:18Z",
-   "title_zh": "CITES实习生 - 行政与财务股（2个职位）",
-   "yoe": "",
-   "summary": "在濒危野生动植物种国际贸易公约行政与财务科实习，支持行政和财务管理工作。同时协助编制面向管理层和捐助方的财务文件、统计数据和标准作业程序。",
-   "no_jd": false,
-   "languages": "英语（需流利）；法语或西班牙语（优先）",
-   "lang_req": "",
-   "degree": "在读本科最后一学年、研究生在读或已获大学学位（必需）；财务、会计、工商管理、法律或相关领域学历（必需）",
-   "nationality": "",
-   "posting_lang": "英语",
-   "duration": "6 个月"
-  },
-  {
    "id": "UNEP:290227",
    "org": "UNEP",
    "title": "CITES Intern - Legal Unit ( 2 positions)",
@@ -11471,6 +11217,29 @@
    "languages": "英语（需流利）；法语或西班牙语（优先）",
    "lang_req": "",
    "degree": "在读本科最后一学年、研究生在读或已获大学学位（必需）；自然科学、保护生物学、生态学、野生动植物/渔业/林业管理、环境或政治科学等相关领域学历（必需）",
+   "nationality": "",
+   "posting_lang": "英语",
+   "duration": "6 个月"
+  },
+  {
+   "id": "UNEP:290217",
+   "org": "UNEP",
+   "title": "CITES Intern - Administrative and Finance Unit (2 positions)",
+   "url": "https://careers.un.org/jobSearchDescription/290217?language=en",
+   "location": "Geneva",
+   "grade": "Intern",
+   "unit": "United Nations Environment Programme",
+   "posted": "2026-12-14",
+   "deadline": "2027-01-09",
+   "deadline_at": "2027-01-10T04:59:59+00:00",
+   "first_seen": "2026-12-14T16:37:18Z",
+   "title_zh": "CITES实习生 - 行政与财务股（2个职位）",
+   "yoe": "",
+   "summary": "在濒危野生动植物种国际贸易公约行政与财务科实习，支持行政和财务管理工作。同时协助编制面向管理层和捐助方的财务文件、统计数据和标准作业程序。",
+   "no_jd": false,
+   "languages": "英语（需流利）；法语或西班牙语（优先）",
+   "lang_req": "",
+   "degree": "在读本科最后一学年、研究生在读或已获大学学位（必需）；财务、会计、工商管理、法律或相关领域学历（必需）",
    "nationality": "",
    "posting_lang": "英语",
    "duration": "6 个月"
@@ -11542,28 +11311,6 @@
    "degree": "",
    "nationality": "",
    "posting_lang": ""
-  },
-  {
-   "id": "UNIDO:1380906655",
-   "org": "UNIDO",
-   "title": "Organizational Development Officer",
-   "url": "https://careers.unido.org/job/Vienna-Organizational-Development-Officer/1380906655/",
-   "location": "Vienna, Austria",
-   "grade": "P3",
-   "unit": "",
-   "posted": "",
-   "deadline": "2027-01-14",
-   "deadline_at": "2027-01-14T23:59:00+01:00",
-   "first_seen": "2026-12-14T16:37:18Z",
-   "title_zh": "组织发展官员",
-   "yoe": "学士至少 8 年；硕士至少 5 年；博士至少 3 年",
-   "summary": "作为组织发展官员，为机构的人力资源和组织发展工作提供高水平的分析和建议。同时促进良好的工作环境并推动团队取得成果。",
-   "no_jd": false,
-   "languages": "英语（流利，书面和口语，必需）；另一种联合国正式语言（工作水平，优先）",
-   "lang_req": "",
-   "degree": "学士学位（人力资源管理、组织心理学、组织发展、工商或公共管理、社会科学、变革管理等相关领域）（必需）；同领域硕士或博士学位可减少工作年限要求",
-   "nationality": "",
-   "posting_lang": "英语"
   },
   {
    "id": "WIPO:26329-TA_FIT",
@@ -13238,29 +12985,6 @@
    "posting_lang": "英语"
   },
   {
-   "id": "ITU:2454",
-   "org": "ITU",
-   "title": "Software Engineer",
-   "url": "https://jobs.itu.int/job/Geneva-Software-Engineer/1376462955/",
-   "location": "Geneva, Switzerland",
-   "grade": "P-3",
-   "unit": "BR / IAP",
-   "posted": "2026-12-09",
-   "deadline": "2027-01-11",
-   "deadline_at": "2027-01-11T23:59:00+01:00",
-   "first_seen": "2026-12-14T05:19:41Z",
-   "title_zh": "软件工程师",
-   "yoe": "至少 5 年（含至少 2 年国际层面）；博士可抵 2 年",
-   "summary": "负责软件分析、设计、开发和编程，实施技术应用系统。同时维护现有应用并支持业务部门需求。",
-   "no_jd": false,
-   "languages": "六种联盟正式语言之一达高级水平，另一种正式语言达中级水平（必需）；第三种正式语言为加分项",
-   "lang_req": "另一种联合国正式语言（中级）",
-   "degree": "计算机科学、信息系统管理、工程或理科等相关领域高级大学学位或同等文凭（必需）；内部候选人可用第一学位加 7 年相关经验替代",
-   "nationality": "",
-   "posting_lang": "英语",
-   "duration": "2 年（可续）"
-  },
-  {
    "id": "ITU:1030",
    "org": "ITU",
    "title": "Roster for Telecommunication/ICT Statistics Programme",
@@ -13445,29 +13169,6 @@
    "duration": "2027 年 2 月 1 日至 7 月 31 日"
   },
   {
-   "id": "UN Careers:289481",
-   "org": "UN Careers",
-   "title": "Partnerships Intern",
-   "url": "https://careers.un.org/jobSearchDescription/289481?language=en",
-   "location": "Cairo",
-   "grade": "Intern",
-   "unit": "United Nations Office for Disaster Risk Reduction",
-   "posted": "2026-12-02",
-   "deadline": "2027-01-01",
-   "deadline_at": "2027-01-02T04:59:59+00:00",
-   "first_seen": "2026-12-14T05:19:41Z",
-   "title_zh": "伙伴关系实习生",
-   "yoe": "",
-   "summary": "协助联合国减灾署阿拉伯国家区域办公室开展伙伴关系工作。参与伙伴联络、材料准备和合作活动支持。",
-   "no_jd": false,
-   "languages": "英语（必需，口语和书面流利）；阿拉伯语（加分）",
-   "lang_req": "",
-   "degree": "研究生项目在读或已完成，或本科最后一学年在读或已完成（至少学士或同等学历）（必需）",
-   "nationality": "",
-   "posting_lang": "英语",
-   "duration": "2027 年 2 月 1 日至 7 月 31 日"
-  },
-  {
    "id": "UN Careers:289478",
    "org": "UN Careers",
    "title": "2027 Regional DRR Platform coordination support Intern",
@@ -13491,27 +13192,27 @@
    "duration": "2027 年 2 月 1 日至 7 月 31 日"
   },
   {
-   "id": "UN Careers:289267",
+   "id": "UN Careers:289481",
    "org": "UN Careers",
-   "title": "Economic Affairs Intern",
-   "url": "https://careers.un.org/jobSearchDescription/289267?language=en",
-   "location": "Bangkok",
+   "title": "Partnerships Intern",
+   "url": "https://careers.un.org/jobSearchDescription/289481?language=en",
+   "location": "Cairo",
    "grade": "Intern",
-   "unit": "Economic and Social Commission for Asia and the Pacific",
-   "posted": "2026-12-01",
-   "deadline": "2027-01-02",
-   "deadline_at": "2027-01-03T04:59:59+00:00",
+   "unit": "United Nations Office for Disaster Risk Reduction",
+   "posted": "2026-12-02",
+   "deadline": "2027-01-01",
+   "deadline_at": "2027-01-02T04:59:59+00:00",
    "first_seen": "2026-12-14T05:19:41Z",
-   "title_zh": "经济事务实习生",
+   "title_zh": "伙伴关系实习生",
    "yoe": "",
-   "summary": "协助亚太经社会宏观经济政策与发展融资司开展分析研究和政策对话支持。参与资料收集、数据整理和报告撰写。",
+   "summary": "协助联合国减灾署阿拉伯国家区域办公室开展伙伴关系工作。参与伙伴联络、材料准备和合作活动支持。",
    "no_jd": false,
-   "languages": "英语（必需）；其他联合国正式语言，如中文或俄语（加分）",
+   "languages": "英语（必需，口语和书面流利）；阿拉伯语（加分）",
    "lang_req": "",
-   "degree": "研究生课程（硕士或更高）或第一学位最后一学年（至少学士或同等学位）（必需）；宏观经济、金融、发展经济学等相关专业学习背景（必需）",
+   "degree": "研究生项目在读或已完成，或本科最后一学年在读或已完成（至少学士或同等学历）（必需）",
    "nationality": "",
    "posting_lang": "英语",
-   "duration": "3 至 6 个月"
+   "duration": "2027 年 2 月 1 日至 7 月 31 日"
   },
   {
    "id": "UN Careers:288846",
@@ -13535,6 +13236,29 @@
    "nationality": "",
    "posting_lang": "英语",
    "duration": "最短 2 个月，最长 6 个月"
+  },
+  {
+   "id": "UN Careers:289267",
+   "org": "UN Careers",
+   "title": "Economic Affairs Intern",
+   "url": "https://careers.un.org/jobSearchDescription/289267?language=en",
+   "location": "Bangkok",
+   "grade": "Intern",
+   "unit": "Economic and Social Commission for Asia and the Pacific",
+   "posted": "2026-12-01",
+   "deadline": "2027-01-02",
+   "deadline_at": "2027-01-03T04:59:59+00:00",
+   "first_seen": "2026-12-14T05:19:41Z",
+   "title_zh": "经济事务实习生",
+   "yoe": "",
+   "summary": "协助亚太经社会宏观经济政策与发展融资司开展分析研究和政策对话支持。参与资料收集、数据整理和报告撰写。",
+   "no_jd": false,
+   "languages": "英语（必需）；其他联合国正式语言，如中文或俄语（加分）",
+   "lang_req": "",
+   "degree": "研究生课程（硕士或更高）或第一学位最后一学年（至少学士或同等学位）（必需）；宏观经济、金融、发展经济学等相关专业学习背景（必需）",
+   "nationality": "",
+   "posting_lang": "英语",
+   "duration": "3 至 6 个月"
   },
   {
    "id": "UN Careers:288458",
@@ -13924,50 +13648,6 @@
    "nationality": "",
    "posting_lang": "英语",
    "duration": "2 年"
-  },
-  {
-   "id": "UNFPA:31364",
-   "org": "UNFPA",
-   "title": "Supply Chain Internship Roster 2026 – Supply Chain Management Unit (SCMU), Copenhagen, Denmark",
-   "url": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2003/job/31364",
-   "location": "Copenhagen, Denmark",
-   "grade": "IN",
-   "unit": "",
-   "posted": "2026-02-05",
-   "deadline": "2026-12-31",
-   "deadline_at": "2027-01-01T04:59:00+00:00",
-   "first_seen": "2026-12-14T05:19:41Z",
-   "title_zh": "供应链实习人才储备库 2026 – 供应链管理股 (SCMU)，哥本哈根，丹麦",
-   "yoe": "",
-   "summary": "作为实习生，在哥本哈根供应链管理处各专业方向实习，涵盖数据分析、物流等。参与供应链日常运作的支持工作。",
-   "no_jd": false,
-   "languages": "英语或法语（至少精通其一，必需）；所在 UNFPA 办公室的官方语言（阿拉伯语、中文、英语、法语、俄语或西班牙语之一）流利（必需）",
-   "lang_req": "",
-   "degree": "本科在读且已完成至少一个完整学年，或硕士及以上在读，或近一年内毕业（一年内需开始实习），或攻读研究生专业培训项目（必需）",
-   "nationality": "",
-   "posting_lang": "英语"
-  },
-  {
-   "id": "UNFPA:31319",
-   "org": "UNFPA",
-   "title": "Global Internship Roster 2026",
-   "url": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2003/job/31319",
-   "location": "Multiple",
-   "grade": "IN",
-   "unit": "",
-   "posted": "2026-01-16",
-   "deadline": "2026-12-31",
-   "deadline_at": "2027-01-01T04:59:00+00:00",
-   "first_seen": "2026-12-14T05:19:41Z",
-   "title_zh": "2026年全球实习人才储备库",
-   "yoe": "",
-   "summary": "作为实习生，在人口基金各部门开展实习。具体任务视所在团队需要而定。",
-   "no_jd": false,
-   "languages": "英语或法语（至少精通其一，必需）；所在 UNFPA 办公室的官方语言（阿拉伯语、中文、英语、法语、俄语或西班牙语之一）流利（必需）",
-   "lang_req": "",
-   "degree": "本科在读且已完成至少一个完整学年，或硕士及以上在读，或近一年内毕业（一年内需开始实习），或攻读研究生专业培训项目（必需）",
-   "nationality": "",
-   "posting_lang": "英语"
   },
   {
    "id": "UNFPA:15007",
@@ -14413,28 +14093,6 @@
    "posting_lang": "英语"
   },
   {
-   "id": "UNIDO:1380143155",
-   "org": "UNIDO",
-   "title": "Industrial Development Officer",
-   "url": "https://careers.unido.org/job/Vienna-Industrial-Development-Officer/1380143155/",
-   "location": "Vienna, Austria",
-   "grade": "P3",
-   "unit": "",
-   "posted": "",
-   "deadline": "2027-01-05",
-   "deadline_at": "2027-01-05T23:59:00+01:00",
-   "first_seen": "2026-12-14T05:19:41Z",
-   "title_zh": "工业发展官员",
-   "yoe": "至少 8 年（学士）；硕士需 5 年；博士需 3 年",
-   "summary": "担任工业发展官员，负责联合国工业发展组织在相关领域的技术合作和项目工作。需要具备工业发展相关的专业背景。",
-   "no_jd": false,
-   "languages": "英语（必需）；其他联合国正式语言（要求程度原文被截断）",
-   "lang_req": "",
-   "degree": "学士、硕士或博士学位（按学位层级对应不同工作年限）；金融、能源经济学、发展金融或国际发展专业（强烈优先）",
-   "nationality": "",
-   "posting_lang": "英语"
-  },
-  {
    "id": "UNIDO:1379730555",
    "org": "UNIDO",
    "title": "Team Assistant (HR Data & Operations)",
@@ -14453,28 +14111,6 @@
    "languages": "英语（必需）；另一种联合国官方语言（优先）",
    "lang_req": "",
    "degree": "高中毕业或同等学历（必需）；正式秘书/文员或人力资源行政培训或同等（优先）；相关领域大学一级学位（学士或同等）可接受，但工作经验要求降低",
-   "nationality": "",
-   "posting_lang": "英语"
-  },
-  {
-   "id": "UNIDO:1379233855",
-   "org": "UNIDO",
-   "title": "Finance Expert",
-   "url": "https://careers.unido.org/job/Vienna-Finance-Expert/1379233855/",
-   "location": "Vienna, Austria",
-   "grade": "L3",
-   "unit": "",
-   "posted": "",
-   "deadline": "2027-01-04",
-   "deadline_at": "2027-01-04T23:59:00+01:00",
-   "first_seen": "2026-12-14T05:19:41Z",
-   "title_zh": "财务专家",
-   "yoe": "学士需 8 年；硕士需 5 年；博士需 3 年（其中国际层面项目与财务管理经验至少 3 年）",
-   "summary": "负责项目的财务管理与财务报告工作，包括预算、核算和资金监控。同时为项目团队提供财务技术支持与建议。",
-   "no_jd": false,
-   "languages": "英语（必需）；另一种联合国正式语言的工作能力（加分）",
-   "lang_req": "",
-   "degree": "经济、金融、会计、工商管理或相关领域的大学一级学位（学士或同等）（必需）；同领域硕士或博士学位可接受，但工作经验要求降低",
    "nationality": "",
    "posting_lang": "英语"
   },
