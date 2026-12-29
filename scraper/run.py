@@ -35,44 +35,69 @@ UNWANTED = re.compile(r"(?i)\bdrivers?\b(?! of\b)|\bchofer|\bmotorista|\bconduct
 DESA = re.compile(r"(?i)\beconomic and social affairs\b|\bDESA\b")
 INTERN = re.compile(r"(?i)\bintern(ship)?s?\b")
 BEIJING = re.compile(r"(?i)\bBeijing\b|北京")  # no internships based there (the user's rule of 2026-12-28)
-NO_INTERNS = {"UNESCO", "UNDP", "CTBTO"}  # organizations whose internships the user doesn't want (2026-12-28)
+NO_INTERNS = {"UNESCO", "UNDP", "CTBTO", "UNFPA"}  # organizations whose internships the user doesn't want (2026-12-28)
 UNDP_NB1 = re.compile(r"(?i)^\s*NB-?\s*1\s*$")  # UNDP's NB-1 band (drivers, transport support): the user's rule
 # The user's rules of 2026-12-27: no UN P4, P5, D1 or D2 posts; nothing that requires a
 # language other than English, Chinese, French or German; nothing that requires MAX_YOE+ years of experience.
 UN_LEVEL = re.compile(r"(?i)(?<![A-Z0-9])([PD])\s*-?\s*(\d)(?!\d)")  # P-4, P4, ISA-P4, D-2 ...
 DROP_LEVELS = {"P4", "P5", "D1", "D2"}
+# above D2: Assistant / Under-Secretary-General (WFP's Assistant Executive Directors are ASG)
+TOP_LEVEL = re.compile(r"(?i)^\s*(ASG|USG)\s*$|\b(assistant|under)[- ]secretary[- ]general\b")
 OWN_P_SCALE = {"IsDB"}  # not UN; its P grades are its own scale
 LANG_OK = re.compile(r"英语|中文|汉语|普通话|粤语|德语")  # French went on 2026-12-28 (user's rule)
 # can be met with Chinese or German: another UN official language, an EU language, the office's
-LANG_OPEN = re.compile(r"联合国(正式|官方|工作)?语言|欧盟|办事处官方语言|亚洲语言")
+LANG_OPEN = re.compile(r"联合国(正式|官方|工作)?语言|欧盟|办事处官方语言|亚洲语言|"
+                       r"(FAO|粮农组织)\s*的?\s*(其他|另一种?|第二种?)?\s*(正式|官方)语言")  # FAO's six include Chinese
 # "当地语言" (the local language) is fine where that is Chinese (the user's rule) or German
 LOCAL = re.compile(r"当地|工作地|本地|所在国|所在地|所在省|驻地|驻在国")
 LOCAL_OK = re.compile(r"(?i)\b(China|Beijing|Shanghai|Hong Kong|Macao|Macau|Taiwan|Taipei|"
                       r"Germany|Bonn|Berlin|Hamburg|Munich|Frankfurt|Austria|Vienna|"
                       r"Bern|Berne|Zurich|Luxembourg|Liechtenstein)\b|"
                       r"中国|北京|上海|香港|澳门|台湾")
-ONE_OF = re.compile(r"之一|至少一种|其中一种|任一|任何一种|中的?一种")
+ONE_OF = re.compile(r"之一|至少一种|其中一种|任一|任何一种|中的?一种|其一|任选|二选一|择一")
 MAX_YOE = 5  # 国际组织 (user's rules: 8 on 2026-12-27, 6 then 5 on 2026-12-28); Private Sector has its own
-YEARS = re.compile(r"(\d+(?:\.\d+)?)\+?(?:\s*[–\-~至到/]\s*\d+(?:\.\d+)?)?\s*\+?\s*年")
+YEARS = re.compile(r"(\d+(?:\.\d+)?)\+?(?:\s*[–\-~至到/]\s*\d+(?:\.\d+)?)?\s*\+?\s*(?:年|(?i:years?|yrs?)\b)")
 ZH_NUM = dict(zip("一二三四五六七八九", range(1, 10)), 两=2)
-DEGREE = re.compile(r"硕士|学士|博士|学位|高中|中学|研究生|本科|文凭|职业教育|减至|减为")  # another path
-MODIFIER = re.compile(r"(额外|另加|另需|另要求|多|可抵|抵|加|再|减少|可减|减免|替代|代替)\s*(至少\s*)?$")  # extra / substitute years
-PART = re.compile(r"其中|含|包括|另需|另要求|此外")  # part of the main requirement, or a further one
+DEGREE = re.compile(r"硕士|学士|博士|学位|高中|中学|研究生|本科|文凭|职业教育|大专|专科|副学士|减至|减为|"
+                    r"(?i:diploma|associate degree|bachelor|master'?s\b)")  # another path (not "Scrum Master")
+# extra / substitute years; not a bare 加: "学士学位加 5 年经验" is the requirement itself (bachelor's plus five years)
+MODIFIER = re.compile(r"(额外|另加|需另加|多|可抵|抵|再加|再|减少|可减|减免|替代|代替)\s*(至少\s*)?$")
+# "另需 5 年以上数据中心经验" is a further requirement (counted); "学士另需 2 年" adds years to a degree path (not)
+FURTHER = re.compile(r"(另需|另要求|此外)\s*(至少\s*)?$")
+PART = re.compile(r"其中|含|包括")  # part of the main requirement
 SOFT = re.compile(r"(?i)优先|加分|最好|理想|更佳|preferred|desirable")
-SOFT_AFTER = re.compile(r"\s*以?上?\s*[（(]?\s*(优先|加分|最好|理想|更佳)")
+SOFT_AFTER = re.compile(r"\s*以?上?\s*[（(]?\s*(优先|加分|最好|理想|更佳)(?!\s*为?\s*\d)")  # not "（理想为 10 年）"
 # a clause ending in a note that is only a preference ("（优先）", "（…，列为理想条件）", "（优先，非必需）") is a
 # preference as a whole; "（…复杂硬件行业优先）" prefers an industry, not the years
 SOFT_NOTE = re.compile(r"[（(](?:[^（()）]*[，,、；;])?\s*(?:列为|属于|均为|为|系)?\s*(?:优先|优选|加分项?|理想条件|优先条件)"
                        r"(?:[，,、]?\s*非必需)?\s*[）)]\s*$")
-PATH = re.compile(DEGREE.pattern + r"|高级|资深|初级|级别|职级|(?i:senior)")  # another path to the post (degree, level)
+# another path to the post: a degree, or a level the clause starts with ("高级律师至少 10 年"; not "…AWS 高级知识")
+PATH = re.compile(DEGREE.pattern + r"|^\s*(或|如为|若为|对于)?\s*(高级|资深|初级|(?i:senior|junior))|级别|职级|"
+                  r"[（(]\s*(高级|资深|初级|(?i:senior|junior))[^（()）]{0,8}[）)]")  # "5 年以上（高级分析师）"
+FURTHER_START = re.compile(r"^\s*(另|此外|同时|并需|并要求)")  # "另学士学位需 6 年…": an additional requirement
+# 或 starts another path only before a number, a degree or "同等…" ("…，或学士加 4 年"); "云计算或 AI/ML 领域" lists fields
+OR_PATH = re.compile(r"\s*(\d|学士|硕士|博士|本科|研究生|高级学位|第一级|一级学位|大专|专科|副学士|MBA|同等|相当|等同|"
+                     r"具备|具有|拥有|持有|至少|不少于|无学位|需|(?i:bachelor|master|ph\.?d|diploma|associate))")
+ADVANCED = re.compile(r"硕士|研究生|高级学位|MBA|(?i:master'?s\b)")
+WINDOW_BEFORE = re.compile(r"(近|过去|最近|前)\s*$")  # "近五年内 2 年": a time window, not a requirement
+WINDOW_AFTER = re.compile(r"\s*(以内|之内|内(?![部容勤控审训外销]))")  # not "5 年内部风险", "5 年内容制作"
 # a later clause that is a preference ("优先：8 年…", "10 年以上为优选", "多数人具备 10 年…", "…者优先")
 SOFT_ITEM = re.compile(r"(?i)^\s*[（(]?(优先|优选|加分|理想|preferred|desirable|nice)|更佳|为佳|越多越好|多数|大多|通常|"
                        r"非必需|理想条件|优选|优先\s*[。.]?\s*$")
 SUBSTITUTE = re.compile(r"替代|代替|可抵|抵扣|取代")  # years that stand in for a degree
+# a clause or sentence that is a preference as a whole ("优先：硕士加 6 年以上…", "另优先：…"), even when it names a degree
+PREF_START = re.compile(r"(?i)^\s*[（(]?\s*另?\s*(优先|优选|加分|理想|preferred|desirable|nice to have)")
+# a path only a doctorate opens ("或博士加 2 年"): the user does not count it (PhD-required posts go too), so it
+# lowers nothing; "学士或硕士加 6 年" still counts
+PHD_ONLY = re.compile(r"博士(?!后)")
+LOWER_DEGREE = re.compile(r"硕士|学士|本科|研究生|高级学位|更高学位|大专|文凭|MBA|(?i:master'?s\b|bachelor)")
+# "学士学位加 6 年，硕士学位加 4 年": degree paths listed with commas are alternatives too
+DEGREE_LIST = re.compile(r"[，,、]\s*(?=(?:持有?|拥有)?(?:学士|硕士|博士|本科|研究生|高级学位|MBA))")
 # a degree that takes years off the requirement ("博士可抵 3 年", "硕士学位可替代 2 年经验", "持学士学位者可减 2 年";
 # not "可减至 3 年", which is another path): the user's rule of 2026-12-28, such a post counts at the lower figure
-REDUCE = re.compile(r"(硕士|博士|研究生|高级学位|更高学位|学位)[^；;。]*?(可抵扣?|抵扣|抵减|减免|折抵|抵免|可减少?|减少|"
-                    r"可替代|可代替|替代|代替|抵)(?!至|为|到)\D{0,8}?(\d+(?:\.\d+)?)\s*年")
+# (not "学士学位加 5 年学位后经验可替代硕士及 1 年经验": a package standing in for another, no years taken off)
+REDUCE = re.compile(r"(硕士|研究生|高级学位|更高学位|(?<!博士)学位(?!后))[^；;。\d]*?(可抵扣?|抵扣|抵减|减免|折抵|抵免|可减少?|"
+                    r"减少|可替代|可代替|替代|代替|抵)(?!至|到|(?<=减)为|(?<=少)为)(?:(?!硕士|学士|博士|学位)\D){0,8}?(\d+(?:\.\d+)?)\s*年")
 CHINA = re.compile(r"(?i)\b(China|Chinese|Beijing|Shanghai|Hong Kong|Macao|Macau)\b|中国|北京|上海|香港|澳门")
 # posts open only to nationals of one country (the user's rule of 2026-12-28: unless China): UN national
 # officers (NO-A…D, UNICEF's NO-1…4), UNDP / UN Women NPSA, FAO NPP, national consultants, "… nationals only"
@@ -83,7 +108,7 @@ NATIONAL_TITLE = re.compile(
     r"(?i)\bnationals?\b[^,;\])]{0,20}\bonly\b|\bonly\b[^,;]{0,30}\bnationals\b|\b(open|opened|local post)\s+(to|for)\s+"
     r"[\w\s'-]{0,30}\bnationals\b|\bfor\s+[\w-]+\s+nationals\b|\bnational\s+(position|post|only)\b|"
     r"\bnational\s+(consultants?|consultancy|experts?|coordinator|project|officer|intern|internship|specialist|"
-    r"procurement|information)\b|\b(consultant|expert|coordinat\w*)(\(e\)|e)?(/rice)?\s+national|national\(e\)|\(national\)")
+    r"procurement|information)\b|\b(consultant|expert|coordinat\w*)(\(e\)|e)?(/rice)?\s+national\b|\bnational\(e\)|\(national\)")
 JPO = re.compile(r"(?i)\bJPO\b|junior professional officer|\bassociate expert\b")
 # a stated restriction that a Chinese national meets: nationals of the organization's member states, where
 # China is one (all but NON_CHINA_MEMBER and groups China is not in), "not a national of the duty station's
@@ -105,6 +130,8 @@ def senior_un(j: dict) -> bool:
     """Every UN grade the posting states (grade, else title) is P4, P5, D1 or D2."""
     if j.get("org") in OWN_P_SCALE:
         return False
+    if TOP_LEVEL.search(j.get("grade") or "") or TOP_LEVEL.search(j.get("title") or ""):
+        return True
     levels = ({a.upper() + b for a, b in UN_LEVEL.findall(j.get("grade") or "")}
               or {a.upper() + b for a, b in UN_LEVEL.findall(j.get("title") or "")})
     return bool(levels) and levels <= DROP_LEVELS
@@ -112,21 +139,29 @@ def senior_un(j: dict) -> bool:
 
 def other_language_required(lang_req: str, location: str = "") -> bool:
     """lang_req (details.py: the required languages besides English, in Chinese, e.g. "法语和西班牙语或俄语")
-    needs a language other than Chinese, French or German. "或" / "之一" are alternatives, "和" / "、" both;
-    "当地语言" counts as another language unless the duty station speaks Chinese, French or German."""
-    s = re.sub(r"（[^）]*）|\([^)]*\)", "", lang_req or "").strip()
+    needs a language other than Chinese or German. "或" / "之一" are alternatives, "和" / "、" both, "以及" / "；"
+    join groups that are each required ("德语，以及波兰语或罗马尼亚语之一" needs Polish or Romanian); a note in
+    brackets may make a list a choice ("法语、西班牙语或德语（任一）"); "当地语言" counts as another language
+    unless the duty station speaks Chinese or German."""
+    raw = lang_req or ""
+    s = re.sub(r"（[^）]*）|\([^)]*\)", "", raw).strip()
     if not s or re.search(r"籍(的)?(候选人|申请人)", s):  # asked only of candidates of some nationality
         return False
+    notes = " ".join("".join(t) for t in re.findall(r"（([^）]*)）|\(([^)]*)\)", raw))  # the bracketed notes
 
     local_ok = bool(LOCAL_OK.search(location or ""))
 
     def ok(alt):
         return bool(LANG_OK.search(alt) or LANG_OPEN.search(alt) or (local_ok and LOCAL.search(alt)))
-    if ONE_OF.search(s):
-        return not any(ok(a) for a in re.split(r"[、，,或和/]|及", s))
-    s = s.replace("和/或", "或").replace("及/或", "或")
-    return any(c.strip() and not any(ok(a) for a in c.split("或"))
-               for c in re.split(r"以及|和|及|、|，|,|；|;", s))
+
+    def needs(group, one_of):
+        if one_of or ONE_OF.search(group):
+            return not any(ok(a) for a in re.split(r"[、，,或和/]|及", group))
+        group = group.replace("和/或", "或").replace("及/或", "或")
+        return any(c.strip() and not any(ok(a) for a in c.split("或"))
+                   for c in re.split(r"和|及|、|，|,", group))
+    groups = [g for g in re.split(r"以及|；|;", s) if g.strip(" ，,")]
+    return any(needs(g, len(groups) == 1 and bool(ONE_OF.search(notes))) for g in groups)
 
 
 def _zh_numbers(s: str) -> str:
@@ -140,18 +175,33 @@ def _zh_numbers(s: str) -> str:
     return re.sub(r"([一二两三四五六七八九]?十[一二三四五六七八九]?|[一二两三四五六七八九])(\s*个?\s*年)", num, s)
 
 
-def _years(seg: str):
-    """The first required number of years in one clause of yoe."""
+def _numbers(seg: str, extra_ok: bool = False) -> list:
+    """The required numbers of years in one alternative of a clause, in order: not extra, partial, substitute,
+    preferred or time-window years. extra_ok: count "另加 N 年" too (when nothing else is stated)."""
     if SOFT_NOTE.search(seg):
-        return None
+        return []
+    out = []
     for m in YEARS.finditer(seg):
         n = float(m.group(1))
-        ctx = re.split(r"[（(，,：:]", seg[:m.start()])[-1]
-        if (n > 40 or MODIFIER.search(ctx) or PART.search(ctx) or SOFT.search(ctx)
+        before = seg[:m.start()]
+        flat = re.sub(r"[（(][^（()）]*[）)]", "", before)  # closed brackets say nothing about this number
+        ctx = re.split(r"[（(，,：:]", flat)[-1]
+        opened = re.split(r"[）)]", before)[-1]
+        inner = opened[max(opened.rfind("（"), opened.rfind("(")) + 1:] if re.search(r"[（(]", opened) else ""
+        modifier = MODIFIER.search(ctx) and not (extra_ok and re.search(r"(额外|另加|需另加|再加)\s*(至少\s*)?$", ctx))
+        if (n > 40 or modifier or PART.search(ctx) or SOFT.search(ctx) or SOFT.search(inner)
+                or (FURTHER.search(ctx) and DEGREE.search(flat))
+                or WINDOW_BEFORE.search(ctx) or WINDOW_AFTER.match(seg[m.end():])
                 or SOFT_AFTER.match(seg[m.end():])):
             continue
-        return n
-    return None
+        out.append(n)
+    return out
+
+
+def _years(seg: str):
+    """The first required number of years in one clause of yoe."""
+    found = _numbers(seg)
+    return found[0] if found else None
 
 
 def _alternatives(clause: str) -> list:
@@ -159,7 +209,8 @@ def _alternatives(clause: str) -> list:
     out, depth, cur = [], 0, ""
     for k, ch in enumerate(clause):
         depth += (ch in "（(") - (ch in "）)")
-        if ch == "或" and depth == 0 and clause[k - 1:k] not in ("/", "／") and clause[k + 1:k + 2] != "者":
+        if (ch == "或" and depth == 0 and clause[k - 1:k] not in ("/", "／") and clause[k + 1:k + 2] != "者"
+                and (OR_PATH.match(clause[k + 1:]) or clause[:k].rstrip()[-1:] in ("，", ","))):
             out.append(cur)
             cur = ""
         else:
@@ -173,27 +224,59 @@ def min_years(yoe: str):
     give the lowest path: "至少 5 年（硕士）；学士需 7 年" -> 5, "律师至少 6 年；高级律师至少 10 年" -> 6. Every
     other later clause is a further requirement, and the highest counts too: "管理经验 5 年以上；关键设施经验 10
     年以上" -> 10. Within a clause the lowest 或 alternative counts; extra, partial, substitute and preferred
-    years don't; a degree that takes years off ("博士可抵 3 年") lowers the path figure (the user's rule).
-    None if no requirement is stated."""
-    base = further = None
-    clauses = [x for x in re.split(r"[；;]", _zh_numbers(yoe or "")) if x.strip()]
+    years don't, nor a clause that is a preference ("优先：硕士加 6 年"); a degree that takes years off ("硕士可抵
+    2 年") lowers the path figure (the user's rule); a doctorate-only path ("或博士加 2 年", "博士可抵 3 年") does not,
+    as PhD-required posts go anyway. "学士学位加 12 年" is 12. None if no requirement is stated."""
+    text = _zh_numbers(yoe or "")
+    got = _min_years(text, False)
+    return got if got is not None else _min_years(text, True)  # "硕士需另加 6 年" with no other figure: 6
+
+
+def _clauses(text: str) -> list:
+    """yoe split on ；/。 outside brackets."""
+    out, depth, cur = [], 0, ""
+    for ch in text:
+        depth += (ch in "（(") - (ch in "）)")
+        if ch in "；;。" and depth <= 0:
+            out.append(cur)
+            cur = ""
+        else:
+            cur += ch
+    return [c for c in out + [cur] if c.strip()]
+
+
+def _min_years(text: str, extra_ok: bool):
+    paths, further = [], None  # paths: (years, doctorate-only path)
+    clauses = _clauses(text)
+    # the first clause is a separate requirement when a later clause, not starting with 或, gives the path of an
+    # advanced degree: "3 年以上构建 ML 模型经验；硕士需 6 年以上应用研究经验" -> 6
+    first = _numbers(clauses[0], extra_ok) if clauses else []
+    demote = bool(first) and not DEGREE.search(clauses[0]) and any(
+        ADVANCED.search(c) and not re.match(r"\s*或", c) and any(n > first[0] for n in _numbers(c, extra_ok))
+        for c in clauses[1:])
     for i, clause in enumerate(clauses):
         alt = bool(re.match(r"\s*或", clause))
-        path = i == 0 or alt or bool(PATH.search(clause))
-        if SOFT_NOTE.search(clause) or (not path and SOFT_ITEM.search(clause)):
+        path = ((i == 0 and not demote) or alt or bool(PATH.search(clause))) and not (i and FURTHER_START.search(clause))
+        if SOFT_NOTE.search(clause) or PREF_START.search(clause) or (not path and SOFT_ITEM.search(clause)):
             continue  # a preference, not a requirement
-        found = [n for n in (_years(a) for a in _alternatives(clause)
-                                  if not SUBSTITUTE.search(re.sub(r"（[^）]*）|\([^)]*\)", "", a))) if n is not None]
+        alts = [b for a in _alternatives(clause) for b in DEGREE_LIST.split(a) if b.strip(" ，,、")]
+        alts = [a for a in alts if not SUBSTITUTE.search(re.sub(r"（[^）]*）|\([^)]*\)", "", a))]
+        if path:  # the main figure of each path
+            found = [(ns[0], bool(PHD_ONLY.search(a) and not LOWER_DEGREE.search(a)))
+                     for a in alts for ns in [_numbers(a, extra_ok)] if ns]
+        else:  # every item of a further requirement counts ("4+ 年 KPI 分析、5+ 年主导…" -> 5)
+            found = [(max(ns), False) for a in alts for ns in [_numbers(a, extra_ok)] if ns]
         if not found:
             continue
-        n = min(found)
         if path:
-            base = n if base is None else min(base, n)
+            paths += found
         else:
+            n = min(n for n, _ in found)
             further = n if further is None else max(further, n)
-    if base is None:
+    if not paths:
         return further
-    cut = [float(m[2]) for m in REDUCE.findall(_zh_numbers(yoe or ""))]
+    base = min([n for n, phd in paths if not phd] or [n for n, _ in paths])  # a doctorate-only path lowers nothing
+    cut = [c for c in (float(m[2]) for m in REDUCE.findall(text)) if c < base]  # not "学位可替代为 11 年经验"
     if cut:
         base = max(0.0, base - max(cut))
     return base if further is None else max(base, further)
@@ -209,6 +292,9 @@ FOREIGN_WORDS = re.compile(
 FOREIGN_STOP = re.compile(r"(?i)\b(de|del|la|las|los|el|en|para|y|con|du|des|et|pour|le|les|au|aux|da|do|dos|das|em|"
                           r"ou)\b")
 KANA_HANGUL = re.compile(r"[\u3040-\u30ff\uac00-\ud7af]")
+# one side of a bilingual title, in plain English: two or more ASCII words
+TITLE_PARTS = re.compile(r"\s*(?:/|\||\[|\]|\(|\)|\s[–-]\s)\s*")
+ENGLISH_PART = re.compile(r"[A-Za-z][A-Za-z&,.']*(?:\s+[A-Za-z&,.'-]+)+")
 
 
 def foreign_posting(j: dict) -> bool:
@@ -221,6 +307,9 @@ def foreign_posting(j: dict) -> bool:
     title = j.get("title") or ""
     if KANA_HANGUL.search(title):
         return True
+    if any(ENGLISH_PART.fullmatch(p.strip()) and not FOREIGN_WORDS.search(p) and not FOREIGN_STOP.search(p)
+           for p in TITLE_PARTS.split(title)):
+        return False  # "Gerente de Proyecto / Project Manager": Claude reads the JD's language (posting_lang)
     words = len(FOREIGN_WORDS.findall(title))
     return words >= 2 or (words >= 1 and bool(FOREIGN_STOP.search(title)))
 

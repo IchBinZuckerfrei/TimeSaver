@@ -41,10 +41,13 @@ ORG_AI = {"ByteDance": _BYTEDANCE, "TikTok": _BYTEDANCE}
 
 # "Developer Relations", "Curriculum Developer" etc. are not software development
 DEV = (r"(?<!curriculum )(?<!business )(?<!content )developers?(?! (relations|advocate|experience|"
-       r"marketing|community|education|success|ecosystem|productivity programs?))")
+       r"marketing|community|education|success|ecosystem|productivity programs?|transformation))")
 ENGINEER = re.compile(r"(?i)\b(engineers?|engineering|eng\b|" + DEV + r"|programmers?|SDE|SWE|"
                       r"member of (the )?technical staff|architects?)\b")
-SOFTWARE = re.compile(r"(?i)\b(software|SDE\w*|SWE\w*|full[- ]?stack|front[- ]?end|back[- ]?end|"
+# not "Sweden" / "Swedish" (SWE…), nor software as the customers' trade ("Independent Software Vendors",
+# "Technology & Software Partnerships")
+SOFTWARE = re.compile(r"(?i)\b((?<!independent )software(?! (vendors?|partner\w*|compan\w*|industry))|"
+                      r"SDE(-?T|s|-?I{1,3}|\d)?|SWE(s|\d)?|full[- ]?stack|front[- ]?end|back[- ]?end|"
                       r"programmers?|" + DEV + r")\b")
 MTS = re.compile(r"(?i)\bmember of (the )?technical staff\b[\s,:–|-]*")
 _ENG_END = r"[\w ,/&()+-]{0,30}\b(engineers?|engineering|architects?|architecture)\b"
@@ -54,9 +57,12 @@ ML_ENG = re.compile(r"(?i)\b(machine learning|ML|AI|research|applied AI|deep lea
                     r"(pre|post)[- ]?training|training)\b" + _ENG_END +
                     r"|\b(research|ML|AI) (engineering )?(manager|lead)\b")
 # ... and customer-facing technical roles (solutions architects, forward-deployed engineers)
+# (also: AWS Professional Services delivery consultants, Enterprise Support account engineers, Harvey's legal
+# engineers, product-marketing engineers)
 SOLUTIONS_ENG = re.compile(r"(?i)\b(solutions?|sales|forward[- ]deployed|customer|field|"
-                           r"deployment|partner|support|specialist|SA)\b" + _ENG_END +
-                           r"|\b(specialist )?SA\b|solutions? architect|\bFDE\b|applied AI architect")
+                           r"deployment|partner|support|specialist|SA|account|legal|marketing)\b" + _ENG_END +
+                           r"|\b(specialist )?SA\b|solutions? architect|\bFDE\b|applied AI architect|"
+                           r"delivery consultant|\bproserve\b|\b(architects?|architecte|consultants?)\b.{0,80}\bprofessional services")
 # ... except machine-learning and algorithm engineers (user's rule, 2026-12-23): "Machine Learning
 # Engineer", "ML Systems Engineer", "Radar Algorithms Engineer", 算法工程师, and 算法专家 (user's rule,
 # 2026-12-27); research engineers, 算法研究员 and titles that also name a scientist or researcher role stay
@@ -64,8 +70,8 @@ ML_ENGINEER = re.compile(r"(?i)\b(machine[- ]learning|ML|MLE|algorithms?)\b[\w ,
                          r"\bengineer(s|ing)?\b|\bMLE\b")
 ZH_ML_ENGINEER = re.compile(r"(机器学习|算法)(?:(?!产品)[^-–]){0,8}(工程师|专家|研究员)")
 # a non-engineering role named in an engineering title, e.g. "Software Engineer (AI Product Manager)"
-OTHER_ROLE = re.compile(r"(?i)\b(product manager|program manager|scientist|researcher|"
-                        r"policy|counsel|designer|analyst)\b")
+OTHER_ROLE = re.compile(r"(?i)\b(product manager|program manager|project manager|program specialist|scientist|"
+                        r"researcher|policy|counsel|designer|analyst)\b")
 # chips, devices and physical engineering are not what this list is for
 HARDWARE = re.compile(r"(?i)\b(silicon|ASIC|hardware|HW|PCBA?|RTL|SoC|firmware|mechanical|electrical|"
                       r"thermal|photonics?|optical|packaging|manufacturing|UCIe|PHY|DFT|analog|"
@@ -317,6 +323,14 @@ def is_swe(title: str, unit: str = "") -> bool:
     return bool(ENGINEER.search(title)) and not SOLUTIONS_ENG.search(title)
 
 
+# a customer-facing role that serves an industry ("Account Manager - Manufacturing", "制造行业大客户销售经理"):
+# the industry named is not hardware work
+SELLS_TO = re.compile(r"(?i)\b(sales|account (manager|executive|exec)|business (development|dev)|pre-?sales|"
+                      r"solutions? (architect|manager)|customer solutions|partner sales|marketing|industry specialists?)\b|"
+                      r"销售|营销|市场|客户|商务|解决方案")
+INDUSTRY = re.compile(r"(?i)\bmanufacturing\b|制造")
+
+
 def is_support(j: dict) -> bool:
     t, unit = j["title"], j.get("unit") or ""
     # ML and research roles stay when they work on a support domain ("Applied Scientist, Supply Chain")
@@ -324,9 +338,10 @@ def is_support(j: dict) -> bool:
                    r"engineers?)\b", t)
     if KEPT_FUNCTIONS.search(t):  # judge the rest of the title: "Accountant, Supply Chain" still goes
         t = TRADES.sub("", KEPT_FUNCTIONS.sub("", t))
-    return bool(SUPPORT.search(t) and not ml or HARDWARE.search(t) or SUPPORT_UNIT.match(unit)
+    hw = t if not SELLS_TO.search(t) else INDUSTRY.sub("", t)
+    return bool(SUPPORT.search(t) and not ml or HARDWARE.search(hw) or SUPPORT_UNIT.match(unit)
                 or ZH_SUPPORT_UNIT.search(unit)
-                or is_zh(t) and (ZH_SUPPORT.search(t) or ZH_HARDWARE.search(t)))
+                or is_zh(t) and (ZH_SUPPORT.search(t) or ZH_HARDWARE.search(hw)))
 
 
 def track(title: str) -> str:
@@ -344,10 +359,10 @@ def track(title: str) -> str:
 # Hard PhD requirement, read from the Chinese `degree` text that aijobs/details.py extracts from the
 # JD ("…博士（必需）；…硕士（优先）"). A clause counts when it names a doctorate, is not marked as
 # preferred, and offers no alternative (a Master's / Bachelor's, or equivalent experience).
-PHD_ALT = re.compile(r"硕士|学士|本科|大专|研究生|其他学位|或相当|或.{0,12}经验|"
-                     r"同等[^，；]{0,4}(经验|学历|教育|资历)")
-PHD_SOFT = re.compile(r"优先|加分|理想|欢迎|未明确|方向性|非必需|不要求")
-NOT_PHD = re.compile(r"法学博士|医学博士|\bJ\.?D\.?\b|\bM\.?D\.?\b")  # 博士后 counts since 2026-12-28 (user's rule)
+PHD_ALT = re.compile(r"硕士|学士|本科|大专|研究生|其他学位|或相当|或.{0,24}经验|"
+                     r"同等[^，；]{0,20}(经验|学历|教育|资历)")
+PHD_SOFT = re.compile(r"优先|优选|优势|加分|更佳|为佳|理想|欢迎|未明确|方向性|非必需|不要求|(?i:preferred)")
+NOT_PHD = re.compile(r"法学博士|法律博士|医学博士|\bJ\.?D\.?\b|\bM\.?D\.?\b")  # 博士后 counts since 2026-12-28 (user's rule)
 
 
 def _clauses(degree: str) -> list:
@@ -361,10 +376,19 @@ def _clauses(degree: str) -> list:
     return out
 
 
+# another clause that opens the post to a lower degree: "博士且 1 年；硕士且 5 年；学士且 7 年", "硕士加 5 年可视为等同"
+LOWER_PATH = re.compile(r"(硕士|学士|本科).{0,40}(\d\s*年|等同|等效|替代|代替|视为|亦可|也可)")
+# Amazon's boilerplate "minimum education" line ("最低学历：学士或同等经验", "（最低要求）") is no alternative to a PhD
+BOILERPLATE = re.compile(r"最低学历|最低要求|(?i:logistics)")
+
+
 def phd_required(degree: str) -> bool:
     """True when the JD requires a PhD (or being a PhD student) with no alternative."""
-    return any("博士" in NOT_PHD.sub("", c) and not PHD_SOFT.search(c) and not PHD_ALT.search(c)
-               for c in _clauses(degree))
+    clauses = _clauses(degree)
+    if any(LOWER_PATH.search(c) and not PHD_SOFT.search(c) and not BOILERPLATE.search(c) for c in clauses[1:]):
+        return False
+    return any("博士" in NOT_PHD.sub("", c) and not PHD_SOFT.search(c)
+               and not PHD_ALT.search(BOILERPLATE.split(c)[0]) for c in clauses)
 
 
 def regions(location: str) -> list:

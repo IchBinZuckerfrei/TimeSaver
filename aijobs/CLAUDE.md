@@ -43,11 +43,15 @@ No bot-protection workarounds.
 ## What counts as an AI job (`aijobs/roles.py`)
 
 `roles.select()` keeps every posting but engineering (titles saying Software / SDE / SWE /
-Developer, and every other engineering role except customer-facing solutions roles, `SOLUTIONS_ENG`:
-solutions engineers / architects, FDE; since 2026-12-27 research, ML and applied-AI engineers go too;
+Developer, and every other engineering role except customer-facing ones, `SOLUTIONS_ENG`:
+solutions / account / legal / marketing engineers and architects, FDE, AWS ProServe consultants and
+architects, delivery consultants; Engineering Project / Program Managers stay as `OTHER_ROLE`; "Sweden",
+"independent software vendors" and team names like "Software Partner" aren't software titles); since
+2026-12-27 research, ML and applied-AI engineers go too;
 "Member of Technical Staff, Post-Training" is judged by its specialty like "Post-Training
 Engineer", `roles.as_engineer()`, and a bare "Member of Technical Staff" is engineering),
-corporate support functions (finance, HR and people teams, recruiting, …) and hardware.
+corporate support functions (finance, HR and people teams, recruiting, …) and hardware (manufacturing
+as the customers' industry in a sales / solutions / marketing title is not hardware).
 User's rules: machine-learning and algorithm engineers (2026-12-23, `roles.ML_ENGINEER`), then
 算法专家, 算法研究员 (`roles.ZH_ML_ENGINEER`, checked before the other-role names), research engineers
 and applied-AI / AI engineers (2026-12-27); titles that also name a scientist role stay, and so do
@@ -72,8 +76,9 @@ applications are not vacancies (`scraper.boards.NOT_A_ROLE`: `boards.roles()` in
 
 Postings whose JD **requires a PhD** (or being a PhD student) with no alternative are left out
 (user's rule): `roles.phd_required()` reads the Chinese `degree` text from the Claude extras
-("…博士（必需）" counts; "博士，或硕士加 4 年经验", "博士或同等经验", "（优先）" do not; J.D./M.D./
-postdoc are not a PhD). `run.py` applies it after the details merge, so the caches keep those
+("…博士（必需）" counts; "博士，或硕士加 4 年经验", "博士或同等经验", a later 「硕士 + N 年 / 等同」 clause,
+"（优先 / 优选 / 优势 / 为佳）" do not; Amazon's 「最低学历」 boilerplate is not an alternative; J.D. (法律博士)
+and M.D. are not a PhD). `run.py` applies it after the details merge, so the caches keep those
 postings (no re-reads) and a posting not read yet stays until its degree is known; per-source
 counts go to `sources[org]["phd"]`, shown on the site. Postdoc requirements count as a PhD since
 2026-12-28. `run.excluded()` (also used by `backlog.py`) also leaves out postings whose JD requires a

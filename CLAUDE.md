@@ -6,20 +6,26 @@ Sources: one module per organization in `scraper/sources/` (`ORG` + `fetch()`, o
 `describe(job)`; shared adapters in `scraper/common.py`); `python3 -m scraper.run who unicef` tests a
 few modules without writing files. Postings the user finds outside those career sites (e.g. a call on
 an organization's own page) go by hand into `scraper/extra.json`. Left out (`run.wanted`, the user's
-rules): drivers and security guards, UN DESA, UNESCO, UNDP and CTBTO internships (`run.NO_INTERNS`), internships based in Beijing, postings based only in India (`aijobs/roles.india_only`,
-shared by both tabs), UN P4 / P5 / D1 / D2 posts (a range like P3/P4 stays), UNDP's NB-1 band, posts open only to staff
+rules): drivers and security guards, UN DESA, UNESCO, UNDP, CTBTO and UNFPA internships (`run.NO_INTERNS`), internships based in Beijing, postings based only in India (`aijobs/roles.india_only`,
+shared by both tabs), UN P4 / P5 / D1 / D2 posts and ASG / USG (`run.senior_un`, `run.TOP_LEVEL`; a range like P3/P4 stays), UNDP's NB-1 band, posts open only to staff
 (`run.internal_only`: UNDP tiers 0-2, "internal / affected staff only") or to nationals of a country other
 than China (`run.nationals_only`: NO-A…D, NPSA, NPP, national consultants, "… nationals only", JPOs not
 sponsored by China, or the JD's `nationality`; national posts based in China stay, and so do restrictions
 a Chinese national meets: member states of an organization China belongs to, "not a national of the duty
 station's country" away from China), postdoc / PhD-student
 titles (`aijobs.roles.PHD_TITLE`), postings written in a language other than English, Chinese or German
-(`run.foreign_posting`: the JD's `posting_lang`, else the title), and, by the Claude extras, a required
+(`run.foreign_posting`: the JD's `posting_lang`, else the title; a bilingual title with an English part waits for the JD), and, by the Claude extras, a required
 language other than English, Chinese or German (`lang_req`, `run.other_language_required`; French went on
-2026-12-28), a PhD requirement (`degree`, `aijobs.roles.phd_required`) or a requirement of 5+ years of
-experience (`run.MAX_YOE`: 8, then 6, then 5 on 2026-12-28; `yoe`, `run.min_years`, where a degree that takes
-years off counts at the lower figure: the lowest degree / level path, raised by any further
-requirement stated alongside it, e.g. 5 years of management and 10 of critical facilities → 10). Standing calls
+2026-12-28; every 以及/；-separated group must be met, 「之一 / 任一 / 其一」 makes a group a choice, and
+"another official language of FAO" counts as open), a PhD requirement (`degree`, `aijobs.roles.phd_required`:
+a doctorate with no master's / bachelor's / equivalent-experience path, J.D. and M.D. not counted) or a
+requirement of 5+ years of experience (`run.MAX_YOE`: 8, then 6, then 5 on 2026-12-28; `yoe`, `run.min_years`).
+`min_years` reading (audited 2026-12-28 against a Sonnet review of 290 yoe texts): clauses split on ；。;
+a clause naming a degree or level (or 或-alternatives after a comma) is a path, the lowest non-doctorate path
+counts (a doctorate-only path lowers nothing; 「学士学位加 12 年」 is 12, not a cut); 「可减 / 替代 / 抵」 cuts count
+only when below that; clauses starting 另 / 此外 / 同时 and 另需 after a degree are further requirements, and the
+highest of those raises the figure (5 years of management and 10 of critical facilities → 10); 优先 / 理想 /
+preferred clauses and time windows (近五年内) don't count; English "N years" is read too. Standing calls
 (EOIs, talent pools, spontaneous applications, WHO's General Profile, CGIAR / ICAO rosters) stay, marked
 `standing` by their modules (`boards.standing` for the board sources); `run.standing_deadline` gives them
 a deadline two months after posting (first seen if no posting date; an earlier stated one stays) and
@@ -42,6 +48,8 @@ sources every hour (see below). UNICEF's WAF blocks the IP for
 ~15 min after a few requests (6 posting pages at one a minute), so `unicef.describe` reads posting
 pages 2 min apart, 15 a run, and raises `common.Later` once refused (details.py then holds the
 posting without counting a try).
+`scraper/sources/un_careers.py` keeps careers.un.org postings of the secretariat departments and of UNFCCC,
+UNITAR and UNU (their own modules don't cover careers.un.org).
 Where an org states a closing date but no time, its module may set `DEADLINE_TZ` (the user's rules:
 UNHCR → Geneva, AIIB → Beijing; a dict maps units: CGIAR's IWMI → IST); `run.zone_deadline` then sets `deadline_at` to 23:59 there and `deadline_assumed`.
 

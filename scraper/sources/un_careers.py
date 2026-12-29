@@ -6,4 +6,5 @@ ORG = "UN Careers"
 
 
 def fetch():
-    return un_careers_jobs(ORG, lambda o: o is None)
+    # UNFCCC, UNITAR and UNU map to their own names but their modules read only their own sites: keep them here
+    return un_careers_jobs(ORG, lambda o: o is None or o in {"UNFCCC", "UNITAR", "UNU"})
