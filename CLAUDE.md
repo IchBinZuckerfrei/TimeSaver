@@ -57,7 +57,9 @@ rendered by `docs/kb/app.js` from `docs/kb/data/kb.json` (`programs`: stage 0–
 `degree`, `phd_required`; `resources`: plain links keyed by name; `people`: the researchers,
 cards by direction with current role, earlier roles and education, only as a homepage, employer page
 or similar source states, doubts in `bio_note`; handles never guessed from the name). 申请 is the first and
-default view. The roadmap (Stage 0–3 × track) and
+default view. Each card can be starred and marked 已申请 or 归档 (user's wish of 2026-12-28; this browser's
+`kb:starred` / `kb:marks`, keyed by program name): a marked program leaves 全部状态 / 可申请 for the
+已申请 / 已归档 filters. The roadmap (Stage 0–3 × track) and
 the link lists are `ROADMAP` / `LISTS` in `app.js`, matched to `kb.json` by name. Same rules as the
 job tabs: eligibility, degree and dates **only as stated on the official page**, "" otherwise, with
 anything taken from search snippets or third parties said so in `note`; programs that require a PhD
@@ -66,7 +68,7 @@ stay in the file with `phd_required: true` and the page leaves them out (and nam
 
 「个人工作台」 (`docs/home/index.html`, one self-contained page, first in every page's `.sites` nav) is the
 hub for the three tabs: it reads their data files and this browser's marks (`jobMarks` / `jobStars`,
-`ai:` and `kb:` prefixes) for the figures. The site root is still 国际组织.
+`ai:` prefix; 知识库's `kb:starred` / `kb:marks`) for the figures. The site root is still 国际组织.
 Its 「降价追踪」 section lists clothes the user watches, from `docs/home/data/prices.json` (`items`:
 shop, name, `name_zh`, color, url, currency, `target` or null, `history` of `{date, price, list (the
 crossed-out price while on sale), soldout}`; `checked` = date of the last check). The shops (Massimo

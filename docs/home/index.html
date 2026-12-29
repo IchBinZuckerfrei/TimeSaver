@@ -97,7 +97,7 @@ main.wrap { padding-top: 22px; }
         <div class="fig g"><b id="kb-open">–</b><span>正在开放申请</span></div>
         <div class="fig o"><b id="kb-soon">–</b><span>30 天内截止</span></div>
         <div class="fig"><b id="kb-all">–</b><span>申请 · 课程</span></div>
-        <div class="fig a"><b id="kb-mine">–</b><span>星标</span></div>
+        <div class="fig a"><b id="kb-mine">–</b><span>星标 · 已申请</span></div>
       </div>
       <div class="foot"><span id="kb-upd">加载中…</span><span class="go">进入 →</span></div>
     </a>
@@ -132,13 +132,14 @@ $("today").textContent = new Intl.DateTimeFormat("zh-CN", { dateStyle: "full" })
 jobs("io", "../data/jobs.json", "");
 jobs("ai", "../ai/data/jobs.json", "ai:");
 fetch("../kb/data/kb.json", { cache: "no-cache" }).then(r => r.json()).then(d => {
-  const live = d.programs.filter(p => !p.phd_required), stars = ls("kb:starred");
+  const marks = ls("kb:marks"), stars = ls("kb:starred");
+  const live = d.programs.filter(p => !p.phd_required);
   const end = p => p.deadline ? Date.parse(p.deadline + "T23:59:59-12:00") : null;
-  const open = live.filter(p => p.status === "rolling" || p.status === "open" && (end(p) === null || end(p) > now));
+  const open = live.filter(p => !marks[p.name] && (p.status === "rolling" || p.status === "open" && (end(p) === null || end(p) > now)));
   $("kb-open").textContent = open.length;
   $("kb-soon").textContent = open.filter(p => end(p) !== null && end(p) - now <= 30 * DAY).length;
   $("kb-all").textContent = `${live.filter(p => p.section === "apply").length} · ${live.filter(p => p.section === "courses").length}`;
-  $("kb-mine").textContent = Object.keys(stars).length;
+  $("kb-mine").textContent = `${Object.keys(stars).length} · ${Object.values(marks).filter(m => m && m.status === "applied").length}`;
   $("kb-upd").textContent = `申请情况核查于 ${d.updated}`;
 }).catch(() => { $("kb-upd").textContent = "数据加载失败"; });
 

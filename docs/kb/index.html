@@ -16,6 +16,9 @@
   <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3.6 2.6 5.3 5.8.85-4.2 4.1 1 5.8L12 16.9l-5.2 2.75 1-5.8-4.2-4.1 5.8-.85z"/></symbol>
   <symbol id="i-cap" viewBox="0 0 24 24"><path d="M2.5 9.5 12 5l9.5 4.5L12 14z"/><path d="M6.5 11.5V16c1.5 1.5 3.5 2.2 5.5 2.2s4-.7 5.5-2.2v-4.5M21.5 9.5V15"/></symbol>
   <symbol id="i-pay" viewBox="0 0 24 24"><rect x="2.5" y="6" width="19" height="12" rx="2"/><circle cx="12" cy="12" r="2.6"/><path d="M6 9.5v5M18 9.5v5"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-archive" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="4.5" rx="1"/><path d="M5 8.5V19a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8.5M10 12.5h4"/></symbol>
+  <symbol id="i-undo" viewBox="0 0 24 24"><path d="M9 7 4.5 11.5 9 16"/><path d="M4.5 11.5H15a4.5 4.5 0 0 1 0 9h-2"/></symbol>
   <symbol id="i-brief" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8.5 7V5.5a1.5 1.5 0 0 1 1.5-1.5h4a1.5 1.5 0 0 1 1.5 1.5V7M3 12.5h18"/></symbol>
 </svg>
 
@@ -70,9 +73,11 @@
     <div class="bar2">
       <div class="seg" id="stage" role="group" aria-label="阶段"></div>
       <div class="seg" id="avail" role="group" aria-label="申请状态">
-        <button type="button" data-v="all" aria-pressed="true">全部状态</button>
+        <button type="button" data-v="all" aria-pressed="true" title="未标记已申请或归档的项目">全部状态</button>
         <button type="button" data-v="open" aria-pressed="false" title="正在开放申请、滚动申请或随时可学">可申请</button>
-        <button type="button" data-v="starred" aria-pressed="false">星标</button>
+        <button type="button" data-v="starred" data-label="星标" aria-pressed="false">星标</button>
+        <button type="button" data-v="applied" data-label="已申请" aria-pressed="false" title="标记为已申请的项目">已申请</button>
+        <button type="button" data-v="archived" data-label="已归档" aria-pressed="false" title="归档的项目">已归档</button>
       </div>
     </div>
   </div>

@@ -12,6 +12,14 @@ const TRACK_EN = { tech: "Technical research｜技术研究", policy: "Policy & 
 const STATUS_ZH = { open: "申请开放中", rolling: "滚动申请", upcoming: "即将开放", closed: "本轮已截止",
   ended: "已停办", unknown: "状态未确认", self: "随时可学" };
 const AVAILABLE = new Set(["open", "rolling", "self"]);
+const MARK_ZH = { applied: "已申请", archived: "已归档" };
+const fMark = new Intl.DateTimeFormat("zh-CN", { month: "numeric", day: "numeric" });
+// stars ({name: 1}) and applied / archived marks ({name: {status, at}}) live in this browser only, keyed by
+// program name like the stars; a marked program leaves the 全部 / 可申请 lists for its own filter
+const saved = {
+  get(k) { try { return JSON.parse(localStorage.getItem(NS + k) || "{}") || {}; } catch (err) { return {}; } },
+  set(k, v) { try { localStorage.setItem(NS + k, JSON.stringify(v)); } catch (err) { /* private mode */ } },
+};
 
 // The user's roadmap (Stage 0–3 × track), names and Chinese notes as in the original list.
 // Each item: [name in kb.json, Chinese note]. g = sub-heading inside a track.
@@ -89,8 +97,8 @@ const LISTS = {
   "bench-list": [["ImpactBench", "MIT Media Lab"], ["Flourishing AI Benchmark", ""], ["HumaneBench", ""], ["EQ-Bench", ""], ["Spiral-Bench", ""]],
 };
 
-const state = { view: "apply", track: "all", stage: "all", avail: "all", programs: [], people: [], byKey: {}, res: {}, starred: {} };
-try { state.starred = JSON.parse(localStorage.getItem(NS + "starred") || "{}"); } catch (e) { /* private mode */ }
+const state = { view: "apply", track: "all", stage: "all", avail: "all", programs: [], people: [], byKey: {}, res: {},
+  starred: saved.get("starred"), marks: saved.get("marks") };
 
 const today = () => { const d = new Date(); d.setHours(0, 0, 0, 0); return d; };
 const daysLeft = p => p.deadline ? Math.round((new Date(p.deadline + "T00:00:00") - today()) / DAY) : null;
@@ -160,12 +168,17 @@ function rows() {
   let list = state.programs.filter(p => p.section === state.view && !p.phd_required);
   if (state.track !== "all") list = list.filter(p => p.track === state.track);
   if (state.stage !== "all") list = list.filter(p => String(p.stage) === state.stage);
-  if (state.avail === "open") list = list.filter(p => AVAILABLE.has(statusOf(p)));
+  const mark = p => state.marks[p.name] && state.marks[p.name].status;
   if (state.avail === "starred") list = list.filter(p => state.starred[p.name]);
+  else if (MARK_ZH[state.avail]) list = list.filter(p => mark(p) === state.avail);
+  else list = list.filter(p => !mark(p));
+  if (state.avail === "open") list = list.filter(p => AVAILABLE.has(statusOf(p)));
   if (q) list = list.filter(p => Object.values(p).join(" ").toLowerCase().includes(q));
   const rank = p => { const s = statusOf(p), d = daysLeft(p);
     return s === "open" ? (d == null ? 500 : d) : s === "rolling" ? 600 : s === "self" ? 650 : s === "upcoming" ? 700 : s === "closed" ? 800 : 900; };
   const sort = $("sort").value;
+  if (MARK_ZH[state.avail] && sort === "deadline")  // most recently marked first
+    return list.sort((a, b) => state.marks[b.name].at.localeCompare(state.marks[a.name].at));
   list.sort((a, b) => sort === "name" ? a.name.localeCompare(b.name)
     : sort === "stage" ? a.stage - b.stage || rank(a) - rank(b) : rank(a) - rank(b) || a.stage - b.stage);
   return list;
@@ -178,9 +191,11 @@ function cardHtml(p) {
   const row = (k, v, cls) => v ? `<dt>${k}</dt><dd${cls ? ` class="${cls}"` : ""}>${esc(v)}</dd>` : "";
   const urgent = s === "open" && d != null && d <= 14;
   const dl = p.deadline && d >= 0 ? `<span class="dl">${esc(p.deadline)} 截止</span>` : "";
+  const m = state.marks[p.name];
+  const marked = m ? `<span class="marked ${m.status}">${MARK_ZH[m.status]} ${esc(fMark.format(new Date(m.at)))}</span>` : "";
   return `<article class="job" style="--h:${h}">
   <div class="main">
-    <div class="eyebrow"><span class="org">${esc(p.org || p.name)}</span><span class="stg">Stage ${p.stage}</span><span class="trk">${TRACK_ZH[p.track] || ""}</span><span class="meta">${meta}</span></div>
+    <div class="eyebrow"><span class="org">${esc(p.org || p.name)}</span><span class="stg">Stage ${p.stage}</span><span class="trk">${TRACK_ZH[p.track] || ""}</span>${marked}<span class="meta">${meta}</span></div>
     <h3 class="title"><a href="${esc(p.url || p.apply_url || "#")}" target="_blank" rel="noopener">${esc(p.name)}</a></h3>
     <div class="zh">${esc(p.zh || "")}</div>
     <div class="facts">${p.yoe ? `<span class="yoe"><svg class="i"><use href="#i-brief"/></svg>${esc(p.yoe)}</span>` : ""}${
@@ -191,15 +206,42 @@ function cardHtml(p) {
   </div>
   <div class="side"><div class="due"><span class="left ${urgent ? "urgent" : s}">${STATUS_ZH[s]}${s === "open" && d != null ? `，还剩 ${d} 天` : ""}</span>${dl}</div>
     ${p.apply_url && p.apply_url !== p.url ? `<a class="apply" href="${esc(p.apply_url)}" target="_blank" rel="noopener">申请入口 ↗</a>` : ""}</div>
-  <div class="acts"><button class="act star" type="button" data-star="${esc(p.name)}" aria-pressed="${!!state.starred[p.name]}"><svg class="i"><use href="#i-star"/></svg>星标</button></div>
+  ${actsHtml(p)}
 </article>`;
+}
+
+function actsHtml(p) {
+  const n = esc(p.name), s = state.marks[p.name] && state.marks[p.name].status, on = !!state.starred[p.name];
+  const btn = (act, icon, label, tip) =>
+    `<button class="act" type="button" data-act="${act}" data-name="${n}" title="${tip}"><svg class="i"><use href="#i-${icon}"/></svg>${label}</button>`;
+  const star = `<button class="act star" type="button" data-act="star" data-name="${n}" aria-pressed="${on}" title="${on ? "取消星标" : "加星标：项目留在列表里，可用「星标」筛选"}"><svg class="i"><use href="#i-star"/></svg>${on ? "已星标" : "星标"}</button>`;
+  if (!s) return `<div class="acts">${star}${btn("applied", "check", "已申请", "标记为已申请，移到「已申请」")}${btn("archived", "archive", "归档", "不再关注，移到「已归档」")}</div>`;
+  return `<div class="acts">${star}${s === "archived" ? btn("applied", "check", "改为已申请", "移到「已申请」") : btn("archived", "archive", "归档", "移到「已归档」")}` +
+    `${btn("restore", "undo", "移回列表", "取消标记，回到全部项目")}</div>`;
+}
+
+function emptyHtml() {
+  if ($("q").value.trim() || !MARK_ZH[state.avail] && state.avail !== "starred") return '<div class="empty">没有符合条件的项目</div>';
+  const how = state.avail === "starred" ? "点「星标」" : `点「${state.avail === "applied" ? "已申请" : "归档"}」`;
+  return `<div class="empty">还没有${state.avail === "starred" ? "星标" : MARK_ZH[state.avail]}的${state.view === "courses" ? "课程" : "项目"}。在「全部状态」里的项目上${how}即可。</div>`;
+}
+
+// counts on the 星标 / 已申请 / 已归档 buttons (this view), and the open figure in the header without marked programs
+function updateCounts() {
+  const all = state.programs.filter(p => p.section === state.view && !p.phd_required);
+  const n = { starred: all.filter(p => state.starred[p.name]).length };
+  for (const k in MARK_ZH) n[k] = all.filter(p => state.marks[p.name] && state.marks[p.name].status === k).length;
+  for (const b of $("avail").children) if (b.dataset.v in n)
+    b.innerHTML = `${b.dataset.label}${n[b.dataset.v] ? `<span class="n">${n[b.dataset.v]}</span>` : ""}`;
+  $("n-open").textContent = state.programs.filter(p => !p.phd_required && !state.marks[p.name] && ["open", "rolling"].includes(statusOf(p))).length;
 }
 
 function renderList() {
   const list = rows();
   const all = state.programs.filter(p => p.section === state.view);
   const phd = all.filter(p => p.phd_required);
-  $("list").innerHTML = list.length ? list.map(cardHtml).join("") : '<div class="empty">没有符合条件的项目</div>';
+  $("list").innerHTML = list.length ? list.map(cardHtml).join("") : emptyHtml();
+  updateCounts();
   $("count").innerHTML = `<b>${list.length}</b> 个${state.view === "courses" ? "课程 / 自学资源" : "申请项目"}`;
   $("phd-note").title = phd.map(p => `${p.name}：${p.degree}`).join("\n");
   $("phd-note").textContent = phd.length ? `已排除 ${phd.length} 个必须博士的项目：${phd.map(p => p.name).join("、")}` : "没有必须博士的项目";
@@ -232,12 +274,41 @@ for (const id of ["track", "stage", "avail"]) $(id).addEventListener("click", e 
 $("q").addEventListener("input", renderList);
 $("sort").addEventListener("change", renderList);
 $("list").addEventListener("click", e => {
-  const b = e.target.closest("[data-star]"); if (!b) return;
-  const n = b.dataset.star;
-  if (state.starred[n]) delete state.starred[n]; else state.starred[n] = 1;
-  try { localStorage.setItem(NS + "starred", JSON.stringify(state.starred)); } catch (err) { /* private mode */ }
+  const b = e.target.closest("[data-act]"); if (!b) return;
+  const n = b.dataset.name, act = b.dataset.act;
+  if (act === "star") {
+    if (state.starred[n]) delete state.starred[n]; else state.starred[n] = 1;
+    saved.set("starred", state.starred);
+    renderList();
+    return toast(state.starred[n] ? "已加星标" : "已取消星标");
+  }
+  const before = state.marks[n] || null;
+  if (act === "restore") delete state.marks[n]; else state.marks[n] = { status: act, at: new Date().toISOString() };
+  saved.set("marks", state.marks);
   renderList();
+  toast(act === "restore" ? "已移回列表" : `已移到「${MARK_ZH[act]}」`, () => {
+    if (before) state.marks[n] = before; else delete state.marks[n];
+    saved.set("marks", state.marks);
+    renderList();
+  });
 });
+
+let toastTimer;
+function toast(msg, undo) {
+  let t = $("toast");
+  if (!t) {
+    t = document.createElement("div");
+    t.id = "toast";
+    t.className = "toast";
+    t.setAttribute("role", "status");
+    document.body.appendChild(t);
+  }
+  t.innerHTML = `<span>${esc(msg)}</span>${undo ? '<button type="button">撤销</button>' : ""}`;
+  if (undo) t.querySelector("button").onclick = () => { undo(); t.classList.remove("show"); };
+  t.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => t.classList.remove("show"), undo ? 5000 : 2000);
+}
 window.addEventListener("hashchange", route);
 window.addEventListener("scroll", () => $("to-top").classList.toggle("show", scrollY > 600), { passive: true });
 $("to-top").addEventListener("click", () => scrollTo({ top: 0, behavior: "smooth" }));
@@ -252,7 +323,7 @@ fetch("data/kb.json", { cache: "no-cache" }).then(r => r.json()).then(d => {
   $("n-know").textContent = $("v-know").querySelectorAll("h2").length;
   $("n-courses").textContent = live.filter(p => p.section === "courses").length;
   $("n-apply").textContent = live.filter(p => p.section === "apply").length;
-  $("n-open").textContent = live.filter(p => ["open", "rolling"].includes(statusOf(p))).length;
+  $("n-open").textContent = live.filter(p => !state.marks[p.name] && ["open", "rolling"].includes(statusOf(p))).length;
   $("refreshed").textContent = `申请情况核查于 ${d.updated}`;
   $("ago").textContent = "· 手动整理，不随每日抓取更新";
   $("checked").textContent = "资格与日期只按官网原文整理，以官网为准";
