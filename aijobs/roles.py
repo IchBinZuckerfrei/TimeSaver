@@ -181,7 +181,9 @@ PHARMACIST = re.compile(r"(?i)\bpharmacists?\b")  # the user's rule of 2026-12-2
 NAMED = re.compile(r"(?i)\bshipping specialists?\b|\bhelp ?line\b|"
                    r"\bshipping\s*(?:&|and|/)\s*(?:receiving\b|freight coordinators?\b)|"
                    # fiber network build-out (2026-12-29: "Infrastructure Technical Program Manager, ... Fiber Deployment")
-                   r"\bfib(?:er|re)\b|\bglobal connectivity infrastructure\b")
+                   r"\bfib(?:er|re)\b|\bglobal connectivity infrastructure\b|"
+                   # customs clearance desk work (2026-12-29: "Customs Brokerage Specialist, ACT Destination Operations")
+                   r"\bcustoms\s+(?:brokerage\s+)?specialists?\b")
 # occupational health and safety (EHS / WHS / HSE; user's rule of 2026-12-29: "不要 EHS Specialist"); lawyers who
 # advise on it stay, and so do AI safety, trust & safety, product / aviation / robotics safety
 EHS = re.compile(r"(?-i:\b(?:EHS|HSE|EH&S|WHS|HSSE)\b)|(?i:\benvironment(?:al)?,?\s+health,?\s*(?:&|and)\s*safety\b|"
