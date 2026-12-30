@@ -124,7 +124,7 @@ SUPPORT = re.compile(
     r"paralegal|legal operations|corporate development|deal desk|"
     r"transaction (manager|principal))\b")
 # the user keeps these (2026-12-27): data centres, supply chain / logistics, investor relations,
-# also when the title names a trade the SUPPORT list drops ("Data Center Technician")
+# also when the title names a trade the SUPPORT list drops ("Data Center Controls Engineer"); on-site technicians go (DC_TECH)
 KEPT_FUNCTIONS = re.compile(r"(?i)\bdata ?cent(er|re)s?\b|\bsupply chain|\blogistic|\binvestor relations|"
                             r"数据中心|机房|IDC|供应链|物流|仓储|投资者关系")
 TRADES = re.compile(r"(?i)\b(construction|electricians?|technicians?|facilit(y|ies)|workplace)\b")
@@ -190,19 +190,27 @@ EHS = re.compile(r"(?-i:\b(?:EHS|HSE|EH&S|WHS|HSSE)\b)|(?i:\benvironment(?:al)?,
 COUNSEL = re.compile(r"(?i)\bcounsel\b|\battorney\b|\blawyer\b")
 # manual labour (user's rule of 2026-12-29, "明显体力活的都去掉"): warehouse / fulfilment floor, forklift, material
 # handling, food service, cleaning, building trades, machine shop, maintenance trades, drivers; data-centre
-# technicians are not in it (data-centre roles stay, user's rule of 2026-12-27)
+# technicians are DC_TECH below
 PHYSICAL = re.compile(
     r"(?i)\bwarehouse\s*(?:(?:&|and)\s*inventory\s+)?associates?\b|\binventory\s*(?:&|and)\s*warehouse\s+associates?\b|"
-    r"\bmaterials?\s+associates?,?\s+warehouse\b|\bforklift\b|\bmaterials?\s+handlers?\b|\blogistics\s*(?:/\s*warehouse\s+)?technicians?\b|"
+    r"\bmaterials?\s+associates?,?\s+warehouse\b|\bdata\s*cent(?:er|re)\s+materials?\s+associates?\b|\bforklift\b|\bmaterials?\s+handlers?\b|\blogistics\s*(?:/\s*warehouse\s+)?technicians?\b|"
     r"\b(?:lead\s+)?fulfil+ment\s+(?:operations\s+)?associates?\b|\bon-?site[^)]*warehouse\b|\bprocess assistants?\b|"
     r"\bfc associates?\b|^\s*technician(?:\s+[ivx]+)?(?:\s*-\s*nights)?,\s*re:cycle\b|"
     r"\bbaristas?\b|\b(?:prep|line)\s+cooks?\b|\bcooks?\b|\bdishwashers?\b|\bjanitor\w*|\bcustodian\w*|\bcleaners?\b|\bhousekeep\w*|"
     r"\bplumbers?\b|\bcarpenters?\b|\belectricians?\b|\bwelders?\b|\bmachinists?\b|\bpainters?\b|\bcnc\b|"
     r"\b(?:machine|machine fabrication|press brake|production)\s+operators?\b|\bfabrication lead\b|\blabou?rers?\b|"
-    r"\bmechatronics?\s*(?:&\s*robotics\s*)?tech(?:nicians?)?\b(?!\s*(?:trainer|learning))|\bmechatroniker\w*|\b(?:industrie)?elektroniker\w*|\belektriker\w*|"
+    r"\bmech(?:atronics?)?\s*(?:&\s*robotics\s*)?tech(?:nicians?)?\b(?!\s*(?:trainer|learning))|\bmechatroniker\w*|\b(?:industrie)?elektroniker\w*|\belektriker\w*|"
     r"\b(?:industrie)?mechaniker\w*|\bservicetechniker\w*|\binstandhaltungstechniker\w*|\bvorarbeiter\w*|"
     r"\btechnicien\.?\w*\s+de\s+maintenance\b|\btechnik údržby\b|\belektromekanisk tekniker\b|"
     r"\b(?:delivery|truck|van|bus|shuttle|tap)\s+drivers?\b|\bdrivers?\s+(?:trainer|helper)s?\b|\bcouriers?\b|\bmovers?\b")
+# on-site data-centre technicians (user's rule of 2026-12-29, "去掉"): server / network / facilities / controls
+# technicians, installers, the facilities operations-centre operators, their trainees and hiring events; data-centre
+# managers, engineers, trainers, programme managers and the IDC specialists stay (KEPT_FUNCTIONS)
+DC_PLACE = (r"(?:data\s*cent(?:er|re)s?|datacent(?:er|re)s?|\bDC[OC]\b|\binfra(?:structure)?\s+delivery\b|"
+            r"\bcritical\s+facilit(?:y|ies)\b|\bnw\s+deployment\b|centre\s+de\s+donn[ée]es|数据中心|机房)")
+DC_TECH = re.compile(r"(?i)^(?=.*" + DC_PLACE + r")"
+                     r"(?=.*(?:\btech(?:nicians?|s)?\b|\btechnicien\w*|\boperators?\b|\btrainees?\b|\bhiring event\b|技术员))"
+                     r"(?!.*\b(?:manager|mgr|director|engineer|engr|trainer|training)\b)")
 # store staff (the user's rule of 2026-12-28, "SA-Genius Admin", "TR - Specialist"): every Apple Retail
 # store role, Apple's advisors in partner stores, and store clerks anywhere
 STORE_STAFF = re.compile(r"(?i)\bstore advisor\b|\bstore associate\b|\bretail associate\b|\bcashier\b|"
@@ -430,9 +438,10 @@ def select(org: str, jobs: list) -> list:
                 or only_in_skipped_countries(j.get("location") or "") \
                 or NOT_A_ROLE.search(j["title"]) \
                 or PHD_TITLE.search(j["title"]) or CLEARANCE.search(j["title"]) or PHARMACIST.search(j["title"]) \
-                or NAMED.search(j["title"]) or PHYSICAL.search(j["title"]) or store_staff(org, j) \
+                or NAMED.search(j["title"]) or PHYSICAL.search(j["title"]) or DC_TECH.search(j["title"]) \
+                or store_staff(org, j) \
                 or EHS.search(j["title"]) and not COUNSEL.search(j["title"]):
-            # EOIs / talent pools (also for boards without roles()); postdocs; cleared roles; pharmacists; named roles; manual labour; store staff
+            # EOIs / talent pools (also for boards without roles()); postdocs; cleared roles; pharmacists; named roles; manual labour; data-centre technicians; store staff
             continue
         j["track"] = track(j["title"])
         j["kind"] = "program" if PROGRAM.search(kind) else ""
