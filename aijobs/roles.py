@@ -186,7 +186,13 @@ NAMED = re.compile(r"(?i)\bshipping specialists?\b|\bhelp ?line\b|"
                    r"\bcustoms\s+(?:brokerage\s+)?specialists?\b|"
                    # Amazon's sanctions-list screening desk (2026-12-31: "Sanctions Risk Specialist (Chinese), GBS -
                    # Denied Party Screening"); its scientists and sanctions counsel stay
-                   r"\brisk specialists?\b.*\bdenied party screening\b")
+                   r"\brisk specialists?\b.*\bdenied party screening\b|"
+                   # Amazon's site loss-prevention staff (2026-12-31: "Security and Loss Prevention Specialist, NA");
+                   # their managers stay
+                   r"^(?!.*\b(?:manager|leiter\w*)\b).*(?:\bloss prevention\s+(?:specialists?|experts?)\b|"
+                   r"\bspezialist\w*\s+sicherheit\s+und\s+verlustpr[äa]vention)|"
+                   # Amazon XL (bulky items) floor managers (2026-12-31: "Area Manager II, AMXL"); XLDS / XLFC are its sites
+                   r"\barea manager\b.*\b(?:AMXL|XLDS|XLFC)\b")
 # occupational health and safety (EHS / WHS / HSE; user's rule of 2026-12-29: "不要 EHS Specialist"); lawyers who
 # advise on it stay, and so do AI safety, trust & safety, product / aviation / robotics safety
 EHS = re.compile(r"(?-i:\b(?:EHS|HSE|EH&S|WHS|HSSE)\b)|(?i:\benvironment(?:al)?,?\s+health,?\s*(?:&|and)\s*safety\b|"
