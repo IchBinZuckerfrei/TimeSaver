@@ -49,6 +49,7 @@ main.wrap { padding-top: 22px; }
 .pr .now b { font-size: 22px; font-weight: 700; font-variant-numeric: tabular-nums; color: #0f2747; }
 .pr .now s { font-size: 14px; color: var(--faint); font-variant-numeric: tabular-nums; }
 .pr .now .wait { font-size: 14px; color: var(--faint); }
+.pr .now .note { font-size: 13.5px; line-height: 1.55; color: var(--text-2, #475569); }
 .pr .delta { font-size: 13px; font-weight: 650; font-variant-numeric: tabular-nums; }
 .delta.down { color: var(--green); } .delta.up { color: var(--red); }
 .pr .foot { margin-top: auto; font-size: 12.5px; color: var(--faint); }
@@ -152,10 +153,12 @@ fetch("../kb/data/kb.json", { cache: "no-cache" }).then(r => r.json()).then(d =>
 
 // 降价追踪: data/prices.json, items {shop, name, name_zh, color, url, currency, target, history:
 // [{date, price, list (the crossed-out price while on sale), soldout}], image (photo url, optional)}, one entry per check.
-const SHOP_HUE = { "Massimo Dutti": 28, "COS": 215, "& Other Stories": 340 };
+const SHOP_HUE = { "Massimo Dutti": 28, "COS": 215, "& Other Stories": 340, "Aritzia": 262 };
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 const money = (v, cur) => new Intl.NumberFormat("en-US", { style: "currency", currency: cur || "USD",
   minimumFractionDigits: Number.isInteger(v) ? 0 : 2 }).format(v);
+const HANGER = "M12 7.2a1.9 1.9 0 1 1 1.9-1.9M12 7.2v1.6L3.6 15a1.4 1.4 0 0 0 .8 2.5h15.2a1.4 1.4 0 0 0 .8-2.5L12 8.8";
+const BAG = "M5.5 8h13l-1 12h-11zM9 10V7a3 3 0 0 1 6 0v3";
 fetch("data/prices.json", { cache: "no-cache" }).then(r => r.json()).then(d => {
   let drops = 0;
   $("prices").innerHTML = d.items.map(it => {
@@ -163,7 +166,9 @@ fetch("data/prices.json", { cache: "no-cache" }).then(r => r.json()).then(d => {
     const last = h[h.length - 1], prev = h[h.length - 2], cur = it.currency;
     const badges = [], hue = SHOP_HUE[it.shop] ?? 200;
     let now = '<span class="wait">待查价</span>', foot = "还没有价格记录";
-    if (last) {
+    if (it.kind === "link") {  // a link card (e.g. a shopping cart): its note instead of prices
+      now = `<span class="note">${esc(it.note || "")}</span>`; foot = "链接卡片，不查价";
+    } else if (last) {
       const low = Math.min(...h.map(e => e.price));
       const diff = prev ? last.price - prev.price : 0;
       if (diff < 0) badges.push('<span class="badge g">降价</span>');
@@ -178,7 +183,7 @@ fetch("data/prices.json", { cache: "no-cache" }).then(r => r.json()).then(d => {
     }
     const photo = it.image ? `<img src="${esc(it.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : "";
     return `<a class="pr${badges.some(b => b.includes("badge g")) ? " drop" : ""}" href="${esc(it.url)}" target="_blank" rel="noopener">
-      <div class="ph" style="--h:${hue}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7.2a1.9 1.9 0 1 1 1.9-1.9M12 7.2v1.6L3.6 15a1.4 1.4 0 0 0 .8 2.5h15.2a1.4 1.4 0 0 0 .8-2.5L12 8.8"/></svg>${photo}</div>
+      <div class="ph" style="--h:${hue}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${it.kind === "link" ? BAG : HANGER}"/></svg>${photo}</div>
       <div class="body">
       <div class="eyebrow"><span class="org" style="--h:${hue}">${esc(it.shop)}</span>${it.color ? `<span>${esc(it.color)}</span>` : ""}${badges.join("")}</div>
       <h3>${esc(it.name_zh || it.name)}</h3>${it.name_zh ? `<p class="en">${esc(it.name)}</p>` : ""}

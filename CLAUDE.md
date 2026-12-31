@@ -83,7 +83,8 @@ shop, name, `name_zh`, color, url, currency, `target` or null, `history` of `{da
 crossed-out price while on sale), soldout}`, `image` = product photo url, optional; `checked` = date of the last check).
 Massimo Dutti photos come from its image host, which answers scripts: `static.massimodutti.net/3/photos/<year>/<I|V>/0/1/p/
 <model>/<quality>/<colour>/<model><quality><colour>_1_1_3.jpg` (364×546; l06440720 → 6440/720, the colour code by trying);
-the other shops' photo urls are on their product pages (Chrome). Cards without one show a hanger. The shops (Massimo
+the other shops' photo urls are on their product pages (Chrome). Cards without one show a hanger. An item with
+`kind: "link"` (the Aritzia cart) is a link card: it shows its `note` and is not price-checked. The shops (Massimo
 Dutti, COS, & Other Stories) answer scripts with Akamai bot challenges, so there is no scraper:
 「查一下大衣价格」 means opening each url in the user's Chrome (Claude in Chrome), reading the price
 the page shows, appending one history entry per item, setting `checked`, and committing.
