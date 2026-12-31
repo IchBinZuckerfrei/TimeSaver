@@ -25,7 +25,16 @@ a clause naming a degree or level (or 或-alternatives after a comma) is a path,
 counts (a doctorate-only path lowers nothing; 「学士学位加 12 年」 is 12, not a cut); 「可减 / 替代 / 抵」 cuts count
 only when below that; clauses starting 另 / 此外 / 同时 and 另需 after a degree are further requirements, and the
 highest of those raises the figure (5 years of management and 10 of critical facilities → 10); 优先 / 理想 /
-preferred clauses and time windows (近五年内) don't count; English "N years" is read too. Standing calls
+preferred clauses and time windows (近五年内) don't count; English "N years" is read too. Audit of 2026-12-31: a university
+degree / 学历 that takes years off counts like a degree (「相关大学学历可抵 2 年」 5 → 3), so does a bare 「减」, but not when
+the result is stated (「有学士学位者减 2 年（5 年）」 → 5); 「最多 3 年学习可折抵」 takes 3 off (`run.STUDY_REDUCE`); 中等教育
+names a path; 「（4 级）」 level notes and clauses after 「分级：」 are one path per level (the lowest counts).
+Nationality (same audit): 「须非派驻国国籍」 is "not a national of the duty station" (kept away from China); a stated
+restriction that also accepts work-permit holders is a right-to-work rule and stays (`run.WORK_PERMIT`; not when the
+permit is required on top, 「并须持有工作许可」); "(Open to non-Afghan nationals)" / "not for hungarian nationals" don't
+make a national post (`run.NOT_FOR_NATIONALS`); "for vietnamese national", "National … Consultant" (not subjects like
+National Referral Mechanism), "Local Consultant" and FAO's "National Operations / Administrative Assistant" do
+(`run.NATIONAL_TITLE_MORE`). "其他两种或以上联合国正式语言" (interpreters) is not met by English and Chinese (`run.SEVERAL`). Standing calls
 (EOIs, talent pools, spontaneous applications, WHO's General Profile, CGIAR / ICAO / UNITAR rosters, BSTDB's
 internship call, MIT FutureTech's expression-of-interest forms) stay, marked
 `standing` by their modules (`boards.standing` for the board sources); `run.standing_deadline` gives them

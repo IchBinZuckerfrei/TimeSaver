@@ -126,14 +126,15 @@ LOCAL_OK = re.compile(r"(?i)\b(China|Beijing|Shanghai|Hong Kong|Macao|Macau|Taiw
                       r"Germany|Bonn|Berlin|Hamburg|Munich|Frankfurt|Austria|Vienna|"
                       r"Bern|Berne|Zurich|Luxembourg|Liechtenstein)\b|"
                       r"中国|北京|上海|香港|澳门|台湾")
+SEVERAL = re.compile(r"(两|二|2|三|3)\s*种(或以上|以上|及以上)?|至少两")
 ONE_OF = re.compile(r"之一|至少一种|其中一种|任一|任何一种|中的?一种|其一|任选|二选一|择一")
 MAX_YOE = 5  # 国际组织 (user's rules: 8 on 2026-12-27, 6 then 5 on 2026-12-28); Private Sector has its own
 YEARS = re.compile(r"(\d+(?:\.\d+)?)\+?(?:\s*[–\-~至到/]\s*\d+(?:\.\d+)?)?\s*\+?\s*(?:年|(?i:years?|yrs?)\b)")
 ZH_NUM = dict(zip("一二三四五六七八九", range(1, 10)), 两=2)
-DEGREE = re.compile(r"硕士|学士|博士|学位|高中|中学|研究生|本科|文凭|职业教育|大专|专科|副学士|减至|减为|"
+DEGREE = re.compile(r"硕士|学士|博士|学位|高中|中学|中等教育|研究生|本科|文凭|职业教育|大专|专科|副学士|减至|减为|"
                     r"(?i:diploma|associate degree|bachelor|master'?s\b)")  # another path (not "Scrum Master")
 # extra / substitute years; not a bare 加: "学士学位加 5 年经验" is the requirement itself (bachelor's plus five years)
-MODIFIER = re.compile(r"(额外|另加|需另加|多|可抵|抵|再加|再|减少|可减|减免|替代|代替)\s*(至少\s*)?$")
+MODIFIER = re.compile(r"(额外|另加|需另加|多|可抵|抵|再加|再|减少|可减|减免|减|替代|代替)\s*(至少\s*)?$")
 # "另需 5 年以上数据中心经验" is a further requirement (counted); "学士另需 2 年" adds years to a degree path (not)
 FURTHER = re.compile(r"(另需|另要求|此外)\s*(至少\s*)?$")
 PART = re.compile(r"其中|含|包括")  # part of the main requirement
@@ -145,7 +146,8 @@ SOFT_NOTE = re.compile(r"[（(](?:[^（()）]*[，,、；;])?\s*(?:列为|属于
                        r"(?:[，,、]?\s*非必需)?\s*[）)]\s*$")
 # another path to the post: a degree, or a level the clause starts with ("高级律师至少 10 年"; not "…AWS 高级知识")
 PATH = re.compile(DEGREE.pattern + r"|^\s*(或|如为|若为|对于)?\s*(高级|资深|初级|(?i:senior|junior))|级别|职级|"
-                  r"[（(]\s*(高级|资深|初级|(?i:senior|junior))[^（()）]{0,8}[）)]")  # "5 年以上（高级分析师）"
+                  r"[（(]\s*(高级|资深|初级|(?i:senior|junior))[^（()）]{0,8}[）)]|"  # "5 年以上（高级分析师）"
+                  r"[（(]\s*第?\s*\d+\s*级\s*[）)]")  # "至少 3 年（4 级）；至少 5 年（5 级）": one path per level
 FURTHER_START = re.compile(r"^\s*(另|此外|同时|并需|并要求)")  # "另学士学位需 6 年…": an additional requirement
 # 或 starts another path only before a number, a degree or "同等…" ("…，或学士加 4 年"); "云计算或 AI/ML 领域" lists fields
 OR_PATH = re.compile(r"\s*(\d|学士|硕士|博士|本科|研究生|高级学位|第一级|一级学位|大专|专科|副学士|MBA|同等|相当|等同|"
@@ -168,8 +170,12 @@ DEGREE_LIST = re.compile(r"[，,、]\s*(?=(?:持有?|拥有)?(?:学士|硕士|�
 # a degree that takes years off the requirement ("博士可抵 3 年", "硕士学位可替代 2 年经验", "持学士学位者可减 2 年";
 # not "可减至 3 年", which is another path): the user's rule of 2026-12-28, such a post counts at the lower figure
 # (not "学士学位加 5 年学位后经验可替代硕士及 1 年经验": a package standing in for another, no years taken off)
-REDUCE = re.compile(r"(硕士|研究生|高级学位|更高学位|(?<!博士)学位(?!后))[^；;。\d]*?(可抵扣?|抵扣|抵减|减免|折抵|抵免|可减少?|"
-                    r"减少|可替代|可代替|替代|代替|抵)(?!至|到|(?<=减)为|(?<=少)为)(?:(?!硕士|学士|博士|学位)\D){0,8}?(\d+(?:\.\d+)?)\s*年")
+REDUCE = re.compile(r"(硕士|研究生|高级学位|更高学位|(?<!博士)学位(?!后)|大学学历|本科学历|(?<!博士)学历|大学教育)[^；;。\d]*?"
+                    r"(可抵扣?|抵扣|抵减|减免|折抵|抵免|可减少?|减少|可替代|可代替|替代|代替|抵|减)(?!至|到|(?<=减)为|(?<=少)为)"
+                    r"(?:(?!硕士|学士|博士|学位)\D){0,8}?(\d+(?:\.\d+)?)\s*年(?!\s*[（(]\s*\d)")
+# "至少 5 年（…；最多 3 年学习可折抵…）": years of study that count as experience take that much off (2026-12-31 audit)
+STUDY_REDUCE = re.compile(r"(?:最多|至多)?\s*(\d+(?:\.\d+)?)\s*年\s*(?:的|相关)?\s*(?:学习|学业|学历|教育|研究生学习)\s*"
+                          r"(?:可折抵|可抵|折抵|抵扣|可替代|替代|可计入)")
 CHINA = re.compile(r"(?i)\b(China|Chinese|Beijing|Shanghai|Hong Kong|Macao|Macau)\b|中国|北京|上海|香港|澳门")
 # posts open only to nationals of one country (the user's rule of 2026-12-28: unless China): UN national
 # officers (NO-A…D, UNICEF's NO-1…4), UNDP / UN Women NPSA, FAO NPP, national consultants, "… nationals only"
@@ -181,6 +187,16 @@ NATIONAL_TITLE = re.compile(
     r"[\w\s'-]{0,30}\bnationals\b|\bfor\s+[\w-]+\s+nationals\b|\bnational\s+(position|post|only)\b|"
     r"\bnational\s+(consultants?|consultancy|experts?|coordinator|project|officer|intern|internship|specialist|"
     r"procurement|information)\b|\b(consultant|expert|coordinat\w*)(\(e\)|e)?(/rice)?\s+national\b|\bnational\(e\)|\(national\)")
+# more national posts the 2026-12-31 audit found: "for vietnamese national", "National communications and external
+# engagement consultant", "National Individual Consultancy", "Local Consultant", FAO's "National Operations Assistant"
+NATIONAL_TITLE_MORE = re.compile(
+    r"(?i)\b(?:for|to)\s+[\w-]+\s+national\b(?!\s+(?:level|scale|government|polic\w*|strateg\w*|plan|priorit\w*))|"
+    r"^\s*national\s+(?!(?:referral|risk|action|adaptation|accounts?|statistic\w*|determined|strateg\w*|polic\w*|"
+    r"plans?|health|security|parks?|census|dialogue|human\s+rights|data|disaster|emergency|biodiversity|climate)\b)"
+    r"(?:[\w&,/-]+\s+){0,6}?consultan(?:t|cy|ts)\b|\blocal\s+(?:consultant|consultancy)\b|"
+    r"^\s*national\s+(?:operations|administrative|admin|programme|program|project|finance|logistics|communications?)\s+"
+    r"(?:assistant|associate|officer|clerk)\b")
+NOT_FOR_NATIONALS = re.compile(r"(?i)\bnon[\s-]+[\w'-]+\s+nationals?\b|\bnot\s+(?:open\s+)?(?:to|for)\s+[\w\s'-]{0,30}?nationals?\b")
 JPO = re.compile(r"(?i)\bJPO\b|junior professional officer|\bassociate expert\b")
 # a stated restriction that a Chinese national meets: nationals of the organization's member states, where
 # China is one (all but NON_CHINA_MEMBER and groups China is not in), "not a national of the duty station's
@@ -190,7 +206,10 @@ NON_CHINA_MEMBER = {"OECD", "CEB", "BSTDB", "EIB", "IsDB", "Afreximbank", "OPEC 
                     "EMBL", "OSCE", "NATO", "EU"}
 NON_CHINA_GROUP = re.compile(r"(?i)OECD|CEB|BSTDB|欧盟|欧洲|\bEU\b|CSME|CARICOM|加勒比共同体|东盟|ASEAN|非盟|非洲联盟|"
                              r"伊斯兰|阿拉伯|海湾|GCC|英联邦|Commonwealth")
-NOT_NATIONAL_OF = re.compile(r"不得为|不能为|不得是|不能是|非(任职|工作|所在|驻在)|仅限非")
+NOT_NATIONAL_OF = re.compile(r"不得为|不能为|不得是|不能是|非(任职|工作|所在|驻在|派驻)|仅限非|须非|必须非|应非|non-?national|not\s+(?:be\s+)?a\s+national")
+# a stated restriction that also lets holders of a work permit apply is a right-to-work requirement, not a
+# nationality restriction ("仅限加拿大公民（及永久居民、持工作许可者）"; 2026-12-31 audit)
+WORK_PERMIT = re.compile(r"(?i)工作许可|工作签证|有权在[^；;。]{0,12}工作|work\s+(?:permit|authori[sz]ation|visa)|right\s+to\s+work")
 INTERNATIONAL_ONLY = re.compile(r"国际人员|国际招聘|国际候选人")
 # open only to the organization's own staff: UNDP's tiers (Tier 0 UNDP staff, 1 UN staff, 2 …; 3 = everyone
 # else; the user's rule of 2026-12-28: tiers 0-2 only go) and "internal candidates / affected staff only"
@@ -227,6 +246,8 @@ def other_language_required(lang_req: str, location: str = "") -> bool:
         return bool(LANG_OK.search(alt) or LANG_OPEN.search(alt) or (local_ok and LOCAL.search(alt)))
 
     def needs(group, one_of):
+        if LANG_OPEN.search(group) and SEVERAL.search(group) and not ONE_OF.search(group):  # interpreters: "其他两种或以上联合国正式语言"
+            return True
         if one_of or ONE_OF.search(group):
             return not any(ok(a) for a in re.split(r"[、，,或和/]|及", group))
         group = group.replace("和/或", "或").replace("及/或", "或")
@@ -320,6 +341,7 @@ def _clauses(text: str) -> list:
 def _min_years(text: str, extra_ok: bool):
     paths, further = [], None  # paths: (years, doctorate-only path)
     clauses = _clauses(text)
+    graded = bool(re.match(r"\s*分级", text))  # "分级：2–4 年；1–4 年；至少 5 年": one path per grade of a roster
     # the first clause is a separate requirement when a later clause, not starting with 或, gives the path of an
     # advanced degree: "3 年以上构建 ML 模型经验；硕士需 6 年以上应用研究经验" -> 6
     first = _numbers(clauses[0], extra_ok) if clauses else []
@@ -328,7 +350,7 @@ def _min_years(text: str, extra_ok: bool):
         for c in clauses[1:])
     for i, clause in enumerate(clauses):
         alt = bool(re.match(r"\s*或", clause))
-        path = ((i == 0 and not demote) or alt or bool(PATH.search(clause))) and not (i and FURTHER_START.search(clause))
+        path = ((i == 0 and not demote) or alt or graded or bool(PATH.search(clause))) and not (i and FURTHER_START.search(clause))
         if SOFT_NOTE.search(clause) or PREF_START.search(clause) or (not path and SOFT_ITEM.search(clause)):
             continue  # a preference, not a requirement
         alts = [b for a in _alternatives(clause) for b in DEGREE_LIST.split(a) if b.strip(" ，,、")]
@@ -348,7 +370,8 @@ def _min_years(text: str, extra_ok: bool):
     if not paths:
         return further
     base = min([n for n, phd in paths if not phd] or [n for n, _ in paths])  # a doctorate-only path lowers nothing
-    cut = [c for c in (float(m[2]) for m in REDUCE.findall(text)) if c < base]  # not "学位可替代为 11 年经验"
+    cut = [c for c in [float(m[2]) for m in REDUCE.findall(text)] + [float(m) for m in STUDY_REDUCE.findall(text)]
+           if c < base]  # not "学位可替代为 11 年经验"; "有学士学位者减 2 年（5 年）" states the result, 5
     if cut:
         base = max(0.0, base - max(cut))
     return base if further is None else max(base, further)
@@ -447,7 +470,9 @@ def nationals_only(j: dict) -> bool:
     stated = j.get("nationality") or ""
     if stated and not re.search(r"中国|中华人民共和国", stated):
         place = " ".join((j.get("location") or "", title))
-        if NOT_NATIONAL_OF.search(stated) or INTERNATIONAL_ONLY.search(stated):
+        if WORK_PERMIT.search(stated) and not re.search(r"并须|并需|且须|且需|同时须|同时需|必须同时", stated):
+            ok = True
+        elif NOT_NATIONAL_OF.search(stated) or INTERNATIONAL_ONLY.search(stated):
             ok = not CHINA.search(place)
         elif MEMBER.search(stated):
             ok = j.get("org") not in NON_CHINA_MEMBER and not NON_CHINA_GROUP.search(stated)
@@ -455,7 +480,9 @@ def nationals_only(j: dict) -> bool:
             ok = False
         if not ok:
             return True
-    national = NATIONAL_GRADE.search(grade) or NATIONAL_GRADE_IN_TITLE.search(title) or NATIONAL_TITLE.search(title)
+    plain = NOT_FOR_NATIONALS.sub(" ", title)  # "(Open to non-Afghan nationals)" opens a post, it doesn't restrict it
+    national = (NATIONAL_GRADE.search(grade) or NATIONAL_GRADE_IN_TITLE.search(title) or NATIONAL_TITLE.search(plain)
+                or NATIONAL_TITLE_MORE.search(plain))
     return bool(national) and not CHINA.search(" ".join((j.get("location") or "", title, j.get("unit") or "")))
 
 
