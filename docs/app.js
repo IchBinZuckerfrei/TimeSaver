@@ -8,7 +8,7 @@ const ORG_ZH = {
   "ITU": "国际电信联盟", "UNFCCC": "联合国气候变化框架公约秘书处", "UNEP": "联合国环境规划署",
   "UN-Habitat": "联合国人居署", "UNITAR": "联合国训练研究所", "IMO": "国际海事组织",
   "UNHCR": "联合国难民署", "UNICEF": "联合国儿童基金会", "WTO": "世界贸易组织",
-  "FAO": "联合国粮食及农业组织", "UNOPS": "联合国项目事务署", "IFAD": "国际农业发展基金",
+  "FAO": "联合国粮食及农业组织", "UNOPS": "联合国项目事务署", "UNV": "联合国志愿人员组织", "IFAD": "国际农业发展基金",
   "WIPO": "世界知识产权组织", "WMO": "世界气象组织", "UN Women": "联合国妇女署", "UNU": "联合国大学",
   "GGGI": "全球绿色增长研究所", "GCF": "绿色气候基金", "WEF": "世界经济论坛",
   "IMF": "国际货币基金组织", "OECD": "经济合作与发展组织", "ADB": "亚洲开发银行",
@@ -34,7 +34,7 @@ const ORG_ZH = {
 const GROUPS = [
   ["联合国秘书处及下属", ["UN Careers", "UNEP", "UN-Habitat", "UNFCCC", "UNITAR", "UNU", "UNRWA", "ITC",
     "UNICRI", "UNIDIR", "UNSSC"]],
-  ["联合国基金与计划署", ["UNDP", "UN Women", "UNFPA", "UNOPS", "UNICEF", "UNHCR", "WFP", "UNAIDS", "UNICC"]],
+  ["联合国基金与计划署", ["UNDP", "UN Women", "UNFPA", "UNOPS", "UNICEF", "UNHCR", "WFP", "UNAIDS", "UNICC", "UNV"]],
   ["联合国专门机构及相关组织", ["UNESCO", "ILO", "ITCILO", "UNIDO", "IAEA", "CTBTO", "OPCW", "IOM", "WHO", "PAHO",
     "IARC", "FAO", "IFAD", "ITU", "WMO", "WIPO", "IMO", "ICAO", "UPU"]],
   ["开发银行与经济组织", ["IMF", "OECD", "WTO", "ADB", "AIIB", "IDB", "EBRD", "EIB", "CEB", "IsDB", "CDB", "BSTDB",

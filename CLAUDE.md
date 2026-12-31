@@ -6,7 +6,7 @@ Sources: one module per organization in `scraper/sources/` (`ORG` + `fetch()`, o
 `describe(job)`; shared adapters in `scraper/common.py`); `python3 -m scraper.run who unicef` tests a
 few modules without writing files. Postings the user finds outside those career sites (e.g. a call on
 an organization's own page) go by hand into `scraper/extra.json`. Left out (`run.wanted`, the user's
-rules): drivers, security guards and other manual labour (carpenters, labourers, cleaners, cooks, trades; 2026-12-29), UN DESA, UNESCO, UNDP, CTBTO and UNFPA internships (`run.NO_INTERNS`), internships based in Beijing, postings based only in India (`aijobs/roles.india_only`,
+rules): drivers, security guards and other manual labour (carpenters, labourers, cleaners, cooks, trades; 2026-12-29), UN DESA, UNESCO, UNDP, CTBTO, UNFPA and WRI internships (`run.NO_INTERNS`; WRI 2026-12-31), internships based in Beijing, postings based only in India (`aijobs/roles.india_only`,
 shared by both tabs), UN P4 / P5 / D1 / D2 posts and ASG / USG (`run.senior_un`, `run.TOP_LEVEL`; a range like P3/P4 stays), UNDP's NB-1 band, posts open only to staff
 (`run.internal_only`: UNDP tiers 0-2, "internal / affected staff only") or to nationals of a country other
 than China (`run.nationals_only`: NO-A…D, NPSA, NPP, national consultants, "… nationals only", JPOs not
@@ -49,6 +49,9 @@ sources every hour (see below). UNICEF's WAF blocks the IP for
 ~15 min after a few requests (6 posting pages at one a minute), so `unicef.describe` reads posting
 pages 2 min apart, 15 a run, and raises `common.Later` once refused (details.py then holds the
 posting without counting a try).
+`scraper/sources/unv.py` reads UN Volunteers' public assignment search (app.unv.org JSON API), onsite
+assignments only (user's rule of 2026-12-31; online volunteering left out); national UNV assignments carry a
+"National UN Volunteer" grade, so `run.nationals_only` drops them away from China.
 `scraper/sources/un_careers.py` keeps careers.un.org postings of the secretariat departments and of UNFCCC,
 UNITAR and UNU (their own modules don't cover careers.un.org).
 Where an org states a closing date but no time, its module may set `DEADLINE_TZ` (the user's rules:
