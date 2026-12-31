@@ -113,7 +113,7 @@ SUPPORT = re.compile(
     r"talent (acquisition|partner|sourcing|coordinator|operations|lead|strategy|management|"
     r"marketplace)|head of talent|^talent$|strategic finance|"
     r"billing (manager|operations|specialist)|"
-    r"people|HRBP|HRIS|HR|human resources|total rewards|benefits|payroll|compensation|"
+    r"people|HRBP|HRIS|HR|MHLS|MyHR|human resources|total rewards|benefits|payroll|compensation|"
     r"learning (and|&) development|L&D|employee (relations|experience)|internal mobility|"
     r"global mobility (lead|manager|partner|specialist)|immigration (specialist|partner|manager|lead)|"
     r"accounting|accountant|accounts (payable|receivable)|tax|treasury|"
@@ -198,7 +198,10 @@ NAMED = re.compile(r"(?i)\bshipping specialists?\b|\bhelp ?line\b|"
                    # Cloud Platform and Migrations") and Amazon Connect applied-AI solutions architects
                    r"^(?=.*\b(?:engineering\s+(?:program|project)\s+manager|project\s+engineering\s+manager)\b)(?=.*\bfield\s+engineering\b)|"
                    r"\bdelivery consultant\b\s*[-–,]?\s*(?:mainframe\s+)?migrations?\b|"
-                   r"\bapplied ai solutions architect\b.*\bamazon connect\b")
+                   r"\bapplied ai solutions architect\b.*\bamazon connect\b|"
+                   # 2026-12-31: Apple's AIML residency on the Apple Foundation Model team ("AIML Resident - Apple
+                   # Foundation Model (AFM)"); the other AIML residencies stay
+                   r"\baiml resident\b.*\b(?:apple foundation models?|AFM)\b")
 # occupational health and safety (EHS / WHS / HSE; user's rule of 2026-12-29: "不要 EHS Specialist"); lawyers who
 # advise on it stay, and so do AI safety, trust & safety, product / aviation / robotics safety
 EHS = re.compile(r"(?-i:\b(?:EHS|HSE|EH&S|WHS|HSSE)\b)|(?i:\benvironment(?:al)?,?\s+health,?\s*(?:&|and)\s*safety\b|"
@@ -240,8 +243,20 @@ FLOOR_MANAGER = re.compile(
     r"\boperations\s+(?:shift\s+manager|manager\b.*\bshift)\b))")
 
 
+# ... and the operations managers over them (2026-12-31, "Operations Manager - Commerce City, CO": the same JD a level
+# up, leading area managers and hourly associates through the shifts of a site; senior, transportation, ICQA, RSR,
+# MBA Pathways and German Betriebsleiter included). Operations managers of data centres, the NOC, marketing, sales,
+# trade compliance, partners, research and strategy have other JDs and stay.
+SITE_OPS_MANAGER = re.compile(
+    r"(?i)^(?!.*(?:data\s*cent|marketing|sales|\btrade\b|partner|research|strategy|support\s+engineering|\bNOC\b|"
+    r"network\s+operations|\bleo\b|\bEU\s+quality\b|\bAWS\b|financ|\bprogram\s+manager|product|vendor|seller|"
+    r"\bretail\b|content|customer|security|compliance))"
+    r"(?=.*(?:\boperations\s+manager\b|\bbetriebsleiter))")
+
+
 def floor_manager(org: str, j: dict) -> bool:
-    return org == "Amazon" and bool(FLOOR_MANAGER.search(j.get("title") or ""))
+    title = j.get("title") or ""
+    return org == "Amazon" and bool(FLOOR_MANAGER.search(title) or SITE_OPS_MANAGER.search(title))
 
 
 # store staff (the user's rule of 2026-12-28, "SA-Genius Admin", "TR - Specialist"): every Apple Retail
@@ -474,7 +489,7 @@ def select(org: str, jobs: list) -> list:
                 or NAMED.search(j["title"]) or PHYSICAL.search(j["title"]) or DC_TECH.search(j["title"]) \
                 or floor_manager(org, j) or store_staff(org, j) \
                 or EHS.search(j["title"]) and not COUNSEL.search(j["title"]):
-            # EOIs / talent pools (also for boards without roles()); postdocs; cleared roles; pharmacists; named roles; manual labour; data-centre technicians; Amazon floor managers; store staff
+            # EOIs / talent pools (also for boards without roles()); postdocs; cleared roles; pharmacists; named roles; manual labour; data-centre technicians; Amazon floor / site operations managers; store staff
             continue
         j["track"] = track(j["title"])
         j["kind"] = "program" if PROGRAM.search(kind) else ""

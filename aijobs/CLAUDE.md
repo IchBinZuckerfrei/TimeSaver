@@ -50,7 +50,7 @@ architects, delivery consultants; Engineering Project / Program Managers stay as
 2026-12-27 research, ML and applied-AI engineers go too;
 "Member of Technical Staff, Post-Training" is judged by its specialty like "Post-Training
 Engineer", `roles.as_engineer()`, and a bare "Member of Technical Staff" is engineering),
-corporate support functions (finance, HR and people teams, recruiting, real estate incl. Amazon's Global Realty, …) and hardware (manufacturing
+corporate support functions (finance, HR and people teams incl. Amazon's MHLS (MyHR live support) advisors, recruiting, real estate incl. Amazon's Global Realty, …) and hardware (manufacturing
 as the customers' industry in a sales / solutions / marketing title is not hardware).
 User's rules: machine-learning and algorithm engineers (2026-12-23, `roles.ML_ENGINEER`), then
 算法专家, 算法研究员 (`roles.ZH_ML_ENGINEER`, checked before the other-role names), research engineers
@@ -86,13 +86,13 @@ nationality other than Chinese (`nationality`), a language other than English, C
 (`lang_req`), or is written in one (`posting_lang`, else the title: Japanese, Spanish, Portuguese, …; user's
 rules of 2026-12-28, as on 国际组织); `roles.select()` drops postdoc titles, titles naming a U.S. security
 clearance (TS/SCI, Top Secret, Microsoft's "CTJ"), pharmacists, roles the user named (`roles.NAMED`: "Shipping
-Specialist", "Shipping and Freight Coordinator", "Shipping & Receiving", Apple's IS&T "HelpLine", fiber network build-out, customs (brokerage) specialists; 2026-12-29; Amazon's Denied Party Screening risk specialists and its loss-prevention specialists / experts but not their managers, AMXL / XLDS / XLFC area managers, Amazon's operations field-engineering project / program managers, migration delivery consultants and Amazon Connect applied-AI solutions architects, 2026-12-31), occupational health and
+Specialist", "Shipping and Freight Coordinator", "Shipping & Receiving", Apple's IS&T "HelpLine", fiber network build-out, customs (brokerage) specialists; 2026-12-29; Amazon's Denied Party Screening risk specialists and its loss-prevention specialists / experts but not their managers, AMXL / XLDS / XLFC area managers, Amazon's operations field-engineering project / program managers, migration delivery consultants, Amazon Connect applied-AI solutions architects and Apple's AFM AIML residency (the other AIML residencies stay), 2026-12-31), occupational health and
 safety (`roles.EHS`: EHS / WHS / HSE, Health & Safety, Arbeitssicherheit; counsel stays; 2026-12-29), manual labour (`roles.PHYSICAL`, user's rule of
 2026-12-29: warehouse / fulfilment floor, forklift, material handlers, logistics technicians, food service, cleaning,
 building trades, machine shop, maintenance trades such as Amazon's Mechatronics & Robotics Tech, drivers, data-centre
 material associates), on-site data-centre technicians (`roles.DC_TECH`, user's rule of 2026-12-29: server / network /
 facilities / controls technicians, installers, Apple's facilities operations-centre operators, their trainees and
-hiring events; data-centre managers, engineers, trainers, programme managers and ByteDance's IDC specialists stay), Amazon's warehouse / delivery-station floor managers (`roles.floor_manager()`, user's rule of 2026-12-31: Area / Shift Managers, Schichtleiter, Bereichsleiter whose JD leads hourly associates through a shift; maintenance (RME), data-centre, commissioning, DCCM, physical-security, NOC, volume-planning and Nexus managers stay, and Operations Managers were not touched) and store staff (`roles.store_staff()`: every
+hiring events; data-centre managers, engineers, trainers, programme managers and ByteDance's IDC specialists stay), Amazon's warehouse / delivery-station floor managers (`roles.floor_manager()`, user's rule of 2026-12-31: Area / Shift Managers, Schichtleiter, Bereichsleiter whose JD leads hourly associates through a shift, and the site Operations Managers over them (incl. Sr. / Transportation / ICQA / MBA Pathways, Betriebsleiter); maintenance (RME), data-centre, commissioning, DCCM, physical-security, NOC, volume-planning and Nexus managers stay, and so do operations managers of marketing, sales, trade compliance, partners, research and strategy) and store staff (`roles.store_staff()`: every
 Apple Retail store role, "Store Advisor", Apple's "Community Specialist, Channel Retail", Amazon's "Retail Lead Associate", store clerks). Postings that require **5+ years** of
 experience are left out the same way (user's rules: 8+ on 2026-12-27, 5+ on 2026-12-28, `aijobs.run.MAX_YOE`;
 国际组织 drops 5+ too; `scraper.run.min_years` on `yoe`, the reading 国际组织 uses). Deadlines: most tech boards state none;
