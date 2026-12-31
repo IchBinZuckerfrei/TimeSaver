@@ -83929,33 +83929,6 @@
    "posting_lang": "英语"
   },
   {
-   "id": "Apple:200700486",
-   "org": "Apple",
-   "title": "AIML Resident - Personal Intelligence & Experiences",
-   "url": "https://jobs.apple.com/en-us/details/200700486/aiml-resident-personal-intelligence-experiences?team=MLAI",
-   "location": "Zurich",
-   "grade": "",
-   "unit": "Machine Learning and AI",
-   "posted": "2026-12-16",
-   "deadline": "2027-01-31",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "program",
-   "regions": [
-    "europe"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-28T04:32:42Z",
-   "title_zh": "AIML见习研究员 - 个人智能与体验",
-   "yoe": "",
-   "summary": "探索核心机器学习技术，直接影响 iOS 和 macOS 下一代智能功能，如草图引导图像生成和文字渲染。 对多模态基础模型进行后训练与适配，使其更好地理解和生成草图、版式、文字及用户交互等细粒度视觉内容。",
-   "no_jd": false,
-   "degree": "STEM 领域研究生学位，或同等软件工程行业经验（必需）",
-   "lang_req": "",
-   "nationality": "",
-   "posting_lang": "英语"
-  },
-  {
    "id": "Apple:200700501",
    "org": "Apple",
    "title": "Solutions Manager, Apple Store Online Operations",

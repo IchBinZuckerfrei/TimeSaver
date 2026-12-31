@@ -56,7 +56,7 @@ UNHCR → Geneva, AIIB → Beijing, EBRD → London; a dict maps units: CGIAR's 
 
 The site's second tab, 「Private Sector」 (all roles at big tech, AI labs and the other watch-list
 companies; no engineering roles but customer-facing ones, no HR), is `aijobs/` → `docs/ai/`; see `aijobs/CLAUDE.md`
-(also for 「处理 AI 新岗位」). `scraper/daily.py` runs it via `aijobs.daily.update()` after its own
+(also for 「处理 Private Sector 新岗位」). `scraper/daily.py` runs it via `aijobs.daily.update()` after its own
 commit.
 
 The third tab, 「知识库」 (`docs/kb/`), is the user's AI-safety knowledge base, written by hand and not

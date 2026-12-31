@@ -86,7 +86,7 @@ nationality other than Chinese (`nationality`), a language other than English, C
 (`lang_req`), or is written in one (`posting_lang`, else the title: Japanese, Spanish, Portuguese, …; user's
 rules of 2026-12-28, as on 国际组织); `roles.select()` drops postdoc titles, titles naming a U.S. security
 clearance (TS/SCI, Top Secret, Microsoft's "CTJ"), pharmacists, roles the user named (`roles.NAMED`: "Shipping
-Specialist", "Shipping and Freight Coordinator", "Shipping & Receiving", Apple's IS&T "HelpLine", fiber network build-out, customs (brokerage) specialists; 2026-12-29; Amazon's Denied Party Screening risk specialists and its loss-prevention specialists / experts but not their managers, AMXL / XLDS / XLFC area managers, Amazon's operations field-engineering project / program managers, migration delivery consultants, Amazon Connect applied-AI solutions architects and Apple's AFM AIML residency (the other AIML residencies stay), Amazon Books' seasonal risk-management coordinators, 2026-12-31), occupational health and
+Specialist", "Shipping and Freight Coordinator", "Shipping & Receiving", Apple's IS&T "HelpLine", fiber network build-out, customs (brokerage) specialists; 2026-12-29; Amazon's Denied Party Screening risk specialists and its loss-prevention specialists / experts but not their managers, AMXL / XLDS / XLFC area managers, Amazon's operations field-engineering project / program managers, migration delivery consultants, Amazon Connect applied-AI solutions architects and Apple's AFM and Personal Intelligence & Experiences AIML residencies (the other AIML residencies stay), Amazon Books' seasonal risk-management coordinators, 2026-12-31), occupational health and
 safety (`roles.EHS`: EHS / WHS / HSE, Health & Safety, Arbeitssicherheit; counsel stays; 2026-12-29), manual labour (`roles.PHYSICAL`, user's rule of
 2026-12-29: warehouse / fulfilment floor, forklift, material handlers, logistics technicians, food service, cleaning,
 building trades, machine shop, maintenance trades such as Amazon's Mechatronics & Robotics Tech, drivers, data-centre
@@ -122,7 +122,9 @@ scrape (child process, killed after 45 min) → Claude extras → health alerts 
 `docs/ai/data/{jobs,details,zh}.json`. `python3 -m aijobs.daily` does the same by hand under the
 shared `.cache/daily.lock` (never pushes).
 
-## 「处理 AI 新岗位」 (manual fallback)
+## 「处理 Private Sector 新岗位」 (manual fallback)
+
+The phrase was 「处理 AI 新岗位」 until 2026-12-31 (user's wish); the site's reminder button copies the new one.
 
 `python3 -m aijobs.pending export` → write `.cache/pending-ai/out_NN.json`
 (`{id: {yoe, summary, location, deadline, salary, degree}}`, rules as in `aijobs/details.PROMPT`)

@@ -199,9 +199,9 @@ NAMED = re.compile(r"(?i)\bshipping specialists?\b|\bhelp ?line\b|"
                    r"^(?=.*\b(?:engineering\s+(?:program|project)\s+manager|project\s+engineering\s+manager)\b)(?=.*\bfield\s+engineering\b)|"
                    r"\bdelivery consultant\b\s*[-–,]?\s*(?:mainframe\s+)?migrations?\b|"
                    r"\bapplied ai solutions architect\b.*\bamazon connect\b|"
-                   # 2026-12-31: Apple's AIML residency on the Apple Foundation Model team ("AIML Resident - Apple
-                   # Foundation Model (AFM)"); the other AIML residencies stay
-                   r"\baiml resident\b.*\b(?:apple foundation models?|AFM)\b|"
+                   # 2026-12-31: Apple's AIML residencies on the Apple Foundation Model team ("AIML Resident - Apple
+                   # Foundation Model (AFM)") and Personal Intelligence & Experiences; the other AIML residencies stay
+                   r"\baiml resident\b.*\b(?:apple foundation models?|AFM|personal intelligence)\b|"
                    # 2026-12-31: Amazon Books' seasonal risk-management coordinators ("Risk Management Coordinator
                    # Seasonal, Books Risk Management [A]", Costa Rica)
                    r"\bbooks risk management\b")

@@ -573,8 +573,8 @@ function showTodo() {
   $("todo").hidden = !n;
   $("todo-n").textContent = num(n);
   $("todo-cmd").onclick = async () => {
-    try { await navigator.clipboard.writeText("处理 AI 新岗位"); toast("已复制：处理 AI 新岗位"); }
-    catch { toast("复制失败，请手动输入：处理 AI 新岗位"); }
+    try { await navigator.clipboard.writeText("处理 Private Sector 新岗位"); toast("已复制：处理 Private Sector 新岗位"); }
+    catch { toast("复制失败，请手动输入：处理 Private Sector 新岗位"); }
   };
 }
 
