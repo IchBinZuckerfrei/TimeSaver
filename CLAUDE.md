@@ -49,6 +49,7 @@ sources every hour (see below). UNICEF's WAF blocks the IP for
 ~15 min after a few requests (6 posting pages at one a minute), so `unicef.describe` reads posting
 pages 2 min apart, 15 a run, and raises `common.Later` once refused (details.py then holds the
 posting without counting a try).
+CEPI is not read (its module was removed on 2026-12-31, the user's wish: 「不要CEPI任何岗位」).
 `scraper/sources/unv.py` reads UN Volunteers' public assignment search (app.unv.org JSON API), onsite
 assignments only (user's rule of 2026-12-31; online volunteering left out); national UNV assignments carry a
 "National UN Volunteer" grade, so `run.nationals_only` drops them away from China.
