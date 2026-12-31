@@ -15,7 +15,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from aijobs import details, roles, sources, translate
+from aijobs import depth, details, roles, sources, translate
 from scraper.run import foreign_posting, min_years, other_language_required, title_language
 
 MAX_YOE = 5  # postings requiring 5+ years of experience go (user's rules: 8 on 2026-12-27, 5 on 2026-12-28)
@@ -26,7 +26,8 @@ RETRY_PAUSE = 90  # seconds
 def excluded(j: dict) -> str:
     """Why a posting Claude has read is left out ('' = kept), by the user's rules: a PhD (or postdoc)
     required, MAX_YOE+ years required, a nationality other than Chinese required, or a language other
-    than English, Chinese and German required or the JD written in one (as on 国际组织)."""
+    than English, Chinese and German required or the JD written in one (as on 国际组织), or a research role
+    whose core work is technical (depth.py)."""
     if roles.phd_required(j.get("degree", "")):
         return "phd"
     if (min_years(j.get("yoe") or "") or 0) >= MAX_YOE:
@@ -37,6 +38,8 @@ def excluded(j: dict) -> str:
     if other_language_required(j.get("lang_req") or "", j.get("location") or "") or foreign_posting(j) \
             or title_language(j.get("title") or ""):
         return "language"
+    if j.get("track") == "research" and j.get("depth") == "technical":
+        return "technical"  # algorithm / model-training / lab research (depth.py; user's rule of 2026-12-31)
     return ""
 DATA = Path(__file__).resolve().parent.parent / "docs" / "ai" / "data" / "jobs.json"
 # Postings closed longer than this are removed from the data (user's rule), so jobs.json and the
@@ -148,6 +151,11 @@ def main(argv, only=None):
     for j in todo:
         j["title_zh"] = zh.get(j["title"], "")
         details.merge(j, extra.get(j["id"], {}))
+    # research postings: technical or general, from title and summary (depth.py; user's rule of 2026-12-31)
+    kinds = depth.update(todo, prune=not only)
+    for j in jobs:
+        if kinds.get(j["id"]):
+            j["depth"] = kinds[j["id"]]
     # postings whose JD requires a PhD are left out (the caches above keep them, so they are not read
     # again); a posting not read yet stays until its degree requirement is known
     closed += sum(1 for j in jobs if closed_long_ago(j, t))
@@ -155,7 +163,7 @@ def main(argv, only=None):
     # nor those the user's rules leave out by what the JD says (excluded())
     why = {j["id"]: excluded(j) for j in jobs}
     phd = [j for j in jobs if why[j["id"]] == "phd"]
-    out = {r: sum(1 for v in why.values() if v == r) for r in ("phd", "years", "nationality", "language")}
+    out = {r: sum(1 for v in why.values() if v == r) for r in ("phd", "years", "nationality", "language", "technical")}
     jobs = [j for j in jobs if not why[j["id"]]]
     for org, s in status.items():
         if not only or org in back:  # the others keep their counts

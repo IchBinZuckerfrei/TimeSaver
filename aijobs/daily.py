@@ -24,7 +24,7 @@ from scraper import llm
 from scraper.daily import LOCK, git, must, notify, problems
 
 REPO = Path(__file__).resolve().parent.parent
-FILES = ["docs/ai/data/jobs.json", "docs/ai/data/details.json", "docs/ai/data/zh.json"]
+FILES = ["docs/ai/data/jobs.json", "docs/ai/data/details.json", "docs/ai/data/zh.json", "docs/ai/data/depth.json"]
 ALERTED = REPO / ".cache" / "alerted-ai.json"  # problems already notified, so each is shown once
 TIME_LIMIT = 45 * 60  # seconds
 

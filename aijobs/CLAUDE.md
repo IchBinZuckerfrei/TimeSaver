@@ -101,6 +101,15 @@ data (user's rule, `run.CLOSED_KEEP`; boards often leave them up), before Claude
 the board gives the deadline; within those 7 days the site hides them. Marked and starred jobs
 keep their snapshot in the browser.
 
+**Technical research** (user's rule of 2026-12-31: 「太 technical 的我做不了，比如算法，但是 general research
+还可以」): research-track postings (`roles.track`) are classified once by `aijobs/depth.py` from title and summary
+(Claude, no JD re-read; cache `docs/ai/data/depth.json`, `technical` / `general`), and `run.excluded()` leaves out
+the technical ones (algorithms, model training / post-training / RL, generative or multimodal models, ML systems,
+robotics, optimization models in code, vulnerability research, lab or computational natural science; the labs'
+alignment / safety researchers too). General research stays: policy, social-science / economics impact, user / UX,
+market and industry research, forecasting and strategy, evaluation / benchmark design, research operations. A user's
+「不要 X」 for a posting is judged by its JD's core function, not by the title (user's rule of 2026-12-31).
+
 ## Claude extras
 
 `aijobs/details.py` writes `yoe`, two-sentence Chinese `summary`, `degree` (Chinese, required vs.
