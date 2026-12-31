@@ -1541,62 +1541,6 @@
  },
  "jobs": [
   {
-   "id": "Apollo Research:8c19d363-a4b1-4207-b5de-24d2d2267c64",
-   "org": "Apollo Research",
-   "title": "AI Security Researcher",
-   "url": "https://jobs.lever.co/apolloresearch/8c19d363-a4b1-4207-b5de-24d2d2267c64",
-   "location": "London & San Francisco",
-   "grade": "Full-time",
-   "unit": "Infrastructure & Security",
-   "posted": "2026-08-28",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "research",
-   "kind": "",
-   "regions": [
-    "us",
-    "europe"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-31T08:14:12Z",
-   "title_zh": "AI 安全研究员",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": "",
-   "lang_req": "",
-   "nationality": "",
-   "posting_lang": ""
-  },
-  {
-   "id": "Apollo Research:008a594d-0b50-4f15-be9d-ad0a44767cb3",
-   "org": "Apollo Research",
-   "title": "Founding Account Executive (Product - Watcher)",
-   "url": "https://jobs.lever.co/apolloresearch/008a594d-0b50-4f15-be9d-ad0a44767cb3",
-   "location": "London & San Francisco",
-   "grade": "Full-time",
-   "unit": "Monitoring & Product",
-   "posted": "2026-10-23",
-   "deadline": "",
-   "deadline_at": "",
-   "track": "product",
-   "kind": "",
-   "regions": [
-    "us",
-    "europe"
-   ],
-   "salary": "",
-   "first_seen": "2026-12-31T08:14:12Z",
-   "title_zh": "创始客户主管（产品 - Watcher）",
-   "yoe": "",
-   "summary": "",
-   "no_jd": false,
-   "degree": "",
-   "lang_req": "",
-   "nationality": "",
-   "posting_lang": ""
-  },
-  {
    "id": "Apollo Research:7800a936-b216-4fcc-92f2-b6e496302b26",
    "org": "Apollo Research",
    "title": "Lead Research Scientist/Engineer (Embedded Evaluations)",
@@ -1613,16 +1557,16 @@
     "us",
     "europe"
    ],
-   "salary": "",
+   "salary": "$350,000–$590,000/年（可领衔项目的专家；资深个人贡献者 $245,000–$405,000；伦敦分别为 £230,000–£395,000 和 £160,000–£270,000）",
    "first_seen": "2026-12-31T08:14:12Z",
    "title_zh": "首席研究科学家/工程师（嵌入式评测）",
    "yoe": "",
-   "summary": "",
+   "summary": "领导或参与对前沿 AI 实验室的嵌入式评测：驻场访谈、审查实验室证据并撰写评估报告，或作为应用研究团队制定评测手册、开发工具并支持驻场评估员。负责设定研究优先级、带领团队，并向实验室、政府等高层受众清晰呈现技术发现。",
    "no_jd": false,
-   "degree": "",
+   "degree": "不要求正式学历背景（欢迎自学者）",
    "lang_req": "",
    "nationality": "",
-   "posting_lang": ""
+   "posting_lang": "英语"
   },
   {
    "id": "Apollo Research:3e2b7ed0-ccc6-47f7-814b-43c9ce51888e",
@@ -1641,16 +1585,16 @@
     "us",
     "europe"
    ],
-   "salary": "",
+   "salary": "$141,000–$234,000/年（旧金山；伦敦 £94,000–£147,000）",
    "first_seen": "2026-12-31T08:14:12Z",
    "title_zh": "研究运营经理",
    "yoe": "",
-   "summary": "",
+   "summary": "作为研究团队与前沿 AI 实验室合作的日常运营对接人，把研究人员的想法写成合作提案、简报和演示，并推动合作从首次沟通到签约、启动和联合发表。同时负责利益冲突披露流程、研究研讨会和团队内部的规划与跟进。",
    "no_jd": false,
    "degree": "",
    "lang_req": "",
    "nationality": "",
-   "posting_lang": ""
+   "posting_lang": "英语"
   },
   {
    "id": "Apollo Research:470d35f7-1caf-4138-b549-95109f45c617",
@@ -1669,16 +1613,16 @@
     "us",
     "europe"
    ],
-   "salary": "",
+   "salary": "$350,000–$590,000/年（可领衔项目的专家；资深个人贡献者 $245,000–$405,000；伦敦分别为 £230,000–£395,000 和 £160,000–£270,000）",
    "first_seen": "2026-12-31T08:14:12Z",
    "title_zh": "研究科学家/工程师（基础研究）",
    "yoe": "",
-   "summary": "",
+   "summary": "开展关于 AI 谋划（scheming）的基础研究，研究导致奖励追求、评估意识和错位偏好的强化学习动态，设计并训练模型生物。建立预测谋划风险随模型规模演变的经验基础，并开发可扩展的新型评测方法。",
    "no_jd": false,
-   "degree": "",
+   "degree": "不要求正式学历背景或行业经验（欢迎自学者）",
    "lang_req": "",
    "nationality": "",
-   "posting_lang": ""
+   "posting_lang": "英语"
   },
   {
    "id": "Apollo Research:1f25075a-e4e3-4975-a970-0869fe70b909",
@@ -1697,16 +1641,16 @@
     "us",
     "europe"
    ],
-   "salary": "",
+   "salary": "$204,000–$385,000/年（旧金山；伦敦 £136,000–£258,000）",
    "first_seen": "2026-12-31T08:14:12Z",
    "title_zh": "研究科学家/工程师，AI 监控",
    "yoe": "",
-   "summary": "",
+   "summary": "在红队或蓝队从事 AI 监控研究：设计攻击策略和控制环境测试监控器能否发现编码智能体的有害行为，或设计、训练和评估 Watcher 中监控智能体行为的模型。负责设计和运行实验、搭建工具与数据集，并发表研究成果。",
    "no_jd": false,
    "degree": "",
    "lang_req": "",
    "nationality": "",
-   "posting_lang": ""
+   "posting_lang": "英语"
   },
   {
    "id": "GovAI:eir",
