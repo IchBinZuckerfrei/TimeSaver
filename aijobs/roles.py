@@ -201,7 +201,10 @@ NAMED = re.compile(r"(?i)\bshipping specialists?\b|\bhelp ?line\b|"
                    r"\bapplied ai solutions architect\b.*\bamazon connect\b|"
                    # 2026-12-31: Apple's AIML residency on the Apple Foundation Model team ("AIML Resident - Apple
                    # Foundation Model (AFM)"); the other AIML residencies stay
-                   r"\baiml resident\b.*\b(?:apple foundation models?|AFM)\b")
+                   r"\baiml resident\b.*\b(?:apple foundation models?|AFM)\b|"
+                   # 2026-12-31: Amazon Books' seasonal risk-management coordinators ("Risk Management Coordinator
+                   # Seasonal, Books Risk Management [A]", Costa Rica)
+                   r"\bbooks risk management\b")
 # occupational health and safety (EHS / WHS / HSE; user's rule of 2026-12-29: "不要 EHS Specialist"); lawyers who
 # advise on it stay, and so do AI safety, trust & safety, product / aviation / robotics safety
 EHS = re.compile(r"(?-i:\b(?:EHS|HSE|EH&S|WHS|HSSE)\b)|(?i:\benvironment(?:al)?,?\s+health,?\s*(?:&|and)\s*safety\b|"
