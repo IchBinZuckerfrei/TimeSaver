@@ -27,7 +27,7 @@ const ORG_ZH = {
   "GEF": "全球环境基金", "IRENA": "国际可再生能源署", "ISA": "国际太阳能联盟", "IUCN": "世界自然保护联盟",
   "WRI": "世界资源研究所", "RMI": "落基山研究所", "IIASA": "国际应用系统分析研究所", "CPI": "气候政策倡议",
   "GovAI": "AI 治理中心", "METR": "METR（AI 能力评估）",
-  "Apollo Research": "Apollo Research（AI 安全）", "UK AISI": "英国 AI 安全研究所",
+  "Apollo Research": "Apollo Research（AI 安全）",
 };
 const GROUPS = [
   ["联合国秘书处及下属", ["UN Careers", "UNEP", "UN-Habitat", "UNFCCC", "UNITAR", "UNU", "UNRWA", "ITC",
@@ -39,7 +39,7 @@ const GROUPS = [
     "Afreximbank", "OPEC Fund", "BIS", "NDB", "AfDB"]],
   ["全球卫生与农业", ["Gavi", "Global Fund", "CGIAR"]],
   ["气候、能源与环境", ["GCF", "GGGI", "GEF", "IRENA", "ISA", "IUCN", "WRI", "RMI", "IIASA", "CPI"]],
-  ["AI 安全与治理", ["MIT AI Risk", "GovAI", "METR", "Apollo Research", "UK AISI"]],
+  ["AI 安全与治理", ["MIT AI Risk", "GovAI", "METR", "Apollo Research"]],
   ["智库、研究与企业", ["WEF", "Rystad Energy"]],
 ];
 const STATUS_ZH = { applied: "已申请", archived: "已归档" };

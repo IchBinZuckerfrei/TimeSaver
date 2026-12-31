@@ -50,7 +50,7 @@ sources every hour (see below). UNICEF's WAF blocks the IP for
 pages 2 min apart, 15 a run, and raises `common.Later` once refused (details.py then holds the
 posting without counting a try).
 CEPI is not read (its module was removed on 2026-12-31, the user's wish: 「不要CEPI任何岗位」).
-FAR.AI, Epoch AI, CAIS, Ember and ClimateWorks moved to the Private Sector tab (`aijobs/sources/`) on 2026-12-31, the user's wish.
+FAR.AI, Epoch AI, CAIS, UK AISI, Ember and ClimateWorks moved to the Private Sector tab (`aijobs/sources/`) on 2026-12-31, the user's wish.
 `scraper/sources/unv.py` reads UN Volunteers' public assignment search (app.unv.org JSON API), onsite
 assignments only (user's rule of 2026-12-31; online volunteering left out); national UNV assignments carry a
 "National UN Volunteer" grade, so `run.nationals_only` drops them away from China.

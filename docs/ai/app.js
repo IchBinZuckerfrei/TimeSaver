@@ -9,7 +9,7 @@ const ORG_ZH = {
   "EvolutionaryScale": "EvolutionaryScale（已并入 Biohub）", "Superhuman": "Superhuman（原 Grammarly）",
   "METR": "METR（Model Evaluation & Threat Research，非营利 AI 评测机构）",
   "FAR.AI": "FAR.AI（AI 安全研究非营利机构）",
-  "Epoch AI": "Epoch AI（AI 趋势研究机构）", "CAIS": "CAIS（Center for AI Safety，AI 安全中心）",
+  "Epoch AI": "Epoch AI（AI 趋势研究机构）", "CAIS": "CAIS（Center for AI Safety，AI 安全中心）", "UK AISI": "UK AISI（英国 AI 安全研究所）",
   "Ember": "Ember（能源智库）", "ClimateWorks": "ClimateWorks（气候工作基金会）",
   "Subquadratic": "Subquadratic（SubQ）", "Tripo AI": "Tripo AI（VAST）",
 };
@@ -38,7 +38,7 @@ const GROUPS = [
     "Simile", "Suno", "Surge AI", "Taste Labs", "Tessera Labs", "Together AI", "Tripo AI",
     "Typesafe", "Unconventional AI", "Wispr Flow"
   ]],
-  ["AI 安全研究", ["METR", "FAR.AI", "CAIS", "Epoch AI"]],
+  ["AI 安全研究", ["METR", "FAR.AI", "CAIS", "Epoch AI", "UK AISI"]],
   ["能源与气候", ["Ember", "ClimateWorks"]],
   ["科技大厂", ["Google", "Microsoft", "Amazon", "Apple", "ByteDance", "TikTok", "Tencent"]],
   ["其他科技公司", [

@@ -181,6 +181,15 @@
    "last_ok": "2026-12-30T12:14:12Z",
    "phd": 62
   },
+  "CAIS": {
+   "ok": true,
+   "error": null,
+   "count": 6,
+   "fetched": 7,
+   "checked": "2026-12-31T06:42:41Z",
+   "last_ok": "2026-12-31T06:42:41Z",
+   "phd": 0
+  },
   "Canva": {
    "ok": true,
    "error": null,
@@ -215,6 +224,15 @@
    "fetched": 230,
    "checked": "2026-12-30T12:14:12Z",
    "last_ok": "2026-12-30T12:14:12Z",
+   "phd": 0
+  },
+  "ClimateWorks": {
+   "ok": true,
+   "error": null,
+   "count": 1,
+   "fetched": 2,
+   "checked": "2026-12-31T06:42:41Z",
+   "last_ok": "2026-12-31T06:42:41Z",
    "phd": 0
   },
   "Cognition": {
@@ -352,6 +370,15 @@
    "last_ok": "2026-12-30T12:14:12Z",
    "phd": 1
   },
+  "Ember": {
+   "ok": true,
+   "error": null,
+   "count": 1,
+   "fetched": 1,
+   "checked": "2026-12-31T06:42:41Z",
+   "last_ok": "2026-12-31T06:42:41Z",
+   "phd": 0
+  },
   "Embo": {
    "ok": true,
    "error": null,
@@ -377,6 +404,15 @@
    "fetched": 6,
    "checked": "2026-12-30T12:14:12Z",
    "last_ok": "2026-12-30T12:14:12Z",
+   "phd": 0
+  },
+  "Epoch AI": {
+   "ok": true,
+   "error": null,
+   "count": 2,
+   "fetched": 3,
+   "checked": "2026-12-31T06:42:41Z",
+   "last_ok": "2026-12-31T06:42:41Z",
    "phd": 0
   },
   "Erebor": {
@@ -1405,44 +1441,73 @@
    "last_ok": "2026-12-30T12:14:12Z",
    "phd": 0
   },
-  "CAIS": {
-   "ok": true,
-   "error": null,
-   "count": 6,
-   "fetched": 7,
-   "checked": "2026-12-31T06:42:41Z",
-   "last_ok": "2026-12-31T06:42:41Z",
-   "phd": 0
-  },
-  "ClimateWorks": {
-   "ok": true,
-   "error": null,
-   "count": 1,
-   "fetched": 2,
-   "checked": "2026-12-31T06:42:41Z",
-   "last_ok": "2026-12-31T06:42:41Z",
-   "phd": 0
-  },
-  "Ember": {
-   "ok": true,
-   "error": null,
-   "count": 1,
-   "fetched": 1,
-   "checked": "2026-12-31T06:42:41Z",
-   "last_ok": "2026-12-31T06:42:41Z",
-   "phd": 0
-  },
-  "Epoch AI": {
+  "UK AISI": {
    "ok": true,
    "error": null,
    "count": 2,
-   "fetched": 3,
-   "checked": "2026-12-31T06:42:41Z",
-   "last_ok": "2026-12-31T06:42:41Z",
+   "fetched": 5,
+   "checked": "2026-12-31T06:43:48Z",
+   "last_ok": "2026-12-31T06:43:48Z",
    "phd": 0
   }
  },
  "jobs": [
+  {
+   "id": "UK AISI:5083001101",
+   "org": "UK AISI",
+   "title": "Research Scientist/Engineer - Pace of Progress",
+   "url": "https://job-boards.eu.greenhouse.io/aisi/jobs/5083001101",
+   "location": "London, UK",
+   "grade": "",
+   "unit": "Research Unit (General)",
+   "posted": "2026-12-17",
+   "deadline": "2027-01-17",
+   "deadline_at": "",
+   "track": "research",
+   "kind": "",
+   "regions": [
+    "europe"
+   ],
+   "salary": "£65,000–£145,000/年（基本工资加技术津贴，按级别分档）",
+   "first_seen": "2026-12-31T06:43:48Z",
+   "title_zh": "研究科学家/工程师 – 进展速度",
+   "yoe": "研究工程师方向：1 年以上专业 Python 编程经验（研究科学家方向未规定年限）",
+   "summary": "主要负责开发并检验衡量前沿 AI 能力进展速度的方法，包括将基准结果转化为可解释单位、跨基准聚合并量化不确定性，同时估计关键参数并量化 AI 研发自动化程度。研究科学家侧重统计与经济建模，研究工程师侧重基准数据管道与自动化，并负责构建能力进展仪表盘。",
+   "no_jd": false,
+   "degree": "经济学等领域博士或同等经验（研究科学家方向，必需）",
+   "lang_req": "",
+   "nationality": "",
+   "posting_lang": "英语",
+   "depth": "general"
+  },
+  {
+   "id": "UK AISI:5075306101",
+   "org": "UK AISI",
+   "title": "Research Scientist – Frontier AI Trajectories",
+   "url": "https://job-boards.eu.greenhouse.io/aisi/jobs/5075306101",
+   "location": "London, UK",
+   "grade": "",
+   "unit": "Research Unit (General)",
+   "posted": "2026-12-10",
+   "deadline": "2027-01-10",
+   "deadline_at": "",
+   "track": "research",
+   "kind": "",
+   "regions": [
+    "europe"
+   ],
+   "salary": "£65,000–£145,000/年（基本工资加技术津贴，按级别分档）",
+   "first_seen": "2026-12-31T06:43:48Z",
+   "title_zh": "研究科学家 – 前沿AI发展轨迹",
+   "yoe": "",
+   "summary": "主要负责构建 AISI 对前沿 AI 系统能力、其原因及未来变化方向的跨领域技术理解，并据此形成关于 AI 进展的关键判断。具体包括分析前沿模型测试的原始结果、批判性评估外部基准、研究技术驱动因素，并为政府决策提供经过校准的判断与评估方法改进建议。",
+   "no_jd": false,
+   "degree": "",
+   "lang_req": "",
+   "nationality": "",
+   "posting_lang": "英语",
+   "depth": "general"
+  },
   {
    "id": "CAIS:4480686009",
    "org": "CAIS",

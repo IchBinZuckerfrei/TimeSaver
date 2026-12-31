@@ -5,11 +5,12 @@ aisi.gov.uk/careers renders "Technical roles" in the browser from the Greenhouse
 descriptions and no deadlines. Below that, a Webflow list (.careers-card-wrapper) holds roles
 advertised on Civil Service Jobs: title, team, location and a one-paragraph summary. Civil
 Service Jobs answers scripted requests with a "real person" check, so those postings are never
-fetched; describe() returns the card summary instead. The many standing "Expression of
-Interest" postings are kept, marked standing (boards.standing)."""
+fetched; describe() returns the card summary instead. Moved here from the 国际组织 tab at the
+user's request (2026-12-31: 「UK AISI也是挪」); the many "Expression of Interest" postings go, as on every
+Private Sector board (boards.roles)."""
 import re
 
-from scraper.boards import greenhouse, standing
+from scraper.boards import greenhouse, roles
 from scraper.common import get, job, soup, text
 
 ORG = "UK AISI"
@@ -41,4 +42,4 @@ def describe(job):
 
 
 def fetch():
-    return standing(greenhouse(ORG, "aisi", tz="Europe/London") + _civil_service())
+    return roles(ORG, greenhouse(ORG, "aisi", tz="Europe/London") + _civil_service())
