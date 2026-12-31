@@ -105,7 +105,7 @@ so only new postings cost calls).
 (user's rule, `roles.INTERN`); fellowships, residencies and rotational programs stay. Postings based
 **only in India** are left out too (user's rule, `roles.india_only()`: every place named is in
 India; "United States; India" stays), and so are postings based only in Brazil, Mexico, Malaysia, Poland,
-Romania, Indonesia, Thailand, Egypt, the Philippines, Israel, Vietnam, Kazakhstan or South Africa (user's rules of 2026-12-28, `roles.only_in_skipped_countries()`). Data-centre, supply-chain / logistics and investor-relations
+Romania, Indonesia, Thailand, Egypt, the Philippines, Israel, Vietnam, Kazakhstan or South Africa (user's rules of 2026-12-28, `roles.only_in_skipped_countries()`), and since 2026-12-31 Myanmar (`roles.myanmar_only()`, also on 国际组织). Data-centre, supply-chain / logistics and investor-relations
 roles stay (user's rule, `roles.KEPT_FUNCTIONS`: the rest of the title still decides, so "Accountant,
 Supply Chain" goes; an on-site data-centre technician goes, see `roles.DC_TECH` below, and an electrician goes as manual labour). Expressions of interest, talent pools and general / open
 applications are not vacancies (`scraper.boards.NOT_A_ROLE`: `boards.roles()` in most sources, and

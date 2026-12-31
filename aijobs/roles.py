@@ -372,6 +372,19 @@ def india_only(location: str) -> bool:
     return bool(parts) and all(INDIA.search(p) for p in parts)
 
 
+# Nor postings based only in Myanmar (user's rule of 2026-12-31: 「不要缅甸的岗位」; both tabs, like india_only)
+MYANMAR = re.compile(r"(?i)\bMyanmar\b|\bBurma\b|\bMMR\b|Yangon|Rangoon|Nay ?Pyi ?Taw|Naypyidaw|Mandalay|Sittwe|Lashio|"
+                     r"Myitkyina|Taunggyi|Mawlamyine|Pathein|Kachin|Rakhine|Shan State|Kayin State|Chin State|Mon State|"
+                     r"Sagaing|Ayeyarwady|Tanintharyi|缅甸|仰光|内比都|曼德勒")
+
+
+def myanmar_only(location: str) -> bool:
+    """Every place named is in Myanmar; one also open elsewhere stays."""
+    parts = [p for p in PLACES.split(location or "")
+             if p.strip() and not re.fullmatch(r"(?i)\s*remote\s*", p)]
+    return bool(parts) and all(MYANMAR.search(p) for p in parts)
+
+
 # Nor postings based only in these countries (user's rules of 2026-12-28; Private Sector only): Brazil,
 # Mexico, Malaysia, Poland, Romania, Indonesia, Thailand, Egypt, the Philippines, Israel, Vietnam,
 # Kazakhstan, South Africa.
@@ -558,7 +571,7 @@ def select(org: str, jobs: list) -> list:
     for j in jobs:
         kind = j["title"] + " " + j.get("grade", "")
         if not is_ai(org, j) or is_swe(j["title"], j.get("unit") or "") or is_support(j) \
-                or INTERN.search(kind) or india_only(j.get("location") or "") \
+                or INTERN.search(kind) or india_only(j.get("location") or "") or myanmar_only(j.get("location") or "") \
                 or only_in_skipped_countries(j.get("location") or "") \
                 or mainland_only(j.get("location") or "") and not names_ai(org, j) \
                 or NOT_A_ROLE.search(j["title"]) \

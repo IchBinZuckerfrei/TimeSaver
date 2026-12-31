@@ -15,7 +15,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
-from aijobs.roles import PHD_TITLE, india_only, phd_required  # same rules on both tabs
+from aijobs.roles import PHD_TITLE, india_only, myanmar_only, phd_required  # same rules on both tabs
 from scraper import details, sources, translate
 from scraper.common import get, html_text, job, local_instant
 
@@ -535,7 +535,8 @@ def wanted(j: dict) -> bool:
             and not internal_only(j.get("title") or "") and not nationals_only(j)
             and not PHD_TITLE.search(j.get("title") or "") and not phd_required(j.get("degree") or "")
             and not foreign_posting(j) and not title_language(j.get("title") or "")
-            and not india_only(j.get("location") or "") and not senior_un(j)
+            and not india_only(j.get("location") or "") and not myanmar_only(j.get("location") or "")
+            and not senior_un(j)
             and not other_language_required(j.get("lang_req") or "", j.get("location") or "")
             and not (years is not None and years >= MAX_YOE))
 
