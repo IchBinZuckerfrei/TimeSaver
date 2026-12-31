@@ -7,12 +7,14 @@ posting pages (a handful) are read as well: their "Application Pack" box either 
 role has now closed" (dropped too, even when the card's date is later) or states the closing
 time, e.g. "4 January 2027 at 4 pm (UK time)", which gives deadline_at. The page text is
 also the description. Applications go to Workable (apply.workable.com/ember-1), which has no
-closing dates, so the page is the better source. Expressions of interest stay, marked standing."""
+closing dates, so the page is the better source. Moved here from the 国际组织 tab at the user's request
+(2026-12-31: 「ember也是挪到private」); expressions of interest go, as on every Private Sector board
+(boards.roles)."""
 import re
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
-from scraper.boards import standing
+from scraper.boards import roles
 from scraper.common import get, html_text, iso_date, job, local_instant, pmap, soup, text
 
 ORG = "Ember"
@@ -76,4 +78,4 @@ def fetch():
         out.append(job(ORG, url.rstrip("/").rsplit("/", 1)[-1], title, url, location=loc,
                        deadline=deadline, deadline_at=at,
                        description=d.get("description", "")))
-    return standing(out)
+    return roles(ORG, out)

@@ -26,9 +26,8 @@ const ORG_ZH = {
   "CGIAR": "国际农业研究磋商组织（各研究中心）",
   "GEF": "全球环境基金", "IRENA": "国际可再生能源署", "ISA": "国际太阳能联盟", "IUCN": "世界自然保护联盟",
   "WRI": "世界资源研究所", "RMI": "落基山研究所", "IIASA": "国际应用系统分析研究所", "CPI": "气候政策倡议",
-  "Ember": "Ember 能源智库", "ClimateWorks": "气候工作基金会",
-  "GovAI": "AI 治理中心", "Epoch AI": "Epoch AI 研究所", "METR": "METR（AI 能力评估）",
-  "Apollo Research": "Apollo Research（AI 安全）", "UK AISI": "英国 AI 安全研究所", "CAIS": "AI 安全中心",
+  "GovAI": "AI 治理中心", "METR": "METR（AI 能力评估）",
+  "Apollo Research": "Apollo Research（AI 安全）", "UK AISI": "英国 AI 安全研究所",
 };
 const GROUPS = [
   ["联合国秘书处及下属", ["UN Careers", "UNEP", "UN-Habitat", "UNFCCC", "UNITAR", "UNU", "UNRWA", "ITC",
@@ -39,9 +38,8 @@ const GROUPS = [
   ["开发银行与经济组织", ["IMF", "OECD", "WTO", "ADB", "AIIB", "IDB", "EBRD", "EIB", "CEB", "IsDB", "CDB", "BSTDB",
     "Afreximbank", "OPEC Fund", "BIS", "NDB", "AfDB"]],
   ["全球卫生与农业", ["Gavi", "Global Fund", "CGIAR"]],
-  ["气候、能源与环境", ["GCF", "GGGI", "GEF", "IRENA", "ISA", "IUCN", "WRI", "RMI", "IIASA", "CPI", "Ember",
-    "ClimateWorks"]],
-  ["AI 安全与治理", ["MIT AI Risk", "GovAI", "Epoch AI", "METR", "Apollo Research", "UK AISI", "CAIS"]],
+  ["气候、能源与环境", ["GCF", "GGGI", "GEF", "IRENA", "ISA", "IUCN", "WRI", "RMI", "IIASA", "CPI"]],
+  ["AI 安全与治理", ["MIT AI Risk", "GovAI", "METR", "Apollo Research", "UK AISI"]],
   ["智库、研究与企业", ["WEF", "Rystad Energy"]],
 ];
 const STATUS_ZH = { applied: "已申请", archived: "已归档" };
