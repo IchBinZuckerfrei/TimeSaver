@@ -154737,6 +154737,87 @@
    "lang_req": "德语",
    "nationality": "",
    "posting_lang": "英语"
+  },
+  {
+   "id": "Databricks:8920618002",
+   "org": "Databricks",
+   "title": "Delivery Partner Manager, FDE",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8920618002",
+   "location": "Northeast - United States; San Francisco, California; Seattle, Washington; Southeast - United States",
+   "grade": "",
+   "unit": "Professional Services Operations",
+   "posted": "2026-11-09",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "solutions",
+   "kind": "",
+   "regions": [
+    "us"
+   ],
+   "salary": "$127,000–$174,700 USD（Zone 1，其他地区不同）",
+   "first_seen": "2026-12-23T02:25:51Z",
+   "title_zh": "交付合作伙伴经理，FDE",
+   "yoe": "",
+   "summary": "负责管理 Databricks 交付合作伙伴计划，与全球及区域系统集成商协同推进客户项目交付、双向商机评审及合作伙伴业务治理。 同时制定合作伙伴质量指标与记分卡、推动生成式 AI 等能力培育、管理服务合作伙伴的合同与 SOW，并协调资源与升级问题。",
+   "no_jd": false,
+   "degree": "",
+   "lang_req": "",
+   "nationality": "",
+   "posting_lang": "英语"
+  },
+  {
+   "id": "Databricks:8933236002",
+   "org": "Databricks",
+   "title": "Senior Delivery Partner Manager, Services",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8933236002",
+   "location": "Paris, France",
+   "grade": "",
+   "unit": "Professional Services Operations",
+   "posted": "2026-11-06",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "business",
+   "kind": "",
+   "regions": [
+    "europe"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-23T02:25:51Z",
+   "title_zh": "高级交付合作伙伴经理，服务",
+   "yoe": "",
+   "summary": "负责 Databricks 交付合作伙伴计划，与 GSI、RSI 等系统集成商建立关系，推动管道评审、分包与咨询合作及合同谈判。 同时负责合作伙伴的交付质量治理、资质培训、KPI 监控，以及大型多年期迁移项目的 RFP 与合作伙伴选择。",
+   "no_jd": false,
+   "degree": "",
+   "lang_req": "",
+   "nationality": "",
+   "posting_lang": "英语"
+  },
+  {
+   "id": "Databricks:8931716002",
+   "org": "Databricks",
+   "title": "Senior Delivery Partner Manager, Services",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8931716002",
+   "location": "London, United Kingdom",
+   "grade": "",
+   "unit": "Professional Services Operations",
+   "posted": "2026-11-06",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "business",
+   "kind": "",
+   "regions": [
+    "europe"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-23T02:25:51Z",
+   "title_zh": "高级交付合作伙伴经理，服务",
+   "yoe": "",
+   "summary": "负责 Databricks 交付合作伙伴计划，与 GSI、RSI 等系统集成商建立关系，推动管道评审、分包与咨询合作及合同谈判。 同时负责合作伙伴的交付质量治理、资质培训、KPI 监控，以及大型多年期迁移项目的 RFP 与合作伙伴选择。",
+   "no_jd": false,
+   "degree": "",
+   "lang_req": "",
+   "nationality": "",
+   "posting_lang": "英语"
   }
  ]
 }

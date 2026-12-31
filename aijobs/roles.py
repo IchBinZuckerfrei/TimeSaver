@@ -408,7 +408,8 @@ DC_OPS = re.compile(r"(?i)^(?:(?:senior|sr\.?|regional|overnight)\s+)*data cent(
 # supplier, partnership, settlement and system-solution managers stay, and so do wireless-carrier account managers.
 CARRIER_OPS = re.compile(r"(?i)\b3PL\b|\bcarrier (?:execution|manager|management|compliance|health)\b|"
                          r"\blinehaul (?:operations|management)\b|\bmiddle mile dispatch\b|\bdispatch manager\b|"
-                         r"\bdeliver(?:y|ty) (?:station |(?:service )?partner )manager\b|\bon the road manager\b|"
+                         r"\bdeliver(?:y|ty) station manager\b|\bdeliver(?:y|ty) (?:service )?partner manag\w*\b(?!.*\b(?:FDE|services)\b)|"
+                         r"\bon the road manager\b|"
                          r"\bregional fleet manager\b|^\s*sr\.?\s+transportation manager\s*$|\blogistics operations manager\b|"
                          r"\blogistics executive\b|\bmanager, operations\b.*\btransportation services\b|"
                          r"\bglobal transportation and logistics\b|\border fulfil+ment manager\b")
