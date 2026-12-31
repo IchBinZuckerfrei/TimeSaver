@@ -48,6 +48,8 @@ def excluded(j: dict) -> str:
         return "sponsor"  # user's rule of 2026-12-31: based in the US and the JD says no visa sponsorship
     if hourly(j):
         return "hourly"  # user's rule of 2026-12-31: 「private小时薪水的不要」
+    if roles.generalist_sales(j):
+        return "sales"  # user's rule of 2026-12-31: 「纯纯generalist销售不要，垂直领域的可以」
     return ""
 
 
@@ -201,7 +203,7 @@ def main(argv, only=None):
     # nor those the user's rules leave out by what the JD says (excluded())
     why = {j["id"]: excluded(j) for j in jobs}
     phd = [j for j in jobs if why[j["id"]] == "phd"]
-    out = {r: sum(1 for v in why.values() if v == r) for r in ("phd", "years", "nationality", "language", "technical", "unpaid", "named", "sponsor", "hourly")}
+    out = {r: sum(1 for v in why.values() if v == r) for r in ("phd", "years", "nationality", "language", "technical", "unpaid", "named", "sponsor", "hourly", "sales")}
     jobs = [j for j in jobs if not why[j["id"]]]
     for org, s in status.items():
         if not only or org in back:  # the others keep their counts

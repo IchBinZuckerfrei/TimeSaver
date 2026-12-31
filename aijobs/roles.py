@@ -392,6 +392,63 @@ def recruit_by_jd(j: dict) -> bool:
     return bool(RECRUIT_JD.search(first) and not RECRUIT_NOT.search(first) and not first.startswith("该"))
 
 
+# Generalist sales (the user's rule of 2026-12-31, 「纯纯generalist销售不要，垂直领域的可以」): quota-carrying sales
+# titles (account executives, SDRs / BDRs, sales representatives / executives / managers / directors, heads of sales,
+# key / commercial / SMB / mid-market / enterprise account managers, 销售) that name no industry vertical; a segment
+# (enterprise, mid-market, SMB, commercial, strategic, startups, digital natives), a region or a language doesn't
+# make one. Kept: an industry named in the title, team or the summary's first clause (healthcare, financial services,
+# public sector, manufacturing, media, gaming, retail categories, 金融 / 医疗 / 汽车 …), sales specialists for one
+# technology (GenAI, security, data), and sales engineering, operations, enablement, partnerships and customer success.
+GEN_SALES = re.compile(
+    r"(?i)\baccount executive|\bAEs?\b|\bsales\b|\bSDRs?\b|\bBDRs?\b|business development rep\w*|"
+    r"\b(key|commercial|smb|mid[\s-]?market|enterprise|strategic|growth|named|territory|corporate|startup|digital native)"
+    r"\s+account manager|account manager\s*[|,-]\s*(commercial|smb|mid[\s-]?market|enterprise|growth|startups?)|"
+    r"client (partner|executive)|销售")
+NOT_SALES = re.compile(
+    r"(?i)sales\s*(engineer|enablement|operations|ops\b|strateg|analyst|analytics|planning|compensation|incentive|"
+    r"training|programs?|productivity|excellence|systems|tools|technology|insights|intelligence|data|science|finance|"
+    r"recruit|support|admin|coordinator|and operations planning|& operations planning|S&OP|effectiveness|process|"
+    r"readiness|content|marketing|deal desk|desk)|after[\s-]sales|program manager|events?\b|analytic\w*|measurement|enablement|planning|S&OP|solutions?\s*(engineer|architect|consultant)|engineer|"
+    r"architect|marketing|product (manager|management|marketing|lead|owner|designer)|产品|scientist|counsel|legal|"
+    r"technical account manager|customer success|partner(ship)?s? (manager|development|lead)|alliances?|"
+    r"销售运营|销售支持|售前|培训|销售策略|销售分析|seller|recruiter")
+VERTICAL_SPECIFIC = (
+    r"health|life sciences?|pharma|biotech|medic|clinical|hospital|payer|provider|financial services|\bFSI?\b|"
+    r"fintech|banking|\bbanks?\b|insurance|capital markets|asset manage|wealth|private equity|"
+    r"public sector|government|\bgov\b|federal|\bfed\b|state (and|&) local|\bSLED\b|civilian|defen[cs]e|\bDoD\b|"
+    r"national security|intelligence community|education|higher ed|edtech|\bK-?12\b|universit|academic|nonprofit|"
+    r"non-profit|\bNGOs?\b|manufactur|industrials|automotive|\bauto\b|mobility|energy|resources|utilit|oil|\bgas\b|"
+    r"mining|telco|telecom|carrier|media|entertainment|\bM&E\b|gaming|games|sports|retail|\bCPG\b|consumer (goods|packaged|"
+    r"products?|brands?)|consumables|e-?commerce|travel|leisure|hospitality|restaurants?|food|beverage|\bF&B\b|dine|"
+    r"local services|real estate|propert|construction|law firms?|legal (industry|vertical)|logistics|transportation|"
+    r"supply chain|agricultur|aerospace|aviation|airlines?|semiconductor|hi-?tech|high tech|\bISVs?\b|independent software|"
+    r"theatrical|film|studios?|music|publish|hedge funds?|\bQSR\b|\bconsumer\b|distribution|warehouse|robotics|"
+    r"agenc(y|ies)|video production|\bSaaS\b|\btech(nology)?\b|"
+    r"fashion|beauty|collectibles|jewel|luxury|home|electronics|books|toys|pets?\b|outdoor|apparel|lifestyle|"
+    r"fragrance|hardlines|"
+    r"金融|银行|保险|证券|私募|资产管理|财富管理|医疗|医药|医院|医生|诊所|药|健康|汽车|车企|教育|学校|高校|大学|政府|政企|政务|"
+    r"公共部门|公共事业|非营利|公益|能源|电力|油气|采矿|矿业|制造|工业|半导体|零售|快消|消费品|消费电子|游戏|文旅|旅游|"
+    r"航空|电商|地产|房产|建筑|本地生活|餐饮|酒店|酒旅|传媒|媒体|娱乐|影视|电影|影院|发行商|通信|电信|运营商|物流|法律|律所|"
+    r"律师|法务|农业")
+VERTICAL = re.compile(r"(?i)" + VERTICAL_SPECIFIC + r"|vertical|industr(y|ies)|行业")
+VERTICAL_SUMMARY = re.compile(r"(?i)" + VERTICAL_SPECIFIC)
+TECH_SPECIALIST = re.compile(r"(?i)\bspecialists?\b|\b(gen\s?ai|ai|ml|machine learning|security|cyber\w*|data|"
+                             r"analytics|database|inference|compute|gpu)\b|\bproduct\s*[-–]|account executive product|crypto|stablecoins?|人工智能|AI|大模型|安全|数据")
+
+
+# companies whose product is for one industry, so every seller there sells into it (legal, finance, healthcare AI)
+VERTICAL_ORGS = {"Harvey", "Legora", "Rogo", "Forus"}
+
+
+def generalist_sales(j: dict) -> bool:
+    t = j.get("title") or ""
+    if j.get("org") in VERTICAL_ORGS or not GEN_SALES.search(t) or NOT_SALES.search(t):
+        return False
+    first = re.split(r"[。；]", j.get("summary") or "")[0]
+    return not (VERTICAL.search(t) or VERTICAL.search(j.get("unit") or "") or VERTICAL_SUMMARY.search(first)
+                or TECH_SPECIALIST.search(t))
+
+
 def named_by_jd(j: dict) -> bool:
     """Named roles whose title says nothing (judged by the Claude summary, so after the details merge)."""
     return bool(PROSERVE_OPAQUE.search(j.get("title") or "") and AWS_DELIVERY.search(j.get("summary") or "")

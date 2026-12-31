@@ -160,6 +160,11 @@ logistics / shipping / fulfilment / inventory / transportation title at speciali
 (managers, planners, analysts, partnership, business development, training, cost, allocation, systems).
 Hourly pay goes too (「private小时薪水的不要」, same day; `run.hourly` in `run.excluded` → "hourly"): the first pay unit
 the `salary` names is per hour; an annual figure first with an hourly note after it stays.
+Generalist sales go too (「纯纯generalist销售不要，垂直领域的可以」, same day; `roles.generalist_sales` in `run.excluded` →
+"sales"): a quota-carrying sales title (`roles.GEN_SALES`, not `roles.NOT_SALES`) naming no industry: a segment, region
+or language doesn't count; an industry in the title / team (`roles.VERTICAL`) or the summary's first clause
+(`roles.VERTICAL_SUMMARY`), a one-industry company (`roles.VERTICAL_ORGS`: Harvey, Legora, Rogo, Forus) or a technology
+specialist (`roles.TECH_SPECIALIST`) keeps it.
 Postings based **only in mainland China** that are not AI roles go too (user's rule of 2026-12-31,
 `roles.mainland_only()` and `roles.names_ai()`: AI named in the title or team, as big tech's AI_ONLY test did; Hong Kong,
 Macau and Taiwan are not mainland). **Unpaid** roles go (user's rule of 2026-12-31, `run.unpaid()` in `run.excluded()`):
