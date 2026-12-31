@@ -29,18 +29,15 @@ const ORG_ZH = {
   "WRI": "世界资源研究所", "IIASA": "国际应用系统分析研究所",
 };
 const GROUPS = [
-  ["联合国秘书处及下属", ["UN Careers", "UNEP", "UN-Habitat", "UNFCCC", "UNITAR", "UNU", "UNRWA", "ITC",
+  ["联合国秘书处及附属机构", ["UN Careers", "UNEP", "UN-Habitat", "UNFCCC", "UNRWA", "ITC", "UNITAR", "UNU",
     "UNICRI", "UNIDIR", "UNSSC"]],
   ["联合国基金与计划署", ["UNDP", "UN Women", "UNFPA", "UNOPS", "UNICEF", "UNHCR", "WFP", "UNAIDS", "UNICC", "UNV"]],
   ["联合国专门机构及相关组织", ["UNESCO", "ILO", "ITCILO", "UNIDO", "IAEA", "CTBTO", "OPCW", "IOM", "WHO", "PAHO",
     "IARC", "FAO", "IFAD", "ITU", "WMO", "WIPO", "IMO", "ICAO", "UPU"]],
-  ["开发银行与经济组织", ["IMF", "OECD", "WTO", "ADB", "AIIB", "IDB", "EBRD", "CEB", "IsDB", "CDB", "BSTDB",
-    "OPEC Fund", "BIS", "NDB", "AfDB"]],
-  ["全球卫生与农业", ["CGIAR"]],
-  ["气候、能源与环境", ["GCF", "GGGI", "GEF", "IRENA", "IUCN", "WRI", "IIASA"]],
-  ["AI 安全与治理", ["MIT AI Risk"]],
-  ["发展合作与非政府组织", ["GIZ", "Plan International", "Bridgespan"]],
-  ["智库、研究与企业", ["WEF", "GPPi"]],
+  ["国际金融与经济组织", ["IMF", "WTO", "OECD", "BIS", "ADB", "AIIB", "IDB", "EBRD", "CEB", "IsDB", "CDB", "BSTDB",
+    "OPEC Fund", "NDB", "AfDB"]],
+  ["气候、环境与农业", ["GCF", "GEF", "GGGI", "IRENA", "IUCN", "WRI", "IIASA", "CGIAR"]],
+  ["发展合作、智库与研究", ["GIZ", "Plan International", "Bridgespan", "WEF", "GPPi", "MIT AI Risk"]],
 ];
 const STATUS_ZH = { applied: "已申请", archived: "已归档" };
 const TAB_ZH = { starred: "星标", ...STATUS_ZH };  // tabs of saved.html

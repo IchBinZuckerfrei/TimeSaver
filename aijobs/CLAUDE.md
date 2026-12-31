@@ -134,7 +134,17 @@ building trades, machine shop, maintenance trades such as Amazon's Mechatronics 
 material associates), on-site data-centre technicians (`roles.DC_TECH`, user's rule of 2026-12-29: server / network /
 facilities / controls technicians, installers, Apple's facilities operations-centre operators, their trainees and
 hiring events; data-centre managers, engineers, trainers, programme managers and ByteDance's IDC specialists stay), Amazon's warehouse / delivery-station floor managers (`roles.floor_manager()`, user's rule of 2026-12-31: Area / Shift Managers, Schichtleiter, Bereichsleiter whose JD leads hourly associates through a shift, and the site Operations Managers over them (incl. Sr. / Transportation / ICQA / MBA Pathways, Betriebsleiter); maintenance (RME), data-centre, commissioning, DCCM, physical-security, NOC, volume-planning and Nexus managers stay, and so do operations managers of marketing, sales, trade compliance, partners, research and strategy) and store staff (`roles.store_staff()`: every
-Apple Retail store role, "Store Advisor", Apple's "Community Specialist, Channel Retail", Amazon's "Retail Lead Associate", store clerks). Postings based **only in mainland China** that are not AI roles go too (user's rule of 2026-12-31,
+Apple Retail store role, "Store Advisor", Apple's "Community Specialist, Channel Retail", Amazon's "Retail Lead Associate", store clerks). Later on 2026-12-31 (user's rules, each judged by the JD's function): roles that need long medical training or a
+clinical licence (`roles.MEDICAL`: nurses / nurse practitioners, physicians, psychiatrists, therapists, medical directors /
+fellows, pharmacy managers, certified pharmacy technicians, Amazon's onsite medical representatives; patient advocates,
+customer care, medical coders and clinical-trial operations stay), roles that need a law licence (`roles.LAW_TITLE`:
+counsel, attorneys, lawyers, solicitors; `roles.law_licence` in `named_by_jd`: a degree text requiring bar admission),
+roles that do only finance (`roles.PURE_FIN` without `roles.FIN_KEEP`: financial analysts, finance managers, product /
+sales finance, FP&A; finance and strategy, structured finance, financing products, finance-industry sales and pricing
+stay) and internal administrative support (`roles.SUPPORT`: executive business partners, office coordinators, business /
+site administrators, staffing admins, onboarding coordinators, travel and expense; `roles.admin_by_jd` in `named_by_jd`:
+the summary's first clause says administrative support, an office's day-to-day operations or a calendar and travel).
+Postings based **only in mainland China** that are not AI roles go too (user's rule of 2026-12-31,
 `roles.mainland_only()` and `roles.names_ai()`: AI named in the title or team, as big tech's AI_ONLY test did; Hong Kong,
 Macau and Taiwan are not mainland). **Unpaid** roles go (user's rule of 2026-12-31, `run.unpaid()` in `run.excluded()`):
 titles saying Unpaid / (Volunteer) / Volunteer Mentor …, or `salary` "无薪", which `details.PROMPT` writes when the JD

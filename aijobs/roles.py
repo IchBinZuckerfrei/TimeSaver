@@ -120,6 +120,9 @@ SUPPORT = re.compile(
     r"controller\w*|audit|FP&A|procurement|sourcing lead|order[- ]to[- ]cash|"
     r"revenue (accounting|operations)|facilities|workplace|real estate|realty|office manager|"
     r"executive assistant|administrative|receptionist|construction|electrician|"
+    r"executive (business partner|operations)|(business|site) administrator|studio coordinator|"
+    r"office (operations|coordinator|administrator)|creative assistant|casting assistant|staffing admin\w*|"
+    r"workforce staffing|onboarding coordinator|travel (and|&) expense|"
     r"technician|IT (support|operations|systems|service)|help ?desk|"
     r"paralegal|legal operations|corporate development|deal desk|"
     r"transaction (manager|principal))\b")
@@ -177,6 +180,38 @@ PHD_TITLE = re.compile(r"(?i)post-?doc|postdoctoral|博士后|\bph\.?\s?d\.?\s+(
 CLEARANCE = re.compile(r"(?i)\b(TS/SCI|top secret|secret clearance|security clearance|active clearance|"
                        r"clearance required|CTJ|U\.?S\.? citizens?(hip)?)\b")
 PHARMACIST = re.compile(r"(?i)\bpharmacists?\b")  # the user's rule of 2026-12-28 ("Pharmacist in Charge")
+# Roles that need long medical training or a clinical licence (the user's rule of 2026-12-31: 「护士或者需要医学培训的不要」,
+# 「Healthcare Advocate这种可以，但是那种明显需要培训的不要」): nurses / nurse practitioners, physicians, psychiatrists,
+# therapists, medical directors / fellows (MD), pharmacy managers (pharmacists in charge), certified pharmacy technicians,
+# Amazon's onsite medical representatives (EMT / medic first responders). Patient advocates, care coordinators, customer
+# care, medical coders and clinical-trial operations stay.
+MEDICAL = re.compile(r"(?i)\bnurs(?:e|es|ing)\b|\bphysicians?\b|\bpsychiatrists?\b|\btherapists?\b|\bdoctors?\b(?!al)|"
+                     r"\bsurgeons?\b|\bdentists?\b|\bmidwi(?:fe|ves)\b|\bparamedics?\b|\bEMTs?\b|\bphlebotomists?\b|"
+                     r"\bmedical\s+(?:director|fellow|representative|doctor|officer)s?\b|\bpharmacy\s+manager\b|"
+                     r"\bpharm(?:acy)?\.?\s+tech\w*|护士|医生|医师|药剂师")
+# Roles that do only finance (the user's rule of 2026-12-31: 「纯财务的不要」, "Senior Financial Analyst, Cloud Product
+# Finance"): financial analysts, finance managers / associates / leads, product / sales / production finance, FP&A.
+# Finance and strategy, structured finance, financing products, finance-industry sales and solutions, pricing, risk,
+# counsel and consultants who implement finance software stay.
+PURE_FIN = re.compile(r"(?i)\b(?:financial\s+(?:analyst|reporting|planning)|finance\s+(?:analyst|manager|associate|director|"
+                      r"lead|business\s+partner\w*|executive|data\s+analyst|systems|rotational|hire|operations|controller)|"
+                      r"(?:sales|product|production|program|central|corporate|cloud\s+billed|gtm)\s+finance\b|FP&A)")
+# Roles that need a law licence (the user's rule of 2026-12-31: 「需要法律执照的不要」): counsel / attorneys / lawyers by
+# title ("Outside Counsel Management" is not one), and, by the JD's degree text, any role whose required qualification
+# is admission to a bar (「律师执业资格（必需）」: Harvey's and Legora's licensed legal engineers, TikTok's eDiscovery lead).
+LAW_TITLE = re.compile(r"(?i)\b(?:counsel|attorneys?|lawyers?|solicitors?|barristers?)\b(?!\s+management)|律师")
+LAW_LICENCE = re.compile(r"律师执照|律师资格|律师执业|执业律师|律师协会|须为律师|合格律师|"
+                         r"(?=[^；;]*(?:律师|法律|法学|JD|J\.D|bar))[^；;]*执业(?:资格|执照)")
+NOT_REQUIRED = re.compile(r"优先|加分|期望|理想|无需|不需|不要求|preferred", re.I)
+
+
+def law_licence(j: dict) -> bool:
+    return any(LAW_LICENCE.search(c) and not NOT_REQUIRED.search(c)
+               for c in re.split(r"[；;]", j.get("degree") or ""))
+
+
+FIN_KEEP = re.compile(r"(?i)finance\s+(?:and|&)\s+strategy|engineer|product\s+manag\w*|account\s+(?:executive|manager)|risk|"
+                      r"financing|financial\s+services?|financial\s+institutions|counsel|legal|pricing|structured|consultant")
 # single roles the user named (2026-12-28): Apple's "Shipping Specialist" and its IS&T HelpLine (internal IT help desk)
 NAMED = re.compile(r"(?i)\bshipping specialists?\b|\bhelp ?line\b|"
                    r"\bshipping\s*(?:&|and|/)\s*(?:receiving\b|freight coordinators?\b)|"
@@ -290,9 +325,24 @@ PROSERVE_OPAQUE = re.compile(r"(?i)^professional services i{1,3}\b")
 AWS_DELIVERY = re.compile(r"AWS")
 
 
+# Internal administrative support (the user's rule of 2026-12-31: 「这种行政的不要Senior Associate, Global Operations」,
+# CPI's office-operations role), judged by the JD summary's first sentence: it says the role gives administrative
+# support, runs an office's day-to-day operations or manages someone's calendar and travel. Titles that say so go in
+# roles.SUPPORT (executive business partners, office coordinators, business / site administrators, …).
+ADMIN_JD = re.compile(r"(提供|负责|承担)[^。；]{0,20}(行政支持|行政运营支持|行政与运营支持|运营与行政支持|日常行政)|"
+                      r"协调行政、|(?<!新闻)办公室(的)?日常运营|办公室后勤|管理(高管|领导)?(的)?日程[^。；]{0,10}差旅|"
+                      r"日程管理[^。；]{0,10}差旅")
+
+
+def admin_by_jd(j: dict) -> bool:
+    first = re.split(r"[。！，,；]", j.get("summary") or "", maxsplit=1)[0]  # its first clause: what the role mainly does
+    return bool(ADMIN_JD.search(first))
+
+
 def named_by_jd(j: dict) -> bool:
     """Named roles whose title says nothing (judged by the Claude summary, so after the details merge)."""
-    return bool(PROSERVE_OPAQUE.search(j.get("title") or "") and AWS_DELIVERY.search(j.get("summary") or ""))
+    return bool(PROSERVE_OPAQUE.search(j.get("title") or "") and AWS_DELIVERY.search(j.get("summary") or "")
+                or admin_by_jd(j) or law_licence(j))
 
 
 def floor_manager(org: str, j: dict) -> bool:
@@ -576,6 +626,8 @@ def select(org: str, jobs: list) -> list:
                 or mainland_only(j.get("location") or "") and not names_ai(org, j) \
                 or NOT_A_ROLE.search(j["title"]) \
                 or PHD_TITLE.search(j["title"]) or CLEARANCE.search(j["title"]) or PHARMACIST.search(j["title"]) \
+                or MEDICAL.search(j["title"]) or PURE_FIN.search(j["title"]) and not FIN_KEEP.search(j["title"]) \
+                or LAW_TITLE.search(j["title"]) \
                 or NAMED.search(j["title"]) or PHYSICAL.search(j["title"]) or DC_TECH.search(j["title"]) \
                 or floor_manager(org, j) or store_staff(org, j) \
                 or EHS.search(j["title"]) and not COUNSEL.search(j["title"]):
