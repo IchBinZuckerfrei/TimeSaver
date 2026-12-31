@@ -56,7 +56,9 @@ process.
 - deadline: the application deadline the posting states, as YYYY-MM-DD, else "".
 - salary: the pay range the posting states, with currency and period, e.g. "$200,000–$300,000/年" \
 or "£95,000–£130,000/年"; if it gives ranges for several locations, the first one followed by \
-"（美国其他地区不同）" or similar in Chinese. "" if the posting states no pay.
+"（美国其他地区不同）" or similar in Chinese. If the posting states the role is unpaid (a volunteer \
+position, no salary or compensation; a stipend or allowance is pay), return "无薪". "" if the posting \
+states no pay.
 - degree: the education requirement in Simplified Chinese, exactly as the posting states it, \
 saying which degree is required and which is preferred, e.g. "博士（优先）；学士或同等经验（必需）", \
 "博士，或硕士加 4 年以上相关经验（必需）" — keep any alternative the posting accepts instead of a \

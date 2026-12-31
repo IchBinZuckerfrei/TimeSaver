@@ -40,7 +40,27 @@ def excluded(j: dict) -> str:
         return "language"
     if j.get("track") == "research" and j.get("depth") == "technical":
         return "technical"  # algorithm / model-training / lab research (depth.py; user's rule of 2026-12-31)
+    if roles.named_by_jd(j):
+        return "named"  # roles the user named, judged by the JD summary (roles.named_by_jd)
+    if unpaid(j):
+        return "unpaid"  # user's rule of 2026-12-31: 「去掉private sector所有无薪的岗位」
     return ""
+
+
+# Unpaid roles (user's rule of 2026-12-31): the title says so ("Unpaid", "(Volunteer)", "Volunteer –
+# Mentor"), or details.py found the JD stating no pay and wrote salary "无薪". Paid roles
+# that manage volunteers ("Volunteer Coordinator", "Volunteer Engagement Manager") and pro bono counsel stay.
+UNPAID_TITLE = re.compile(
+    r"(?i)\bunpaid\b|\bnon[\s-]?paid\b|\(\s*volunteer\s*\)|\bvolunteer\s+(?:position|role|opportunit\w*|"
+    r"mentor|tutor|ambassador|translator|interpreter|reviewer|advisor|adviser|board\s+member)\b|"
+    r"^\s*volunteer(?:ing)?\s*(?:$|[-–—:|,(/])|\bunbezahlt|\behrenamt\w*|无薪|无偿|志愿者(?!管理|协调|招募|项目经理)")
+UNPAID_SALARY = re.compile(r"(?i)无薪|无报酬|不带薪|无偿|unpaid|volunteer")
+
+
+def unpaid(j: dict) -> bool:
+    return bool(UNPAID_TITLE.search(j.get("title") or "") or UNPAID_SALARY.search(j.get("salary") or ""))
+
+
 DATA = Path(__file__).resolve().parent.parent / "docs" / "ai" / "data" / "jobs.json"
 # Postings closed longer than this are removed from the data (user's rule), so jobs.json and the
 # caches don't grow with postings that boards leave up after the deadline; within it, the site
@@ -163,7 +183,7 @@ def main(argv, only=None):
     # nor those the user's rules leave out by what the JD says (excluded())
     why = {j["id"]: excluded(j) for j in jobs}
     phd = [j for j in jobs if why[j["id"]] == "phd"]
-    out = {r: sum(1 for v in why.values() if v == r) for r in ("phd", "years", "nationality", "language", "technical")}
+    out = {r: sum(1 for v in why.values() if v == r) for r in ("phd", "years", "nationality", "language", "technical", "unpaid", "named")}
     jobs = [j for j in jobs if not why[j["id"]]]
     for org, s in status.items():
         if not only or org in back:  # the others keep their counts

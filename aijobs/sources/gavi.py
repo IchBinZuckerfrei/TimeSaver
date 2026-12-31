@@ -7,11 +7,12 @@ server-rendered table: Vacancy No, Job Title, Location, Close Date. Each posting
 (Gavi's grade) and the full Job Description, so it is fetched too (a handful of postings).
 The list states "the deadline for submission is midnight Geneva, Switzerland time-zone on the
 closing date", so deadline_at is 23:59 Geneva time on the Close Date.
-The standing "Spontaneous application? Please register your CV" entry is kept, marked "standing"
-(the user's rule of 2026-12-27: run.standing_deadline).
+The standing "Spontaneous application? Please register your CV" entry (VN2550) is not a vacancy and
+is skipped. Moved here from the 国际组织 tab at the user's request (2026-12-31).
 """
 import re
 
+from scraper.boards import roles
 from scraper.common import get, iso_date, job, local_instant, pmap, soup, text
 
 ORG = "Gavi"
@@ -66,6 +67,4 @@ def fetch():
                        deadline=deadline,
                        deadline_at=local_instant(deadline, "23:59", TZ),
                        description=d.get("description", "")))
-        if no == "VN2550" or SKIP.search(cells[1]):
-            out[-1]["standing"] = True  # kept (the user's rule): run.standing_deadline
-    return out
+    return roles(ORG, [j for j in out if j["id"] != ORG + ":VN2550" and not SKIP.search(j["title"])])

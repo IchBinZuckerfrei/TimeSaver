@@ -11,8 +11,10 @@ const ORG_ZH = {
   "FAO": "联合国粮食及农业组织", "UNOPS": "联合国项目事务署", "UNV": "联合国志愿人员组织", "IFAD": "国际农业发展基金",
   "WIPO": "世界知识产权组织", "WMO": "世界气象组织", "UN Women": "联合国妇女署", "UNU": "联合国大学",
   "GGGI": "全球绿色增长研究所", "GCF": "绿色气候基金", "WEF": "世界经济论坛",
+  "GIZ": "德国国际合作机构", "Plan International": "国际计划", "GPPi": "全球公共政策研究所（柏林）",
+  "Bridgespan": "Bridgespan（布里奇斯潘咨询）",
   "IMF": "国际货币基金组织", "OECD": "经济合作与发展组织", "ADB": "亚洲开发银行",
-  "MIT AI Risk": "MIT AI 风险项目", "Rystad Energy": "睿咨得能源",
+  "MIT AI Risk": "MIT AI 风险项目",
   "UNRWA": "联合国近东巴勒斯坦难民救济和工程处", "ITC": "国际贸易中心", "UNICRI": "联合国区域间犯罪和司法研究所",
   "UNIDIR": "联合国裁军研究所", "UNSSC": "联合国系统职员学院", "UNAIDS": "联合国艾滋病规划署",
   "UNICC": "联合国国际计算中心", "ITCILO": "国际劳工组织都灵国际培训中心", "CTBTO": "全面禁止核试验条约组织筹委会",
@@ -22,11 +24,9 @@ const ORG_ZH = {
   "CEB": "欧洲委员会开发银行", "IsDB": "伊斯兰开发银行", "CDB": "加勒比开发银行", "BSTDB": "黑海贸易与开发银行",
   "OPEC Fund": "欧佩克国际发展基金",
   "BIS": "国际清算银行", "NDB": "新开发银行（金砖国家）", "AfDB": "非洲开发银行",
-  "Gavi": "全球疫苗免疫联盟", "Global Fund": "全球抗击艾滋病、结核病和疟疾基金",
   "CGIAR": "国际农业研究磋商组织（各研究中心）",
-  "GEF": "全球环境基金", "IRENA": "国际可再生能源署", "ISA": "国际太阳能联盟", "IUCN": "世界自然保护联盟",
-  "WRI": "世界资源研究所", "RMI": "落基山研究所", "IIASA": "国际应用系统分析研究所", "CPI": "气候政策倡议",
-  "GovAI": "AI 治理中心", "METR": "METR（AI 能力评估）",
+  "GEF": "全球环境基金", "IRENA": "国际可再生能源署", "IUCN": "世界自然保护联盟",
+  "WRI": "世界资源研究所", "IIASA": "国际应用系统分析研究所",
   "Apollo Research": "Apollo Research（AI 安全）",
 };
 const GROUPS = [
@@ -37,10 +37,11 @@ const GROUPS = [
     "IARC", "FAO", "IFAD", "ITU", "WMO", "WIPO", "IMO", "ICAO", "UPU"]],
   ["开发银行与经济组织", ["IMF", "OECD", "WTO", "ADB", "AIIB", "IDB", "EBRD", "EIB", "CEB", "IsDB", "CDB", "BSTDB",
     "OPEC Fund", "BIS", "NDB", "AfDB"]],
-  ["全球卫生与农业", ["Gavi", "Global Fund", "CGIAR"]],
-  ["气候、能源与环境", ["GCF", "GGGI", "GEF", "IRENA", "ISA", "IUCN", "WRI", "RMI", "IIASA", "CPI"]],
-  ["AI 安全与治理", ["MIT AI Risk", "GovAI", "METR", "Apollo Research"]],
-  ["智库、研究与企业", ["WEF", "Rystad Energy"]],
+  ["全球卫生与农业", ["CGIAR"]],
+  ["气候、能源与环境", ["GCF", "GGGI", "GEF", "IRENA", "IUCN", "WRI", "IIASA"]],
+  ["AI 安全与治理", ["MIT AI Risk", "Apollo Research"]],
+  ["发展合作与非政府组织", ["GIZ", "Plan International", "Bridgespan"]],
+  ["智库、研究与企业", ["WEF", "GPPi"]],
 ];
 const STATUS_ZH = { applied: "已申请", archived: "已归档" };
 const TAB_ZH = { starred: "星标", ...STATUS_ZH };  // tabs of saved.html

@@ -11,6 +11,10 @@ const ORG_ZH = {
   "FAR.AI": "FAR.AI（AI 安全研究非营利机构）",
   "Epoch AI": "Epoch AI（AI 趋势研究机构）", "CAIS": "CAIS（Center for AI Safety，AI 安全中心）", "UK AISI": "UK AISI（英国 AI 安全研究所）",
   "Ember": "Ember（能源智库）", "ClimateWorks": "ClimateWorks（气候工作基金会）",
+  "GovAI": "GovAI（AI 治理中心）", "RMI": "RMI（落基山研究所）", "CPI": "CPI（气候政策倡议）",
+  "ISA": "ISA（国际太阳能联盟）", "Gavi": "Gavi（全球疫苗免疫联盟）",
+  "Global Fund": "Global Fund（全球抗击艾滋病、结核病和疟疾基金）", "GPE": "GPE（全球教育伙伴关系）",
+  "Rockefeller Foundation": "洛克菲勒基金会", "Urban Institute": "Urban Institute（城市研究所）",
   "Subquadratic": "Subquadratic（SubQ）", "Tripo AI": "Tripo AI（VAST）",
 };
 const GROUPS = [
@@ -38,8 +42,11 @@ const GROUPS = [
     "Simile", "Suno", "Surge AI", "Taste Labs", "Tessera Labs", "Together AI", "Tripo AI",
     "Typesafe", "Unconventional AI", "Wispr Flow"
   ]],
-  ["AI 安全研究", ["METR", "FAR.AI", "CAIS", "Epoch AI", "UK AISI"]],
-  ["能源与气候", ["Ember", "ClimateWorks"]],
+  ["AI 安全研究", ["METR", "FAR.AI", "CAIS", "Epoch AI", "UK AISI", "GovAI"]],
+  ["能源与气候", ["Ember", "ClimateWorks", "RMI", "CPI", "ISA"]],
+  ["国际发展与全球卫生", ["Gavi", "Global Fund", "GPE"]],
+  ["慈善基金会", ["Rockefeller Foundation"]],
+  ["教育研究与政策", ["Urban Institute"]],
   ["科技大厂", ["Google", "Microsoft", "Amazon", "Apple", "ByteDance", "TikTok", "Tencent"]],
   ["其他科技公司", [
     "Anduril", "Applied Intuition", "Baba", "Canva", "ClickHouse", "Crusoe", "Databricks", "Deel",

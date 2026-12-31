@@ -4,9 +4,11 @@ The "Current Opportunities" section (#open) is a Webflow CMS list: one .w-dyn-it
 or programme, with an h1 title, a short blurb and a "Read more" button to /post/<slug>. Roles
 stay in that list after applications close; their blurb then says "Applications ... are now
 closed" and they are dropped. Posting pages are server-rendered and read by the default
-describe (page text). No structured location, grade or deadline."""
+describe (page text). No structured location, grade or deadline. Moved here from the 国际组织 tab at the user's request (2026-12-31); expressions of interest go
+(boards.roles), as on every Private Sector board."""
 import re
 
+from scraper.boards import roles
 from scraper.common import get, job, soup, text
 
 ORG = "GovAI"
@@ -37,4 +39,4 @@ def fetch():
         out.append(job(ORG, url.rstrip("/").rsplit("/", 1)[-1], title, url))
     DROPPED.clear()
     DROPPED["closed"] = closed
-    return out
+    return roles(ORG, out)

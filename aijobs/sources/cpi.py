@@ -5,9 +5,11 @@ climatepolicyinitiative.org/about-cpi/careers/ lists the open roles; the same po
 (content.rendered). The default language returns the English posts; ?lang=pt-br adds the
 Portuguese-language postings of the Rio office (the English ones come back under the same
 ids, so the two are merged by id). Locations appear only on the careers page
-(li#post_<id> .post-offices). No closing dates are published."""
+(li#post_<id> .post-offices). No closing dates are published. Moved here from the 国际组织 tab at the user's request (2026-12-31); expressions of interest go
+(boards.roles), as on every Private Sector board."""
 import html
 
+from scraper.boards import roles
 from scraper.common import TIMEOUT, get, iso_date, job, session, soup, text
 
 ORG = "CPI"
@@ -44,4 +46,4 @@ def fetch():
                        p.get("link", ""), location=offices.get(str(pid), ""),
                        posted=iso_date(p.get("date") or ""),
                        description=(p.get("content") or {}).get("rendered", "")))
-    return out
+    return roles(ORG, out)

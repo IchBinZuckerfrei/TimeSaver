@@ -7,7 +7,10 @@ date stored as midnight UTC, so only the date is used. The API has no descriptio
 job description is a PDF (jdPdf, served from doc.isa.int), which describe() reads.
 The experience level (experienceLevel: name, minYears) is deliberately not used: experience
 requirements must come from the posting text.
+Moved here from the 国际组织 tab at the user's request (2026-12-31); expressions of interest go
+(boards.roles), as on every Private Sector board.
 """
+from scraper.boards import roles
 from scraper.common import TIMEOUT, iso_date, job, pdf_text, session
 
 ORG = "ISA"
@@ -44,7 +47,7 @@ def fetch():
                        unit=_name(c.get("department")),
                        posted=iso_date(c.get("publishAt") or c.get("createdAt") or ""),
                        deadline=iso_date(c.get("expiresAt") or "")))
-    return out
+    return roles(ORG, out)
 
 
 def describe(job):

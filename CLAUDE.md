@@ -6,7 +6,7 @@ Sources: one module per organization in `scraper/sources/` (`ORG` + `fetch()`, o
 `describe(job)`; shared adapters in `scraper/common.py`); `python3 -m scraper.run who unicef` tests a
 few modules without writing files. Postings the user finds outside those career sites (e.g. a call on
 an organization's own page) go by hand into `scraper/extra.json`. Left out (`run.wanted`, the user's
-rules): drivers, security guards and other manual labour (carpenters, labourers, cleaners, cooks, trades; 2026-12-29), roles that do only HR (`run.HR_ROLE` titles without admin / finance / procurement / project / logistics words, `run.HR_MIXED`; 2026-12-31), UN DESA, UNESCO, UNDP, CTBTO, UNFPA and WRI internships (`run.NO_INTERNS`; WRI 2026-12-31), internships based in Beijing, postings based only in India (`aijobs/roles.india_only`,
+rules): drivers, security guards and other manual labour (carpenters, labourers, cleaners, cooks, trades; 2026-12-29), roles that do only HR (`run.HR_ROLE` titles without finance / project / logistics words, `run.HR_MIXED`; 2026-12-31), roles that do only procurement (`run.PROC_ROLE` without `run.PROC_MIXED`; 2026-12-31), roles that do only office chores (`run.OFFICE_ROLE` without `run.OFFICE_MIXED`: office / administrative / team / executive assistants, receptionists, general services; 2026-12-31), roles that only manage budgets (`run.BUDGET_ROLE` without `run.BUDGET_MIXED`; 2026-12-31), roles that do only routine administration (`run.ADMIN_ROLE` without `run.ADMIN_MIXED`; admin no longer makes an HR / procurement / budget title mixed; 2026-12-31), stores clerks (`run.STORES_ROLE`: receiving and inspection, property management assistants, warehouse / stores assistants; 2026-12-31), clinical roles that need long medical training (`run.MEDICAL_PRO`: nurses, midwives, doctors / medical officers, pharmacists, radiographers, medical lab technologists, veterinarians …; public-health roles stay; 2026-12-31), UN DESA, UNESCO, UNDP, CTBTO, UNFPA and WRI internships (`run.NO_INTERNS`; WRI 2026-12-31), internships based in Beijing, postings based only in India (`aijobs/roles.india_only`,
 shared by both tabs), UN P4 / P5 / D1 / D2 posts and ASG / USG (`run.senior_un`, `run.TOP_LEVEL`; a range like P3/P4 stays), UNDP's NB-1 band, posts open only to staff
 (`run.internal_only`: UNDP tiers 0-2, "internal / affected staff only") or to nationals of a country other
 than China (`run.nationals_only`: NO-A…D, NPSA, NPP, national consultants, "… nationals only", JPOs not
@@ -51,10 +51,19 @@ pages 2 min apart, 15 a run, and raises `common.Later` once refused (details.py 
 posting without counting a try).
 CEPI and Afreximbank are not read (their modules were removed on 2026-12-31, the user's wish: 「不要CEPI任何岗位」,
 「所有Afreximbank的岗位都不要」).
-FAR.AI, Epoch AI, CAIS, UK AISI, Ember and ClimateWorks moved to the Private Sector tab (`aijobs/sources/`) on 2026-12-31, the user's wish.
+FAR.AI, Epoch AI, CAIS, UK AISI, Ember and ClimateWorks moved to the Private Sector tab (`aijobs/sources/`) on 2026-12-31, the user's wish,
+and later that day Gavi, Global Fund, GovAI, RMI, CPI and ISA (METR and Rystad Energy were on both tabs and are now only there).
 `scraper/sources/unv.py` reads UN Volunteers' public assignment search (app.unv.org JSON API), onsite
 assignments only (user's rule of 2026-12-31; online volunteering left out); national UNV assignments carry a
 "National UN Volunteer" grade, so `run.nationals_only` drops them away from China.
+Added on 2026-12-31 (user's list): GIZ (`giz.py`, jobs.giz.de's BeeSite JSON search; grade = career level and
+contract type, "Inlandsmitarbeiter/-in" / "Auslandsmitarbeiter/-in"; no national-staff postings there), Plan
+International (`plan_international.py`, SuccessFactors pages; deadline_at from the page's validThrough, a UTC instant),
+GPPi (`gppi.py`, its jobs page; no openings yet, so the link parsing is unproven) and Bridgespan (`bridgespan.py`,
+Taleo Business Edition). Not readable by a script: ADB's consultant system (CMS / CSRN, an empty Oracle page; adb.org is
+challenged) and UNRISD (its vacancy API needs a token); GPE's careers table moved with GPE to the Private Sector tab.
+The Yale Peace Fellowship (Jackson School) call for the 2027 cohort closed on 2026-09-09; add it to `extra.json` when
+the next call opens.
 `scraper/sources/un_careers.py` keeps careers.un.org postings of the secretariat departments and of UNFCCC,
 UNITAR and UNU (their own modules don't cover careers.un.org).
 Where an org states a closing date but no time, its module may set `DEADLINE_TZ` (the user's rules:

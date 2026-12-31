@@ -15,9 +15,9 @@ careers JSON API), plus the user's watch list (about 130 AI labs, AI startups an
 companies, most a few lines over a board adapter; Sakana AI, Dream Labs, Fundamental Research
 Labs and Ndea read their own server-rendered careers pages, doubleAI its site's JSON);
 FAR.AI, CAIS, Epoch AI and UK AISI (group 「AI 安全研究」) and Ember (its own careers page) and ClimateWorks (Workable), group 「能源与气候」, moved from
-国际组织 on 2026-12-31 (user's request);
-METR (user's request, 2026-12-24) reads the same Lever board as `scraper/sources/metr.py`, so
-its postings are on both tabs (group 「AI 安全研究」 in `GROUPS`);
+国际组织 on 2026-12-31 (user's request); so did GovAI (「AI 安全研究」), RMI, CPI and ISA (「能源与气候」), Gavi, Global
+Fund and GPE (「国际发展与全球卫生」), and the new Rockefeller Foundation and Urban Institute modules, later that day;
+METR (user's request, 2026-12-24; group 「AI 安全研究」 in `GROUPS`) was on both tabs until 2026-12-31, now only here;
 `python3 -m aijobs.run openai apple` tests modules without writing files. Every company keeps all
 its postings (minus the rules below): the watch list since 2026-12-22 and big tech
 (`roles.BIG_TECH`) since 2026-12-27 (user's rules; before that big tech kept only postings naming
@@ -88,14 +88,22 @@ nationality other than Chinese (`nationality`), a language other than English, C
 (`lang_req`), or is written in one (`posting_lang`, else the title: Japanese, Spanish, Portuguese, …; user's
 rules of 2026-12-28, as on 国际组织); `roles.select()` drops postdoc titles, titles naming a U.S. security
 clearance (TS/SCI, Top Secret, Microsoft's "CTJ"), pharmacists, roles the user named (`roles.NAMED`: "Shipping
-Specialist", "Shipping and Freight Coordinator", "Shipping & Receiving", Apple's IS&T "HelpLine", fiber network build-out, customs (brokerage) specialists; 2026-12-29; Amazon's Denied Party Screening risk specialists and its loss-prevention specialists / experts but not their managers, AMXL / XLDS / XLFC area managers, Amazon's operations field-engineering project / program managers, migration delivery consultants, Amazon Connect applied-AI solutions architects and Apple's AFM and Personal Intelligence & Experiences AIML residencies (the other AIML residencies stay), Amazon Books' seasonal risk-management coordinators, 2026-12-31), occupational health and
+Specialist", "Shipping and Freight Coordinator", "Shipping & Receiving", Apple's IS&T "HelpLine", fiber network build-out, customs (brokerage) specialists; 2026-12-29; Amazon's Denied Party Screening risk specialists and its loss-prevention specialists / experts but not their managers, AMXL / XLDS / XLFC area managers, Amazon's operations field-engineering project / program managers, migration delivery consultants, Amazon Connect applied-AI solutions architects and Apple's AFM and Personal Intelligence & Experiences AIML residencies (the other AIML residencies stay), Amazon Books' seasonal risk-management coordinators, 2026-12-31; later that day, each judged by its JD: every AWS ProServe
+delivery consultant and ProServe AI/ML consultant (Amazon's opaque "Professional Services II - AMZ…" titles by their
+summary, `roles.named_by_jd` in `run.excluded`), writing / editing roles (editors, technical writers, copywriters, writers;
+UX content designers stay), hands-on video makers, Amazon Germany's Graduate / Junior Logistik Managers and Bereichsleitung
+(floor managers, `roles.FLOOR_MANAGER`), 抖音生活服务's local-merchant sales and ByteDance CQC's copyright desk), occupational health and
 safety (`roles.EHS`: EHS / WHS / HSE, Health & Safety, Arbeitssicherheit; counsel stays; 2026-12-29), manual labour (`roles.PHYSICAL`, user's rule of
 2026-12-29: warehouse / fulfilment floor, forklift, material handlers, logistics technicians, food service, cleaning,
 building trades, machine shop, maintenance trades such as Amazon's Mechatronics & Robotics Tech, drivers, data-centre
 material associates), on-site data-centre technicians (`roles.DC_TECH`, user's rule of 2026-12-29: server / network /
 facilities / controls technicians, installers, Apple's facilities operations-centre operators, their trainees and
 hiring events; data-centre managers, engineers, trainers, programme managers and ByteDance's IDC specialists stay), Amazon's warehouse / delivery-station floor managers (`roles.floor_manager()`, user's rule of 2026-12-31: Area / Shift Managers, Schichtleiter, Bereichsleiter whose JD leads hourly associates through a shift, and the site Operations Managers over them (incl. Sr. / Transportation / ICQA / MBA Pathways, Betriebsleiter); maintenance (RME), data-centre, commissioning, DCCM, physical-security, NOC, volume-planning and Nexus managers stay, and so do operations managers of marketing, sales, trade compliance, partners, research and strategy) and store staff (`roles.store_staff()`: every
-Apple Retail store role, "Store Advisor", Apple's "Community Specialist, Channel Retail", Amazon's "Retail Lead Associate", store clerks). Postings that require **5+ years** of
+Apple Retail store role, "Store Advisor", Apple's "Community Specialist, Channel Retail", Amazon's "Retail Lead Associate", store clerks). Postings based **only in mainland China** that are not AI roles go too (user's rule of 2026-12-31,
+`roles.mainland_only()` and `roles.names_ai()`: AI named in the title or team, as big tech's AI_ONLY test did; Hong Kong,
+Macau and Taiwan are not mainland). **Unpaid** roles go (user's rule of 2026-12-31, `run.unpaid()` in `run.excluded()`):
+titles saying Unpaid / (Volunteer) / Volunteer Mentor …, or `salary` "无薪", which `details.PROMPT` writes when the JD
+states no pay (a stipend is pay); paid roles managing volunteers stay. Postings that require **5+ years** of
 experience are left out the same way (user's rules: 8+ on 2026-12-27, 5+ on 2026-12-28, `aijobs.run.MAX_YOE`;
 国际组织 drops 5+ too; `scraper.run.min_years` on `yoe`, the reading 国际组织 uses). Deadlines: most tech boards state none;
 the site shows 「未注明截止日期」 then. Postings **closed more than 7 days** ago are removed from the

@@ -204,7 +204,30 @@ NAMED = re.compile(r"(?i)\bshipping specialists?\b|\bhelp ?line\b|"
                    r"\baiml resident\b.*\b(?:apple foundation models?|AFM|personal intelligence)\b|"
                    # 2026-12-31: Amazon Books' seasonal risk-management coordinators ("Risk Management Coordinator
                    # Seasonal, Books Risk Management [A]", Costa Rica)
-                   r"\bbooks risk management\b")
+                   r"\bbooks risk management\b|"
+                   # 2026-12-31, judged by the JD (hands-on implementation of AWS solutions for customers): every AWS
+                   # ProServe delivery consultant after "Delivery Consultant - Application Modernization" and "Delivery
+                   # Consultant, Storage" (AI/ML, security, DevOps, data, app dev, Connect and Lex, associates too) and
+                   # ProServe's AI/ML consultants; engagement / practice managers, ProServe sales and Ripple's treasury
+                   # implementation consultants stay (Amazon's opaque "Professional Services II - AMZ…" titles: run.excluded)
+                   r"\b(?:delivery\s+cons(?:ultant)?s?|deliverycons)\b|\bai/?ml consultant\b.*\bprofessional services\b|"
+                   r"^consultant\s*-\s*machine learning\b.*\bproserve\b|"
+                   # 2026-12-31 ("Senior Editor & Technical Writer", CAIS): writing and editing as the job - editors of
+                   # publications, technical writers, content writers / editors, copywriters, writers; UX content
+                   # designers, content strategists, music editors and 编辑 (moderation, author relations) stay
+                   r"\btechnical (?:content\s+)?writers?\b|\bcopywriters?\b|\bcontent (?:writer|editor)s?\b|"
+                   r"\b(?:senior|managing|staff|transparency)\s+editor\b|^\s*(?:senior\s+|staff\s+)?writer\s*$|"
+                   r"\bcreative lead,\s*writer\b|"
+                   # 2026-12-31 ("Social Video Producer", Epoch AI): making videos hands-on (shoot, edit, motion graphics);
+                   # producers who manage productions, events or design teams stay
+                   r"\bvideo\s+(?:producer|editor)s?\b|\bvideographers?\b|\beditor\s*\+\s*motion graphics\b|"
+                   r"\byoutube producer\b|\bcreative video lead\b|\bcreative lead\s*\(video\)|剪辑师|"
+                   # 2026-12-31 ("CM-抖音生活服务（陕西）", "游玩小组负责人（低星酒店）-抖音生活服务"): selling to local merchants in
+                   # 抖音生活服务 (city / client managers, sales team leads, key-account sales, hotel agent sales); its analysts,
+                   # operations, product and channel (服务商) roles stay
+                   r"^(?:CM\b|游玩小组负责人|大客户销售|城市经理|酒店代理管理销售).*生活服务|"
+                   # 2026-12-31 ("版权数据支持（番茄小说）-CQC"): ByteDance CQC's copyright monitoring and governance desk
+                   r"版权.*CQC")
 # occupational health and safety (EHS / WHS / HSE; user's rule of 2026-12-29: "不要 EHS Specialist"); lawyers who
 # advise on it stay, and so do AI safety, trust & safety, product / aviation / robotics safety
 EHS = re.compile(r"(?-i:\b(?:EHS|HSE|EH&S|WHS|HSSE)\b)|(?i:\benvironment(?:al)?,?\s+health,?\s*(?:&|and)\s*safety\b|"
@@ -243,6 +266,10 @@ FLOOR_MANAGER = re.compile(
     r"(?i)^(?!.*(?:\bRME\b|instandhaltung|maintenance|wartung|data\s*cent|\bDCCM\b|commissioning|"
     r"physical\s+security|\bNOC\b|planning|technical\s+area\s+manager|\bnexus\b))"
     r"(?=.*(?:\b(?:area|shift|schicht)[\s-]*manager(?::?in(?:nen)?)?\b|\bschichtleiter\w*|\bbereichsleiter\w*|"
+    # 2026-12-31 ("Graduate Logistik Manager:in - Graben"): German graduate / junior logistics managers lead up to
+    # 100 associates on a shift, as do Bereichsleitung / Logistikleitung; "Senior Operations Leadership" leads them
+    r"\b(?:graduate|junior)?\s*logistik[\s-]*manager(?::?in(?:nen)?)?\b|\blogistikleitung\b|\bbereichsleitung\b|"
+    r"\bsenior operations leadership\b|"
     r"\boperations\s+(?:shift\s+manager|manager\b.*\bshift)\b))")
 
 
@@ -257,6 +284,17 @@ SITE_OPS_MANAGER = re.compile(
     r"(?=.*(?:\boperations\s+manager\b|\bbetriebsleiter))")
 
 
+# Amazon's opaque "Professional Services II - AMZ27295.3" titles: by the JD summary, the ones that implement AWS
+# solutions for customers are delivery consultants (NAMED, 2026-12-31); the Amazon Ads analytics ones stay.
+PROSERVE_OPAQUE = re.compile(r"(?i)^professional services i{1,3}\b")
+AWS_DELIVERY = re.compile(r"AWS")
+
+
+def named_by_jd(j: dict) -> bool:
+    """Named roles whose title says nothing (judged by the Claude summary, so after the details merge)."""
+    return bool(PROSERVE_OPAQUE.search(j.get("title") or "") and AWS_DELIVERY.search(j.get("summary") or ""))
+
+
 def floor_manager(org: str, j: dict) -> bool:
     title = j.get("title") or ""
     return org == "Amazon" and bool(FLOOR_MANAGER.search(title) or SITE_OPS_MANAGER.search(title))
@@ -269,11 +307,18 @@ STORE_STAFF = re.compile(r"(?i)\bstore advisor\b|\bstore associate\b|\bretail (?
 
 
 APPLE_CHANNEL = re.compile(r"(?i)\bcommunity specialist\b")  # Apple's in-store staff at partner retailers
+# Chase's bank-branch staff (JPMorgan Chase, added 2026-12-31): the branch counterpart of store staff - associate,
+# relationship and private client bankers, tellers, branch managers and branch operations leads, part-time branch
+# roles and branch hiring events. Wealth advisors, home-lending advisors and commercial / business bankers stay.
+CHASE_BRANCH = re.compile(r"(?i)^(?:part[\s-]*time\b.*)?(?:(?:senior\s+)?associate\s+(?:relationship\s+)?banker|relationship banker|"
+                          r"private client banker|tellers?|branch\s+(?:manager|operations\s+lead)|lead\s+teller)\b|"
+                          r"\bhiring event\b|\bpart[\s-]*time\b.*\b(?:banker|teller|branch)\b")
 
 
 def store_staff(org: str, j: dict) -> bool:
     title = j.get("title") or ""
     return ((org == "Apple" and ((j.get("unit") or "") == "Apple Retail" or bool(APPLE_CHANNEL.search(title))))
+            or (org == "JPMorgan Chase" and bool(CHASE_BRANCH.search(title)))
             or bool(STORE_STAFF.search(title)))
 PROGRAM = re.compile(r"(?i)\b(residen(t|cy)|fellows?(hip)?|rotational|trainee)\b|管培")
 
@@ -353,6 +398,28 @@ def only_in_skipped_countries(location: str) -> bool:
     parts = [p for p in PLACES.split(location or "")
              if p.strip() and not re.fullmatch(r"(?i)\s*remote\s*", p)]
     return bool(parts) and all(SKIP_COUNTRIES.search(p) for p in parts)
+
+
+# Nor postings based only in mainland China that are not AI roles (user's rule of 2026-12-31: 「去掉所有base中国大陆的
+# 非ai岗位」): AI is named in the title or team (AI / ZH_AI / ORG_AI, the test big tech used until 2026-12-27).
+# Hong Kong, Macau and Taiwan are not mainland; a posting also open elsewhere stays.
+MAINLAND = re.compile(dict(REGIONS)["china"].pattern + r"|\bCHN\b|Ningbo|Suzhou|Chengdu|Wuhan|Xi'?an\b|Nanjing|"
+                      r"Tianjin|Chongqing|Xiamen|Dalian|Qingdao|Shenyang|Changsha|Hefei|Zhuhai|Dongguan|Foshan|"
+                      r"Wuxi|Kunming|Fuzhou|Jinan|Zhengzhou|Harbin|Taiyuan|Changchun|Nanning|Guiyang|Haikou|Sanya")
+NOT_MAINLAND = re.compile(r"(?i)Hong Kong|\bHKG?\b|Taiwan|\bTWN\b|Taipei|Taoyuan|Hsinchu|Taichung|Kaohsiung|Macau|"
+                          r"香港|澳门|台北|台湾|新竹")
+
+
+def mainland_only(location: str) -> bool:
+    """Every place named is in mainland China ("北京; 上海", "Shanghai, CHN; CHN")."""
+    parts = [p for p in PLACES.split(location or "")
+             if p.strip() and not re.fullmatch(r"(?i)\s*remote\s*", p)]
+    return bool(parts) and all(MAINLAND.search(p) and not NOT_MAINLAND.search(p) for p in parts)
+
+
+def names_ai(org: str, j: dict) -> bool:
+    text = j["title"] + "\n" + (j.get("unit") or "")
+    return bool(AI.search(text) or ZH_AI.search(text) or (org in ORG_AI and ORG_AI[org].search(text)))
 
 
 def is_zh(title: str) -> bool:
@@ -487,6 +554,7 @@ def select(org: str, jobs: list) -> list:
         if not is_ai(org, j) or is_swe(j["title"], j.get("unit") or "") or is_support(j) \
                 or INTERN.search(kind) or india_only(j.get("location") or "") \
                 or only_in_skipped_countries(j.get("location") or "") \
+                or mainland_only(j.get("location") or "") and not names_ai(org, j) \
                 or NOT_A_ROLE.search(j["title"]) \
                 or PHD_TITLE.search(j["title"]) or CLEARANCE.search(j["title"]) or PHARMACIST.search(j["title"]) \
                 or NAMED.search(j["title"]) or PHYSICAL.search(j["title"]) or DC_TECH.search(j["title"]) \

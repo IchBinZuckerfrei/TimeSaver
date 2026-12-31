@@ -42,15 +42,70 @@ INTERN = re.compile(r"(?i)\bintern(ship)?s?\b|\b(praktik(um|ant\w*)|pasant[ea]s?
                     r"est[aá]gio|estagi[aá]ri[oa]|tirocinio|stagista)\b|インターン|实习")
 # roles that do only HR (user's rule of 2026-12-31, 「国际组织不要所有单纯做人力资源的岗位」): HR officers / assistants /
 # managers / interns, people & culture, talent development and acquisition, recruiters, compensation and benefits,
-# HR data, staff engagement. A title that also names admin, finance, procurement, projects or logistics is mixed
-# work and stays; UNICEF's "Batch recruitment …" titles and recruitment-fraud research are not HR roles.
+# HR data, staff engagement. A title that also names finance, projects or logistics is mixed work and stays (admin,
+# procurement and budget don't mix: they are left out themselves, 2026-12-31); UNICEF's "Batch recruitment …" titles and recruitment-fraud research are not HR roles.
 HR_ROLE = re.compile(r"(?i)\bhuman resources?\b|\bHR\b|\bpeople\s*(?:and|&)\s*culture\b|"
                      r"\bpeople\s+(?:development|data|operations|partners?|analytics)\b|"
                      r"\btalent\s*(?:acquisition|development|mobility|management|&\s*people)\b|\brecruiters?\b|"
                      r"\bcompensation\s*(?:and|&)\s*benefits\b|\bressources humaines\b|\brecursos humanos\b|"
                      r"\bculture\s+and\s+engagement\b|人力资源|招聘专员|人事专员")
-HR_MIXED = re.compile(r"(?i)\badmin\w*|financ\w*|budget|procurement|\boperations\s+manager\b|\bproject\b|"
-                      r"\bprogramme\b|\bprogram\b|logistic\w*|行政|财务")
+HR_MIXED = re.compile(r"(?i)financ\w*|\boperations\s+manager\b|\bproject\b|"
+                      r"\bprogramme\b|\bprogram\b|logistic\w*|财务")
+# Roles that do only procurement (the user's rule of 2026-12-31: 「国际组织纯纯procurement的岗位去掉」): procurement,
+# purchasing, sourcing, buyers, contract officers, tenders. A title that also names admin, finance, HR, logistics /
+# supply chain, projects, operations, legal, audit, grants or engineering is mixed work and stays.
+PROC_ROLE = re.compile(r"(?i)\bprocurement\b|\bpurchas(?:ing|er)\b|\bsourcing\b|\bbuyers?\b|"
+                       r"\bcontracts?\s+(?:officer|assistant|associate|specialist|analyst|manager|management|administrator)\b|"
+                       r"\bachats?\b|\bmarchés\b|\badquisiciones\b|\bcompras\b|\btenders?\b|采购|招标")
+PROC_MIXED = re.compile(r"(?i)financ\w*|budget|\bHR\b|human resources|logistic\w*|supply\s*chain|\bproject\b|"
+                        r"\bprogramme\b|\bprogram\b|\boperations?\b|legal|audit|\bgrants?\b|\bassets?\b|travel|"
+                        r"engineer\w*|design|talent|财务|物流|项目")
+# Roles that do only office chores (the user's rule of 2026-12-31: 「国际组织纯纯干办公室杂活的，比如Workplace and
+# Accessibility Assistant去掉」): office / administrative / team / executive / personal assistants, receptionists,
+# general services, registry and mail clerks, messengers, facilities assistants, administrative support rosters.
+# A title that also names finance, budget, procurement, programme / project, HR, logistics, research, communications,
+# data, IT, legal or grants is mixed work and stays; administrative officers (who run admin) stay.
+OFFICE_ROLE = re.compile(
+    r"(?i)\bworkplace\s+(?:and\s+accessibility\s+)?assistants?\b|\baccessibility assistants?\b|"
+    r"\boffice\s+(?:assistant|clerk|support\s+assistant|attendant|helper)s?\b|\breceptionists?\b|\bgeneral services\b|"
+    r"\badministrative\s+(?:assistant|associate|clerk|support)s?\b|\badmin(?:istration)?\s+assistants?\b|\bteam assistants?\b|"
+    r"\b(?:office|bilingual|administrative|legal|medical)\s+secretar(?:y|ies)\b|\bregistry\s+(?:clerk|assistant)s?\b|"
+    r"\bmail\s*(?:room)?\s+(?:clerk|assistant)s?\b|\bmessengers?\b|\bfacilit(?:y|ies)\s+(?:assistant|clerk|attendant)s?\b|"
+    r"\b(?:personal|executive)\s+assistants?\b|\bassistante?\s+administrati\w+|行政助理|前台|文员")
+OFFICE_MIXED = re.compile(r"(?i)financ\w*|budget|procurement|programme|\bprogram\b|project|\bHR\b|human resources|"
+                          r"logistic\w*|research|communicat\w*|\bdata\b|\bIT\b|legal(?!\s+secretar)|\bgrants?\b|"
+                          r"resource mobili|财务|项目")
+# Clinical roles that need long medical training (the user's rule of 2026-12-31: 「国际组织nurse这种需要长期医学培训的
+# 去掉」): nurses and nurse assistants, midwives, doctors / physicians / medical officers, surgeons, pharmacists,
+# dentists, psychiatrists, clinical psychologists, physiotherapists, radiographers / radiology technologists,
+# anaesthetists, paramedics, medical laboratory technologists, veterinarians. Public-health work (health officers,
+# epidemiologists, nutrition) and clinic medical assistants (intake, records) stay.
+MEDICAL_PRO = re.compile(
+    r"(?i)\bnurs(?:e|es|ing)\b|\bmidwi(?:fe|ves|fery)\b|\bphysicians?\b|\bmedical\s+(?:doctor|officer|practitioner|specialist)s?\b|"
+    r"\bdoctors?\b(?!al)|\bsurgeons?\b|\bpharmacists?\b|\bdentists?\b|\bpsychiatrists?\b|\bclinical\s+psychologists?\b|"
+    r"\bphysiotherapists?\b|\bradiograph(?:er|ers|y)\b|\bradiology\s+technolog\w+|\ban(?:a)?esthe(?:tist|siologist)s?\b|"
+    r"\bparamedics?\b|\blaboratory\s+technologists?\b|\b(?:medical|clinical)\s+laboratory\b|\bveterinar(?:ian|ians|y\s+officer)\b|"
+    r"护士|医生|医师|药剂师|助产")
+# Stores clerks (the user's rule of 2026-12-31: 「RECEIVING AND INSPECTION ASSISTANT, G4不要」): receiving and
+# inspection of goods, property management / control assistants, warehouse and stores assistants, storekeepers,
+# inventory clerks - checking deliveries and keeping stock records in a warehouse. Supply officers stay.
+STORES_ROLE = re.compile(r"(?i)\breceiving\s+(?:and|&)\s+inspection\b|\bproperty\s+(?:management|control)\s+(?:assistant|clerk)s?\b|"
+                         r"\bwarehouse\s+(?:assistant|clerk|keeper)s?\b|\bstore\s*keepers?\b|\bstores?\s+(?:assistant|clerk)s?\b|"
+                         r"\binventory\s+(?:assistant|clerk)s?\b|仓库管理员|库管")
+# Roles that only manage budgets (the user's rule of 2026-12-31: 「纯纯管budget的去掉」): budget officers, analysts,
+# assistants, budget control / monitoring (also a finance associate whose role is budget monitoring). A title that
+# also names programme work, grants, data, capacity building, projects, admin, procurement, HR or audit stays.
+BUDGET_ROLE = re.compile(r"(?i)\bbudget(?:ary)?\b|预算")
+BUDGET_MIXED = re.compile(r"(?i)\bprogram(?:me)?\s+(?:officer|specialist|manager|analyst|associate|assistant)\b|\bgrants?\b|"
+                          r"\bdata\b|capacity|\bproject\b|\bHR\b|human resources|audit|项目")
+# Roles that do only routine administration (the user's rule of 2026-12-31: 「纯纯日常行政去掉」): administration /
+# administrative / admin in the title (Administration Associate, INTERN - ADMINISTRATION, PSP Assistant (Admin),
+# HR administration). A title that also names finance / accounting, programme or project work, logistics, research,
+# communications, data, IT or systems (CRM / application administration), legal or grants stays.
+ADMIN_ROLE = re.compile(r"(?i)\badministrat(?:ion|ive)\b|\badmin\b|行政")
+ADMIN_MIXED = re.compile(r"(?i)financ\w*|account(?:ing|ant)s?|\bprogram(?:me)?\b|project|logistic\w*|research|communicat\w*|"
+                         r"\bdata\b|\bIT\b|develop\w*|system|application|database|network|\bCRM\b|software|legal|"
+                         r"\bgrants?\b|财务|项目")
 BEIJING = re.compile(r"(?i)\bBeijing\b|北京")  # no internships based there (the user's rule of 2026-12-28)
 NO_INTERNS = {"UNESCO", "UNDP", "CTBTO", "UNFPA", "WRI"}  # organizations whose internships the user doesn't want (2026-12-28; WRI 2026-12-31)
 UNDP_NB1 = re.compile(r"(?i)^\s*NB-?\s*1\s*$")  # UNDP's NB-1 band (drivers, transport support): the user's rule
@@ -421,7 +476,13 @@ def wanted(j: dict) -> bool:
     org_intern = intern and j.get("org") in NO_INTERNS
     nb1 = j.get("org") == "UNDP" and UNDP_NB1.match(j.get("grade") or "")
     pure_hr = HR_ROLE.search(j.get("title") or "") and not HR_MIXED.search(j.get("title") or "")
-    return (not UNWANTED.search(j.get("title") or "") and not pure_hr and not desa_intern and not beijing_intern and not org_intern
+    pure_proc = PROC_ROLE.search(j.get("title") or "") and not PROC_MIXED.search(j.get("title") or "")
+    pure_office = OFFICE_ROLE.search(j.get("title") or "") and not OFFICE_MIXED.search(j.get("title") or "")
+    medical = MEDICAL_PRO.search(j.get("title") or "")
+    return (not UNWANTED.search(j.get("title") or "") and not pure_hr and not pure_proc and not pure_office
+            and not medical and not STORES_ROLE.search(j.get("title") or "")
+            and not (BUDGET_ROLE.search(j.get("title") or "") and not BUDGET_MIXED.search(j.get("title") or ""))
+            and not (ADMIN_ROLE.search(j.get("title") or "") and not ADMIN_MIXED.search(j.get("title") or "")) and not desa_intern and not beijing_intern and not org_intern
             and not nb1
             and not internal_only(j.get("title") or "") and not nationals_only(j)
             and not PHD_TITLE.search(j.get("title") or "") and not phd_required(j.get("degree") or "")
