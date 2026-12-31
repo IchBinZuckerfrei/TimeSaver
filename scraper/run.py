@@ -109,7 +109,7 @@ ADMIN_MIXED = re.compile(r"(?i)financ\w*|account(?:ing|ant)s?|\bprogram(?:me)?\b
                          r"\b(?:public|civil aviation|aviation|tax|customs|land|justice|health|electoral)\s+administration|"
                          r"\bexpert\b")  # an administration as a subject or institution, not office work
 BEIJING = re.compile(r"(?i)\bBeijing\b|北京")  # no internships based there (the user's rule of 2026-12-28)
-NO_INTERNS = {"UNESCO", "UNDP", "CTBTO", "UNFPA", "WRI", "GIZ", "UNFCCC", "WFP"}  # organizations whose internships the user doesn't want (2026-12-28; WRI, GIZ, UNFCCC and WFP 2026-12-31; GIZ's Praktikum grade covers its Referendar posts, Ausbildung its apprentices)
+NO_INTERNS = {"UNESCO", "UNDP", "CTBTO", "UNFPA", "WRI", "GIZ", "UNFCCC", "WFP", "IUCN"}  # organizations whose internships the user doesn't want (2026-12-28; WRI, GIZ, UNFCCC, WFP and IUCN 2026-12-31; GIZ's Praktikum grade covers its Referendar posts, Ausbildung its apprentices)
 # Roles that do only finance (the user's rule of 2026-12-31: 「如果纯纯财务不要」): finance / accounting / treasury / payroll /
 # payments titles, alone or with other back-office words (admin, HR, procurement, budget, operations, grants: "Finance and
 # Administration Officer", "Finance Officer (Grants)"). Finance as a subject stays (climate / biodiversity / blended /
