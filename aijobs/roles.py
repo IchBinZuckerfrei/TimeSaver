@@ -534,13 +534,19 @@ LOWER_PATH = re.compile(r"(硕士|学士|本科).{0,40}(\d\s*年|等同|等效|�
 BOILERPLATE = re.compile(r"最低学历|最低要求|(?i:logistics)")
 
 
+# a PhD asked only of some roles of a pool or call ("研究岗位需博士学位或在读博士", IIASA's talent pool)
+SOME_ROLES = re.compile(r"^(?:申请)?[^，,（(；;]{0,8}(?:岗位|职位|角色)者?(?:需|须|要求|应)|部分(?:岗位|职位)|某些(?:岗位|职位)")
+
+
 def phd_required(degree: str) -> bool:
     """True when the JD requires a PhD (or being a PhD student) with no alternative."""
     clauses = _clauses(degree)
     if any(LOWER_PATH.search(c) and not PHD_SOFT.search(c) and not BOILERPLATE.search(c) for c in clauses[1:]):
         return False
+    others = lambda c: any("博士" not in o and re.search(r"学位|学历|经验", o) for o in clauses if o is not c)
     return any("博士" in NOT_PHD.sub("", c) and not PHD_SOFT.search(c)
-               and not PHD_ALT.search(BOILERPLATE.split(c)[0]) for c in clauses)
+               and not PHD_ALT.search(BOILERPLATE.split(c)[0])
+               and not (SOME_ROLES.search(c) and others(c)) for c in clauses)
 
 
 def regions(location: str) -> list:

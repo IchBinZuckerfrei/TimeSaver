@@ -105,7 +105,9 @@ BUDGET_MIXED = re.compile(r"(?i)\bprogram(?:me)?\s+(?:officer|specialist|manager
 ADMIN_ROLE = re.compile(r"(?i)\badministrat(?:ion|ive)\b|\badmin\b|行政")
 ADMIN_MIXED = re.compile(r"(?i)financ\w*|account(?:ing|ant)s?|\bprogram(?:me)?\b|project|logistic\w*|research|communicat\w*|"
                          r"\bdata\b|\bIT\b|develop\w*|system|application|database|network|\bCRM\b|software|legal|"
-                         r"\bgrants?\b|财务|项目")
+                         r"\bgrants?\b|财务|项目|"
+                         r"\b(?:public|civil aviation|aviation|tax|customs|land|justice|health|electoral)\s+administration|"
+                         r"\bexpert\b")  # an administration as a subject or institution, not office work
 BEIJING = re.compile(r"(?i)\bBeijing\b|北京")  # no internships based there (the user's rule of 2026-12-28)
 NO_INTERNS = {"UNESCO", "UNDP", "CTBTO", "UNFPA", "WRI"}  # organizations whose internships the user doesn't want (2026-12-28; WRI 2026-12-31)
 UNDP_NB1 = re.compile(r"(?i)^\s*NB-?\s*1\s*$")  # UNDP's NB-1 band (drivers, transport support): the user's rule
