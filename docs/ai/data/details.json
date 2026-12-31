@@ -226079,6 +226079,10 @@
 "posting_lang": "英语",
 "v": 2
 },
+"RMI:R-101674": {
+"tries": 1,
+"error": "Challenged: rockymountain.wd1.myworkdayjobs.com answered with a Cloudflare challenge; not asking again for 15 min"
+},
 "RMI:R-101675": {
 "yoe": "至少 2 年电力行业相关专业经验",
 "summary": "负责支持尼日利亚各州的电力规划工作，包括收集与核实电力数据、建立供需基线、开展需求预测与情景分析，并协助形成州级电力规划。 同时开展实地调研与数据质量控制，支持电价、市场设计与投资项目筛选分析，并编写模型与方法文档供其他州借鉴。",
@@ -226091,6 +226095,14 @@
 "posting_lang": "英语",
 "v": 2
 },
+"RMI:R-101679": {
+"tries": 1,
+"error": "Challenged: HTTPSConnectionPool(host='rockymountain.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/rockymountain/RMI/job/Remote---US/Senior-Associate--Embodied-Carbon---Bu"
+},
+"RMI:R-101681": {
+"tries": 1,
+"error": "Challenged: rockymountain.wd1.myworkdayjobs.com answered with a Cloudflare challenge; not asking again for 15 min"
+},
 "RMI:R-101682": {
 "yoe": "至少 3 年电力行业相关经验（高级助理需 5 年以上）",
 "summary": "负责 3DEN 尼日利亚电网数字化试点的日常执行，包括智能电表、网络传感器与数据平台的部署、监督与调试。 同时分析电表和传感器数据以衡量线损、可靠性与收入变化，并协助设计融资模式与电网数字化扩展路线图。",
@@ -226102,6 +226114,10 @@
 "nationality": "",
 "posting_lang": "英语",
 "v": 2
+},
+"RMI:R-101684": {
+"tries": 1,
+"error": "Challenged: rockymountain.wd1.myworkdayjobs.com answered with a Cloudflare challenge; not asking again for 15 min"
 },
 "RMI:R-101687": {
 "yoe": "3 年以上相关专业经验（战略会议、政策参与或利益相关方参与，涉及能源转型、气候、产业或贸易政策等领域）",
