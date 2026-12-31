@@ -86,14 +86,14 @@ nationality other than Chinese (`nationality`), a language other than English, C
 (`lang_req`), or is written in one (`posting_lang`, else the title: Japanese, Spanish, Portuguese, …; user's
 rules of 2026-12-28, as on 国际组织); `roles.select()` drops postdoc titles, titles naming a U.S. security
 clearance (TS/SCI, Top Secret, Microsoft's "CTJ"), pharmacists, roles the user named (`roles.NAMED`: "Shipping
-Specialist", "Shipping and Freight Coordinator", "Shipping & Receiving", Apple's IS&T "HelpLine", fiber network build-out, customs (brokerage) specialists; 2026-12-29; Amazon's Denied Party Screening risk specialists and its loss-prevention specialists / experts but not their managers, AMXL / XLDS / XLFC area managers, 2026-12-31), occupational health and
+Specialist", "Shipping and Freight Coordinator", "Shipping & Receiving", Apple's IS&T "HelpLine", fiber network build-out, customs (brokerage) specialists; 2026-12-29; Amazon's Denied Party Screening risk specialists and its loss-prevention specialists / experts but not their managers, AMXL / XLDS / XLFC area managers, Amazon's operations field-engineering project / program managers, migration delivery consultants and Amazon Connect applied-AI solutions architects, 2026-12-31), occupational health and
 safety (`roles.EHS`: EHS / WHS / HSE, Health & Safety, Arbeitssicherheit; counsel stays; 2026-12-29), manual labour (`roles.PHYSICAL`, user's rule of
 2026-12-29: warehouse / fulfilment floor, forklift, material handlers, logistics technicians, food service, cleaning,
 building trades, machine shop, maintenance trades such as Amazon's Mechatronics & Robotics Tech, drivers, data-centre
 material associates), on-site data-centre technicians (`roles.DC_TECH`, user's rule of 2026-12-29: server / network /
 facilities / controls technicians, installers, Apple's facilities operations-centre operators, their trainees and
 hiring events; data-centre managers, engineers, trainers, programme managers and ByteDance's IDC specialists stay) and store staff (`roles.store_staff()`: every
-Apple Retail store role, "Store Advisor", Apple's "Community Specialist, Channel Retail", store clerks). Postings that require **5+ years** of
+Apple Retail store role, "Store Advisor", Apple's "Community Specialist, Channel Retail", Amazon's "Retail Lead Associate", store clerks). Postings that require **5+ years** of
 experience are left out the same way (user's rules: 8+ on 2026-12-27, 5+ on 2026-12-28, `aijobs.run.MAX_YOE`;
 国际组织 drops 5+ too; `scraper.run.min_years` on `yoe`, the reading 国际组织 uses). Deadlines: most tech boards state none;
 the site shows 「未注明截止日期」 then. Postings **closed more than 7 days** ago are removed from the

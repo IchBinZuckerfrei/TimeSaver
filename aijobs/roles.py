@@ -192,7 +192,13 @@ NAMED = re.compile(r"(?i)\bshipping specialists?\b|\bhelp ?line\b|"
                    r"^(?!.*\b(?:manager|leiter\w*)\b).*(?:\bloss prevention\s+(?:specialists?|experts?)\b|"
                    r"\bspezialist\w*\s+sicherheit\s+und\s+verlustpr[äa]vention)|"
                    # Amazon XL (bulky items) floor managers (2026-12-31: "Area Manager II, AMXL"); XLDS / XLFC are its sites
-                   r"\barea manager\b.*\b(?:AMXL|XLDS|XLFC)\b")
+                   r"\barea manager\b.*\b(?:AMXL|XLDS|XLFC)\b|"
+                   # 2026-12-31: Amazon's operations field-engineering project / program managers ("Engineering Program
+                   # Manager, NA Field Engineering"), migration delivery consultants ("Delivery Consultant - Migration,
+                   # Cloud Platform and Migrations") and Amazon Connect applied-AI solutions architects
+                   r"^(?=.*\b(?:engineering\s+(?:program|project)\s+manager|project\s+engineering\s+manager)\b)(?=.*\bfield\s+engineering\b)|"
+                   r"\bdelivery consultant\b\s*[-–,]?\s*(?:mainframe\s+)?migrations?\b|"
+                   r"\bapplied ai solutions architect\b.*\bamazon connect\b")
 # occupational health and safety (EHS / WHS / HSE; user's rule of 2026-12-29: "不要 EHS Specialist"); lawyers who
 # advise on it stay, and so do AI safety, trust & safety, product / aviation / robotics safety
 EHS = re.compile(r"(?-i:\b(?:EHS|HSE|EH&S|WHS|HSSE)\b)|(?i:\benvironment(?:al)?,?\s+health,?\s*(?:&|and)\s*safety\b|"
@@ -224,7 +230,7 @@ DC_TECH = re.compile(r"(?i)^(?=.*" + DC_PLACE + r")"
                      r"(?!.*\b(?:manager|mgr|director|engineer|engr|trainer|training)\b)")
 # store staff (the user's rule of 2026-12-28, "SA-Genius Admin", "TR - Specialist"): every Apple Retail
 # store role, Apple's advisors in partner stores, and store clerks anywhere
-STORE_STAFF = re.compile(r"(?i)\bstore advisor\b|\bstore associate\b|\bretail associate\b|\bcashier\b|"
+STORE_STAFF = re.compile(r"(?i)\bstore advisor\b|\bstore associate\b|\bretail (?:lead )?associate\b|\bcashier\b|"
                          r"店员|营业员")  # not 导购 (e-commerce shopping-guide products) or Google's "Sales Associate"
 
 
