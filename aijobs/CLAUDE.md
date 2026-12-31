@@ -162,7 +162,10 @@ Later the same day the logistics rule grew to analysts and planners (Last Mile /
 Optimization Analyst, Last Mile S&OP Specialist: S&OP, demand / inventory planning, network optimisation; managers, compute
 capacity planners stay); data-centre operations crews' managers and field engineers go (`roles.DC_OPS`: operations /
 facilities / infrastructure-delivery / technician managers on any shift, DCO field engineers; DC programme, construction,
-security, acquisition, capacity roles stay), and so do emergency-response desks (`roles.EMERGENCY_OPS`). Very small
+security, acquisition, capacity roles stay), and so do emergency-response desks (`roles.EMERGENCY_OPS`) and carrier / transport execution managers
+(`roles.CARRIER_OPS`: 「不要 3PL Carrier Execution Manager」; carrier performance and compliance, linehaul / middle-mile
+dispatch, delivery stations and DSPs, regional fleets, site transportation and logistics operations managers;
+logistics programme / product managers, planning, supplier, partnership and settlement managers stay). Very small
 startups go (「还在a轮的创业公司不要，或者seed轮的」, 「主要是筛掉超小公司」, 「没有明确确认种子轮就不卡」): `roles.EARLY_STAGE`, companies
 whose latest round is a confirmed seed or Series A under $100M (checked 2026-12-31 by web search, round and date noted;
 mega seeds, unconfirmed rounds and self-funded companies stay); `select()` returns [] for them. Re-check when a company

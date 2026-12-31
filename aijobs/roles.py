@@ -401,6 +401,17 @@ DC_OPS = re.compile(r"(?i)^(?:(?:senior|sr\.?|regional|overnight)\s+)*data cent(
                     r"area\s+|facilit(?:y|ies)\s+(?:operations\s+)?|infrastructure delivery\s+|(?:critical environment\s+|"
                     r"inventory & asset\s+)?technician\s+|engineering facility\s+)?manager\b|"
                     r"data cent(?:er|re) operations field engineer")
+# Carrier and transport execution managers (the user's rule of 2026-12-31: 「不要 3PL Carrier Execution Manager, 3PL
+# Transportation」, judged by function): managers of carriers' day-to-day performance and compliance, linehaul /
+# middle-mile dispatch, delivery stations and delivery partners (DSPs), regional fleets, site transportation teams and
+# logistics / order-fulfilment operations. Logistics programme and product managers, S&OP / capacity planning,
+# supplier, partnership, settlement and system-solution managers stay, and so do wireless-carrier account managers.
+CARRIER_OPS = re.compile(r"(?i)\b3PL\b|\bcarrier (?:execution|manager|management|compliance|health)\b|"
+                         r"\blinehaul (?:operations|management)\b|\bmiddle mile dispatch\b|\bdispatch manager\b|"
+                         r"\bdeliver(?:y|ty) (?:station |(?:service )?partner )manager\b|\bon the road manager\b|"
+                         r"\bregional fleet manager\b|^\s*sr\.?\s+transportation manager\s*$|\blogistics operations manager\b|"
+                         r"\blogistics executive\b|\bmanager, operations\b.*\btransportation services\b|"
+                         r"\bglobal transportation and logistics\b|\border fulfil+ment manager\b")
 # Emergency-escalation response desks (the user's rule of 2026-12-31: 「不要 TikTok Shop - Emergency Response Management
 # Operations Manager」): e-commerce and trust-and-safety emergency response; crisis-management and security incident
 # response roles stay.
@@ -802,6 +813,7 @@ def select(org: str, jobs: list) -> list:
                 or LAW_TITLE.search(j["title"]) or PURE_LEGAL.search(j["title"]) and not LEGAL_KEEP.search(j["title"]) \
                 or NAMED.search(j["title"]) or PHYSICAL.search(j["title"]) or DC_TECH.search(j["title"]) \
                 or logistics_desk(j["title"]) or DC_OPS.search(j["title"]) or EMERGENCY_OPS.search(j["title"]) \
+                or CARRIER_OPS.search(j["title"]) \
                 or floor_manager(org, j) or store_staff(org, j) \
                 or EHS.search(j["title"]) and not COUNSEL.search(j["title"]):
             # EOIs / talent pools (also for boards without roles()); postdocs; cleared roles; pharmacists; named roles; manual labour; data-centre technicians; Amazon floor / site operations managers; store staff
