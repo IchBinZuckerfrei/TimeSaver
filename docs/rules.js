@@ -51,6 +51,7 @@
         ["硬件岗", "芯片、硬件、固件、电路、光学、机械、电气、热设计、制造、封装、验证等，以及 Hardware 部门的岗位；面向制造业客户的销售、解决方案、市场岗保留"],
         ["技术型研究岗", "研究员 / 科学家岗里核心工作偏技术的：设计算法，训练、后训练或改进模型（含强化学习、多模态 / 图像 / 语音生成模型），搭训练、推理、评测系统，机器人与控制，用代码建的优化 / 预测模型，安全漏洞挖掘与检测，实验室或计算型的自然科学研究（如 OpenAI、DeepMind、Anthropic 的对齐 / 安全研究员也在内）。按职位描述的核心职能判断，不看标题；政策研究、社科 / 经济影响研究、用户 / 市场 / 行业研究、预测与战略、评测与基准设计、研究运营等 general research 保留"],
         ["中国大陆的非 AI 岗位", "工作地点只在中国大陆、标题或团队里没有 AI 的岗位（AI、大模型、算法、机器学习、多模态、智能体、豆包、Seed 等算 AI）；香港、澳门、台湾不算大陆，同时开放其他地点的保留"],
+        ["按小时计薪的岗位", "薪资写的是时薪的（如「$18.65–$25.96/小时」「17.32 欧元/小时」，多为 Amazon 的一线和小时工岗位）；先写年薪、括号里另注时薪的保留"],
         ["无薪岗位", "职位描述写明无薪 / 无报酬的岗位（志愿者岗位等；有津贴 stipend 的不算无薪），以及标题写明 Unpaid、(Volunteer)、Volunteer Mentor 之类的；管理志愿者的带薪岗位（Volunteer Coordinator 等）保留"],
         ["药剂师和需要医学训练 / 执照的岗位", "Pharmacist（含 Pharmacist in Charge）、药房经理、持证药房技术员（Certified Pharm Tech）、护士 / 执业护士（Nurse Practitioner）、医生（Physician、Psychiatrist、Medical Director、Medical Fellow）、心理治疗师（Therapist）、Amazon 现场急救员（Onsite Medical Representative）；Healthcare Advocate、患者服务、医疗编码、临床试验运营保留"],
         ["需要律师执照的岗位", "法务顾问 / 律师（Counsel、Attorney、Lawyer、Solicitor），以及职位描述写明必须持律师执业资格的（如持证的 Legal Engineer、eDiscovery Lead）；律师资格只是「优先」的保留，管理外部律所的（Outside Counsel Management）保留"],
@@ -58,6 +59,7 @@
         ["单纯做平面 / 品牌 / 动效设计的岗位", "按职位描述判断：品牌设计师、视觉设计师、动效设计师、美术指导（Art Director）、技术插画、图形制作（Graphics Producer）、做营销视觉的 Designer、中文的品牌视觉 / 视觉设计（做营销物料的）；做产品界面 / 交互 / 设计系统的视觉和动效设计、产品 / UX / UI 设计师、网页设计师、内容设计师保留。剪辑师、视频编辑和视频制作此前已去掉"],
         ["单纯做财务的岗位", "财务分析师（Financial Analyst、Finance Analyst）、财务经理 / 专员、产品 / 销售 / 制片财务、FP&A、Amazon 财务轮岗项目；财务与战略（Finance & Strategy）、结构化融资、消费金融 / 商户融资产品、面向金融业客户的销售和解决方案岗、定价、风控、法务、实施财务软件的顾问保留"],
         ["单纯做招聘的岗位", "按职位描述判断：主要工作是寻找、联络、面试和招聘候选人的（Recruiter、Sourcer、Talent Acquisition / Specialist / Associate、Candidate Engagement、高招专家、猎头），含标题不写招聘但职位描述是招聘的；带团队并招自己团队成员的经理、给平台招募商家 / 达人 / 创作者 / 合作伙伴 / 专家的业务岗、做招聘系统或产品的保留"],
+        ["日常物流执行岗", "按职位描述判断：管备件库房、收发货、库存盘点、处理运输和配送异常、跟进第三方物流（3PL）、货场调车的专员 / 助理 / 协调员（如 Apple 的 Logistics Services Specialist、Amazon 数据中心的 Logistics Specialist、Transportation Specialist / Associate、TikTok 履约中心运营岗）；物流 / 供应链经理、计划、分析，以及物流合作伙伴拓展、商务、培训、成本分析、库存分配和系统配置岗保留"],
         ["内部行政支持岗", "按职位描述判断：主要工作是行政支持、办公室日常运营、给高管管日程和差旅的（如 CPI 的 Senior Associate, Global Operations、Executive Business Partner、Office Coordinator、Business / Site Administrator、工作室协调员、部门助理），以及招聘入职行政（Staffing Admin、Onboarding Coordinator）、差旅报销专员；Strategy & Operations、活动 / 制片协调、研究运营保留"],
         ["点名不要的岗位", "Shipping Specialist（发货专员）、Shipping and Freight Coordinator（发货与货运协调员）、Shipping & Receiving（收发货岗，如 Anduril）、HelpLine（Apple IS&T 内部 IT 热线，如 HelpLine Supervisor）、光纤网络建设岗（Fiber Deployment、Global Connectivity Infrastructure 等）、报关清关专员（Customs Brokerage Specialist、Customs Specialist）、受限方筛查专员（Amazon 的 Sanctions Risk Specialist / Risk Specialist - Chinese, Denied Party Screening）、Amazon 仓库的防损安保专员（Security and Loss Prevention Specialist / Expert，德语 Spezialist Sicherheit und Verlustprävention；防损经理保留）、Amazon 仓库 / 配送站的现场主管和站点运营经理（Area Manager、Shift Manager、Operations Manager 及 Sr. / Transportation / MBA Pathways 运营经理、德语 Betriebsleiter，含 AMXL、Graduate 岗、德语 Schichtleiter / Bereichsleiter Logistik、运输场站、ICQA、生鲜、航空货站、药房仓；JD 都是带一个班次的小时工、管安全质量出勤和产量。维修 RME、数据中心、调试、建设 DCCM、物理安保、NOC、运量计划，以及营销、销售、贸易合规等运营经理，工作内容不同的保留）、Amazon 运营现场工程的工程项目经理（Engineering Program Manager, NA Field Engineering 等）、AWS 迁移方向的 Delivery Consultant（Delivery Consultant - Migration(s)）、Amazon Connect 的 Applied AI Solutions Architect、Apple 基础模型（AFM）和 Personal Intelligence & Experiences 团队的 AIML Resident（其他 AIML Resident 保留）、Amazon 图书风控的季节性协调员（Risk Management Coordinator Seasonal, Books Risk Management）、AWS ProServe 的全部交付顾问（Delivery Consultant：迁移、应用现代化、存储、AI/ML、安全、DevOps、数据、应用开发、Connect and Lex 等，含 Associate；标题只写 Professional Services II - AMZ… 而 JD 是给客户实施 AWS 方案的也算）和 ProServe 的 AI/ML 顾问（Engagement Manager、Practice Manager、ProServe 销售和 Ripple 的财资系统实施顾问保留）、以写作 / 编辑为主的岗位（刊物编辑、Technical Writer、Content Writer / Editor、Copywriter、Writer；UX Content Designer、内容策略、音乐编辑、抖音编辑等保留）、动手拍剪视频的岗位（Social Video Producer、Videographer、Video Editor、YouTube Producer & Editor、剪辑师；管制作 / 活动 / 设计团队的 Producer 保留）、Amazon 德国的 Graduate / Junior Logistik Manager 和 Bereichsleitung / Logistikleitung（带一个班次最多 100 名员工，同仓库现场主管）、抖音生活服务的本地商户销售（CM、游玩小组负责人、大客户销售等）、字节 CQC 的版权治理岗（版权数据支持等）"],
         ["体力岗", "仓库 / 配送中心现场岗（Warehouse Associate、Fulfillment Associate、Process Assistant）、叉车、物料搬运、Logistics Technician、咖啡师、厨师、保洁、水管工、木工、电工、焊工、机加工 / 生产操作工、设备维修技工（Mechatronics Tech、Mech & Robotics Tech、德语 Instandhaltungstechniker 等）、司机、数据中心物料岗（Data Center Material Associate）"],
@@ -120,8 +122,9 @@
 .rules > summary span { font-weight: 400; color: var(--muted); }
 .rules-body { padding: 0 14px 12px; border-top: 1px solid var(--line); }
 .rules-cols { columns: 300px 3; column-gap: 28px; }
-/* Private Sector: long notes, so two wide columns (one on a phone) inside the page column, aligned with the
-   rest of the page; a section may continue in the next column so the two stay level */
+/* Both tabs (国际组织 too since 2026-12-31, the user's 「国际组织过滤规则调整间距」): long notes, so two wide columns
+   (one on a phone) inside the page column, aligned with the rest of the page; a section may continue in the next
+   column so the two stay level instead of leaving gaps under the shorter columns */
 .rules-cols.wide { columns: 380px 2; column-gap: 36px; }
 .rules-cols.wide section { break-inside: auto; -webkit-column-break-inside: auto; page-break-inside: auto; }
 .rules-cols.wide li { break-inside: avoid; -webkit-column-break-inside: avoid; }
@@ -140,8 +143,8 @@
 
   const open = localStorage.getItem(KEY) !== "0";
   box.innerHTML =
-    `<details class="rules${tab === "ai" ? " wide" : ""}"${open ? " open" : ""}><summary>过滤规则<span>以下岗位不会出现在列表里</span></summary>` +
-    `<div class="rules-body"><div class="rules-cols${tab === "ai" ? " wide" : ""}">` +
+    `<details class="rules wide"${open ? " open" : ""}><summary>过滤规则<span>以下岗位不会出现在列表里</span></summary>` +
+    `<div class="rules-body"><div class="rules-cols wide">` +
     sections.map(([title, items]) => `<section><h3>${esc(title)}</h3><ul>` +
       items.map(([rule, note]) => `<li>${esc(rule)}${note ? `<small>${esc(note)}</small>` : ""}</li>`).join("") +
       `</ul></section>`).join("") + `</div>` +

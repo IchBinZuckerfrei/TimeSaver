@@ -370,6 +370,23 @@ RECRUIT_NOT = re.compile(r"团队|培养|培训|商家|达人|创作者|主播|�
                          r"系统|工具|平台|产品|项目")
 
 
+# Logistics desk jobs (the user's rule of 2026-12-31, 「Logistics Services Specialist (12-month Contract) 不要」, judged by
+# function): specialists / associates / coordinators who run day-to-day logistics: spare-parts rooms, shipping and
+# receiving, inventory counts, transport and delivery exceptions, 3PL follow-up, yard moves. Managers, planners,
+# analysts and logistics partnership, business-development, training, cost, allocation and systems roles stay.
+LOGISTICS_WORD = re.compile(r"(?i)\b(logistics?|shipping|freight|fulfil+ment|warehouse|inventory|spare parts?|parts|"
+                            r"materials?|transportation|receiving|dispatch|RMA)\b|物流|仓储|仓库|配送|备件")
+LOGISTICS_LEVEL = re.compile(r"(?i)\b(specialist|associate|coordinator|assistant|clerk|technician|agent|administrator|"
+                             r"representative|operator|controller)\b|专员|助理|管理员")
+LOGISTICS_KEEP = re.compile(r"(?i)manager|planner|program|engineer|analyst|scientist|architect|director|head|strateg|"
+                            r"product|sales|account|business develop|solutions|consultant|lead\b|counsel|leiter|"
+                            r"partnership|learning|training|optimi[sz]ation|cost|configuration|allocation|balancing|经理|主管")
+
+
+def logistics_desk(title: str) -> bool:
+    return bool(LOGISTICS_WORD.search(title) and LOGISTICS_LEVEL.search(title) and not LOGISTICS_KEEP.search(title))
+
+
 def recruit_by_jd(j: dict) -> bool:
     first = re.split(r"[。；，,]", j.get("summary") or "")[0]
     return bool(RECRUIT_JD.search(first) and not RECRUIT_NOT.search(first) and not first.startswith("该"))
@@ -687,6 +704,7 @@ def select(org: str, jobs: list) -> list:
                 or MEDICAL.search(j["title"]) or PURE_FIN.search(j["title"]) and not FIN_KEEP.search(j["title"]) \
                 or LAW_TITLE.search(j["title"]) or PURE_LEGAL.search(j["title"]) and not LEGAL_KEEP.search(j["title"]) \
                 or NAMED.search(j["title"]) or PHYSICAL.search(j["title"]) or DC_TECH.search(j["title"]) \
+                or logistics_desk(j["title"]) \
                 or floor_manager(org, j) or store_staff(org, j) \
                 or EHS.search(j["title"]) and not COUNSEL.search(j["title"]):
             # EOIs / talent pools (also for boards without roles()); postdocs; cleared roles; pharmacists; named roles; manual labour; data-centre technicians; Amazon floor / site operations managers; store staff

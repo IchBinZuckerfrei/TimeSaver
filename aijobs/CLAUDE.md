@@ -154,6 +154,12 @@ Pure recruiting (「纯纯recruiter岗位不要」, same day): `roles.SUPPORT` a
 candidate engagement, `ZH_SUPPORT` 高招 / 猎头, and `roles.recruit_by_jd` in `named_by_jd` drops a posting whose summary's
 first clause is about finding or hiring candidates (not managers hiring their team, recruiting merchants / creators /
 partners / experts for the business, recruiting systems, or talent-pool pages).
+Logistics desk jobs (「Logistics Services Specialist (12-month Contract) 不要」, same day): `roles.logistics_desk`, a
+logistics / shipping / fulfilment / inventory / transportation title at specialist / associate / coordinator level
+(parts rooms, shipping and receiving, delivery exceptions, 3PL follow-up, yard moves) without `roles.LOGISTICS_KEEP`
+(managers, planners, analysts, partnership, business development, training, cost, allocation, systems).
+Hourly pay goes too (「private小时薪水的不要」, same day; `run.hourly` in `run.excluded` → "hourly"): the first pay unit
+the `salary` names is per hour; an annual figure first with an hourly note after it stays.
 Postings based **only in mainland China** that are not AI roles go too (user's rule of 2026-12-31,
 `roles.mainland_only()` and `roles.names_ai()`: AI named in the title or team, as big tech's AI_ONLY test did; Hong Kong,
 Macau and Taiwan are not mainland). **Unpaid** roles go (user's rule of 2026-12-31, `run.unpaid()` in `run.excluded()`):

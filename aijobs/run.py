@@ -46,7 +46,21 @@ def excluded(j: dict) -> str:
         return "unpaid"  # user's rule of 2026-12-31: 「去掉private sector所有无薪的岗位」
     if j.get("no_sponsor") and j.get("regions") == ["us"]:
         return "sponsor"  # user's rule of 2026-12-31: based in the US and the JD says no visa sponsorship
+    if hourly(j):
+        return "hourly"  # user's rule of 2026-12-31: 「private小时薪水的不要」
     return ""
+
+
+# Hourly pay (user's rule of 2026-12-31): the first pay unit the salary names is per hour ("$18.65–$25.96/小时",
+# "17.32 欧元/小时"); an annual figure stated first, with an hourly one after it, stays
+HOURLY = re.compile(r"(?i)/\s*小时|每小时|时薪|per hour|/\s*h(?:ou)?r\b|hourly|an hour|stundenlohn|/\s*stunde")
+OTHER_UNIT = re.compile(r"(?i)/\s*(?:年|月|周)|年薪|月薪|per (?:year|annum|month)|annual|/\s*yr\b")
+
+
+def hourly(j: dict) -> bool:
+    s = j.get("salary") or ""
+    h, o = HOURLY.search(s), OTHER_UNIT.search(s)
+    return bool(h and (not o or h.start() < o.start()))
 
 
 # Unpaid roles (user's rule of 2026-12-31): the title says so ("Unpaid", "(Volunteer)", "Volunteer –
@@ -187,7 +201,7 @@ def main(argv, only=None):
     # nor those the user's rules leave out by what the JD says (excluded())
     why = {j["id"]: excluded(j) for j in jobs}
     phd = [j for j in jobs if why[j["id"]] == "phd"]
-    out = {r: sum(1 for v in why.values() if v == r) for r in ("phd", "years", "nationality", "language", "technical", "unpaid", "named", "sponsor")}
+    out = {r: sum(1 for v in why.values() if v == r) for r in ("phd", "years", "nationality", "language", "technical", "unpaid", "named", "sponsor", "hourly")}
     jobs = [j for j in jobs if not why[j["id"]]]
     for org, s in status.items():
         if not only or org in back:  # the others keep their counts
