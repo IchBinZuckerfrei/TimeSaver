@@ -102,7 +102,7 @@ SWE_UNIT = re.compile(r"(研发|R&D) · (后端|前端|客户端|测试|运维|B
                       r"DevOps)$")
 ZH_HARDWARE = re.compile(r"硬件|芯片|电路|射频|嵌入式|固件|光学|机械|结构(设计|工程)|减速|电机|传感器|"
                          r"模组|封装|量产|制造|PCB|SoC|服务器|网络设备")
-ZH_SUPPORT = re.compile(r"招聘|HRBP|(?<![A-Za-z])HR(?![A-Za-z])|人力资源|人才发展|组织发展|员工关系|薪酬|福利|财务|会计|税务|审计|内审|内控|采购|行政|前台|"
+ZH_SUPPORT = re.compile(r"招聘|高招|猎头|HRBP|(?<![A-Za-z])HR(?![A-Za-z])|人力资源|人才发展|组织发展|员工关系|薪酬|福利|财务|会计|税务|审计|内审|内控|采购|行政|前台|"
                         r"IT支持|桌面支持|秘书|出纳|司库")
 ZH_SUPPORT_UNIT = re.compile(r"(研发|R&D) · (硬件|Hardware)$|职能 / 支持 · (人力|财务|采购|IT支持|内审|"
                              r"行政|内控)$|Corporate Function / Support · (HR|Finance|Procurement|"
@@ -111,7 +111,7 @@ ZH_SUPPORT_UNIT = re.compile(r"(研发|R&D) · (硬件|Hardware)$|职能 / 支�
 SUPPORT = re.compile(
     r"(?i)\b((?!recruitment program)recruit\w*|sourcer|"
     r"talent (acquisition|partner|sourcing|coordinator|operations|lead|strategy|management|"
-    r"marketplace)|head of talent|^talent$|strategic finance|"
+    r"marketplace|specialist|associate|scout|advisor)|candidate (engagement|experience|sourcing)|head of talent|^talent$|strategic finance|"
     r"billing (manager|operations|specialist)|"
     r"people|HRBP|HRIS|HR|MHLS|MyHR|human resources|total rewards|benefits|payroll|compensation|"
     r"learning (and|&) development|L&D|employee (relations|experience)|internal mobility|"
@@ -361,10 +361,24 @@ def admin_by_jd(j: dict) -> bool:
     return bool(ADMIN_JD.search(first))
 
 
+# Recruiting by the JD (the user's rule of 2026-12-31, 「纯纯recruiter岗位不要」): the summary's first clause is about
+# finding, engaging or hiring candidates; not managers who hire their own team, nor recruiting merchants, creators,
+# partners, suppliers, experts or participants for the business, nor building recruiting systems or products
+RECRUIT_JD = re.compile(r"招聘(?!欺诈)|人才(搜寻|寻访|获取|招募)|(识别|吸引|寻找|招募)[^，。；]{0,6}人才|"
+                        r"候选人(拓展|获取|搜寻|外联)|联络候选人")
+RECRUIT_NOT = re.compile(r"团队|培养|培训|商家|达人|创作者|主播|专家|合作伙伴|代理|供应商|志愿者|参与者|讲者|用户|"
+                         r"系统|工具|平台|产品|项目")
+
+
+def recruit_by_jd(j: dict) -> bool:
+    first = re.split(r"[。；，,]", j.get("summary") or "")[0]
+    return bool(RECRUIT_JD.search(first) and not RECRUIT_NOT.search(first) and not first.startswith("该"))
+
+
 def named_by_jd(j: dict) -> bool:
     """Named roles whose title says nothing (judged by the Claude summary, so after the details merge)."""
     return bool(PROSERVE_OPAQUE.search(j.get("title") or "") and AWS_DELIVERY.search(j.get("summary") or "")
-                or admin_by_jd(j) or law_licence(j) or graphic_by_jd(j))
+                or admin_by_jd(j) or law_licence(j) or graphic_by_jd(j) or recruit_by_jd(j))
 
 
 def floor_manager(org: str, j: dict) -> bool:

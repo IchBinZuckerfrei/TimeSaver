@@ -150,6 +150,10 @@ analysts / programme managers / trainees, heads of legal, eDiscovery), pure grap
 interface or design system), and US-only postings whose JD says it won't sponsor a visa (`roles.NO_SPONSOR` on the
 whole JD: set as `no_sponsor` at each scrape for boards that list descriptions, else once when details.py reads the
 posting and cached; `run.excluded` → "sponsor" when `regions == ["us"]`; Private Sector only).
+Pure recruiting (「纯纯recruiter岗位不要」, same day): `roles.SUPPORT` also names talent specialists / associates and
+candidate engagement, `ZH_SUPPORT` 高招 / 猎头, and `roles.recruit_by_jd` in `named_by_jd` drops a posting whose summary's
+first clause is about finding or hiring candidates (not managers hiring their team, recruiting merchants / creators /
+partners / experts for the business, recruiting systems, or talent-pool pages).
 Postings based **only in mainland China** that are not AI roles go too (user's rule of 2026-12-31,
 `roles.mainland_only()` and `roles.names_ai()`: AI named in the title or team, as big tech's AI_ONLY test did; Hong Kong,
 Macau and Taiwan are not mainland). **Unpaid** roles go (user's rule of 2026-12-31, `run.unpaid()` in `run.excluded()`):
