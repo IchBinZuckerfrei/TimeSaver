@@ -178,9 +178,9 @@ Postings based **only in mainland China** that are not AI roles go too (user's r
 `roles.mainland_only()` and `roles.names_ai()`: AI named in the title or team, as big tech's AI_ONLY test did; Hong Kong,
 Macau and Taiwan are not mainland). **Unpaid** roles go (user's rule of 2026-12-31, `run.unpaid()` in `run.excluded()`):
 titles saying Unpaid / (Volunteer) / Volunteer Mentor …, or `salary` "无薪", which `details.PROMPT` writes when the JD
-states no pay (a stipend is pay); paid roles managing volunteers stay. Postings that require **5+ years** of
-experience are left out the same way (user's rules: 8+ on 2026-12-27, 5+ on 2026-12-28, `aijobs.run.MAX_YOE`;
-国际组织 drops 5+ too; `scraper.run.min_years` on `yoe`, the reading 国际组织 uses). Deadlines: most tech boards state none;
+states no pay (a stipend is pay); paid roles managing volunteers stay. Postings that require **4+ years** of
+experience are left out the same way (user's rules: 8+ on 2026-12-27, 5+ on 2026-12-28, 4+ on 2026-12-31, 「4年(含4年以上」,
+`aijobs.run.MAX_YOE`; 国际组织 drops 5+; `scraper.run.min_years` on `yoe`, the reading 国际组织 uses). Deadlines: most tech boards state none;
 the site shows 「未注明截止日期」 then. Postings **closed more than 7 days** ago are removed from the
 data (user's rule, `run.CLOSED_KEEP`; boards often leave them up), before Claude reads them when
 the board gives the deadline; within those 7 days the site hides them. Marked and starred jobs
@@ -205,7 +205,7 @@ and degree **only as stated in the text**, "" otherwise. At most 400 postings pe
 backlog (2026-12-28: ~19,600 after big tech was opened up) is read by `aijobs/backlog.py` (user's
 wish: as fast as possible): one fetch, then chunks of 1,000 under the daily lock, each merged,
 committed and pushed; waits an hour at Claude's usage limit; log `~/Library/Logs/job-tracker/backlog.log`. The site's
-experience filter (「3 年以下」 / 「3–4 年」 / 「未注明年限」; 5 / 5+ until 5+ postings were dropped) reads the years from the yoe text in the browser
+experience filter (「3 年以下」 / 「3 年」 / 「未注明年限」; 「3–4 年」 until 4+ postings were dropped on 2026-12-31, 5 / 5+ before 5+ were) reads the years from the yoe text in the browser
 (`yoeYears()` in `docs/ai/app.js`: the first "N 年", the lower end of a range).
 
 ## Scheduled run

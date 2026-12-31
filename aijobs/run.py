@@ -18,7 +18,7 @@ from pathlib import Path
 from aijobs import depth, details, roles, sources, translate
 from scraper.run import foreign_posting, min_years, other_language_required, title_language
 
-MAX_YOE = 5  # postings requiring 5+ years of experience go (user's rules: 8 on 2026-12-27, 5 on 2026-12-28)
+MAX_YOE = 4  # postings requiring 4+ years of experience go (user's rules: 8 on 2026-12-27, 5 on 2026-12-28, 4 on 2026-12-31)
 
 RETRY_PAUSE = 90  # seconds
 

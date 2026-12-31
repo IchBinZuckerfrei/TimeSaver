@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
-<!-- Job tracker: scrape, Claude extras, commit and push, once a day at 4:00 local time.
+<!-- Job tracker: scrape, Claude extras, commit and push, once a day at 4:00 local time (New York; the user's wish of
+     2026-12-31, 「纽约4点跑吧」: launchd had been firing it at 7:00 New York after a time-zone change, so it was
+     reloaded that day: after a time-zone change, bootout and bootstrap it again).
      A run missed while the Mac sleeps starts on wake. The repo lives in ~/job-tracker, not on the
      Desktop: macOS (TCC) blocks launchd jobs from reading ~/Desktop.
      Install:  mkdir -p ~/Library/Logs/job-tracker

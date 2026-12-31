@@ -1,4 +1,4 @@
-"""The local scheduled run (launchd, daily at 4:00): sync with GitHub, scrape with Claude extras,
+"""The local scheduled run (launchd, daily at 4:00 New York time): sync with GitHub, scrape with Claude extras,
 check source health, commit the data and push it (Pages serves docs/).
 
     python -m scraper.daily               # what launchd runs

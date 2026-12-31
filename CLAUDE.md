@@ -119,7 +119,8 @@ the page shows, appending one history entry per item, setting `checked`, and com
 - The repo lives in `~/job-tracker`; `~/Desktop/job-tracker` is only a symlink (macOS blocks launchd
   jobs from reading ~/Desktop). Use the real path in launchd and scripts.
 - launchd job `local.job-tracker.daily` (template: `launchd/local.job-tracker.daily.plist`, installed
-  in `~/Library/LaunchAgents/`) runs `python3 -m scraper.daily` once a day at 4:00 with miniforge
+  in `~/Library/LaunchAgents/`) runs `python3 -m scraper.daily` once a day at 4:00 New York time (launchd had been firing it at 7:00 New York
+  after a time-zone change until it was reloaded on 2026-12-31, the user's wish: 「纽约4点跑吧」) with miniforge
   Python (`/Users/fermi/miniforge3/bin/python3`): pull → scrape → Claude extras → health check
   (macOS notification) → commit `docs/data/{jobs,details,zh}.json` → push. Log:
   `~/Library/Logs/job-tracker/daily.log`. `--no-push` for testing.
