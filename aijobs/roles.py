@@ -327,6 +327,8 @@ FLOOR_MANAGER = re.compile(
     # 100 associates on a shift, as do Bereichsleitung / Logistikleitung; "Senior Operations Leadership" leads them
     r"\b(?:graduate|junior)?\s*logistik[\s-]*manager(?::?in(?:nen)?)?\b|\blogistikleitung\b|\bbereichsleitung\b|"
     r"\bsenior operations leadership\b|"
+    # 2026-12-31 evening: the Operations Supervisors a level below (German Gruppenleiter Logistik), the same shift JD
+    r"\boperations\s+supervisor\b|\bgruppenleiter\w*\s+logistik\b|"
     r"\boperations\s+(?:shift\s+manager|manager\b.*\bshift)\b))")
 
 
@@ -551,7 +553,7 @@ REGIONS = [
                r"西班牙|马德里|意大利|米兰|波兰|华沙|瑞典|瑞士|苏黎世|比利时|芬兰|挪威|丹麦|葡萄牙"),
     ("china", r"China|Beijing|Shanghai|Shenzhen|Hangzhou|Guangzhou|Hong Kong|Taiwan|Taipei|"
               r"Hsinchu|Macau|"
-              r"中国|北京|上海|深圳|杭州|广州|成都|西安|重庆|武汉|珠海|南京|济南|郑州|青岛|沈阳|合肥|"
+              r"(?<!发展)中国|北京|上海|深圳|杭州|广州|成都|西安|重庆|武汉|珠海|南京|济南|郑州|青岛|沈阳|合肥|"
               r"长沙|厦门|福州|昆明|南昌|贵阳|天津|石家庄|大同|长春|太原|南宁|苏州|丽水|兰州|"
               r"呼和浩特|三亚|哈尔滨|临沂|乌兰察布|乌鲁木齐|澄迈|泉州|鄂尔多斯|无锡|宁波|东莞|"
               r"佛山|大连|香港|澳门|台北"),

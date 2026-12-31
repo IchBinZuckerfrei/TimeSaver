@@ -133,7 +133,7 @@ safety (`roles.EHS`: EHS / WHS / HSE, Health & Safety, Arbeitssicherheit; counse
 building trades, machine shop, maintenance trades such as Amazon's Mechatronics & Robotics Tech, drivers, data-centre
 material associates), on-site data-centre technicians (`roles.DC_TECH`, user's rule of 2026-12-29: server / network /
 facilities / controls technicians, installers, Apple's facilities operations-centre operators, their trainees and
-hiring events; data-centre managers, engineers, trainers, programme managers and ByteDance's IDC specialists stay), Amazon's warehouse / delivery-station floor managers (`roles.floor_manager()`, user's rule of 2026-12-31: Area / Shift Managers, Schichtleiter, Bereichsleiter whose JD leads hourly associates through a shift, and the site Operations Managers over them (incl. Sr. / Transportation / ICQA / MBA Pathways, Betriebsleiter); maintenance (RME), data-centre, commissioning, DCCM, physical-security, NOC, volume-planning and Nexus managers stay, and so do operations managers of marketing, sales, trade compliance, partners, research and strategy) and store staff (`roles.store_staff()`: every
+hiring events; data-centre managers, engineers, trainers, programme managers and ByteDance's IDC specialists stay), Amazon's warehouse / delivery-station floor managers (`roles.floor_manager()`, user's rule of 2026-12-31: Area / Shift Managers, Schichtleiter, Bereichsleiter whose JD leads hourly associates through a shift, the Operations Supervisors / Gruppenleiter Logistik a level below (same JD; later that day), and the site Operations Managers over them (incl. Sr. / Transportation / ICQA / MBA Pathways, Betriebsleiter); maintenance (RME), data-centre, commissioning, DCCM, physical-security, NOC, volume-planning and Nexus managers stay, and so do operations managers of marketing, sales, trade compliance, partners, research and strategy) and store staff (`roles.store_staff()`: every
 Apple Retail store role, "Store Advisor", Apple's "Community Specialist, Channel Retail", Amazon's "Retail Lead Associate", store clerks). Later on 2026-12-31 (user's rules, each judged by the JD's function): roles that need long medical training or a
 clinical licence (`roles.MEDICAL`: nurses / nurse practitioners, physicians, psychiatrists, therapists, medical directors /
 fellows, pharmacy managers, certified pharmacy technicians, Amazon's onsite medical representatives; patient advocates,
@@ -179,7 +179,7 @@ or language doesn't count; an industry in the title / team (`roles.VERTICAL`) or
 specialist (`roles.TECH_SPECIALIST`) keeps it.
 Postings based **only in mainland China** that are not AI roles go too (user's rule of 2026-12-31,
 `roles.mainland_only()` and `roles.names_ai()`: AI named in the title or team, as big tech's AI_ONLY test did; Hong Kong,
-Macau and Taiwan are not mainland). **Unpaid** roles go (user's rule of 2026-12-31, `run.unpaid()` in `run.excluded()`):
+Macau and Taiwan are not mainland; nor is 「发展中国家」, developing countries). **Unpaid** roles go (user's rule of 2026-12-31, `run.unpaid()` in `run.excluded()`):
 titles saying Unpaid / (Volunteer) / Volunteer Mentor …, or `salary` "无薪", which `details.PROMPT` writes when the JD
 states no pay (a stipend is pay); paid roles managing volunteers stay. Postings that require **4+ years** of
 experience are left out the same way (user's rules: 8+ on 2026-12-27, 5+ on 2026-12-28, 4+ on 2026-12-31, 「4年(含4年以上」,

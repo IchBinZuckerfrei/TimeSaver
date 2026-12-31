@@ -18,6 +18,7 @@ summary = two short Simplified Chinese sentences on what the role mainly does; l
 (YYYY-MM-DD) / salary / degree (Chinese, required vs. preferred) as the posting states them, else "".
 """
 import importlib
+import re
 import json
 import pkgutil
 import sys
@@ -42,7 +43,8 @@ def export(size: int = 60):
     jobs = json.loads(DATA.read_text())["jobs"]
     cache = details.load()
     todo = [j for j in jobs if details.needs(j, cache.get(j["id"], {}))]
-    titles = sorted({j["title"] for j in jobs} - set(translate.load()))
+    # titles already in Chinese need none, as in translate.py
+    titles = sorted({j["title"] for j in jobs if not re.search(r"[\u4e00-\u9fff]", j["title"])} - set(translate.load()))
     print(f"{len(todo)} postings need a summary, {len(titles)} titles need a translation")
 
     # descriptions mostly come with fetch(); re-run only the sources that have pending postings
