@@ -109,7 +109,8 @@ ADMIN_MIXED = re.compile(r"(?i)financ\w*|account(?:ing|ant)s?|\bprogram(?:me)?\b
                          r"\b(?:public|civil aviation|aviation|tax|customs|land|justice|health|electoral)\s+administration|"
                          r"\bexpert\b")  # an administration as a subject or institution, not office work
 BEIJING = re.compile(r"(?i)\bBeijing\b|北京")  # no internships based there (the user's rule of 2026-12-28)
-NO_INTERNS = {"UNESCO", "UNDP", "CTBTO", "UNFPA", "WRI", "GIZ"}  # organizations whose internships the user doesn't want (2026-12-28; WRI and GIZ 2026-12-31; GIZ's Praktikum grade covers its Referendar posts, Ausbildung its apprentices)
+NO_INTERNS = {"UNESCO", "UNDP", "CTBTO", "UNFPA", "WRI", "GIZ", "UNFCCC"}  # organizations whose internships the user doesn't want (2026-12-28; WRI and GIZ 2026-12-31; GIZ's Praktikum grade covers its Referendar posts, Ausbildung its apprentices)
+NO_INTERN_UNIT = re.compile(r"(?i)\bUNFCCC\b|Framework Convention on Climate Change")  # UNFCCC posts on careers.un.org (UN Careers, unit = department; 2026-12-31)
 UNDP_NB1 = re.compile(r"(?i)^\s*NB-?\s*1\s*$")  # UNDP's NB-1 band (drivers, transport support): the user's rule
 # The user's rules of 2026-12-27: no UN P4, P5, D1 or D2 posts; nothing that requires a
 # language other than English, Chinese, French or German; nothing that requires MAX_YOE+ years of experience.
@@ -502,7 +503,7 @@ def wanted(j: dict) -> bool:
     intern = (INTERN.search(j.get("title") or "") or INTERN.search(j.get("grade") or "")
               or (j.get("org") == "UNDP" and (j.get("grade") or "").strip() == "IN"))  # UNDP's intern grade
     beijing_intern = intern and BEIJING.search(j.get("location") or "" if j.get("location") else j.get("title") or "")
-    org_intern = intern and j.get("org") in NO_INTERNS
+    org_intern = intern and (j.get("org") in NO_INTERNS or NO_INTERN_UNIT.search(j.get("unit") or ""))
     nb1 = j.get("org") == "UNDP" and UNDP_NB1.match(j.get("grade") or "")
     pure_hr = HR_ROLE.search(j.get("title") or "") and not HR_MIXED.search(j.get("title") or "")
     pure_proc = PROC_ROLE.search(j.get("title") or "") and not PROC_MIXED.search(j.get("title") or "")
