@@ -35,7 +35,15 @@ Society Foundations (Workday challenge), Charles Koch Foundation, Lumina, Cato, 
 ifo, NewGlobe (challenges or 403); SAFE (widget needs an API key), American Councils (Paycom JS portal); iCIMS hosts
 (AEI, Brookings, Pew, NRDC, EducationCounsel's Nelson Mullins board) don't resolve from this Mac's DNS; Smith Richardson
 and ERS's own site time out (ERS read from its JazzHR board). No own listing: Policy Academies, NewSchools, Grantmakers for
-Education, Innovation Ohio, Kitamba, Strata9; Education Cannot Wait posts on UNICEF's site (国际组织 tab). Held back for
+Education, Innovation Ohio, Kitamba, Strata9; Education Cannot Wait posts on UNICEF's site (国际组织 tab). University research centres (group 「大学研究中心」, `aijobs/boards_i.py`) are searched
+in the parent university's HR system (Harvard's SmartRecruiters API, read once per run for all five Harvard centres;
+Stanford's and Tulane's Oracle sites, UW's and Penn's Workday, UVA's Phenom site, BU's SilkRoad, UMich, GWU's PeopleAdmin)
+and keep only postings whose text names the centre; others read the centre's own page. Not readable (2026-12-31):
+Brown, Georgetown, UChicago, NYU, Vanderbilt and ASU Workday (Cloudflare challenge), MSU and Columbia (AWS WAF), JHU,
+Michigan's Youth Policy Lab site, Harvard CEPR's own site (403), UC Berkeley's PeopleSoft gateway (JS only), USAJOBS
+for IES / NCER (API key); Edunomics Lab, FutureEd, EPIC, TERA, the JHU Institute for Education Policy, Berkeley's
+Institute for Young Americans and the Global Family Research Project have no module. "Center for Policy Research and
+Evaluation" and "Pathways to Research and Doctoral Careers" matched no organization by that name. Held back for
 the user: the Whiteboard Advisors job board (3,600 postings of 326 employers, mostly not policy; read through its own
 front-end API with the page's CSRF token). New postings wait for Claude extras like any other (`details.MAX_PER_RUN`),
 smaller backlogs first.
