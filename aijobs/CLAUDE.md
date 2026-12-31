@@ -14,6 +14,7 @@ hiring 校招 is not read), TikTok (both over `aijobs.boards.bytedance_ats`), Te
 careers JSON API), plus the user's watch list (about 130 AI labs, AI startups and tech
 companies, most a few lines over a board adapter; Sakana AI, Dream Labs, Fundamental Research
 Labs and Ndea read their own server-rendered careers pages, doubleAI its site's JSON);
+FAR.AI (moved from 国际组织 on 2026-12-31, user's request; group 「AI 安全研究」) reads its Ashby board;
 METR (user's request, 2026-12-24) reads the same Lever board as `scraper/sources/metr.py`, so
 its postings are on both tabs (group 「AI 安全研究」 in `GROUPS`);
 `python3 -m aijobs.run openai apple` tests modules without writing files. Every company keeps all
