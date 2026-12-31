@@ -1,7 +1,8 @@
 {
 "3ie:VN213": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "AGI Inc:442fee6d-2c44-4a2d-9daa-d209a22a14d5": {
 "yoe": "",
@@ -234185,7 +234186,7 @@
 "v": 2
 },
 "Salesforce:JR363173": {
-"tries": 1,
+"tries": 2,
 "error": "HTTPError: 403 Client Error: Forbidden for url: https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/job/Ireland---Dublin/Lead-Art-Director_JR363173"
 },
 "Salesforce:JR363175": {
@@ -238079,7 +238080,7 @@
 "v": 2
 },
 "Save the Children:18327": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "Save the Children:18372": {
