@@ -62,7 +62,7 @@ posting without counting a try).
 CEPI and Afreximbank are not read (their modules were removed on 2026-12-31, the user's wish: 「不要CEPI任何岗位」,
 「所有Afreximbank的岗位都不要」).
 FAR.AI, Epoch AI, CAIS, UK AISI, Ember and ClimateWorks moved to the Private Sector tab (`aijobs/sources/`) on 2026-12-31, the user's wish,
-and later that day Gavi, Global Fund, GovAI, RMI, CPI and ISA (METR and Rystad Energy were on both tabs and are now only there).
+and later that day Gavi, Global Fund, GovAI, RMI, CPI, ISA and Apollo Research (METR and Rystad Energy were on both tabs and are now only there).
 `scraper/sources/unv.py` reads UN Volunteers' public assignment search (app.unv.org JSON API), onsite
 assignments only (user's rule of 2026-12-31; online volunteering left out); national UNV assignments carry a
 "National UN Volunteer" grade, so `run.nationals_only` drops them away from China.

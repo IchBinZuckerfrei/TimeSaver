@@ -27,7 +27,6 @@ const ORG_ZH = {
   "CGIAR": "国际农业研究磋商组织（各研究中心）",
   "GEF": "全球环境基金", "IRENA": "国际可再生能源署", "IUCN": "世界自然保护联盟",
   "WRI": "世界资源研究所", "IIASA": "国际应用系统分析研究所",
-  "Apollo Research": "Apollo Research（AI 安全）",
 };
 const GROUPS = [
   ["联合国秘书处及下属", ["UN Careers", "UNEP", "UN-Habitat", "UNFCCC", "UNITAR", "UNU", "UNRWA", "ITC",
@@ -39,7 +38,7 @@ const GROUPS = [
     "OPEC Fund", "BIS", "NDB", "AfDB"]],
   ["全球卫生与农业", ["CGIAR"]],
   ["气候、能源与环境", ["GCF", "GGGI", "GEF", "IRENA", "IUCN", "WRI", "IIASA"]],
-  ["AI 安全与治理", ["MIT AI Risk", "Apollo Research"]],
+  ["AI 安全与治理", ["MIT AI Risk"]],
   ["发展合作与非政府组织", ["GIZ", "Plan International", "Bridgespan"]],
   ["智库、研究与企业", ["WEF", "GPPi"]],
 ];

@@ -262,6 +262,15 @@
    "last_ok": "2026-12-30T12:14:12Z",
    "phd": 0
   },
+  "CPI": {
+   "ok": true,
+   "error": null,
+   "count": 1,
+   "fetched": 8,
+   "checked": "2026-12-31T07:06:27Z",
+   "last_ok": "2026-12-31T07:06:27Z",
+   "phd": 0
+  },
   "Crusoe": {
    "ok": true,
    "error": null,
@@ -505,6 +514,15 @@
    "last_ok": "2026-12-30T12:14:12Z",
    "phd": 0
   },
+  "Gavi": {
+   "ok": true,
+   "error": null,
+   "count": 3,
+   "fetched": 4,
+   "checked": "2026-12-31T07:06:27Z",
+   "last_ok": "2026-12-31T07:06:27Z",
+   "phd": 0
+  },
   "General Intuition": {
    "ok": true,
    "error": null,
@@ -541,6 +559,14 @@
    "last_ok": "2026-12-30T12:14:12Z",
    "phd": 0
   },
+  "Global Fund": {
+   "ok": false,
+   "error": "Challenged: HTTPSConnectionPool(host='theglobalfund.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/theglobalfund/External/jobs (Caused by ResponseError('Cloudflare challenge (HTTP 429)'))",
+   "count": 0,
+   "fetched": 0,
+   "checked": "2026-12-31T07:06:27Z",
+   "last_ok": null
+  },
   "Goodfire": {
    "ok": true,
    "error": null,
@@ -558,6 +584,24 @@
    "checked": "2026-12-30T12:14:12Z",
    "last_ok": "2026-12-30T12:14:12Z",
    "phd": 2
+  },
+  "GovAI": {
+   "ok": true,
+   "error": null,
+   "count": 1,
+   "fetched": 1,
+   "checked": "2026-12-31T07:06:27Z",
+   "last_ok": "2026-12-31T07:06:27Z",
+   "phd": 0
+  },
+  "GPE": {
+   "ok": true,
+   "error": null,
+   "count": 0,
+   "fetched": 0,
+   "checked": "2026-12-31T07:06:27Z",
+   "last_ok": "2026-12-31T07:06:27Z",
+   "phd": 0
   },
   "Gradium": {
    "ok": true,
@@ -674,6 +718,15 @@
    "fetched": 0,
    "checked": "2026-12-30T12:14:12Z",
    "last_ok": "2026-12-30T12:14:12Z",
+   "phd": 0
+  },
+  "ISA": {
+   "ok": true,
+   "error": null,
+   "count": 0,
+   "fetched": 5,
+   "checked": "2026-12-31T07:06:27Z",
+   "last_ok": "2026-12-31T07:06:27Z",
    "phd": 0
   },
   "Isara": {
@@ -1117,6 +1170,24 @@
    "last_ok": "2026-12-30T12:14:12Z",
    "phd": 0
   },
+  "RMI": {
+   "ok": true,
+   "error": null,
+   "count": 7,
+   "fetched": 7,
+   "checked": "2026-12-31T07:06:27Z",
+   "last_ok": "2026-12-31T07:06:27Z",
+   "phd": 0
+  },
+  "Rockefeller Foundation": {
+   "ok": true,
+   "error": null,
+   "count": 1,
+   "fetched": 2,
+   "checked": "2026-12-31T07:06:27Z",
+   "last_ok": "2026-12-31T07:06:27Z",
+   "phd": 0
+  },
   "Rogo": {
    "ok": true,
    "error": null,
@@ -1369,6 +1440,14 @@
    "last_ok": "2026-12-30T12:14:12Z",
    "phd": 0
   },
+  "Urban Institute": {
+   "ok": false,
+   "error": "Challenged: HTTPSConnectionPool(host='urban.wd115.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/urban/Urban-Careers/jobs (Caused by ResponseError('Cloudflare challenge (HTTP 429)'))",
+   "count": 0,
+   "fetched": 0,
+   "checked": "2026-12-31T07:06:27Z",
+   "last_ok": null
+  },
   "VAST Data": {
    "ok": true,
    "error": null,
@@ -1450,87 +1529,185 @@
    "last_ok": "2026-12-30T12:14:12Z",
    "phd": 0
   },
-  "CPI": {
+  "Apollo Research": {
    "ok": true,
    "error": null,
-   "count": 1,
+   "count": 6,
    "fetched": 8,
-   "checked": "2026-12-31T07:06:27Z",
-   "last_ok": "2026-12-31T07:06:27Z",
+   "checked": "2026-12-31T08:14:12Z",
+   "last_ok": "2026-12-31T08:14:12Z",
    "phd": 0
-  },
-  "Gavi": {
-   "ok": true,
-   "error": null,
-   "count": 3,
-   "fetched": 4,
-   "checked": "2026-12-31T07:06:27Z",
-   "last_ok": "2026-12-31T07:06:27Z",
-   "phd": 0
-  },
-  "Global Fund": {
-   "ok": false,
-   "error": "Challenged: HTTPSConnectionPool(host='theglobalfund.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/theglobalfund/External/jobs (Caused by ResponseError('Cloudflare challenge (HTTP 429)'))",
-   "count": 0,
-   "fetched": 0,
-   "checked": "2026-12-31T07:06:27Z",
-   "last_ok": null
-  },
-  "GovAI": {
-   "ok": true,
-   "error": null,
-   "count": 1,
-   "fetched": 1,
-   "checked": "2026-12-31T07:06:27Z",
-   "last_ok": "2026-12-31T07:06:27Z",
-   "phd": 0
-  },
-  "GPE": {
-   "ok": true,
-   "error": null,
-   "count": 0,
-   "fetched": 0,
-   "checked": "2026-12-31T07:06:27Z",
-   "last_ok": "2026-12-31T07:06:27Z",
-   "phd": 0
-  },
-  "ISA": {
-   "ok": true,
-   "error": null,
-   "count": 0,
-   "fetched": 5,
-   "checked": "2026-12-31T07:06:27Z",
-   "last_ok": "2026-12-31T07:06:27Z",
-   "phd": 0
-  },
-  "RMI": {
-   "ok": true,
-   "error": null,
-   "count": 7,
-   "fetched": 7,
-   "checked": "2026-12-31T07:06:27Z",
-   "last_ok": "2026-12-31T07:06:27Z",
-   "phd": 0
-  },
-  "Rockefeller Foundation": {
-   "ok": true,
-   "error": null,
-   "count": 1,
-   "fetched": 2,
-   "checked": "2026-12-31T07:06:27Z",
-   "last_ok": "2026-12-31T07:06:27Z",
-   "phd": 0
-  },
-  "Urban Institute": {
-   "ok": false,
-   "error": "Challenged: HTTPSConnectionPool(host='urban.wd115.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/urban/Urban-Careers/jobs (Caused by ResponseError('Cloudflare challenge (HTTP 429)'))",
-   "count": 0,
-   "fetched": 0,
-   "checked": "2026-12-31T07:06:27Z",
-   "last_ok": null
   }
  },
  "jobs": [
+  {
+   "id": "Apollo Research:8c19d363-a4b1-4207-b5de-24d2d2267c64",
+   "org": "Apollo Research",
+   "title": "AI Security Researcher",
+   "url": "https://jobs.lever.co/apolloresearch/8c19d363-a4b1-4207-b5de-24d2d2267c64",
+   "location": "London & San Francisco",
+   "grade": "Full-time",
+   "unit": "Infrastructure & Security",
+   "posted": "2026-08-28",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "research",
+   "kind": "",
+   "regions": [
+    "us",
+    "europe"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-31T08:14:12Z",
+   "title_zh": "AI 安全研究员",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": "",
+   "lang_req": "",
+   "nationality": "",
+   "posting_lang": ""
+  },
+  {
+   "id": "Apollo Research:008a594d-0b50-4f15-be9d-ad0a44767cb3",
+   "org": "Apollo Research",
+   "title": "Founding Account Executive (Product - Watcher)",
+   "url": "https://jobs.lever.co/apolloresearch/008a594d-0b50-4f15-be9d-ad0a44767cb3",
+   "location": "London & San Francisco",
+   "grade": "Full-time",
+   "unit": "Monitoring & Product",
+   "posted": "2026-10-23",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "product",
+   "kind": "",
+   "regions": [
+    "us",
+    "europe"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-31T08:14:12Z",
+   "title_zh": "创始客户主管（产品 - Watcher）",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": "",
+   "lang_req": "",
+   "nationality": "",
+   "posting_lang": ""
+  },
+  {
+   "id": "Apollo Research:7800a936-b216-4fcc-92f2-b6e496302b26",
+   "org": "Apollo Research",
+   "title": "Lead Research Scientist/Engineer (Embedded Evaluations)",
+   "url": "https://jobs.lever.co/apolloresearch/7800a936-b216-4fcc-92f2-b6e496302b26",
+   "location": "London & San Francisco",
+   "grade": "Full-time",
+   "unit": "Scheming Research",
+   "posted": "2026-10-30",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "research",
+   "kind": "",
+   "regions": [
+    "us",
+    "europe"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-31T08:14:12Z",
+   "title_zh": "首席研究科学家/工程师（嵌入式评测）",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": "",
+   "lang_req": "",
+   "nationality": "",
+   "posting_lang": ""
+  },
+  {
+   "id": "Apollo Research:3e2b7ed0-ccc6-47f7-814b-43c9ce51888e",
+   "org": "Apollo Research",
+   "title": "Research Operations Manager",
+   "url": "https://jobs.lever.co/apolloresearch/3e2b7ed0-ccc6-47f7-814b-43c9ce51888e",
+   "location": "London & San Francisco",
+   "grade": "Full-time",
+   "unit": "Scheming Research",
+   "posted": "2026-11-30",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "research",
+   "kind": "",
+   "regions": [
+    "us",
+    "europe"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-31T08:14:12Z",
+   "title_zh": "研究运营经理",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": "",
+   "lang_req": "",
+   "nationality": "",
+   "posting_lang": ""
+  },
+  {
+   "id": "Apollo Research:470d35f7-1caf-4138-b549-95109f45c617",
+   "org": "Apollo Research",
+   "title": "Research Scientist/Engineer (Fundamental Research)",
+   "url": "https://jobs.lever.co/apolloresearch/470d35f7-1caf-4138-b549-95109f45c617",
+   "location": "London & San Francisco",
+   "grade": "Full-time",
+   "unit": "Scheming Research",
+   "posted": "2026-10-30",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "research",
+   "kind": "",
+   "regions": [
+    "us",
+    "europe"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-31T08:14:12Z",
+   "title_zh": "研究科学家/工程师（基础研究）",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": "",
+   "lang_req": "",
+   "nationality": "",
+   "posting_lang": ""
+  },
+  {
+   "id": "Apollo Research:1f25075a-e4e3-4975-a970-0869fe70b909",
+   "org": "Apollo Research",
+   "title": "Research Scientist/Engineer, AI Monitoring",
+   "url": "https://jobs.lever.co/apolloresearch/1f25075a-e4e3-4975-a970-0869fe70b909",
+   "location": "London & San Francisco",
+   "grade": "Full-time",
+   "unit": "Monitoring & Product",
+   "posted": "2026-12-08",
+   "deadline": "",
+   "deadline_at": "",
+   "track": "research",
+   "kind": "",
+   "regions": [
+    "us",
+    "europe"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-31T08:14:12Z",
+   "title_zh": "研究科学家/工程师，AI 监控",
+   "yoe": "",
+   "summary": "",
+   "no_jd": false,
+   "degree": "",
+   "lang_req": "",
+   "nationality": "",
+   "posting_lang": ""
+  },
   {
    "id": "CPI:128852",
    "org": "CPI",
