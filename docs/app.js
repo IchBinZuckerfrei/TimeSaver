@@ -11,8 +11,7 @@ const ORG_ZH = {
   "FAO": "联合国粮食及农业组织", "UNOPS": "联合国项目事务署", "UNV": "联合国志愿人员组织", "IFAD": "国际农业发展基金",
   "WIPO": "世界知识产权组织", "WMO": "世界气象组织", "UN Women": "联合国妇女署", "UNU": "联合国大学",
   "GGGI": "全球绿色增长研究所", "GCF": "绿色气候基金", "WEF": "世界经济论坛",
-  "GIZ": "德国国际合作机构", "Plan International": "国际计划", "GPPi": "全球公共政策研究所（柏林）",
-  "Bridgespan": "Bridgespan（布里奇斯潘咨询）",
+  "GIZ": "德国国际合作机构", "GPPi": "全球公共政策研究所（柏林）",
   "IMF": "国际货币基金组织", "OECD": "经济合作与发展组织", "ADB": "亚洲开发银行",
   "MIT AI Risk": "MIT AI 风险项目",
   "UNRWA": "联合国近东巴勒斯坦难民救济和工程处", "ITC": "国际贸易中心", "UNICRI": "联合国区域间犯罪和司法研究所",
@@ -37,7 +36,7 @@ const GROUPS = [
   ["国际金融与经济组织", ["IMF", "WTO", "OECD", "BIS", "ADB", "AIIB", "IDB", "EBRD", "CEB", "IsDB", "CDB", "BSTDB",
     "OPEC Fund", "NDB", "AfDB"]],
   ["气候、环境与农业", ["GCF", "GEF", "GGGI", "IRENA", "IUCN", "WRI", "IIASA", "CGIAR"]],
-  ["发展合作、智库与研究", ["GIZ", "Plan International", "Bridgespan", "WEF", "GPPi", "MIT AI Risk"]],
+  ["发展合作、智库与研究", ["GIZ", "WEF", "GPPi", "MIT AI Risk"]],
 ];
 const STATUS_ZH = { applied: "已申请", archived: "已归档" };
 const TAB_ZH = { starred: "星标", ...STATUS_ZH };  // tabs of saved.html

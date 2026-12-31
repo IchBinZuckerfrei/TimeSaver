@@ -17,11 +17,15 @@ Quirks:
 - Postings are written in English, Spanish, Portuguese or French (one language per posting).
 - The location is Plan's own free text ("Cairo, Egypt", "Flexible", "ROA, Brazil"); the list's
   region (e.g. "Middle East, Eastern and Southern Africa") goes in unit.
+Moved here from the 国际组织 tab at the user's request (2026-12-31, 「Plan International 放private」); expressions of
+interest go (boards.roles), as on every Private Sector board; national-only, French / Spanish / Portuguese ads go by
+run.excluded like any other.
 """
 import html
 import re
 from datetime import datetime, timedelta, timezone
 
+from scraper.boards import roles
 from scraper.common import TIMEOUT, html_text, iso_date, job, pmap, session, soup
 
 ORG = "Plan International"
@@ -91,4 +95,4 @@ def _one(row):
 
 
 def fetch():
-    return pmap(_one, _list())
+    return roles(ORG, pmap(_one, _list()))

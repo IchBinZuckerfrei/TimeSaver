@@ -2,6 +2,8 @@
 const $ = id => document.getElementById(id);
 const VIEW = document.body.dataset.view || "main";
 const ORG_ZH = {
+  "Plan International": "国际计划",
+  "Bridgespan": "Bridgespan（布里奇斯潘咨询）",
   "OpenAI": "OpenAI", "Anthropic": "Anthropic", "Google DeepMind": "谷歌 DeepMind",
   "Google": "谷歌", "Microsoft": "微软", "Amazon": "亚马逊（含 AWS）", "Apple": "苹果",
   "ByteDance": "字节跳动（含国内社招）", "TikTok": "TikTok", "Tencent": "腾讯",
@@ -53,7 +55,7 @@ const GROUPS = [
   ["AI 安全研究", ["METR", "FAR.AI", "CAIS", "Epoch AI", "UK AISI", "GovAI", "Apollo Research"]],
   ["能源与气候", ["Ember", "ClimateWorks", "RMI", "CPI", "ISA", "Energy for Growth Hub", "Sequoia Climate Foundation",
     "One Tree Planted"]],
-  ["国际发展与全球卫生", ["Gavi", "Global Fund", "GPE", "IPA", "J-PAL", "3ie", "IRC", "Save the Children", "EdTech Hub"]],
+  ["国际发展与全球卫生", ["Gavi", "Global Fund", "GPE", "IPA", "J-PAL", "3ie", "IRC", "Save the Children", "Plan International", "EdTech Hub"]],
   ["慈善基金会", ["Rockefeller Foundation", "Chan Zuckerberg Initiative", "Ford Foundation", "Hewlett Foundation",
     "Arnold Ventures", "Schusterman Family Philanthropies", "Spencer Foundation", "Overdeck Family Foundation",
     "Wallace Foundation", "Russell Sage Foundation", "Walton Family Foundation", "William T. Grant Foundation"]],
@@ -66,7 +68,7 @@ const GROUPS = [
     "Georgetown CEW", "Center on Education Policy", "CASTL", "EdPolicyWorks", "Youth-Nex", "Nudge4 Solutions Lab",
     "ERA New Orleans", "CBCSE", "CEDR", "District Leadership Design Lab", "Wheelock Educational Policy Center",
     "Youth Policy Lab"]],
-  ["智库", ["Third Way", "ITHAKA", "Manhattan Institute", "New America", "Niskanen Center", "ExcelinEd", "PPI",
+  ["智库", ["Bridgespan", "Third Way", "ITHAKA", "Manhattan Institute", "New America", "Niskanen Center", "ExcelinEd", "PPI",
     "Rennie Center", "Fordham Institute", "D.C. Policy Center", "California Competes"]],
   ["教育咨询与教育机构", ["Bellwether", "College Board", "Education Analytics", "Education First", "ERS",
     "Education Strategy Group", "Eduventures", "District Management Group", "HESA", "K12 Coalition", "NCEE",

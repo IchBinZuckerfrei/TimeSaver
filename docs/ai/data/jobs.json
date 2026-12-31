@@ -190,6 +190,15 @@
    "last_ok": "2026-12-30T12:14:12Z",
    "phd": 0
   },
+  "Bridgespan": {
+   "ok": true,
+   "error": null,
+   "count": 3,
+   "fetched": 9,
+   "checked": "2026-12-31T09:05:11Z",
+   "last_ok": "2026-12-31T09:05:11Z",
+   "phd": 0
+  },
   "ByteDance": {
    "ok": true,
    "error": null,
@@ -1538,17 +1547,101 @@
    "last_ok": "2026-12-30T12:14:12Z",
    "phd": 0
   },
-  "Bridgespan": {
+  "Plan International": {
    "ok": true,
    "error": null,
-   "count": 3,
-   "fetched": 9,
-   "checked": "2026-12-31T09:05:11Z",
-   "last_ok": "2026-12-31T09:05:11Z",
+   "count": 16,
+   "fetched": 30,
+   "checked": "2026-12-31T09:05:47Z",
+   "last_ok": "2026-12-31T09:05:47Z",
    "phd": 0
   }
  },
  "jobs": [
+  {
+   "id": "Plan International:1469354333",
+   "org": "Plan International",
+   "title": "Humanitarian Preparedness & Response Manager",
+   "url": "https://jobs.plan-international.org/job/Lusaka-Humanitarian-Preparedness-&-Response-Manager/1469354333/",
+   "location": "Lusaka, Zambia",
+   "grade": "Hay Level 16",
+   "unit": "Middle East, Eastern and Southern Africa",
+   "posted": "2026-12-27",
+   "deadline": "2027-01-05",
+   "deadline_at": "2027-01-05T22:00:00+00:00",
+   "track": "business",
+   "kind": "",
+   "regions": [
+    "other"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-31T09:05:47Z",
+   "no_sponsor": false,
+   "title_zh": "人道主义备灾与响应经理",
+   "yoe": "",
+   "summary": "领导实地应急响应团队（ERT），负责厄尔尼诺应急准备和响应的质量与成效，统筹所有应急活动的开发、协调和实施。 同时负责团队和项目资产的安全与人员福祉，协调与政府、联合国机构、捐助方及合作伙伴的关系，并推进应急能力建设和采购供应链管理。",
+   "no_jd": false,
+   "degree": "",
+   "lang_req": "",
+   "nationality": "",
+   "posting_lang": "英语"
+  },
+  {
+   "id": "Plan International:1469315333",
+   "org": "Plan International",
+   "title": "Communications Assistant",
+   "url": "https://jobs.plan-international.org/job/Monrovia-Communications-Assistant/1469315333/",
+   "location": "Monrovia, Liberia",
+   "grade": "11",
+   "unit": "West and Central Africa",
+   "posted": "2026-12-25",
+   "deadline": "2027-01-07",
+   "deadline_at": "2027-01-08T00:00:00+00:00",
+   "track": "business",
+   "kind": "",
+   "regions": [
+    "other"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-31T09:05:47Z",
+   "no_sponsor": false,
+   "title_zh": "传播助理",
+   "yoe": "至少 2 年（传播、媒体关系或数字内容开发相关专业经验）",
+   "summary": "负责支持利比里亚传播、倡导和能见度策略的实施，撰写成功故事、通讯、新闻稿、案例研究及社交媒体内容，并提供摄影、视频、平面设计和多媒体制作支持。 同时负责媒体关系、利益相关方沟通、项目成果记录以及数字传播平台的更新维护，并确保符合品牌和保护政策。",
+   "no_jd": false,
+   "degree": "传播、新闻、公共关系、媒体研究、市场营销或相关领域学士学位（必需）",
+   "lang_req": "",
+   "nationality": "",
+   "posting_lang": "英语"
+  },
+  {
+   "id": "Plan International:1467192533",
+   "org": "Plan International",
+   "title": "Driver & Operations Assistant",
+   "url": "https://jobs.plan-international.org/job/Dar-es-Salaam-Driver-&-Operations-Assistant/1467192533/",
+   "location": "Dar es Salaam, Tanzania",
+   "grade": "",
+   "unit": "Middle East, Eastern and Southern Africa",
+   "posted": "2026-12-17",
+   "deadline": "2027-01-08",
+   "deadline_at": "2027-01-08T21:00:00+00:00",
+   "track": "business",
+   "kind": "",
+   "regions": [
+    "other"
+   ],
+   "salary": "",
+   "first_seen": "2026-12-31T09:05:47Z",
+   "no_sponsor": false,
+   "title_zh": "司机及运营助理",
+   "yoe": "至少 3 年（专业驾驶经验）",
+   "summary": "该岗位负责安全、可靠的车辆运营，包括车辆适用性维护、燃油管理、车辆运行记录，以及人员和财产安全，并确保符合政策与法规。同时为项目和办公室提供行政、物流和会议协调等支持，并负责记录和文件管理。",
+   "no_jd": false,
+   "degree": "工商管理、办公室管理、公共管理、档案管理、物流管理、秘书学或相关领域的大专文凭（来自认可机构）",
+   "lang_req": "",
+   "nationality": "",
+   "posting_lang": "英语"
+  },
   {
    "id": "Bridgespan:541",
    "org": "Bridgespan",

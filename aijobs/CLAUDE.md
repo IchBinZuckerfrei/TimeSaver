@@ -15,7 +15,7 @@ careers JSON API), plus the user's watch list (about 130 AI labs, AI startups an
 companies, most a few lines over a board adapter; Sakana AI, Dream Labs, Fundamental Research
 Labs and Ndea read their own server-rendered careers pages, doubleAI its site's JSON);
 FAR.AI, CAIS, Epoch AI and UK AISI (group 「AI 安全研究」) and Ember (its own careers page) and ClimateWorks (Workable), group 「能源与气候」, moved from
-国际组织 on 2026-12-31 (user's request); so did GovAI and Apollo Research (「AI 安全研究」), Bridgespan (「智库」, its Taleo Business Edition board), RMI, CPI and ISA (「能源与气候」), Gavi, Global
+国际组织 on 2026-12-31 (user's request); so did GovAI and Apollo Research (「AI 安全研究」), Bridgespan (「智库」, its Taleo Business Edition board), Plan International (「国际发展与全球卫生」, its SuccessFactors pages), RMI, CPI and ISA (「能源与气候」), Gavi, Global
 Fund and GPE (「国际发展与全球卫生」), and the new Rockefeller Foundation and Urban Institute modules, later that day;
 METR (user's request, 2026-12-24; group 「AI 安全研究」 in `GROUPS`) was on both tabs until 2026-12-31, now only here;
 The user's list of 2026-12-31 (「这些都放在private」: tech, finance, education consulting, foundations, think tanks,

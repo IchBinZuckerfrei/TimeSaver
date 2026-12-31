@@ -4,9 +4,11 @@ links to.
 
 The search page is server-rendered: one accordion entry per requisition with title and
 location. The posting page (viewRequisition?rid=) is server-rendered text with location and
-(when stated) the salary range, then the description. No grade or closing date is published."""
+(when stated) the salary range, then the description. No grade or closing date is published. Moved here from the 国际组织 tab at the user's request
+(2026-12-31, 「bridgespan 在private」); expressions of interest go (boards.roles), as on every Private Sector board."""
 from urllib.parse import parse_qs, urlparse
 
+from scraper.boards import roles
 from scraper.common import get, job, soup, text
 
 ORG = "Bridgespan"
@@ -26,7 +28,7 @@ def fetch():
         out.append(job(ORG, rid, text(a), a["href"], location=text(loc) if loc else ""))
     if not out:
         raise RuntimeError("Bridgespan Taleo list is empty or its layout changed")
-    return out
+    return roles(ORG, out)
 
 
 def describe(j):

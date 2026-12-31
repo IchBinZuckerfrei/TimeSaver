@@ -62,13 +62,13 @@ posting without counting a try).
 CEPI, Afreximbank and EIB are not read (their modules were removed on 2026-12-31, the user's wish: 「不要CEPI任何岗位」,
 「所有Afreximbank的岗位都不要」, 「eib的岗位都去掉」).
 FAR.AI, Epoch AI, CAIS, UK AISI, Ember and ClimateWorks moved to the Private Sector tab (`aijobs/sources/`) on 2026-12-31, the user's wish,
-and later that day Gavi, Global Fund, GovAI, RMI, CPI, ISA, Apollo Research and Bridgespan (METR and Rystad Energy were on both tabs and are now only there).
+and later that day Gavi, Global Fund, GovAI, RMI, CPI, ISA, Apollo Research, Bridgespan and Plan International (METR and Rystad Energy were on both tabs and are now only there).
 `scraper/sources/unv.py` reads UN Volunteers' public assignment search (app.unv.org JSON API), onsite
 assignments only (user's rule of 2026-12-31; online volunteering left out); national UNV assignments carry a
 "National UN Volunteer" grade, so `run.nationals_only` drops them away from China.
 Added on 2026-12-31 (user's list): GIZ (`giz.py`, jobs.giz.de's BeeSite JSON search; grade = career level and
 contract type, "Inlandsmitarbeiter/-in" / "Auslandsmitarbeiter/-in"; no national-staff postings there), Plan
-International (`plan_international.py`, SuccessFactors pages; deadline_at from the page's validThrough, a UTC instant),
+International (`plan_international.py`, SuccessFactors pages; deadline_at from the page's validThrough, a UTC instant; moved to the Private Sector tab later that day),
 GPPi (`gppi.py`, its jobs page; no openings yet, so the link parsing is unproven) and Bridgespan (`bridgespan.py`,
 Taleo Business Edition; moved to the Private Sector tab later that day). Not readable by a script: ADB's consultant system (CMS / CSRN, an empty Oracle page; adb.org is
 challenged) and UNRISD (its vacancy API needs a token); GPE's careers table moved with GPE to the Private Sector tab.

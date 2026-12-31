@@ -305,7 +305,7 @@ PHYSICAL = re.compile(
     r"\bmech(?:atronics?)?\s*(?:&\s*robotics\s*)?tech(?:nicians?)?\b(?!\s*(?:trainer|learning))|\bmechatroniker\w*|\b(?:industrie)?elektroniker\w*|\belektriker\w*|"
     r"\b(?:industrie)?mechaniker\w*|\bservicetechniker\w*|\binstandhaltungstechniker\w*|\bvorarbeiter\w*|"
     r"\btechnicien\.?\w*\s+de\s+maintenance\b|\btechnik údržby\b|\belektromekanisk tekniker\b|"
-    r"\b(?:delivery|truck|van|bus|shuttle|tap)\s+drivers?\b|\bdrivers?\s+(?:trainer|helper)s?\b|\bcouriers?\b|\bmovers?\b")
+    r"\b(?:delivery|truck|van|bus|shuttle|tap)\s+drivers?\b|\bdrivers?\s+(?:trainer|helper)s?\b|\bcouriers?\b|^\s*drivers?\s*(?:$|[&/,(–-]|and\b)|\bmovers?\b")
 # on-site data-centre technicians (user's rule of 2026-12-29, "去掉"): server / network / facilities / controls
 # technicians, installers, the facilities operations-centre operators, their trainees and hiring events; data-centre
 # managers, engineers, trainers, programme managers and the IDC specialists stay (KEPT_FUNCTIONS)
