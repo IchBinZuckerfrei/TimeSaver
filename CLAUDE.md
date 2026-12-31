@@ -80,7 +80,10 @@ hub for the three tabs: it reads their data files and this browser's marks (`job
 `ai:` prefix; 知识库's `kb:starred` / `kb:marks`) for the figures. The site root is still 国际组织.
 Its 「降价追踪」 section lists clothes the user watches, from `docs/home/data/prices.json` (`items`:
 shop, name, `name_zh`, color, url, currency, `target` or null, `history` of `{date, price, list (the
-crossed-out price while on sale), soldout}`; `checked` = date of the last check). The shops (Massimo
+crossed-out price while on sale), soldout}`, `image` = product photo url, optional; `checked` = date of the last check).
+Massimo Dutti photos come from its image host, which answers scripts: `static.massimodutti.net/3/photos/<year>/<I|V>/0/1/p/
+<model>/<quality>/<colour>/<model><quality><colour>_1_1_3.jpg` (364×546; l06440720 → 6440/720, the colour code by trying);
+the other shops' photo urls are on their product pages (Chrome). Cards without one show a hanger. The shops (Massimo
 Dutti, COS, & Other Stories) answer scripts with Akamai bot challenges, so there is no scraper:
 「查一下大衣价格」 means opening each url in the user's Chrome (Claude in Chrome), reading the price
 the page shows, appending one history entry per item, setting `checked`, and committing.

@@ -30,9 +30,16 @@ main.wrap { padding-top: 22px; }
 .sec span { font-size: 13px; color: var(--faint); }
 /* 降价追踪: prices from data/prices.json, checked by hand (the shops' pages refuse scripts) */
 .prices { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
-.pr { display: flex; flex-direction: column; min-width: 0; padding: 14px 16px 12px; border: 1px solid var(--line);
-  border-radius: 14px; background: var(--panel); box-shadow: var(--shadow); color: var(--text); text-decoration: none;
-  transition: border-color .15s; }
+.pr { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 14px; min-width: 0; padding: 12px 16px 12px 12px;
+  border: 1px solid var(--line); border-radius: 14px; background: var(--panel); box-shadow: var(--shadow); color: var(--text);
+  text-decoration: none; transition: border-color .15s; }
+/* product photo (item.image), else a tinted hanger; photos are flat-lays on a light background, 2:3 */
+.pr .ph { position: relative; align-self: start; aspect-ratio: 2 / 3; border-radius: 10px; overflow: hidden;
+  background: hsl(var(--h) 40% 95%); display: grid; place-items: center; }
+.pr .ph svg { width: 38px; height: 38px; fill: none; stroke: hsl(var(--h) 30% 62%); stroke-width: 1.4; stroke-linecap: round;
+  stroke-linejoin: round; }
+.pr .ph img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; background: #f4f4f2; }
+.pr .body { display: flex; flex-direction: column; min-width: 0; padding-top: 2px; }
 .pr:hover { border-color: var(--accent); }
 .pr.drop { border-color: #b7e2c9; }
 .pr .eyebrow { flex-wrap: wrap; row-gap: 4px; }
@@ -49,7 +56,7 @@ main.wrap { padding-top: 22px; }
 .badge.g { background: var(--green-soft); color: var(--green); }
 .badge.a { background: var(--amber-soft); color: var(--amber); }
 .badge.r { background: var(--red-soft); color: var(--red); }
-@media (max-width: 860px) { .hubs, .prices { grid-template-columns: 1fr; } }
+@media (max-width: 860px) { .hubs, .prices { grid-template-columns: 1fr; } .pr { grid-template-columns: 84px minmax(0, 1fr); } }
 </style>
 </head>
 <body>
@@ -144,7 +151,7 @@ fetch("../kb/data/kb.json", { cache: "no-cache" }).then(r => r.json()).then(d =>
 }).catch(() => { $("kb-upd").textContent = "数据加载失败"; });
 
 // 降价追踪: data/prices.json, items {shop, name, name_zh, color, url, currency, target, history:
-// [{date, price, list (the crossed-out price while on sale), soldout}]}, one entry per check.
+// [{date, price, list (the crossed-out price while on sale), soldout}], image (photo url, optional)}, one entry per check.
 const SHOP_HUE = { "Massimo Dutti": 28, "COS": 215, "& Other Stories": 340 };
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 const money = (v, cur) => new Intl.NumberFormat("en-US", { style: "currency", currency: cur || "USD",
@@ -169,11 +176,14 @@ fetch("data/prices.json", { cache: "no-cache" }).then(r => r.json()).then(d => {
       foot = [h.length > 1 ? `最低 ${money(low, cur)}` : "", it.target != null ? `目标 ${money(it.target, cur)}` : "",
         `${last.date} 查价` + (h.length > 1 ? `（共 ${h.length} 次）` : "")].filter(Boolean).join(" · ");
     }
+    const photo = it.image ? `<img src="${esc(it.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : "";
     return `<a class="pr${badges.some(b => b.includes("badge g")) ? " drop" : ""}" href="${esc(it.url)}" target="_blank" rel="noopener">
+      <div class="ph" style="--h:${hue}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7.2a1.9 1.9 0 1 1 1.9-1.9M12 7.2v1.6L3.6 15a1.4 1.4 0 0 0 .8 2.5h15.2a1.4 1.4 0 0 0 .8-2.5L12 8.8"/></svg>${photo}</div>
+      <div class="body">
       <div class="eyebrow"><span class="org" style="--h:${hue}">${esc(it.shop)}</span>${it.color ? `<span>${esc(it.color)}</span>` : ""}${badges.join("")}</div>
       <h3>${esc(it.name_zh || it.name)}</h3>${it.name_zh ? `<p class="en">${esc(it.name)}</p>` : ""}
       <div class="now">${now}</div>
-      <div class="foot">${foot}</div></a>`;
+      <div class="foot">${foot}</div></div></a>`;
   }).join("");
   $("pr-upd").textContent = (d.checked ? `最近查价 ${d.checked}` : "还没查过价") + (drops ? ` · ${drops} 件在打折或降价` : "") +
     " · 让 Claude「查一下大衣价格」更新";
