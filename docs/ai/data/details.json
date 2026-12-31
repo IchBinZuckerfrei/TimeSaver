@@ -146225,32 +146225,39 @@
 "v": 2
 },
 "Higher Ed Policy Jobs:https://acct.org/sites/default/files/documents/2026-09/Policy%20Associate%20Aug%2C%202026.pdf": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "Higher Ed Policy Jobs:https://acct.org/sites/default/files/documents/2026-09/Senior%20Project%20Associate%20Sep%2C%202026.pdf": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "Higher Ed Policy Jobs:https://american.wd1.myworkdayjobs.com/AU/job/Main-Campus-Washington-DC/Research-Associate---PEER-Center_R4938": {
-"tries": 2,
-"error": "Challenged: american.wd1.myworkdayjobs.com answered with a Cloudflare challenge; not asking again for 13 min"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "Higher Ed Policy Jobs:https://apply.interfolio.com/193891": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "Higher Ed Policy Jobs:https://apply.workable.com/commonapp/j/ED57C39E57/": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "Higher Ed Policy Jobs:https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=536691": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "Higher Ed Policy Jobs:https://cew.georgetown.edu/wp-content/uploads/Assistant_Associate-Research-Professor-Job-Description.pdf": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "Higher Ed Policy Jobs:https://job-boards.greenhouse.io/americaninstitutesforresearch/jobs/5486758008": {
 "yoe": "硕士学位者至少 4 年相关应用研究经验；博士学位未规定年限",
@@ -146265,12 +146272,14 @@
 "v": 2
 },
 "Higher Ed Policy Jobs:https://jobs.lever.co/stradaeducation/e24e07a5-0165-412c-8647-cca7f060f3f9/apply?source=LinkedIn": {
-"tries": 2,
-"error": "HTTPError: 404 Client Error: Not Found for url: https://jobs.lever.co/stradaeducation/e24e07a5-0165-412c-8647-cca7f060f3f9/apply?source=LinkedIn"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "Higher Ed Policy Jobs:https://mathematica.csod.com/ux/ats/careersite/4/home/requisition/359?c=mathematica&00crufln=&m=-5&u=-5006": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "Higher Ed Policy Jobs:https://paulmangellfamilyfoundation.applytojob.com/apply/Lbh1kBCgCm/Program-Officer-Social-Impact-Transformational-Education": {
 "yoe": "至少 7 年相关专业经验（优先在中学后教育、大学准入与完成、学生成功、高等教育政策、职业发展、慈善或相关领域）",
@@ -146285,8 +146294,9 @@
 "v": 2
 },
 "Higher Ed Policy Jobs:https://recruiting.ultipro.com/AME1073/JobBoard/3ab22f45-0d00-7f95-def8-c8ca6a23d48f/OpportunityDetail?opportunityId=e62fd768-8195-439e-a8b9-e32b77c1996f": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "Higher Ed Policy Jobs:https://www.aaup.org/about/employment-opportunities#field_organizer": {
 "yoe": "至少 3 年工会组织经验",
@@ -146301,12 +146311,14 @@
 "v": 2
 },
 "Higher Ed Policy Jobs:https://www.arnoldporter.com/en/careers/professional-staff/current-opportunities/legislative-and-public-policy/senior-policy-specialist": {
-"tries": 2,
-"error": "HTTPError: 404 Client Error: Not Found for url: https://www.arnoldporter.com/en/careers/professional-staff/current-opportunities/legislative-and-public-policy/senior-policy-specialist"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "Higher Ed Policy Jobs:https://www.bloomberg.org/about/careers/job/?gh_jid=8027361003": {
-"tries": 2,
-"error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bloomberg.org/about/careers/job/?gh_jid=8027361003"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "Higher Ed Policy Jobs:https://www.chaloner.com/open-roles?jobId=3713101": {
 "yoe": "",
@@ -146321,3300 +146333,5157 @@
 "v": 2
 },
 "Higher Ed Policy Jobs:https://www.idealist.org/en/nonprofit-job/7e8deca154a042c996ad22244f76294a-policy-analyst-edfund-washington": {
-"tries": 2,
-"error": "HTTPError: 404 Client Error: Not Found for url: https://www.idealist.org/en/nonprofit-job/7e8deca154a042c996ad22244f76294a-policy-analyst-edfund-washington"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "Higher Ed Policy Jobs:https://www.indeed.com/viewjob?jk=9df5f5a9676a182e": {
-"tries": 2,
-"error": "HTTPError: 401 Client Error: Unauthorized for url: https://www.indeed.com/viewjob?jk=9df5f5a9676a182e"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:110941": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:116130": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:117810": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:121535": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:122090": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:122508": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:122510": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:122511": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:122562": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:122571": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:123651": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:125179": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:125236": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:125888": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:126913": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:127724": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:128341": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:128722": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:128724": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:128736": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:128738": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:128745": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:128817": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:129821": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:130296": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:130335": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:130377": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:130794": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:131040": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:131094": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:132014": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:132034": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:132049": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:132380": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:132703": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:132715": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:133111": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:133360": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:133389": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:133466": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:133544": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:133721": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:133725": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:133726": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:133738": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:133876": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:133893": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:133937": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:133988": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:133991": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:133995": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:134080": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:134094": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:134364": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:134365": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:134479": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:134616": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:134621": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:134629": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:134858": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:135021": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:135211": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:135267": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:135282": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:135287": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:135288": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:135296": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:135297": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:135367": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:135512": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:135516": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:135558": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:135860": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:135896": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:136008": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:136009": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:136173": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:136561": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:136620": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:136886": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:137035": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:137038": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:137116": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:137221": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:137230": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:137236": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:137406": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:137442": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:137489": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:137493": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:137567": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:137601": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:137672": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:137676": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:137679": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:137685": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:137686": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:137701": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:137709": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:137710": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:137714": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:137718": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:137719": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:137720": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:137742": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:137743": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:137744": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:137775": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:137783": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:137807": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:137809": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:137811": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:137817": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:137822": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:137882": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:137912": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:137927": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:138170": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:138185": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:138186": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:138288": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:138305": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:138311": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:138332": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:138378": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:138694": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:138823": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:138950": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:138977": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:139075": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:139125": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:139236": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:139239": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:139261": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:139274": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:139287": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:139289": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:139291": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:139505": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:139595": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:139634": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:139636": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:139859": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:139907": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:139971": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:140042": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:140063": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:140110": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:140281": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:140302": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:140328": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:140384": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:140386": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:140443": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:140457": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:140460": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:140477": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:140506": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:140519": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:140540": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:140577": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:140580": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:140607": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:140608": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:140622": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:140629": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:140636": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:140640": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:140672": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:140823": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:140839": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:140952": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:141105": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:141115": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:141129": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:141419": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:141427": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:141684": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:141685": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:141705": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:141711": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:141712": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:141713": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:141714": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:141715": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:141716": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:141717": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:141718": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:141719": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:141745": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:142062": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:142102": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:142105": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:142132": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:142141": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:142201": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:142303": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:142310": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:142334": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:142397": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:142406": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:142409": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:142410": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:142442": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:142447": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:142450": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:142492": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:142510": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:142549": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:142566": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:142615": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:142628": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:142630": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:142641": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:142660": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:142709": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:142720": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:142776": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:142786": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:142874": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:142882": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:142894": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:142916": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:142938": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:142961": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143002": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143015": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143146": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143191": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143220": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143222": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143224": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143251": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143252": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143257": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143282": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143287": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143312": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143315": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143339": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143387": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143510": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143559": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143560": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143569": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143573": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143575": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143578": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143585": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143589": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143591": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143594": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143596": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143606": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143611": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143616": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143618": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143625": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143630": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143632": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143633": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143635": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143636": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143643": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143648": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143654": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143655": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143664": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143665": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143669": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143672": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143679": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143682": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143683": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143689": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143694": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143695": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143698": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143699": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143703": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143705": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143712": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143716": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143720": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143722": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143724": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143727": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143728": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143729": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143736": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143741": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143753": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143755": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143760": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143765": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143767": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143768": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143772": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143773": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143778": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143779": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143780": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143781": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143785": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143790": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143800": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143805": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143806": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143811": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143814": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143815": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143816": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143829": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143834": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143835": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143837": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143845": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143846": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143848": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143852": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143855": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143856": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143866": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143868": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143870": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143874": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143875": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143878": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143883": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143888": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143894": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143898": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143904": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143907": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143908": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143910": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143911": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143915": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143927": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143939": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143940": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143943": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143948": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143954": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143956": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143958": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143961": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143963": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143965": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143968": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143973": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143974": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143975": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143977": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143979": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143980": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143982": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143985": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143986": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143993": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:143996": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144000": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144003": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144008": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144010": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144011": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144017": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144019": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144025": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144030": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144031": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144033": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144039": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144041": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144042": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144043": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144049": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144050": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144053": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144055": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144057": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144058": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144065": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144068": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144075": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144077": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144081": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144093": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144095": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144096": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144097": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144098": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144111": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144134": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144139": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144149": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144160": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144161": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144164": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144166": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144171": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144173": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144180": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144181": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144200": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144202": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144206": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144213": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144228": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144231": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144234": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144235": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144238": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144247": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144249": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144251": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144255": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144268": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144272": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144290": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144301": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144302": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144308": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144310": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144313": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144323": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144340": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144351": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144364": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144375": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144409": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144413": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144422": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144425": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144426": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144429": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144431": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144432": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144435": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144438": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144447": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144450": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144456": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144461": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144463": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144466": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144471": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144475": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144476": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144477": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144690": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144798": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144804": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144810": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144826": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144839": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144935": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144936": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144940": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144946": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144948": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144953": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144960": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144961": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144964": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144968": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144973": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144987": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144991": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144992": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144994": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144995": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:144998": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145000": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145004": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145006": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145008": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145009": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145010": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145019": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145021": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145023": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145024": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145030": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145031": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145034": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145035": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145038": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145051": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145054": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145057": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145058": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145062": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145064": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145075": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145076": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145082": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145086": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145088": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145090": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145093": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145095": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145097": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145100": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145103": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145108": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145109": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145114": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145117": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145121": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145124": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145125": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145126": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145128": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145133": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145136": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145137": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145142": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145143": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145145": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145146": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145148": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145149": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145150": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145162": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145166": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145167": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145168": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145169": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145170": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145171": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145184": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145193": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145204": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145205": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145207": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145212": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145213": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145219": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145268": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145293": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145321": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145376": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145396": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145403": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145497": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145634": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145654": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145658": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145674": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145676": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145680": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145681": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145682": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145683": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145684": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145685": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145728": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145733": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145742": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145771": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145774": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145776": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145782": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145784": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145785": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145787": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145788": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145789": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145790": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145791": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145792": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145793": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145797": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145799": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145802": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145803": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145804": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145809": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145811": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145814": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145818": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145821": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145822": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145824": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145830": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145836": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145842": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145899": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145940": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145984": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145985": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145986": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:145995": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:146094": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:146095": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:146204": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:146276": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:146302": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:146321": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:146322": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:146360": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:146361": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:146372": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:146384": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:146422": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:146476": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:146481": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:146484": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:146566": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:146570": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:146578": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:146583": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:146608": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:146616": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:146624": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:146634": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:146636": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:146638": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:146639": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:146643": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:146645": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:146652": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:146677": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:146722": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:146726": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:146727": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:146728": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:146731": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:146735": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:146767": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:146776": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:146912": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:146917": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:146940": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:146945": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:146946": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:146948": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:146949": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:146950": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:146952": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:146959": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:146961": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:146984": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:146998": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:146999": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:147003": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:147050": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:147054": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:147060": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:147064": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:147075": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:147078": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:147090": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:147095": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:147199": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:147201": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:147205": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:147210": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:147211": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:147212": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:147217": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:147232": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:147235": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:147236": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:147237": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:147283": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:147284": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:147286": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:147346": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:147381": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:147387": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:147542": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:147545": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:147547": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:147675": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:147676": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:147728": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:147737": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:147862": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:147866": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:147871": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:147905": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:147912": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:147916": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:147936": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:147962": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:147964": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:147973": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:148077": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:148084": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:148104": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:148119": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:148134": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:148256": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:148325": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:148373": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:148459": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:148488": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:148546": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:148550": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:148568": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:148575": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:148592": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:148596": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:148604": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:148628": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:148630": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:148632": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:148634": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:148639": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:148648": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:148693": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:148715": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:148738": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:148746": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:148756": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:148797": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:148829": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:148863": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:148865": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:148905": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:148912": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:148945": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:148982": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:148990": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:148993": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:149055": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:149162": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:149243": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:149253": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:149258": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:149263": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:149294": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:149295": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:149302": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:149356": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:149370": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:149371": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:149385": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:149393": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:149493": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:149502": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:149505": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:149512": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:149514": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:149530": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:149617": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:149627": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:149634": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:149655": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:149674": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:149675": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:149680": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:149683": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:149713": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:149770": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:149775": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:149828": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:149848": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:149866": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:149892": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:149913": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:149928": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:149959": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:149961": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:149964": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:149992": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:150000": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:150054": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:150146": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:150242": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:150284": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:150289": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:150302": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:150303": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:150401": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:150412": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:150451": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:150453": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:150475": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:150480": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:150556": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:150636": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:150649": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:150653": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:150687": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:150693": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:150695": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:150697": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:150721": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:150722": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:150723": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:150748": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:150827": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:150828": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:150829": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:150846": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:150847": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:150852": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:150853": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:150885": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:150898": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:150965": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:150966": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:150983": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:150988": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:151011": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:151013": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:151015": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:151016": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:151207": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:151209": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:151210": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:151385": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:151449": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:151450": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:151472": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:151483": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:151518": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:151532": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
 },
 "IBM:22615": {
-"tries": 2,
-"error": "description not available"
+"yoe": "",
+"summary": "",
+"na": true
+},
+"IPA:advisor-right-fit-evidence-11": {
+"yoe": "2–5 年相关工作经验",
+"summary": "为实施机构和资助方提供监测评估咨询服务，协助制定变革理论和监测评估框架，并通过一对一指导、培训和工作坊提供实操支持。同时检查交付成果质量，维护合作伙伴关系，并参与业务拓展和团队战略工作。",
+"location": "加纳、肯尼亚、科特迪瓦、尼日利亚或乌干达（候选人需居住于上述国家）",
+"deadline": "2026-11-01",
+"salary": "",
+"degree": "学士学位（经济学、统计学、公共政策、国际发展、社会科学或相关领域）（必需）；硕士学位（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IPA:associate-director-right-fit-evidence-unit-1": {
+"yoe": "至少 7 年相关工作经验",
+"summary": "该职位负责领导多项证据、学习和监测评估咨询项目，为实施机构、资助方和政府设计学习策略与 M&E 体系。同时需参与新业务开发、对外影响力建设，并管理和培养团队成员。",
+"location": "非洲优先：科特迪瓦、加纳、肯尼亚、尼日利亚、乌干达的 IPA 国家办公室；美国东海岸时区亦可考虑（混合办公）",
+"deadline": "2026-10-05",
+"salary": "",
+"degree": "硕士（国际公共政策、（发展）经济学或相关领域，并修读定量方法课程）（必需）；博士和 MBA 亦受欢迎",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IPA:associate-program-manager-education-sector-0": {
+"yoe": "至少 4 年相关工作经验",
+"summary": "该职位主要负责管理 SCALE 教育项目，协调首席研究员、各国家办公室、资助方、实施伙伴和政府部门，确保工作计划和成果按时完成。同时参与研究设计、数据分析和政策简报撰写，并负责教育业务拓展与资金筹措。",
+"location": "肯尼亚、马拉维、坦桑尼亚、乌干达、卢旺达、赞比亚、科特迪瓦、加纳、利比里亚、尼日利亚、塞拉利昂、秘鲁或哥伦比亚（IPA 国家办公室所在地；办公室、混合或远程办公）",
+"deadline": "2026-11-30",
+"salary": "",
+"degree": "硕士（国际公共政策、（发展）经济学或相关领域，并修读定量方法课程）（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IPA:associate-research-and-policy-manager": {
+"yoe": "5–7 年相关专业经验（需硕士学位）",
+"summary": "与政府及其他合作方协作，设计分析框架并端到端管理研究项目，同时主导数据管道建设、仪表板开发及能力建设培训。还负责把分析结果转化为政策简报和面向决策者的可视化成果，并推动实验室的制度化。",
+"location": "尼日利亚阿布贾",
+"deadline": "",
+"salary": "",
+"degree": "硕士学位（国际公共政策、经济学、统计学、数据科学、社会科学或相关领域）（必需）；特别优秀者可例外考虑",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IPA:country-director-ethiopia": {
+"yoe": "至少 7 年（研究、政策与管理的综合经验）",
+"summary": "该职位负责在埃塞俄比亚建立和运营 IPA 新国家办公室，设定战略方向并监督所有项目、员工和办公运营。同时与政府、捐助方和合作伙伴建立高层关系，并主导项目开发与资金筹措。",
+"location": "埃塞俄比亚亚的斯亚贝巴（PSI 办公室）",
+"deadline": "",
+"salary": "",
+"degree": "硕士（国际事务、国际公共政策、发展经济学或国际经济发展相关领域）（必需）",
+"lang_req": "埃塞俄比亚民族语言之一（未指定具体语种）",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2,
+"no_sponsor": true
+},
+"IPA:country-director-rwanda-0": {
+"yoe": "至少 7 年（研究、政策与管理综合经验，责任递增）",
+"summary": "负责 IPA 卢旺达国别办公室的全面运营，制定战略方向，并统筹教育、贫困毕业、社会保障、性别平等和农业等领域的政策与研究项目。同时领导研究质量把控、资金开拓与合作伙伴拓展，并负责财务、人员、安全和风险管理。",
+"location": "卢旺达基加利",
+"deadline": "2026-12-31",
+"salary": "",
+"degree": "硕士学位（发展经济学、国际事务、国际公共政策或国际经济发展相关领域）（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IPA:country-lead-sierra-leone-and-liberia": {
+"yoe": "7 年以上相关经验",
+"summary": "领导 IPA 在塞拉利昂和利比里亚的业务与政策影响力，统筹研究组合、循证实验室及项目推广，并维护与高级政府官员和捐助方的关系。同时推动商业拓展与资金募集，并负责国别办公室的合规、财务健康和风险管理。",
+"location": "塞拉利昂弗里敦",
+"deadline": "",
+"salary": "",
+"degree": "硕士学位（发展经济学、国际事务、国际公共政策或国际经济发展相关领域）（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IPA:data-scientist-i": {
+"yoe": "至少 2 年相关经验（需能在有限监督下管理分析任务）",
+"summary": "负责技术项目从启动到交付的全过程，并为各国办事处、部门项目和外部合作伙伴提供高质量技术支持。主要工作包括为 SDU 调研项目开发与调试 SurveyCTO 表单、实施抽样与随机化、编写可复现的 Stata/Python/R 代码与文档，并应用数据科学方法开展研究支持。",
+"location": "加纳、肯尼亚、科特迪瓦、尼日利亚或乌干达（混合远程与国家办公室办公）",
+"deadline": "2027-01-07",
+"salary": "",
+"degree": "计算机科学、数据科学、统计学、经济学、社会科学或其他相关定量学科学士或同等学历（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IPA:embedded-lab-manager": {
+"yoe": "5 年以上相关经验（其中至少 1 年在中低收入国家与政府或大型 NGO 密切合作）",
+"summary": "领导一个助理团队，帮助政府加强监测评估和政府数据系统，并通过研究项目、仪表板和政策简报生成与运用证据。同时负责工作计划、利益相关方关系及实验室制度化探索。",
+"location": "尼日利亚阿布贾",
+"deadline": "",
+"salary": "",
+"degree": "硕士学位（经济学、发展研究、国际关系、公共行政、公共政策或相近领域）（优先）；可以其他相关经验替代",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IPA:manager-right-fit-evidence-5": {
+"yoe": "至少 4 年相关工作经验",
+"summary": "管理多个证据与学习类咨询项目，担任实施方、资助方和政府机构的主要对接人，负责项目设计、交付与预算控制。同时参与新业务开发与提案撰写，并指导 1–2 名顾问的专业发展与工作负荷。",
+"location": "加纳、肯尼亚、科特迪瓦、尼日利亚或乌干达（办公室、混合或远程均可；需国际出差，最多 20%）",
+"deadline": "2026-11-01",
+"salary": "",
+"degree": "国际公共政策、（发展）经济学或相关领域硕士，需含定量方法课程（必需）；MBA 亦可（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IPA:operations-specialist-right-fit-evidence-rfe": {
+"yoe": "4–6 年运营类岗位经验（非营利部门或咨询行业，最好来自国际发展、初创或快节奏环境）",
+"summary": "为 SDU 日常运营提供支持，包括预算跟踪、人员与采购台账维护、项目记录更新以及招聘和入职的行政工作。还负责与 IPA 运营、财务和行政团队对接，并协调会议、差旅及外派所需的签证与住宿安排。",
+"location": "加纳、肯尼亚、科特迪瓦、尼日利亚或乌干达（混合远程与国家办公室办公）",
+"deadline": "2027-01-07",
+"salary": "",
+"degree": "工商管理、组织管理或运营管理学士（强烈优先）；社会科学学位且有相关经验亦可考虑（优先）；硕士（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IPA:policy-manager-health": {
+"yoe": "至少 5 年（卫生政策、卫生项目或卫生研究经验），其中至少 2 年直接与尼日利亚联邦或州级政府卫生机构合作（或类似环境）",
+"summary": "牵头与联邦及州级政府卫生机构对接，支持 IPA 的疟疾数据收集项目，包括分析、调查设计协调及审批许可办理。之后将工作拓展至免疫、计划生育和母婴健康等更广泛的卫生领域，撰写政策简报并支持研究人员的政府沟通。",
+"location": "尼日利亚阿布贾",
+"deadline": "",
+"salary": "",
+"degree": "硕士学位（公共卫生、卫生政策、经济学、公共政策、统计学或相近领域）（必需）；可以相关经验替代",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IPA:practicante-de-politicas-publicas-y-comunicacion": {
+"yoe": "",
+"summary": "该实习生在公共政策与传播团队下工作，协助规划和制作推动证据应用的材料，如简报、社交媒体内容和文献综述。也可根据所选方向协助调查设计、现场数据收集监督以及数据清理与分析。",
+"location": "哥伦比亚（IPA 哥伦比亚办公室，混合办公）",
+"deadline": "2026-10-26",
+"salary": "",
+"degree": "本科最后几个学期在读（经济、政府、政治学、管理、金融、工程、传播或相近专业）（必需）",
+"lang_req": "西班牙语",
+"nationality": "",
+"posting_lang": "西班牙语",
+"v": 2
+},
+"IPA:principal-research-scientist-and-director-health-research": {
+"yoe": "至少 10 年（应用卫生研究，含领导研究经验）",
+"summary": "该职位负责健康研究的技术方向和质量把控，监督多国调查与研究设计，并指导研究人员团队。同时主导健康领域项目开发与资助方关系，撰写资助申请书，并代表机构与学术界和政策界建立合作。",
+"location": "IPA 注册的任一国家：尼日利亚、加纳、科特迪瓦、塞拉利昂、埃塞俄比亚、肯尼亚、乌干达、卢旺达、坦桑尼亚、哥伦比亚、秘鲁或美国",
+"deadline": "",
+"salary": "",
+"degree": "博士或同等经验，专业为公共卫生、流行病学、生物统计学或相关领域（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IPA:program-associate-strategic-impact-evaluation-and-learning": {
+"yoe": "至少 2 年（项目和/或研究管理、研究基金管理和/或研究传播）",
+"summary": "该职位协助管理 FCDO、IPA 与 J-PAL 学习合作项目下的研究基金，包括征集提案、审核流程、授予协议、进度跟踪和合规报告。同时支持项目开发、外联沟通、传播材料准备及部分财务行政工作。",
+"location": "优先考虑 IPA 国家办公室：科特迪瓦、加纳、肯尼亚、尼日利亚、卢旺达、塞拉利昂和乌干达；无差旅要求",
+"deadline": "",
+"salary": "$53,000–$69,000/年（美国；非洲国家办公室按当地薪酬标准，不同）",
+"degree": "学士（经济学、政治学、公共政策或相关领域）（必需）；硕士（同上领域）（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IPA:research-associate-40": {
+"yoe": "2–5 年相关工作经验",
+"summary": "在尼日利亚负责研究项目的数据收集与管理，包括用 SurveyCTO 编写调查工具、监督实地人员并监控数据质量。同时管理项目预算、与合作方沟通、进行初步分析，并撰写报告和传播材料。",
+"location": "尼日利亚阿布贾",
+"deadline": "",
+"salary": "",
+"degree": "学士学位（经济学、公共政策、社会科学或相关领域）（必需）；研究生学位（强烈优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IPA:research-associate-45": {
+"yoe": "2 年（项目管理经验）",
+"summary": "该职位支持菲律宾 MSME 微型保险研究项目，负责调查与焦点小组等数据收集活动，以及数据清理、整理和质量检查。同时参与研究工具开发、与实地人员和地方政府等合作方协调，并准备项目更新与交付成果。",
+"location": "菲律宾帕西格市 Ortigas（IPA 菲律宾办公室，以办公室工作为主）",
+"deadline": "",
+"salary": "",
+"degree": "硕士（经济学、公共政策、社会科学或相关领域）（优先）",
+"lang_req": "菲律宾语",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IPA:research-associate-46": {
+"yoe": "至少 3 年（获得第一个本科学位后的工作经验）",
+"summary": "该职位支持有组织犯罪相关研究项目，负责问卷设计、现场团队的招募与管理，以及实地活动的监督。同时负责数据管理与分析、撰写项目报告与政策备忘录，并协调项目合作伙伴。",
+"location": "哥伦比亚麦德林（IPA 麦德林办公室，需居住于当地）",
+"deadline": "2026-11-18",
+"salary": "",
+"degree": "本科毕业，专业为经济、政府、管理、金融、工程或相近的定量方向（必需）；硕士（经济、政府或相近定量方向）（优先）",
+"lang_req": "西班牙语",
+"nationality": "",
+"posting_lang": "西班牙语",
+"v": 2
+},
+"IPA:research-associate-47": {
+"yoe": "2 年（支持或领导应用研究或数据项目）",
+"summary": "该职位支持秘鲁数字支付与普惠金融的随机评估，负责研究设计、因果推断方法与定量分析。同时负责多来源数据的构建与清理、代码与文档管理，并协调私营、政府与学术合作伙伴。",
+"location": "秘鲁利马（全职，需常驻利马，并需在秘鲁境内出差）",
+"deadline": "2026-12-20",
+"salary": "",
+"degree": "学士（经济学、公共政策、统计学、数据科学或其他定量社会科学）（必需）",
+"lang_req": "西班牙语",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IPA:research-manager-11": {
+"yoe": "至少 4–5 年相关专业经验",
+"summary": "管理约五个或以上研究项目的组合，从启动到结项全程负责进度、预算、捐助方报告和监管合规。同时指导和管理研究助理、现场经理等人员，监督数据管理与质量，并参与成果传播与新项目拓展。",
+"location": "乌干达",
+"deadline": "",
+"salary": "",
+"degree": "硕士学位（经济学、统计学、公共卫生、流行病学、发展研究、公共政策或社会科学等相关专业）（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IPA:research-scientist-general": {
+"yoe": "",
+"summary": "该职位负责设计并领导随机对照试验和准实验研究，包括研究方案、抽样策略和数据质量监测，并进行数据分析。同时撰写报告与论文、向学术界、政策界和资助方汇报成果，并参与资助申请书撰写和研究方法培训。",
+"location": "优先考虑：尼日利亚、加纳、科特迪瓦、塞拉利昂、埃塞俄比亚、肯尼亚、乌干达、卢旺达、坦桑尼亚；也考虑哥伦比亚、秘鲁或美国",
+"deadline": "",
+"salary": "",
+"degree": "博士（经济学、统计学、人口学、公共卫生或相关领域），或同等经验与专长（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IPA:research-scientist-health": {
+"yoe": "",
+"summary": "担任健康领域研究科学家，负责设计并主导撒哈拉以南非洲疟疾预防等项目的覆盖率调查、项目审计和影响评估，并作为主要研究负责人管理卫生设施数据的提取与验证。同时指导实地研究人员、撰写研究提案并争取资金，推动高影响力卫生干预措施的研究议程。",
+"location": "优先尼日利亚，其次加纳、塞拉利昂、科特迪瓦，然后肯尼亚、乌干达、卢旺达、坦桑尼亚，其他 IPA 注册国家亦可（需赴撒哈拉以南非洲项目现场出差）",
+"deadline": "",
+"salary": "",
+"degree": "流行病学、生物统计学、公共卫生、卫生经济学或相关社会科学博士或同等学历（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IPA:senior-policy-associate-6": {
+"yoe": "2–5 年相关工作经验（需学士或硕士学位）",
+"summary": "支持 IPA 在基础与高中教育部设立的教育循证实验室，协调实验室活动并参与一手数据收集，同时撰写政策简报。还负责为政府人员设计和开展监测评估培训，提供实操技术支持，并提升其数据可视化能力。",
+"location": "塞拉利昂弗里敦",
+"deadline": "",
+"salary": "",
+"degree": "学士或硕士学位（国际公共政策、教育、社会科学或相关领域）（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IPA:senior-research-associate-14": {
+"yoe": "",
+"summary": "负责设计调查问卷、组织数据收集并保障数据质量，同时监督实地调查团队，支持卢旺达的研究项目落地。还协助数据清理与分析、预算管理、报告撰写，并与政府、捐助方及合作机构保持沟通。",
+"location": "卢旺达基加利",
+"deadline": "2027-01-15",
+"salary": "",
+"degree": "学士学位（经济学、公共政策、社会科学、统计学或相关领域）（必需）；硕士学位（优先）",
+"lang_req": "卢旺达语和法语",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00004642": {
+"yoe": "至少 5 年（人道主义或发展项目经验，其中需有儿童保护、学习、政策或政府协调等相关经验）",
+"summary": "负责 IRC 乌克兰儿童保护部门的证据生成、学习管理与技术文件编写，支持对外报告、简报材料与政策倡导。同时维护与政府、联合国机构及协调机制的关系，并将实地经验转化为国家层面的技术讨论与倡导信息。",
+"location": "乌克兰（可在任一 IRC 乌克兰办公室工作；优先基辅）",
+"deadline": "",
+"salary": "",
+"degree": "社会工作、儿童保护、社会科学、人权、人道主义研究、国际发展、公共政策、法律、研究或其他相关领域的学位（优先）；同等专业经验可予考虑",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00004657": {
+"yoe": "至少 3 年在国际 NGO 活跃财务部门的工作经验",
+"summary": "协助副财务总监管理预算与报告部门，负责项目和拨款预算的编制、监控与差异分析，并提供财务与合规支持。 同时负责捐助方财务报告的编制与按时提交、合作伙伴财务报告审查，以及财务人员的培训与指导。",
+"location": "乍得",
+"deadline": "",
+"salary": "",
+"degree": "学士或硕士，专业为会计、商业或商务研究（必需）；专业会计资格为加分项",
+"lang_req": "法语",
+"nationality": "",
+"posting_lang": "法语和英语",
+"v": 2
+},
+"IRC:JR00005613": {
+"yoe": "至少 10 年（国际人道主义援助经验）",
+"summary": "担任东非地区安全与安保的最高负责人，为区域副总裁提供风险建议，并统筹人道主义准入、业务连续性和应急准备。同时负责安全风险管理标准的落实、员工安全能力建设，并直接管理区域准入与安全协调员。",
+"location": "东非地区（乌干达、肯尼亚、苏丹、南苏丹、索马里、埃塞俄比亚）",
+"deadline": "",
+"salary": "",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00005702": {
+"yoe": "至少 2 年（社会服务环境中的个案管理经验）",
+"summary": "为难民及符合 ORR 资格的移民提供全面个案管理，与客户共同制定自立计划，并提供直接服务、转介和倡导。同时开展外展宣传、审核资格、记录服务详情并录入数据库，并协助撰写捐助方报告和新项目提案。",
+"location": "亚利桑那州（美国）",
+"deadline": "",
+"salary": "$20.97/小时",
+"degree": "社会工作或类似领域本科学位（强烈优先）；可以同等相关工作经验替代",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00005964": {
+"yoe": "至少 7 年人道主义与发展领域的递进式 MEAL 经验，其中至少 3 年担任高级或主管角色，管理多合作伙伴项目的 MEAL 体系",
+"summary": "领导整个联合体的 MEAL 工作，负责制定统一的 MEAL 框架与标准，并确保各合作伙伴对指标定义和数据收集方法保持一致。 负责汇总和核查来自 IRC 及孟加拉国合作伙伴的指标数据，确保 DFAT 资助成果归因清晰、受益人去重计数，并提升合作伙伴的 MEAL 能力。",
+"location": "孟加拉国，Cox's Bazar 办公室",
+"deadline": "",
+"salary": "",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00005965": {
+"yoe": "至少 2 年",
+"summary": "该职位协助新抵达的难民客户通过就业实现自力更生，提供就业准备培训、职业辅导及雇主对接服务。 主要工作包括开展就业评估并制定个性化就业计划，匹配岗位并指导求职面试流程，跟踪安置情况并提供安置后支持。",
+"location": "亚利桑那州，美国",
+"deadline": "",
+"salary": "$20.97/小时",
+"degree": "社会工作、劳动力发展或相关领域学士（强烈优先）；同等工作经验可予考虑",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00006066": {
+"yoe": "2 至 3 年个案管理工作经验（必需）",
+"summary": "为面临较高风险的人群实施综合保护个案管理，通过家访和中心访谈评估需求，并与家庭共同制定和执行行动计划。同时提供心理咨询、转介服务，维护个案记录和报告，并代表受助者与服务提供方协调。",
+"location": "贝卡谷地（Bekaa）",
+"deadline": "",
+"salary": "",
+"degree": "社会工作、心理学或相关专业大学学位（优先）",
+"lang_req": "阿拉伯语",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00006147": {
+"yoe": "6–8 年（递进式筹款经验）",
+"summary": "作为高净值个人捐助关系经理，负责洛杉矶及南加州地区大额捐助者的开发、征集与维护。需建立多年期捐助者管道，设计捐助者参与方案，并与项目团队和领导层协作推动筹款目标。",
+"location": "洛杉矶及南加州地区（可远程或弹性工作）",
+"deadline": "",
+"salary": "$109,986–$133,000/年",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00006427": {
+"yoe": "至少 2 年（教育或社会服务机构、家庭参与或青少年个案管理经验；强烈优先）",
+"summary": "负责将亚特兰大的难民学龄青少年安置入当地学校，包括入学面谈、家庭需求评估、在线入学申请及家庭外展。 同时组织入学指导工作坊，与学区和学校建立联系，负责个案记录与数据跟踪，并指导志愿者和实习生。",
+"location": "美国佐治亚州亚特兰大（主要在 Clarkston 和 Stone Mountain 地区现场工作，部分远程）",
+"deadline": "",
+"salary": "$21.61–$22.75/小时",
+"degree": "教育、社会工作或相关专业学士（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00006433": {
+"yoe": "2 年以上专业工作经验（会计与簿记相关）",
+"summary": "协助财务总监管理会计系统的实施，确保符合 IRC 财务政策、基金会计准则及捐助方要求。负责付款审核、月末与年末结账、余额核对、捐助方财务报告及预算与实际支出对比分析，并推动内部控制与培训。",
+"location": "",
+"deadline": "",
+"salary": "$29–$30/小时",
+"degree": "会计或簿记培训和/或相关课程（必需）；会计、金融等相关领域的 4 年制学位",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00006443": {
+"yoe": "",
+"summary": "负责 NVPPA 项目在 ETO 系统中的数据质量保障、数据导入导出与核对，并编制项目绩效及 ORR 报告。同时为员工提供数据培训与支持，协调服务数据与财务系统的对账，并维护数据收集相关的规程与文档。",
+"location": "美国（完全远程）",
+"deadline": "",
+"salary": "$23–$28/小时",
+"degree": "社会科学或相关领域学士学位（BA/BS），并修读过数据或定量方法课程；可用同等工作和/或生活经验替代",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00006462": {
+"yoe": "至少 1 年（青少年发展、教育、课后项目或社区项目相关经验）",
+"summary": "在 River City 中学的课后项目中提供现场支持，包括学生签到、执行纪律规定、零食分发、放学流程和活动协助。同时协助学生招募与家庭沟通，维护学生安全与监督，并向 MSA 负责人反馈项目质量与安全问题。",
+"location": "",
+"deadline": "",
+"salary": "$19.50–$21.50/小时",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00006539": {
+"yoe": "至少 2 年支持青少年和青年学习者的专业经验（如教学、辅导、青少年发展、青少年个案管理和/或劳动力项目）",
+"summary": "帮助青少年和青年学习者实现教育与职业目标，包括设计并主持大学与职业准备工作坊，涵盖申请流程、简历、面试和财务规划。 提供个案辅导，依据个人服务计划制定目标并对接教育培训与就业机会，同时维护个案记录并与外部合作方协调转介。",
+"location": "美国",
+"deadline": "",
+"salary": "$25/小时",
+"degree": "学士（教育、社会工作、咨询或相关专业）（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00006542": {
+"yoe": "",
+"summary": "负责开发北欧（瑞典、挪威、丹麦、芬兰）高净值个人、私人基金会和家族办公室的合作关系，并争取五位数至七位数的捐款承诺。 同时牵头企业和基金会的新资金合作，协调内部团队与领导层参与，组织活动并向捐助方汇报。",
+"location": "瑞典（负责北欧市场，须有瑞典工作权）",
+"deadline": "2027-01-12",
+"salary": "SEK 39,000–56,000/月",
+"degree": "",
+"lang_req": "瑞典语（或丹麦语或挪威语）",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00006548": {
+"yoe": "至少 3 年（人道主义背景下的保护安全、GBV 或保护领域经验）",
+"summary": "作为乌克兰代表处安全保障（Safeguarding）部门负责人，制定战略并监督安全保障活动在各办公室和合作伙伴中的落实，指导风险评估与防范机制。 同时负责培训规划、应对安全保障事件、管理和指导安全保障专员，并代表机构参与外部协调机制。",
+"location": "乌克兰",
+"deadline": "",
+"salary": "",
+"degree": "",
+"lang_req": "乌克兰语",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00006549": {
+"yoe": "至少 5 年（教育项目经验，包括直接实施和团队管理）",
+"summary": "领导 EFASS 项目在朱巴的直接教育活动实施，统筹入学、学习补救、教师支持、学校质量提升及保护敏感的教育项目。 负责监督朱巴教育工作人员的工作规划、现场调配和绩效跟进，协调县教育办公室、学校和社区，并汇总向内部和捐助方的报告。",
+"location": "南苏丹朱巴（可根据项目需要调配）",
+"deadline": "",
+"salary": "",
+"degree": "学士，教育、教育规划、社会科学、发展研究或相关领域（必需）；相关领域硕士为加分项",
+"lang_req": "",
+"nationality": "仅限南苏丹国籍",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00006550": {
+"yoe": "",
+"summary": "负责 InfoPa'lante 社交媒体渠道的一线回复，每天回应用户的评论、私信和问题，并遵循审核准则。 将弱势个案按规程转介给保护专家，汇总每日沟通分析、热点趋势和信息缺口，并撰写相关报告。",
+"location": "哥伦比亚（以线上为主，按需现场会议）",
+"deadline": "",
+"salary": "3,577,500 哥伦比亚比索（含法定社会福利）",
+"degree": "社会工作、人权、心理社会或相关领域专业学位（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "西班牙语",
+"v": 2
+},
+"IRC:JR00006552": {
+"yoe": "1–2 年",
+"summary": "该职位作为难民参与者的主要联络人，通过电话与视频远程提供职业导航，协助其完成个性化的职业发展计划（PAP）。 主要工作包括开展外展与入职登记、研究培训与资格认证途径、协调服务衔接，并确保 ETO 案卷记录与财务援助申请符合规定。",
+"location": "远程（美国）",
+"deadline": "",
+"salary": "$19–$28/小时",
+"degree": "社会工作或相关领域本科学位（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00006555": {
+"yoe": "至少 3 年（教育项目或相关现场实施岗位的专业工作经验）",
+"summary": "负责在 Rubkona 县支持 EFASS 教育活动的日常现场实施，与学校、PTA/SMC、社区和教师协调入学、留校及基础学习恢复等活动。 负责现场跟进与监测、课堂观察和教师支持，收集记录并撰写报告，同时确保保护与包容措施落实。",
+"location": "南苏丹 Unity 州 Rubkona 县",
+"deadline": "",
+"salary": "",
+"degree": "学士，教育、社会科学、发展研究或相关领域（必需）",
+"lang_req": "",
+"nationality": "仅限南苏丹国籍",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00006556": {
+"yoe": "至少 2 年（数据收集、数据录入、数据库管理、监测或报告相关经验），最好为人道主义或教育项目经验",
+"summary": "在南苏丹 Rubkona 支持 EFASS 教育项目的数据管理，负责学习者数据库和学校记录的录入、清理与核查，并跟踪现金转账付款记录。同时编制周报、月报和捐助方报告，培训学校人员与普查员，并协调学校与教育主管部门的数据收集工作。",
+"location": "南苏丹 Rubkona",
+"deadline": "",
+"salary": "",
+"degree": "文凭或学士学位，专业为信息技术、统计、数据管理、信息管理、教育或相关领域",
+"lang_req": "",
+"nationality": "仅限南苏丹国籍（须持全部国家证件）",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00006557": {
+"yoe": "",
+"summary": "在南苏丹北巴尔加扎勒州支持 EFASS 教育项目的数据质量与实施，核查学习者入学记录、更新 EMIS 数据库，并跟踪现金转账进度。同时培训普查员和教育官员，协调入学与验证工作，并跟踪残障数据。",
+"location": "南苏丹北巴尔加扎勒州 Malualkon",
+"deadline": "",
+"salary": "",
+"degree": "",
+"lang_req": "",
+"nationality": "仅限南苏丹国籍（须持全部国家证件）",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00006558": {
+"yoe": "至少 12 年以上渐进式项目设计、领导和实施经验，其中至少 7 年为营养领域经验",
+"summary": "担任 IRC 营养项目的组织负责人，制定并领导营养项目的战略方向、全球技术标准和质量提升，并管理营养领域专家团队。同时负责营养领域的商业拓展、筹资、对外倡导和证据研究，代表营养业务参与跨部门领导团队。",
+"location": "",
+"deadline": "",
+"salary": "$145K–$170K/年",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00006570": {
+"yoe": "5 至 8 年相关经验，其中至少 3 年在人道主义或脆弱环境中实施或管理卫生项目",
+"summary": "推动卫生领域的 AI 与数据工具从试点走向日常使用，帮助一线项目团队在实际工作中采用这些工具。同时进行业务分析，将项目需求转化为开发者可用的需求文档，并协调免疫、营养和传染病等健康领域的工作。",
+"location": "",
+"deadline": "",
+"salary": "$105,000–$115,000/年",
+"degree": "硕士学位（公共卫生、全球卫生、流行病学、卫生信息学或相关专业，如国际发展）；可由同等专业经验替代",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00006574": {
+"yoe": "",
+"summary": "为 IRC 欧盟机构制定数字传播内容策略，将倡导信息和项目成果转化为面向欧盟政策与资金决策者的数字内容，并确保满足欧盟捐助方的能见度要求。同时负责欧盟网站和社交渠道的内容管理与数据分析，支持付费广告，并协调欧洲各国办事处的内容。",
+"location": "布鲁塞尔，比利时",
+"deadline": "2027-01-05",
+"salary": "€4,800–€5,200/年",
+"degree": "相关学科学位，或传播、数字营销领域的同等经验（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00006582": {
+"yoe": "人类服务领域相关专业经验（必需）；至少 2 年（强烈优先）",
+"summary": "为难民和合格移民提供创伤知情的安置服务，协助安排抵达后的接机、住房、食品和医疗等基本需求。与客户共同制定自立计划和具体目标，跟进进展，并转介医疗、心理健康、住房及公共福利等服务。",
+"location": "",
+"deadline": "",
+"salary": "$23.94–$26.52/小时",
+"degree": "社会工作或相关领域学士学位（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00006583": {
+"yoe": "3–5 年传播领域经验；NGO、公关或新闻工作经验为加分项",
+"summary": "负责制定 IRC 在乌克兰应对战争的国家级传播战略，设计并推动各类对外传播产品，并维护与乌克兰媒体及国际机构的关系。同时统筹社交媒体与数字内容运营，确保项目与捐助方的传播合规，并管理内容与社交媒体专员。",
+"location": "乌克兰",
+"deadline": "",
+"salary": "",
+"degree": "至少本科学位，专业为传播、新闻、国际事务或相关领域（必需）",
+"lang_req": "乌克兰语",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00006586": {
+"yoe": "至少 12 个月（社区卫生领域综合经验），其中至少 6 个月为健康促进、疾病预防或社区招募类项目经验",
+"summary": "负责管理医生、护士等卫生人员的排班，组织诊疗空间，并主动招募目标人群参与各项健康服务。同时组织社区健康教育活动、协调转诊与后勤，并协助基金管理、药品预测和档案数据记录。",
+"location": "Norte de Santander，哥伦比亚",
+"deadline": "",
+"salary": "哥伦比亚比索 1,838,450（另含法定社会福利）",
+"degree": "技术员或技术学位，辅助护理专业，侧重社区与卫生服务（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "西班牙语",
+"v": 2
+},
+"IRC:JR00006592": {
+"yoe": "至少 2 年",
+"summary": "该职位在泰国难民营支持基于营地的保护与响应性信息服务，包括工作权利活动及一站式就业信息中心的运营。 主要工作包括指导社区助理开展保护信息管理、协调社区反馈与转介，并协助 MEAL 团队开展监测、数据管理与报告。",
+"location": "美宏顺府（Mae Hong Son），泰国",
+"deadline": "2027-01-08",
+"salary": "",
+"degree": "高中文凭并具相关工作经验，或社会科学、发展研究、社区发展、人道主义研究或相关领域大学学位（必需）",
+"lang_req": "泰语、缅甸语、克伦尼语或克伦语",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00006593": {
+"yoe": "至少 2 年",
+"summary": "该职位在泰国难民营支持基于营地的保护与响应性信息服务，包括工作权利活动及一站式就业信息中心的运营。 主要工作包括指导社区助理开展保护信息管理、协调社区反馈与转介，并协助 MEAL 团队开展监测、数据管理与报告。",
+"location": "北碧府（Kanchanaburi），泰国",
+"deadline": "2027-01-08",
+"salary": "",
+"degree": "高中文凭并具相关工作经验，或社会科学、发展研究、社区发展、人道主义研究或相关领域大学学位（必需）",
+"lang_req": "泰语、缅甸语或克伦语",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00006599": {
+"yoe": "至少 5 年（其中至少 4 年在 NGO 任职）",
+"summary": "该职位负责跟进莱雷（Léré）地区WASH基础设施的技术实施，包括七套村庄改进供水系统及五个社区卫生中心的卫生设施改造。 主要工作包括现场监督施工质量、撰写工地报告、组织工程验收并跟进整改，同时确保社区参与并符合国家标准与 Sphère 标准。",
+"location": "莱雷（Léré），马里",
+"deadline": "",
+"salary": "",
+"degree": "工程师文凭（农村工程、水利、土木工程或同等领域）（必需）",
+"lang_req": "法语和至少一种当地语言",
+"nationality": "",
+"posting_lang": "法语",
+"v": 2
+},
+"IRC:JR00006600": {
+"yoe": "",
+"summary": "该职位负责为性别暴力幸存者提供安全、保密的接待，主动识别个案并迅速转介至适当服务，同时在保密与知情同意原则下跟进个案。 主要工作还包括参与难民署与伙伴的个案协调、组织幸存者小组讨论、向 GBVIMS 提供数据，并协助编写月度与年度报告。",
+"location": "布隆迪（布琼布拉）",
+"deadline": "2027-01-03",
+"salary": "",
+"degree": "社会工作、心理学、社会学或相关领域文凭（必需）",
+"lang_req": "法语、基隆迪语和斯瓦希里语",
+"nationality": "",
+"posting_lang": "法语",
+"v": 2
+},
+"IRC:JR00006601": {
+"yoe": "至少 8 年",
+"summary": "该职位负责与教育部及各教育局保持技术联络，把改革重点转化为基于证据的实际支持，并以增强政府自身能力为导向。 主要工作包括建立互信的机构合作关系、对技术援助进行质量与包容性监督，并推动技能转移，将工具和流程嵌入政府机构。",
+"location": "大马士革，叙利亚",
+"deadline": "",
+"salary": "",
+"degree": "硕士（教育、教育政策、公共行政或相关领域）；同等经验可替代（必需）",
+"lang_req": "阿拉伯语",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00006603": {
+"yoe": "至少 8 年",
+"summary": "该职位负责设计并管理项目的监测、评估、研究与学习（MERL）体系，使改革进展得到跟踪、分析，并用于决策、学习与问责。 主要工作包括制定MERL计划、结果框架与指标，设计数据收集与分析流程，并牵头学习议程与MERL能力建设。",
+"location": "",
+"deadline": "",
+"salary": "",
+"degree": "硕士（社会科学、评估、统计、教育、国际发展或相关领域）；同等经验可替代（必需）",
+"lang_req": "阿拉伯语",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00006604": {
+"yoe": "至少 8 年",
+"summary": "该职位负责开展应用型政治与制度分析，识别激励、利益、权力结构与切入点，并据此指导工作的选择与实施方式。 主要工作包括定期评审在建工作以决定继续、调整或停止，开展制度诊断与权力网络映射，并提升同事的政治性思维与工作能力。",
+"location": "大马士革，叙利亚",
+"deadline": "",
+"salary": "",
+"degree": "硕士（政治学、政治经济学、国际发展、公共政策、治理或相关领域）；同等经验可替代（必需）",
+"lang_req": "阿拉伯语",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00006605": {
+"yoe": "至少 8 年",
+"summary": "该职位负责项目的日常运营管理，确保技术援助按时、高质量交付，并管理专家团队、控制风险与合规事项。 主要工作包括筹备阶段的工作计划与报告，管理短期专家的遴选与监督，并负责与捐助方项目团队的日常联络及定期报告。",
+"location": "大马士革，叙利亚",
+"deadline": "",
+"salary": "",
+"degree": "硕士（国际发展、公共管理、教育、管理或相关领域）；同等经验可替代（必需）",
+"lang_req": "阿拉伯语",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00006606": {
+"yoe": "至少 5 年（IT 行业工作经验，含软件开发）；至少 5 年（教学或培训，及设计培训材料或课程）",
+"summary": "负责开发 Digital Horizons AI 训练营的培训材料，包括幻灯片、实践案例、练习和评估标准，并与都灵组培训师协同。同时为的里雅斯特组的学员远程授课（意大利语），指导学员完成可在 GitHub 上展示的毕业项目并提供反馈。",
+"location": "意大利（远程）",
+"deadline": "",
+"salary": "1,220 欧元（总额）",
+"degree": "信息工程学士或软件开发培训背景（加分项）",
+"lang_req": "意大利语",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00006607": {
+"yoe": "至少 5 年（软件开发工作经验，全栈）",
+"summary": "为 Digital Horizons 项目在意大利远程开展意大利语 AI 训练营授课，教授软件系统基础知识以及 AI 编程工具（如 Cursor、GitHub Copilot、Claude）的有效使用。负责调整培训材料、批改和反馈学员作业，并指导学员完成可在 GitHub 上展示的毕业项目。",
+"location": "意大利（远程）",
+"deadline": "",
+"salary": "3,600 欧元（总额）",
+"degree": "信息学、计算机工程或相关领域学位（加分项，非必需）",
+"lang_req": "意大利语",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00006609": {
+"yoe": "须有人类服务领域相关工作经验（必需）；至少 2 年（强烈优先）",
+"summary": "为难民和其他合格移民提供创伤知情服务，协助其安置并实现自立，包括安排抵达前后的住房、食品、医疗等基本保障，开展需求评估并制定自立计划。同时持续评估客户进展、提供转介与倡导，记录每次服务互动并维护数据库，与合作机构协作。",
+"location": "",
+"deadline": "",
+"salary": "$21–$22.80（未注明周期）",
+"degree": "社会工作或相关专业学士（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00006610": {
+"yoe": "至少 5 年（为健康或性别项目开发课程或培训材料）",
+"summary": "为索马里开发一套由夫妻共同参加的性别转型课程，涵盖计划生育与生育间隔、家庭理财、夫妻沟通、共同决策和共同照护。同时运用社会行为改变框架设计课程，并纳入让男性参与的方法，确保做法可被接受且不会让女性面临风险。",
+"location": "索马里（居家办公）",
+"deadline": "2027-01-11",
+"salary": "",
+"degree": "公共卫生、性别研究或相关领域硕士（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00006611": {
+"yoe": "至少 5 年（为医疗服务提供者开发培训项目或材料）",
+"summary": "为南苏丹的医疗服务提供者开发关于自我管理避孕照护的培训材料，包括培训包、促进者指南、参与者材料以及前后测试。同时融合韧性框架与社会行为改变框架，并制作可在服务点使用的咨询指南、检查表和客户讨论卡。",
+"location": "南苏丹（居家办公）",
+"deadline": "2027-01-11",
+"salary": "",
+"degree": "公共卫生或相关领域硕士（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00006616": {
+"yoe": "至少 5 年（保护项目工作，重点为 GBV 预防与应对）",
+"summary": "为巴基斯坦开伯尔-普什图省 Haripur 和 Nowshera 的综合保护项目提供技术领导与督导，涵盖 GBV 案例管理、EMAP、Girl Shine 和妇女综合中心的运作，并依据 IASC 指南开展员工能力建设。同时负责与政府、联合国机构及其他 NGO 协调，监督保护数据质量，并向高级管理层汇报局势变化。",
+"location": "巴基斯坦，开伯尔-普什图省（Haripur 和 Nowshera）",
+"deadline": "",
+"salary": "",
+"degree": "硕士（社会科学、社会工作、心理学、性别研究或其他相关领域）（必需）",
+"lang_req": "乌尔都语和当地语言",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00006617": {
+"yoe": "至少 4-6 年（社区外联、青年参与或市场对接相关经验）",
+"summary": "负责在安曼开展外联与动员工作，确保青年、难民和弱势社区成员参与项目的金融包容、技能发展和创业路径，并组织培训、信息宣传和招聘类活动。同时协调安曼东部青年空间的日常运作，与私营部门、社区组织和合作伙伴对接，并支持社区组织的业务发展计划。",
+"location": "约旦，安曼",
+"deadline": "",
+"salary": "",
+"degree": "大学学位",
+"lang_req": "阿拉伯语",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00006620": {
+"yoe": "至少 3 年（人道主义与发展领域的 MEAL 工作经验）",
+"summary": "负责监督项目过程监测、数据质量检查与审计，并确保数据收集工具的可用与正确使用。维护和更新指标绩效跟踪表（IPTT）及项目指标仪表盘，管理保护与法治领域的指标数据库，每月整合合作伙伴数据并报告指标，同时为合作伙伴提供 MEAL 支持与能力建设。",
+"location": "",
+"deadline": "",
+"salary": "",
+"degree": "硕士（优先），定量相关专业（如经济学、社会学、统计学等社会科学）",
+"lang_req": "乌克兰语",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00006623": {
+"yoe": "至少 10 年（递进式责任经验，其中包括社区发展金融、小额贷款或贷款组合管理等实质性经验）；其中至少 5 年高级领导经验",
+"summary": "担任 CEO 的首席执行官，负责该非控股子公司的战略推进、业务运营、财务健康与合规，并向董事会汇报。同时领导约 20 人的远程团队，负责资本募集、投资人与捐助方关系、创新产品设计及影响力衡量。",
+"location": "远程（Remote）",
+"deadline": "",
+"salary": "$150,000–$200,000（未注明周期）",
+"degree": "工商管理、金融或相关领域的大学学位；相关领域硕士（如 MBA 或 MPA）优先",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00006629": {
+"yoe": "至少 6–8 年（一线筹款、直接营销、分析、CRM 策略或相关岗位）",
+"summary": "负责制定并管理约 10 个大众捐赠者组合的策略、系统与治理标准，统一协调外部供应商的执行与绩效。同时推动捐赠者的流动与升级，协调多渠道活动与分析团队，并维护约 300 名高价值捐赠者的直接联络。",
+"location": "",
+"deadline": "",
+"salary": "$88,000–$102,000/年",
+"degree": "学士（必需）；营销、分析、运营、商业或相关领域（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00006630": {
+"yoe": "至少 2 年难民安置、社会服务、社区推广或相关非营利项目经验",
+"summary": "研究并维护美国各地区的社区资源与转介信息库，核实健康筛查、医疗保险、州福利、住房和就业等服务的办理条件。 通过与州难民协调员和社区组织接触建立转介渠道，并为虚拟服务员工提供转介指导与培训材料。",
+"location": "美国（100% 远程）",
+"deadline": "",
+"salary": "",
+"degree": "学士学位（必需），或同等教育与经验组合",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00006631": {
+"yoe": "至少 6 年递进式包容性项目设计经验，或在安置、融入、社会服务和/或冲突后环境中的客户参与经验（包括提供远程技术支持）",
+"summary": "负责落实 RAI 包容性项目计划，将性别平等、多样性与包容性融入项目设计、实施与学习框架，并为技术与实地团队提供指导。 同时制定 RAI 公平与包容项目组合的年度优先事项和工作计划，并推动各技术单位间的协调与工具开发。",
+"location": "",
+"deadline": "",
+"salary": "$94,000–$115,000/年",
+"degree": "专业学位（性别研究、社会工作或社区发展方向）（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00006632": {
+"yoe": "",
+"summary": "支持全球基金会与信托团队的日常运营，包括协调团队会议、优化部门流程、管理 Salesforce 数据质量与 Box 文件。 同时负责团队预算管理，包括费用报销、信用卡对账、供应商付款及活动准备，并协助分配新的潜在捐助者。",
+"location": "",
+"deadline": "",
+"salary": "$67,900–$76,000/年",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00006634": {
+"yoe": "",
+"summary": "帮助客户及斯波坎难民与移民社区找到、申请、迁入并稳定居住，完成 Home ARP 入住资格审核和 HSS 申请材料。 负责与房东日常联络，跟踪租金补助与押金申请，确保房东按时获得付款，并提供住房教育与个案管理服务。",
+"location": "美国华盛顿州斯波坎",
+"deadline": "",
+"salary": "$23–25/小时",
+"degree": "高中文凭或 GED（必需）；学士学位（优先）或同等工作经验",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00006638": {
+"yoe": "至少 2 年劳动力发展、人类服务或项目协调经验（侧重合同与拨款合规，难民服务或非营利背景优先）；至少 2 年主管经验",
+"summary": "管理就业团队，包括每周一对一督导、个案分配、质量保证与合规检查，确保就业服务符合 RSS 与 Matching Grant 等项目要求。 同时负责数据记录与报告，并与雇主及当地劳动力发展机构建立合作，帮助难民实现就业安置与留任。",
+"location": "美国亚利桑那州 Glendale",
+"deadline": "",
+"salary": "$63,296.42/年",
+"degree": "学士（相关专业）（优先，非必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00006639": {
+"yoe": "至少 8 年相关经验，非营利部门经验优先",
+"summary": "领导 GEDI 部门的战略推进工作，监督 GEDI 行动计划仪表盘与多个复杂项目的交付，并协调跨部门举措。 担任首席 GEDI 官的战略顾问，推动领导层参与和内部沟通，同时管理 GEDI 经理与 RAI 公平与包容官员，并指导其职业发展。",
+"location": "美国；英国",
+"deadline": "",
+"salary": "$106,500–112,461/年（美国）；£65,785–76,746/年（英国）",
+"degree": "研究生学位，或同等的额外工作年限（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00006645": {
+"yoe": "至少 3 年高风险和复杂环境经验，其中至少 2 年在国际人道主义项目的 NGO 中担任安全或人道准入人员",
+"summary": "负责监测加沙整体安全形势、执行安全规定，并为加沙员工和管理层提供及时建议。 同时管理加沙人道准入与安全团队，负责安全管理计划、应急预案、安全风险评估以及员工培训与能力建设。",
+"location": "加沙（Gaza City 与 Deir al-Balah 现场办公室）",
+"deadline": "",
+"salary": "",
+"degree": "",
+"lang_req": "阿拉伯语",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00006646": {
+"yoe": "至少 5 年（MAS 病例管理经验；人道主义紧急组织中的营养活动经验；初级保健经验）",
+"summary": "在 UNTA/UNTI 中监督重度急性营养不良（MAS）病例的筛查与治疗质量，按国家 PCIMA 协议对医护人员进行日常在职督导。同时负责营养物资管理、社区动员、转诊跟进，以及 CommCare 数据的收集与核对。",
+"location": "刚果民主共和国（RDC）",
+"deadline": "",
+"salary": "",
+"degree": "营养师 A1/A0 或护士 A1/A0 或类似专业，并具备丰富的专业经验（至少 5 年）",
+"lang_req": "法语和斯瓦希里语",
+"nationality": "",
+"posting_lang": "英语和法语",
+"v": 2
+},
+"IRC:JR00006647": {
+"yoe": "至少 1 年（社区动员、生计项目、金融包容、商业发展、金融素养或人道主义与发展项目相关工作经验）",
+"summary": "在 RE:BUiLD 项目中开展难民与东道社区的动员、客户登记及文件支持，并组织商业发展与金融素养培训。同时跟进客户的贷款申请、资金使用与还款情况，识别业务挑战并转介至相应支持。",
+"location": "Assosa 和 URA（埃塞俄比亚）",
+"deadline": "",
+"salary": "",
+"degree": "",
+"lang_req": "阿姆哈拉语；URA 项目地点难民与东道社区使用的当地语言（须流利）",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00006649": {
+"yoe": "至少 8 年（人道主义保护项目经验，其中包括高级管理或技术协调经验）",
+"summary": "领导 IRC 乌克兰保护项目组合的战略规划与整合管理，涵盖妇女保护与赋权、儿童保护及法治保护等领域。直接管理相关协调员及性别与保护主流化专员，并负责多捐助方项目的质量、合规以及与政府和伙伴的协作。",
+"location": "乌克兰",
+"deadline": "",
+"salary": "",
+"degree": "社会科学、国际发展、人道主义援助、人权、国际法或其他相关学科的大学学位",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00006650": {
+"yoe": "至少 7 年（教育项目实施与技术协调等相关的递进式工作经验）",
+"summary": "负责 EFASS 教育组成部分的技术与项目领导，以基础读写和算术为核心，推动 TaRL 和结构化教学法的本地化与高质量实施及学习评估。直接管理教育经理并指导教育专员与合作伙伴，统筹预算、捐助方合规、数据驱动的项目调整以及与政府的协调。",
+"location": "南苏丹",
+"deadline": "",
+"salary": "",
+"degree": "教育、课程与教学、国际发展或相关领域的高级学位；相关学士学位并具备大量额外经验可予考虑",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00006651": {
+"yoe": "至少 5 年递进式责任的研究、监测、评估、问责与学习（RMEAL）相关经验",
+"summary": "领导 EFASS 项目的 RMEAL 战略，统筹各成果领域的监测、评估、问责与学习体系。同时负责成果四下的研究与证据生成（如学习成果与质量评估、成本效益分析），并推动数据系统建设及基于证据的适应性管理。",
+"location": "南苏丹（EFASS 项目，未指定具体城市）",
+"deadline": "",
+"salary": "",
+"degree": "教育、社会科学、国际发展、评估研究、统计、经济、公共政策或相关领域硕士或以上（优先）；可用同等经验替代（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00006653": {
+"yoe": "至少 2 年个案管理经验（需含与难民和/或移民群体合作）",
+"summary": "为 IRC 安置站点及服务区域之外的难民客户提供远程、优势导向、创伤知情的个案管理，制定 SMART 自立计划并协调各类服务。同时协助客户申请和跟踪财务援助，并在 ETO 及北达科他州 RDMS 系统中完整记录服务。",
+"location": "远程（美国）",
+"deadline": "",
+"salary": "$24–$36（未注明周期；仅适用于美国候选人）",
+"degree": "社会工作或相关专业学士或同等工作经验（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00006654": {
+"yoe": "至少 12 年相关专业经验，其中至少 5 年为涉及基础设施交付的高级项目或项目群管理岗位经验",
+"summary": "为 Maban 和 Renk 的 WASH 组成部分提供整体技术、管理和运营领导，确保基础设施与服务交付符合批准的范围、进度、预算和质量要求。同时管理承包商绩效、政府与 CRA 等机构的协调，以及与地方 NGO 合作伙伴的关系与能力建设。",
+"location": "南苏丹 Maban 与 Renk",
+"deadline": "",
+"salary": "",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00006655": {
+"yoe": "至少 8 年相关专业经验（卫生服务提供、卫生促进、公共卫生推广、社区健康、卫生行为改变或 SBCC 项目）",
+"summary": "牵头 Maban 和 Renk 的卫生服务提供与行为改变工作线，负责卫生服务链评估、家庭卫生补贴协调、卫生市场联结、卫生促进及 SBCC 活动。同时指导并加强地方 NGO（LNGO）合作伙伴在卫生与健康活动方面的规划、实施、监督和监测能力。",
+"location": "南苏丹 Maban 与 Renk",
+"deadline": "",
+"salary": "",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00006657": {
+"yoe": "6–8 年（业务分析、产品设计、变革管理、数字化转型或相关岗位经验）",
+"summary": "推动 IRC 运营类部门（财务、供应链、人力资源、业务拓展）的 AI 应用落地，管理 AI 用例管道，并与业务团队共同定义问题、测试和推广方案。使用 Claude 和无代码工具直接搭建轻量方案，需定制开发的需求则整理成清晰的任务简报交给开发团队。",
+"location": "美国（远程或 IRC 美国办公室）",
+"deadline": "",
+"salary": "$88,400–$126,500（未注明周期）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"IRC:JR00006658": {
+"yoe": "至少 3 年（实施 GBV 个案管理活动的经验）",
+"summary": "为 Abyan 地区的妇女和女童提供以幸存者为中心的 GBV 个案管理和心理社会支持（PSS）服务，并领导女童安全空间（WGSS）、社区中心（WGCC）和流动团队的响应、预防与赋权活动。同时负责督导志愿者、在 Primero 系统中记录和管理个案，并按时提交周报。",
+"location": "也门 Abyan",
+"deadline": "",
+"salary": "",
+"degree": "学士学位；并需完成 3 门以上心理社会支持（PSS）/GBV 个案管理或 WPE 课程",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语和阿拉伯语",
+"v": 2
 },
 "Imbue:4452611009": {
 "yoe": "",
@@ -149640,6 +151509,42 @@
 "posting_lang": "英语",
 "v": 2
 },
+"Intuit:100000059216": {
+"yoe": "7 年以上工业界经验（数据科学、机器学习及相关领域）",
+"summary": "为 Credit Karma 构建机器学习模型，用于推荐、变现、营销定位与个性化，包括特征工程与实验设计。同时推动 GenAI 与推荐系统等前沿研究，并代表数据科学团队参与跨部门会议与外部交流。",
+"location": "美国加利福尼亚州奥克兰；美国加利福尼亚州山景城",
+"deadline": "",
+"salary": "$209,500–$283,500/年（美国奥克兰、山景城；职位描述另写有 $230,000–$250,000/年）",
+"degree": "硕士，计算机、数学、统计学、物理或相关定量学科（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:100089160352": {
+"yoe": "10 年以上产品管理或同等经验",
+"summary": "定义中端市场数据智能层的愿景、架构与路线图，整合第一方与第三方数据，并建立治理与语义层以支持 AI 智能体。同时开展客户研究与原型验证，设定 OKR，并争取工程与高层利益相关方的支持。",
+"location": "美国加利福尼亚州山景城",
+"deadline": "",
+"salary": "$243,000–$328,500/年（美国山景城）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:100138148208": {
+"yoe": "10 年以上（产品管理或同等经验，包括前线部署工程、咨询或企业解决方案/交付）",
+"summary": "派驻到战略客户现场，诊断业务难题，并与工程师协作快速交付可用的解决方案。同时作为客户的主要产品联系人负责项目直至上线，并将跨项目的规律反馈到核心产品路线图。",
+"location": "美国加利福尼亚州山景城；美国纽约州纽约市；美国加利福尼亚州圣地亚哥",
+"deadline": "",
+"salary": "$243,000–$328,500/年（山景城；纽约为 $240,000–$325,000，圣地亚哥为 $230,000–$311,000）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
 "Intuit:100183029472": {
 "yoe": "10 年以上产品管理经验",
 "summary": "制定 Intuit 商业智能（BI）平台的愿景、战略与路线图，涵盖自助分析、指标与语义层、可视化、数据治理及 AI 驱动的分析体验。 同时协调工程、数据科学与设计团队，权衡性能、可扩展性、治理与用户体验等技术取舍。",
@@ -149652,6 +151557,30 @@
 "posting_lang": "英语",
 "v": 2
 },
+"Intuit:100371537776": {
+"yoe": "至少 7 年多元化分析与数据科学经验（含产品分析及客户/专家体验分析）",
+"summary": "领导数据科学家团队，衡量 CG 专家劳动力的服务卓越表现，负责度量策略、因果推断与实验方法。同时推进培训效果框架、专家质量指标及数据路线图，连接服务投入与转化率、服务时长等业务结果。",
+"location": "San Diego, California；Mountain View, California",
+"deadline": "",
+"salary": "$189,000–$256,000/年（圣地亚哥）",
+"degree": "学士或硕士，需为定量领域（如统计学、计算机科学、工程、经济学、运筹学等）（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:100412450320": {
+"yoe": "7 年以上产品管理经验（包括设计和交付平台或生态系统产品）",
+"summary": "负责虚拟专家平台（VEP）合作伙伴平台的战略与路线图，涵盖合作伙伴的入驻、互动、学习和支持能力。同时负责跨团队端到端交付，定义可复用的平台能力与 API，并推动 AI 驱动的产品功能。",
+"location": "美国加利福尼亚州山景城；美国加利福尼亚州圣地亚哥",
+"deadline": "",
+"salary": "$188,500–$255,000/年（美国山景城；圣地亚哥为 $173,500–$235,000/年）",
+"degree": "本科学位（必需）；计算机或工程专业更佳；MBA 为加分项；同等经验亦可考虑",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
 "Intuit:100436234176": {
 "yoe": "8 年以上（产品营销、产品管理或相关客户生命周期岗位）",
 "summary": "该角色负责将 QuickBooks Online 客户升级为 QuickBooks Advanced 的策略，包括定义适合升级的客户、升级价值主张与定位叙事，并通过数据洞察优化信息。 同时与产品和产品增长团队合作设计应用内提示、优惠与流程，并以实验为导向持续改进升级路径。",
@@ -149659,6 +151588,18 @@
 "deadline": "",
 "salary": "$169,000–$229,000/年（Mountain View，其他地区不同）",
 "degree": "学士（BA/BS，必需）；MBA 优先",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:100450676992": {
+"yoe": "10 年以上产品管理或同等经验（包括会计、财务运营或审计领域的实质性经验）",
+"summary": "主导面向会计与财务专业人士的 AI 原生智能体产品从概念到上线的全过程，定义愿景、路线图、OKR 与成功指标。将会计流程转化为工程可实现的产品需求，并通过客户研究验证方向。",
+"location": "美国加利福尼亚州山景城、纽约州纽约市、加利福尼亚州圣地亚哥",
+"deadline": "",
+"salary": "$243,000–$328,500/年（美国其他地区不同）",
+"degree": "",
 "lang_req": "",
 "nationality": "",
 "posting_lang": "英语",
@@ -149700,6 +151641,42 @@
 "posting_lang": "英语",
 "v": 2
 },
+"Intuit:100667525088": {
+"yoe": "10 年以上（产品营销、产品战略或管理咨询经验）",
+"summary": "为 QuickBooks 制定多年期产品战略，与产品、销售和高管协作确定长期竞争定位与增长方向。 通过市场与客户洞察界定理想客户和价值主张，向高层展示战略观点，并帮助销售团队传达愿景。",
+"location": "英国伦敦",
+"deadline": "",
+"salary": "",
+"degree": "学士（必需）或同等工作经验；MBA（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:100674391328": {
+"yoe": "7 年以上产品管理经验（面向消费者的平台、后端工作流编排或传统 AI/ML 系统）；2 年以上为消费者交付生产级智能体的实践经验",
+"summary": "负责 Agent Runtime 平台的战略与路线图，支撑 TurboTax 和 Credit Karma 构建可靠的智能体体验，重点包括 agent harness、评估框架与安全沙箱。同时与平台、AI 科学和消费者体验团队协作，推动平台落地与客户影响。",
+"location": "美国加利福尼亚州山景城",
+"deadline": "",
+"salary": "$205,500–$278,000/年（美国山景城）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:100674391600": {
+"yoe": "10 年以上相关经验（国会山、行政部门及企业或行业协会政府关系等经验的组合）",
+"summary": "独立负责一系列联邦政策议题，统筹国会与行政部门的游说倡导，并组建行业联盟以推动结果。同时将立法与监管动态转化为业务判断，并为内部利益相关方提供前瞻性建议。",
+"location": "美国华盛顿特区",
+"deadline": "",
+"salary": "$194,500–$263,500/年（美国华盛顿特区）",
+"degree": "学士（必需）；JD、MBA 或相关领域硕士（强烈优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
 "Intuit:100688998832": {
 "yoe": "9 年以上数据科学与分析经验",
 "summary": "为 Credit Karma 参与度与生命周期相关项目制定数据科学战略，通过实验和因果推断提升会员留存并预防流失。同时影响 VP 级领导，塑造 AI 原生的分析路线图，并指导数据科学家团队。",
@@ -149707,6 +151684,18 @@
 "deadline": "",
 "salary": "$210,500–$284,500/年（Oakland, CA）",
 "degree": "学士或硕士（统计学、数学、运筹学、计算机科学、工程、计量经济学或相关专业）；更高学位优先",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:100723857552": {
+"yoe": "8 年以上（战略人才规划、人才战略、财务规划与分析或企业规划经验）",
+"summary": "该岗位负责设计并推动 Finance 与 HR 共同的一体化人才规划流程，包括流程标准、目标设定和人才计划编制。同时与业务部门合作，把业务战略转化为所需技能、岗位、产能和地点等人才需求，并主导规划周期、评审及高管汇报。",
+"location": "美国加利福尼亚州山景城",
+"deadline": "",
+"salary": "$197,000–$266,000（山景城）",
+"degree": "",
 "lang_req": "",
 "nationality": "",
 "posting_lang": "英语",
@@ -149724,6 +151713,30 @@
 "posting_lang": "英语",
 "v": 2
 },
+"Intuit:100770607984": {
+"yoe": "",
+"summary": "设计学习体验，帮助经理提升使用 AI 工具的能力与信心，并将微学习嵌入其日常工作流程。同时负责 AI 经理工具包的设计与推广，并通过测量与试点改进管理者的学习效果。",
+"location": "美国加利福尼亚州圣地亚哥；美国加利福尼亚州山景城",
+"deadline": "",
+"salary": "$184,000–$249,000/年（美国圣地亚哥；山景城为 $200,000–$270,500/年）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:100770608000": {
+"yoe": "",
+"summary": "该岗位负责设计并部署智能流程自动化方案，连接 CRM、数据管道、API 与 AWS 服务，并从业务需求到生产环境全程把控。同时构建经训练和验证的经典机器学习与 LLM 模型，开发 Agentic AI 能力，并与业务方协作衡量 CSAT、效率和 ROI 等指标。",
+"location": "美国加利福尼亚州圣地亚哥、山景城",
+"deadline": "",
+"salary": "$185,500–$251,000（圣地亚哥）",
+"degree": "计算机科学、工程或相关领域学士（优先）；更高学位或 MBA（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
 "Intuit:100775882672": {
 "yoe": "10 年以上",
 "summary": "担任高级设计负责人，灵活参与愿景设定、AI 孵化、设计标准与体系以及端到端产品质量等工作，推动中端市场产品设计。 同时作为设计促进者协调设计师、产品经理和工程师，并指导中级设计师提升设计标准。",
@@ -149731,6 +151744,90 @@
 "deadline": "",
 "salary": "$239,000–$323,000/年（Mountain View 与 San Francisco 相同；纽约为 $233,500–$316,000/年）",
 "degree": "学士（必需，产品设计、人机交互、交互设计或相关领域）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:100815464400": {
+"yoe": "5 年以上行业经验（AI 科学）",
+"summary": "负责选择并设计 AI 方案，为反欺诈、安全和客户服务等产品构建数据集、评估框架与特征，并端到端交付重大项目。同时运用数据挖掘、NLP 和机器学习方法解决实际问题，开展 A/B 测试并向团队和领导汇报成效。",
+"location": "美国加利福尼亚州山景城；美国加利福尼亚州圣地亚哥",
+"deadline": "",
+"salary": "$180,000–$243,500/年（美国山景城；圣地亚哥为 $165,500–$223,500/年）",
+"degree": "学士、硕士或博士，专攻统计学、数学、计算机科学、应用数学、运筹学或相关领域（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:100832369632": {
+"yoe": "至少 15 年消费科技领域产品营销经验，其中 8–10 年人员管理经验（管理经理并组建团队）",
+"summary": "领导 Credit Karma 个人理财与金钱（Personal Finance & Money）产品线的产品营销（PMM）与研究团队，负责 20 人以上组织的战略与执行。统筹市场细分、定位、全漏斗上市策略及研究成果在产品与高层决策中的应用。",
+"location": "Oakland, California",
+"deadline": "",
+"salary": "$268,500–$363,500/年（奥克兰）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:100963419344": {
+"yoe": "至少 5 年产品经理角色中设计并交付世界级产品的经验",
+"summary": "负责 QuickBooks Capital 赊购先买后付（BNPL）产品的战略、路线图和执行，覆盖客户获取、激活、结账体验及效果衡量。利用 AI 推动全漏斗优化和业务扩张，并带领工程、合规、风控等跨职能团队交付负责任的信贷体验。",
+"location": "Mountain View, California",
+"deadline": "",
+"salary": "$188,500–$255,000/年（山景城）",
+"degree": "学士（必需）；计算机科学、电气工程或相关技术专业为加分项",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:100995746736": {
+"yoe": "10 年以上（合作伙伴项目战略、GTM 运营、渠道或平台战略，或非技术产品管理经验）",
+"summary": "该岗位负责设计、推广并拥有统一的 ISV 合作伙伴项目架构，包括分层、权益、激励和 API 访问等，并推动合作伙伴的接入与采用。同时负责该渠道的单位经济效益、成本控制和 KPI 衡量，并与产品、法务、财务等团队协调推进。",
+"location": "美国加利福尼亚州山景城、佐治亚州亚特兰大、北卡罗来纳州夏洛特、得克萨斯州弗里斯科、加利福尼亚州圣地亚哥",
+"deadline": "",
+"salary": "$194,000–$262,000（山景城，美国其他地区不同）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:101018801920": {
+"yoe": "至少 10 年 AI/ML、数据科学或 MLOps 经验（含至少一个核心领域的技术深度）；至少 3 年人员管理经验（包括管理 principal 或跨团队的高级/staff 级 IC）",
+"summary": "领导 DGX 内横跨 MarTech、数据和数据获取（IDX）的多团队 AI Science 组织，负责技术方向与生产级 AI 架构。重点推动自学习语义层、评估与验证层、异常检测及智能体 AI 系统的评估设计，并管理数据科学家和 AI 科学家团队。",
+"location": "Mountain View, California；San Diego, California",
+"deadline": "",
+"salary": "$264,500–$357,500/年（山景城）",
+"degree": "计算机科学、统计学、数据科学或相关定量领域学士（必需）；认知科学、心理学、经济学等应用领域学士需结合定量或 AI 领域高等学位；硕士或博士（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:101043377872": {
+"yoe": "10 年以上交付企业软件产品或业务系统方案的经验",
+"summary": "负责法律科技的多年期组合与路线图，协调法律业务团队的需求并推动统一的法律工单入口和供应商选型。主导 AI 原型与试点，并对交付成果的采用效果负责。",
+"location": "美国加利福尼亚州山景城、圣地亚哥",
+"deadline": "",
+"salary": "$187,500–$253,500/年（美国其他地区不同）",
+"degree": "计算机科学、信息系统、商科学士或同等工作经验（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:101058520800": {
+"yoe": "至少 10 年 UX/UI/产品设计经验，其中至少 2 年为 staff 或 senior staff 级别角色",
+"summary": "负责 Credit Karma 参与度功能的设计工作，塑造会员体验路径和产品愿景，并产出用户流程、原型和高保真设计。同时指导其他设计师、推动设计策略，并与产品、工程、研究和数据团队协作。",
+"location": "Oakland, California；Mountain View, California",
+"deadline": "",
+"salary": "$203,000–$274,500/年（奥克兰及山景城相同）",
+"degree": "",
 "lang_req": "",
 "nationality": "",
 "posting_lang": "英语",
@@ -149755,6 +151852,18 @@
 "deadline": "",
 "salary": "$197,000–$266,000/年（美国其他地区不同）",
 "degree": "学士（商科、经济、工程、金融或相关专业）（必需）；MBA（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:101325000768": {
+"yoe": "至少 12 年数据科学或高级分析团队的递进式经验，其中至少 6 年管理数据专业人员的经理",
+"summary": "负责 Intuit Customer Success 专家网络的端到端规划与劳动力运营，包括预测、产能、排班及由模型驱动的自主决策治理。领导全球 45 名以上全职员工和 50 名以上外包人员组成的组织，并推动 WFM 卓越中心的建设。",
+"location": "San Diego, California",
+"deadline": "",
+"salary": "$278,000–$376,000/年（圣地亚哥）",
+"degree": "学士（必需，需为定量、分析或技术类专业）；博士、定量硕士或 MBA（优先）",
 "lang_req": "",
 "nationality": "",
 "posting_lang": "英语",
@@ -149796,6 +151905,30 @@
 "posting_lang": "英语",
 "v": 2
 },
+"Intuit:101399635664": {
+"yoe": "5 年以上（合作伙伴面向的客户与技术支持经验）",
+"summary": "该岗位作为金融机构等 API 合作伙伴的主要对接人，诊断和解决银行数据连接问题，监控生产事件并保障接口的稳定运行。同时带领支持团队履行合同中的支持承诺，并推动流程与技术自动化。",
+"location": "美国加利福尼亚州山景城",
+"deadline": "",
+"salary": "$147,500–$199,500（山景城）",
+"degree": "计算机科学、信息技术或相关技术领域学士（必需）；ITIL 认证（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:101399636528": {
+"yoe": "10 年以上产品数据科学经验",
+"summary": "领导 QuickBooks 国际市场的产品数据科学与分析工作，制定因果推断、实验和 AI 评估等方法标准。负责设计智能体上下文与治理架构，并指导跨地区的数据科学人才。",
+"location": "加拿大多伦多",
+"deadline": "",
+"salary": "$203,000–$274,500/年",
+"degree": "硕士或以上（统计学、计算机科学、经济学、应用数学、机器学习或相关定量领域）（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
 "Intuit:101405889248": {
 "yoe": "9 年以上（数据科学与分析）",
 "summary": "担任贷款数据科学团队的分析负责人，为跨多个项目的贷款组合制定分析愿景，并将业务战略转化为可验证的分析问题。主导大规模实验设计与因果推断，并向总监和副总裁级别领导提供影响决策的建议。",
@@ -149826,6 +151959,18 @@
 "location": "Mountain View, California, United States",
 "deadline": "",
 "salary": "$239,000–$323,000/年",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:101410847392": {
+"yoe": "至少 15 年学习策略、课程与内容开发及交付经验；至少 8–10 年人员管理经验（其中至少 3–5 年带领经理/领导者）",
+"summary": "负责 Intuit Academy 专家学习能力的战略、课程、内容与学习体验的设计与交付，帮助全球专家从直接执行工作转向监督和验证 AI 辅助工作。领导 30 多名全职员工和 50 多名外包人员组成的全球团队，并与产品和工程团队协作，将专家就绪需求转化为平台需求。",
+"location": "Mountain View, California；San Diego, California",
+"deadline": "",
+"salary": "$275,500–$372,500/年（山景城）；圣地亚哥为 $236,500–$320,000/年",
 "degree": "",
 "lang_req": "",
 "nationality": "",
@@ -149892,12 +152037,60 @@
 "posting_lang": "英语",
 "v": 2
 },
+"Intuit:101613653104": {
+"yoe": "12 年以上公关与媒体关系经验",
+"summary": "该岗位负责为 QuickBooks 及 Intuit Intelligence 制定并执行高曝光度的媒体与自有渠道传播策略，将 AI 产品进展转化为主流美国媒体报道。同时与高管和产品营销协作统一跨品牌叙事，并通过数据分析衡量传播效果和管理舆情风险。",
+"location": "美国加利福尼亚州山景城、纽约州纽约市、加利福尼亚州旧金山",
+"deadline": "",
+"salary": "$199,000–$269,000（山景城，其他地区不同）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:101619853232": {
+"yoe": "4–6 年，其中至少 3 年任职于顶级战略咨询公司或投资银行",
+"summary": "该岗位负责识别和评估有机增长与并购等增长机会，优化投资配置，并参与公司 3 年及 1 年战略规划的制定。同时主导关键工作流，与产品和业务负责人合作推动战略执行，并协助向董事会和投资者阐述公司战略。",
+"location": "美国加利福尼亚州山景城",
+"deadline": "",
+"salary": "$176,000–$238,000（山景城）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:101656359632": {
+"yoe": "6–8 年以上（产品营销、产品战略或市场推广领导经验）",
+"summary": "该岗位负责定义 Intuit 在现场服务（Field Services）行业的战略，包括垂直工作流的打包、定价与市场规模建模，并影响产品路线图。同时主导垂直业务的上市策略，涵盖命名、messaging、内容与销售赋能，并协调产品、销售和营销团队的发布准备。",
+"location": "美国加利福尼亚州圣地亚哥、山景城、旧金山",
+"deadline": "",
+"salary": "$154,500–$209,000（圣地亚哥）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
 "Intuit:101656359664": {
 "yoe": "6–8 年以上产品营销、产品战略或 GTM 领导经验",
 "summary": "负责为 QuickBooks 与 Intuit Enterprise Suite 制定面向专业服务行业（法律、咨询、工程、IT、会计审计等）的产业战略，包括产品包装、定价和收入建模。同时主导该行业的上市推广（GTM）策略，统筹定位、信息传递、销售赋能和产品发布准备。",
 "location": "San Diego, California; Mountain View, California; San Francisco, California",
 "deadline": "",
 "salary": "$154,500–$209,000/年（圣地亚哥；美国其他地区不同）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:101748803264": {
+"yoe": "5 年以上产品管理经验（包括负责 AI 智能体技术产品或平台）",
+"summary": "该岗位负责 Web 开发平台（涵盖本地开发、构建工具、组件体系、性能观测与 CI/CD）的产品战略、路线图和日常执行，并定义成功指标。同时推动编码智能体等 AI 代理能力的落地，并与工程、设计和研究团队协作将其推向市场。",
+"location": "美国加利福尼亚州山景城",
+"deadline": "",
+"salary": "$188,500–$255,000（山景城）",
 "degree": "",
 "lang_req": "",
 "nationality": "",
@@ -149911,6 +152104,66 @@
 "deadline": "",
 "salary": "$168,000–$227,000/年（山景城）；$160,000–$216,500/年（圣迭戈）",
 "degree": "学士（计算机科学、信息技术、金融或相关技术领域）（必需）；硕士及 ITIL 认证（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:101762082080": {
+"yoe": "3 年以上（零售管理、服务行业领导或面向客户的领导岗位）",
+"summary": "该岗位负责纽约都会区多家 TurboTax 线下报税门店的日常运营，包括团队辅导与绩效管理、门店 P&L 与 KPI 达成，以及处理升级投诉。同时维护门店与社区的关系，并推动门店向全年经营转型。",
+"location": "美国纽约州纽约市（纽约都会区）",
+"deadline": "",
+"salary": "$45.50–$61/小时（纽约）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:101960980816": {
+"yoe": "7 年以上机器学习行业经验，其中 3 年以上担任排序、搜索或推荐系统方向的技术负责人",
+"summary": "领导 Credit Karma 推荐引擎从静态资格匹配向意图感知个性化的演进，设计服务超过 1 亿会员的用户理解与金融产品排序模型。主要负责制定多年期技术路线与实验严谨性标准，指导 AI Science 团队，并与产品和工程团队合作落地大规模个性化与营销优化模型。",
+"location": "Oakland, California; Mountain View, California（美国）",
+"deadline": "",
+"salary": "$226,000–$306,000/年（加州奥克兰）",
+"degree": "计算机科学、数学、统计、物理或相关定量学科硕士（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:101992903216": {
+"yoe": "7 年以上（运营分析、质量分析或持续改进相关岗位）",
+"summary": "负责 Expert Network 的缺陷减少分析体系，设计缺陷度量方法（如 DPMO），分析基于 AI 评分的全量对话数据以定位根因，并验证改进措施的客户影响。主要使用 SQL 与 Python/R 构建缺陷漏斗与优先级排序，并与服务交付、培训、产品及平台团队协作推动修复。",
+"location": "San Diego, California; Atlanta, Georgia; Mountain View, California（美国）",
+"deadline": "",
+"salary": "$151,000–$204,000/年（加州圣迭戈；其他地区不同）",
+"degree": "数据科学、统计、工业工程、运筹学、经济学或商业分析等定量领域学士，或同等运营分析专业经验（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:102004380704": {
+"yoe": "",
+"summary": "负责 Intuit 在 AI、数据与技术政策、金融服务政策或中小企业政策领域的公共政策战略，以影响立法与监管结果。主要向美国国会、政府机构及行业协会倡导公司立场、建立联盟，并为高级管理层提供政策风险与机会的判断。",
+"location": "Washington, District of Columbia（美国华盛顿特区）",
+"deadline": "",
+"salary": "$194,500–$263,500/年（华盛顿）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:102012305184": {
+"yoe": "3 年以上（AI 科学领导或管理经验）；6 年以上（大型数据集处理经验）；6 年以上（通用编程语言经验）",
+"summary": "领导 AI 科学团队，开发并部署用于营销受众、品牌管理、价格优化、创意生成与数字孪生等场景的机器学习模型，涵盖分析算法与深度学习方法。主要负责设计多年期技术路线、推动 ML 平台架构决策，并通过设计评审与指导提升团队的技术与运营标准。",
+"location": "Mountain View, California（美国）",
+"deadline": "",
+"salary": "$273,500–$369,500/年（加州芒廷维尤）",
+"degree": "工程、数学、统计、理论或计算物理等相关领域的博士或硕士（必需）",
 "lang_req": "",
 "nationality": "",
 "posting_lang": "英语",
@@ -149988,12 +152241,48 @@
 "posting_lang": "英语",
 "v": 2
 },
+"Intuit:102173965120": {
+"yoe": "10 年以上（运营分析、质量分析或持续改进，且交付物为业务成果）",
+"summary": "负责Expert Network（专家网络）的缺陷测量与优先级排序，用SQL和Python/R分析AI评分的全量对话数据以定位根因。随后以统计方法验证改进措施的效果，并与跨部门伙伴推动修复落地。",
+"location": "美国加利福尼亚州圣地亚哥；美国加利福尼亚州山景城",
+"deadline": "",
+"salary": "$171,500–$231,500/年（圣地亚哥；美国其他地区不同）",
+"degree": "量化相关领域学士或同等职业经验（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:102173969200": {
+"yoe": "10 年以上（服务设计、体验设计或客户体验）",
+"summary": "负责规划 TurboTax Live 辅助服务旅程的服务设计，覆盖客户选择专家帮助、连接、完成报税直至次年留存的全流程，并统筹政策、路由、工具、人员与 AI 的协同。主要带领团队通过原型与试点验证方案，判断何时由 AI 智能体处理、何时由人工专家接手，并推动变革落地与效果衡量。",
+"location": "San Diego, California; Mountain View, California（美国）",
+"deadline": "",
+"salary": "$190,000–$257,000/年（加州圣迭戈；其他地区不同）",
+"degree": "学士（BA/BS，必需）；设计、人机交互、商科或相关领域的高级学位（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
 "Intuit:102181804640": {
 "yoe": "8 年以上产品管理经验",
 "summary": "负责贷款发放平台（Origination Platform）的多年期产品战略与路线图，涵盖承保与发放编排、银行编排与放款，以及资本市场和银行伙伴支持。 负责定义可复用的平台服务、API 与可配置工作流，并与工程、架构、信贷风险等团队合作，提升平台可靠性并加快产品上线。",
 "location": "美国加利福尼亚州山景城",
 "deadline": "",
 "salary": "$188,500–$255,000/年（山景城）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:102204993680": {
+"yoe": "7 年以上（B2B 科技或 SaaS 领域）",
+"summary": "负责英国地区 QuickBooks 的线下活动策略，包括自有旗舰活动与第三方行业展会，并将各项活动纳入全年受众策略。主要统筹活动从简报、受众定位、跨部门协作到现场执行与投资回报衡量的全流程，并管理外部制作机构与预算。",
+"location": "London, United Kingdom（Victoria 办公室，每周到岗 3 天）",
+"deadline": "",
+"salary": "",
 "degree": "",
 "lang_req": "",
 "nationality": "",
@@ -150018,6 +152307,30 @@
 "location": "美国加利福尼亚州山景城",
 "deadline": "",
 "salary": "$171,000–$231,500/年（山景城）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:102224474048": {
+"yoe": "",
+"summary": "负责为 AI 智能体的人工验证工作定义预测、人员规划与工作负荷管理方法，并筹建人工验证卓越中心（CoE）的运营模式与路线图。主要负责日常 WFM 运营，包括预测、排班、产能规划与实时绩效管理，并协调 AI/ML、产品、运营与客户体验团队。",
+"location": "San Diego, California; Mountain View, California（美国）",
+"deadline": "",
+"salary": "$204,000–$276,000/年（加州圣迭戈）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:102224474192": {
+"yoe": "10 年以上（演示设计、视觉传达、平面设计、信息设计、品牌设计、编辑设计或相近领域）",
+"summary": "为 CEO 转型办公室的高管制定演示文稿与视觉传达方案，主要使用 Keynote 与 Google Slides 将复杂的战略、业务与产品信息转化为清晰的叙事。主要负责从模糊的需求出发与领导层共同确定信息重点，亲自完成原创图形、信息图表与动效设计，并为团队树立设计标准。",
+"location": "Mountain View, California; San Diego, California（美国）",
+"deadline": "",
+"salary": "",
 "degree": "",
 "lang_req": "",
 "nationality": "",
@@ -150132,6 +152445,30 @@
 "posting_lang": "英语",
 "v": 2
 },
+"Intuit:102340338848": {
+"yoe": "7 年以上",
+"summary": "嵌入业务团队，从模糊的业务需求出发，完成流程梳理、原型验证与生产级软件开发，涵盖用户体验、服务、智能体与系统集成。主要负责为 AI 赋能的工作流设计并交付可靠的解决方案，包括评估、权限控制、监控与推广应用，并指导工程师。",
+"location": "Mountain View, California; San Diego, California（美国）",
+"deadline": "",
+"salary": "$202,500–$274,000/年（加州芒廷维尤）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:102340338864": {
+"yoe": "10 年以上（消费信贷、金融科技、银行或战略咨询经验）",
+"summary": "负责制定并执行快速资金与贷款产品组合（如 Refund Advance、Paycheck Advance、Line of Credit）的业务策略，涵盖新产品孵化、现有产品扩张与融资规划。主要通过数据分析设计次级及近优级消费贷款的风险收益策略，管理单位经济效益与损益，并协调产品、风控、财务等跨职能团队推进落地。",
+"location": "Charlotte, North Carolina; Atlanta, Georgia; Mountain View, California; San Diego, California（美国）",
+"deadline": "",
+"salary": "$197,000–$266,000/年（加州芒廷维尤；其他地区不同）",
+"degree": "学士或同等经验（必需）；MBA 或更高学位（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
 "Intuit:102340338960": {
 "yoe": "4 年以上（产品分析、网页分析、客户服务分析或其他客户体验分析相关经验，最好来自金融科技）",
 "summary": "负责为会计师和合作伙伴业务定义客户成功的关键指标，并通过随机实验、准实验或预测模型厘清真正驱动结果的因素。 构建预测模型（如客户健康评分、流失与扩展倾向）、客户分群和自助分析数据产品，并向领导层提供可行动的建议与报告。",
@@ -150168,6 +152505,54 @@
 "posting_lang": "英语",
 "v": 2
 },
+"Intuit:102472774688": {
+"yoe": "4 年以上（支持金融服务风控的数据分析或数据科学工作）",
+"summary": "为小企业资金流转业务制定并优化金融风险策略与政策，利用海量账户和交易数据进行分析。同时主导政策从开发、测试、上线到监控的全流程，并开展组合分析与第三方数据供应商评估。",
+"location": "美国加利福尼亚州山景城",
+"deadline": "",
+"salary": "$150,500–$204,000/年（山景城）",
+"degree": "统计、数学、金融、经济学或运筹学等定量领域硕士或博士（未注明优先级）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:102478038112": {
+"yoe": "5 年以上（学士）；硕士或博士需 2 年以上",
+"summary": "负责ACH、RTP、OCT、账户接管等资金流转渠道的端到端欺诈风险政策，包括识别新兴攻击、评估风险敞口，并设计实时决策控制。同时在损失与会员体验之间权衡取舍，并向管理层论证决策依据。",
+"location": "美国纽约州纽约市；美国加利福尼亚州山景城",
+"deadline": "",
+"salary": "$168,500–$228,000/年（纽约）",
+"degree": "统计、数学、金融、数据科学等定量领域学士（必需）；或硕士/博士（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:102478046032": {
+"yoe": "10 年以上（战略与运营、管理咨询、金融、分析或运营，任职于顶级公司）",
+"summary": "推动客户成功组织的年度战略规划与运营模式优化，提升增长、决策与结果交付效率。同时基于规划和运营数据开展分析，向高级管理层呈现决策框架，并监控战略重点与KPI的达成情况。",
+"location": "美国加利福尼亚州山景城；美国加利福尼亚州圣地亚哥；美国加利福尼亚州旧金山",
+"deadline": "",
+"salary": "$197,000–$266,000/年（山景城）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:102509693824": {
+"yoe": "8 年以上（销售运营、收入运营、销售战略与规划，或大型B2B SaaS公司的相关GTM运营岗位）",
+"summary": "将GTM战略转化为数据驱动的计划，定义销售KPI，并协助销售领导层识别风险与机会。同时负责PMM、需求开发、渠道和销售之间的端到端GTM规划与运营节奏，并维护统一的GTM日历。",
+"location": "美国加利福尼亚州山景城；美国佐治亚州亚特兰大；美国得克萨斯州弗里斯科",
+"deadline": "",
+"salary": "$200,000–$270,500/年（山景城）",
+"degree": "商科、市场营销或相关领域学士（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
 "Intuit:102515772384": {
 "yoe": "3 年以上（相关领域，如酒店、客户服务、宾客关系或其他高接触面对客户的角色）",
 "summary": "该岗位为高级礼宾专员，约 80% 时间直接为进店客户提供全程服务、解决复杂情况，并担任新同事的可靠资源。约 20% 时间作为备用关键人员，在经理不在场时负责开关门及临时联络工作。",
@@ -150199,6 +152584,66 @@
 "deadline": "",
 "salary": "$165,000–$223,000/年（圣地亚哥；山景城等地不同）",
 "degree": "学士或同等实践经验（必需）；MBA 或商科、运营、人力资源相关专业（加分）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:102516305184": {
+"yoe": "7 年以上（运营分析、质量分析或持续改进，且交付物为可衡量的业务成果）",
+"summary": "负责Expert Network服务质量的缺陷测量、分析与优先级排序，用SQL和Python/R分析对话数据以找出根本原因。随后通过统计方法验证改进措施效果，并与服务交付、培训、产品和平台团队共同推动修复。",
+"location": "美国加利福尼亚州圣地亚哥；美国加利福尼亚州山景城",
+"deadline": "",
+"salary": "$151,000–$204,000/年（圣地亚哥）",
+"degree": "数据科学、统计、工业工程、运筹学、经济学或商业分析等量化领域学士，或同等的运营分析职业经验（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:102529579056": {
+"yoe": "3 年以上客户成功岗位经验，其中至少 2 年负责中型市场客户的专属客户组合（book of business）",
+"summary": "负责管理一组中型市场 QuickBooks 服务客户，推动产品采用、增长和留存。制定客户成功计划，监控客户健康度，处理风险与问题，并发掘追加销售机会。",
+"location": "美国佐治亚州亚特兰大、得克萨斯州弗里斯科",
+"deadline": "",
+"salary": "",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:102529579184": {
+"yoe": "15 年以上（数据与知识工程，或AI与机器学习工程）",
+"summary": "负责ICS数据与知识平台的知识架构与治理，包括知识图谱、本体、语义层，以及面向智能体的GraphRAG和检索设计。同时亲自参与原型开发与关键技术攻关，并指导数据科学家、数据专业人员与工程师团队。",
+"location": "美国加利福尼亚州山景城；美国加利福尼亚州圣地亚哥",
+"deadline": "",
+"salary": "$247,500–$335,000/年（山景城）",
+"degree": "计算机科学、数据科学、统计、信息科学或相关领域学士（必需）；硕士或博士（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:102564020128": {
+"yoe": "8 年以上（对外传播、公关和/或分析师关系）",
+"summary": "制定Mid-Market（中型市场）的对外传播策略，统筹公关与分析师关系，并直接领导分析师关系团队的日常工作。同时协调产品营销、企业传播、投资者关系和法务等部门，并负责分析师情绪与市场份额等指标。",
+"location": "美国加利福尼亚州山景城；美国加利福尼亚州奥克兰；美国加利福尼亚州旧金山",
+"deadline": "",
+"salary": "$199,000–$269,000/年（山景城、奥克兰及旧金山）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:102564020144": {
+"yoe": "8 年以上（数据科学与分析经验）",
+"summary": "负责CRM与生命周期营销的因果测量与实验设计，判断哪些客户旅程和投放真正推动留存与客户价值。同时构建预测模型、旅程分析、仪表板及AI驱动的数据产品，为营销与产品负责人提供战略数据支持。",
+"location": "美国加利福尼亚州山景城；美国加利福尼亚州圣地亚哥；美国加利福尼亚州旧金山",
+"deadline": "",
+"salary": "$194,000–$262,500/年（山景城）",
+"degree": "统计、数学、运筹学、计算机科学、工程、计量经济学或相关领域学士或硕士（必需）；高级学位（优先）",
 "lang_req": "",
 "nationality": "",
 "posting_lang": "英语",
@@ -150336,6 +152781,42 @@
 "posting_lang": "英语",
 "v": 2
 },
+"Intuit:102865488896": {
+"yoe": "8 年以上学习与发展或人才发展经验（侧重领导力与管理者发展）；3 年以上领导学习专业团队经验",
+"summary": "制定管理者发展战略，并带领学习与发展团队设计、交付和评估领导力项目。负责帮助管理者在 AI 驱动的变革中领导团队，并通过指标衡量项目对领导质量的真实提升。",
+"location": "美国加利福尼亚州山景城、圣地亚哥",
+"deadline": "",
+"salary": "$203,500–$275,500/年（美国其他地区不同）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:102873747376": {
+"yoe": "2 年以上科技领域战略采购经验",
+"summary": "负责中低复杂度的软件、硬件及其他科技品类采购项目，制定采购策略并识别成本优化机会。主导 RFP、概念验证和供应商谈判，并管理软件与硬件合同。",
+"location": "美国加利福尼亚州圣地亚哥",
+"deadline": "",
+"salary": "$120,000–$162,500/年",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:102878347360": {
+"yoe": "8 年以上增长营销或增长战略经验",
+"summary": "制定 QuickBooks 客户增长的整体战略，将产品计划与渠道投入衔接，并负责增长预测与运营节奏。主导每周增长复盘，分析预测与目标之间的差距并推动补救措施。",
+"location": "美国加利福尼亚州旧金山、山景城、圣地亚哥",
+"deadline": "",
+"salary": "$205,000–$277,500/年（美国其他地区不同）",
+"degree": "学士（定量、商科或相关领域）（必需）；MBA 为加分项",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
 "Intuit:102909173216": {
 "yoe": "10 年以上项目管理经验，且 5 年以上技术环境团队管理经验",
 "summary": "领导财务领域（如 Source to Report、Record to Report、Treasury、Quote to Cash、FP&A）及隐私相关的重大技术项目组合，推动财务系统现代化与 AI 自动化落地。 同时协调 VP 级及以上高管的资源与决策，管理跨团队项目并指导项目经理。",
@@ -150355,6 +152836,30 @@
 "deadline": "",
 "salary": "$189,500–$256,000/年（San Diego；其他地区不同）",
 "degree": "本科学位（必需），计算机或工程专业优先；MBA 为加分项；同等经验可替代",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:102918028672": {
+"yoe": "8 年以上（产品管理经验，含复杂多团队平台项目）",
+"summary": "负责风险平台的数据与信号基础层，包括受治理的特征目录、决策数据记录以及数据质量与漂移监控。 同时管理第三方数据供应商组合，推动分析人员自助接入新信号，并协调数据科学、工程和平台团队之间的数据契约与交付。",
+"location": "美国加州山景城或纽约",
+"deadline": "",
+"salary": "$243,000–$328,500/年（山景城；美国其他地区不同）",
+"degree": "学士（必需）；硕士或 MBA（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:102918028736": {
+"yoe": "10 年以上（设计复杂服务体验）",
+"summary": "端到端研究并设计跨消费者、小企业、中型市场和企业的服务解决方案，构建各细分市场的当前状态、关键时刻和未来状态蓝图。 设计案件管理与 CRM 之间的所有权、升级和交接机制，应对影响大量账户的大范围事件，并以资深 IC 身份向高管代表该领域。",
+"location": "美国加州圣地亚哥、山景城",
+"deadline": "",
+"salary": "$222,500–$301,000/年（圣地亚哥；美国其他地区不同）",
+"degree": "设计、人机交互、人因工程或相关领域学士（必需）；硕士为加分项",
 "lang_req": "",
 "nationality": "",
 "posting_lang": "英语",
@@ -150391,6 +152896,18 @@
 "deadline": "",
 "salary": "$243,000–$328,500/年（山景城与旧金山相同）",
 "degree": "计算机科学、商科、工程或相关领域学士（必需）；更高学位为加分项",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:103086040752": {
+"yoe": "8 年以上（产品设计相关经验）",
+"summary": "在 TurboTax 中亲手构建和原型化 AI 原生体验，定义 AI 输出的质量标准，并与工程和 AI 科学团队共同评估结果。 同时负责系统层面的设计模式、工具和 Intuit 设计系统贡献，推动跨团队端到端交付并指导其他设计师。",
+"location": "美国加州圣地亚哥、山景城、奥克兰或旧金山",
+"deadline": "",
+"salary": "$189,500–$256,000/年（圣地亚哥；美国其他地区不同）",
+"degree": "学士或同等经验（必需）",
 "lang_req": "",
 "nationality": "",
 "posting_lang": "英语",
@@ -152208,12 +154725,48 @@
 "posting_lang": "英语",
 "v": 2
 },
+"Intuit:93438425040": {
+"yoe": "8 年以上（博士毕业后的 AI/ML 研究经验）",
+"summary": "主导 AI 研究议程，覆盖决策式 AI、概率建模、因果推断、智能体系统、LLM 推理等方向，领导跨多个工作流的研究项目并提供技术指导。 与产品和平台团队合作，将研究成果转化为平台或面向客户的 AI 能力，同时指导初级研究人员并在顶级会议发表成果。",
+"location": "美国加利福尼亚州山景城；美国加利福尼亚州圣地亚哥",
+"deadline": "",
+"salary": "$226,000–$306,000/年（山景城；圣地亚哥为 $211,500–$286,000/年）",
+"degree": "博士（计算机科学、电气工程、统计学、应用数学或相关领域）（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
 "Intuit:93475632256": {
 "yoe": "10 年以上（战略与业务运营、产品战略、咨询或高增长科技公司运营岗位）",
 "summary": "负责 Lending 业务的运营节奏，包括 MBR、优先级评审、仪表盘和业绩洞察，并向高层清晰呈现业绩、风险与机会。同时制定 Lending 多年期战略，并与产品、风控、营销协作，解决漏斗阻碍、推动业务达成目标。",
 "location": "美国加州山景城；美国加州旧金山",
 "deadline": "",
 "salary": "$197,000–$266,000/年",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:93513712656": {
+"yoe": "至少 3 年零售管理、服务行业领导或面向客户的领导岗位经验",
+"summary": "负责管理一家 TurboTax 零售税务服务门店，带领税务专家和接待人员团队，指导员工并处理升级的客户投诉。同时管理门店损益表（P&L）和关键绩效指标，推动运营优化与社区推广。",
+"location": "Chicago, Illinois",
+"deadline": "",
+"salary": "$43–$58.50/小时（伊利诺伊州）；芝加哥基本薪酬范围为 $42.5–$57.5",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:94774645552": {
+"yoe": "7–10 年高速增长科技公司产品管理经验",
+"summary": "负责 QuickBooks 面向小企业的新放贷产品的端到端策略与路线图，从 0 到 1 推进产品开发，包括合作伙伴合作与申请流程优化。同时通过数据和实验持续优化产品表现，并探索 AI 功能在产品中的应用。",
+"location": "Mountain View, California, United States",
+"deadline": "",
+"salary": "$205,500–$278,000/年（Mountain View）",
 "degree": "",
 "lang_req": "",
 "nationality": "",
@@ -152232,6 +154785,66 @@
 "posting_lang": "英语",
 "v": 2
 },
+"Intuit:96188359792": {
+"yoe": "5–8+ 年（业务系统分析、技术运营或相关领域经验）",
+"summary": "主导 GBSG 联络中心路由的端到端跨职能项目，包括 Amazon Connect 与 CUP 配置、UAT、上线部署及 P0 事件响应。同时分析路由绩效数据，为利益相关方提供平台咨询，并指导团队运用 AI 工具提升交付效率。",
+"location": "美国加利福尼亚州圣地亚哥；美国佐治亚州亚特兰大；美国加利福尼亚州山景城",
+"deadline": "",
+"salary": "$156,500–$212,000/年（美国圣地亚哥；山景城为 $169,000–$229,000/年）",
+"degree": "信息技术、商科、计算机或相关专业学士，或同等实践经验",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:96609810480": {
+"yoe": "数据科学行业经验 10 年以上；机器学习范式实践经验 8 年以上",
+"summary": "领导 AI 基础团队一个 scrum 团队的技术工作，设计模型方案并推动端到端架构设计，同时对代码、设计、成本和实现标准负责。 动手进行大规模数据分析与建模（包括数据获取、清洗与特征工程），并与工程、产品团队协作，推动 AI 标准、评估方法与工具建设，加速开发者工作。",
+"location": "美国加利福尼亚州山景城",
+"deadline": "",
+"salary": "$273,500–$369,500/年（山景城）",
+"degree": "学士、硕士或博士（统计学、数学、计算机科学、经济学、运筹学等专业）或同等经验（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:97097980064": {
+"yoe": "2 年以上（SaaS/金融科技领域的外呼、产品演示及销售管线管理经验）",
+"summary": "通过外呼与中小企业主建立关系，了解其融资需求，推动贷款、商户服务及账单支付等方案的成交。 负责产品演示、开拓潜在客户并使用 CRM 管理销售管线，力争达成或超过销售目标。",
+"location": "",
+"deadline": "",
+"salary": "",
+"degree": "学士学位或同等工作经验（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:97149722032": {
+"yoe": "8 年以上（内部审计、SOX 合规、风险咨询或公共会计经验）",
+"summary": "作为 IT SOX 风险顾问负责人（个人贡献者），评估财务与技术风险，指导 IT 控制（包括自动化控制 ITAC）的设计与测试。同时端到端管理 SOX 准备项目，起草 RCM 并推动控制缺陷评估与整改验证。",
+"location": "Mountain View, California, United States；Atlanta, Georgia, United States；San Diego, California, United States",
+"deadline": "",
+"salary": "$175,500–$237,000/年（Mountain View）；$167,000–$225,500/年（San Diego）",
+"degree": "计算机科学、计算机工程或信息系统等相关专业学士或硕士，或同等经验（必需）；CISA、CISSP、AWS Certified Cloud Practitioner 或更高、CPA 或 CIA 为优先",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:97158663056": {
+"yoe": "12 年以上设计、构建或运营生产级 AI/ML 系统、智能体工作流或企业工作流平台的经验；至少 3 年在其他组织内推动变革的经验",
+"summary": "将 AI 重新设计的工作流规模化推广到非工程职能部门，与各职能的 AI 冠军合作完成配置、集成与上线。亲自原型验证智能体工作流，设定基线并确保职能部门在交接后持续采用。",
+"location": "美国加利福尼亚州山景城",
+"deadline": "",
+"salary": "$243,000–$328,500/年",
+"degree": "学士（必需），计算机科学、工程或相关技术领域优先；计算机科学、工程或相关技术领域硕士（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
 "Intuit:97197172656": {
 "yoe": "10 年以上",
 "summary": "该角色负责塑造 QuickBooks 新兴中端市场（EMM）业务的增长战略，包括定义理想客户画像、市场细分、GTM 策略选择及投资优先级判断。 同时需主导从假设、商业论证到落地和衡量的跨职能战略项目，构建智能体 AI 工作流以提升销售效率，并维护与财务对齐的项目计分卡。",
@@ -152239,6 +154852,30 @@
 "deadline": "",
 "salary": "$176,000–$238,000/年（Mountain View）",
 "degree": "商科、经济、金融或相关专业学士（必需）；MBA 为加分项",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:97742846688": {
+"yoe": "至少 10 年递进式领导与运营管理经验，包括领导大型、复杂且虚拟分散的组织",
+"summary": "负责 Expert Network 下消费集团服务组织（Consumer Group Services）的服务交付战略、专家workforce管理和客户体验成果，该组织在高峰期约有 28,000 名员工。同时建设领导梯队、推动大规模变革落地，并与产品、运营、法务及客户体验团队协作。",
+"location": "San Diego, California",
+"deadline": "",
+"salary": "$196,500–$266,000/年（圣地亚哥）",
+"degree": "学士或同等学历（必需）；高等学位（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:97811580592": {
+"yoe": "10 年以上社交媒体营销经验，其中至少 3 年人员管理经验",
+"summary": "负责 Credit Karma 社交媒体与网红营销的端到端策略，统筹自然社交、付费社交和网红合作，并定义衡量框架。同时领导团队（3 名直属下属及外包人员），管理预算、代理商关系与跨部门营销合作。",
+"location": "Oakland, California, United States；Charlotte, North Carolina, United States",
+"deadline": "",
+"salary": "$213,500–$289,000/年（Oakland / 加州湾区）",
+"degree": "学士（必需）",
 "lang_req": "",
 "nationality": "",
 "posting_lang": "英语",
@@ -152268,6 +154905,18 @@
 "posting_lang": "英语",
 "v": 2
 },
+"Intuit:98440066752": {
+"yoe": "12 年以上（SaaS 产品设计与交付，产品管理领导岗位）",
+"summary": "负责 Virtual Expert Platform（专家管理平台）的战略与执行，统筹 AI 原生的员工管理、专家运营、协作与联系人管理等领域。 带领产品负责人和产品经理团队，与工程、设计及高层紧密协作，推动平台从支持专家互动演进为编排 AI 原生的智能体体验。",
+"location": "美国加利福尼亚州山景城；美国加利福尼亚州圣地亚哥",
+"deadline": "",
+"salary": "$286,500–$387,500/年（山景城；圣地亚哥为 $255,000–$345,000/年）",
+"degree": "学士（BS 或 B.Tech）或同等工作经验（必需）；MBA 优先",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
 "Intuit:98472064672": {
 "yoe": "12 年以上战略采购或商业领导经验；5 年以上管理经验",
 "summary": "负责营销与企业服务类别（媒体、代理商、活动、设施、专业服务、临时用工与福利等）的端到端采购战略与执行，管理约 50 亿美元支出。 同时领导 30 多名全职员工及 37 名合同工团队，并作为高管的商业顾问推动成本、速度与质量的平衡。",
@@ -152292,6 +154941,30 @@
 "posting_lang": "英语",
 "v": 2
 },
+"Intuit:98848829568": {
+"yoe": "8 年以上程序化购买经验",
+"summary": "负责程序化展示广告、在线视频和 CTV 的投放管理，包括策略、预算、出价和日常优化，并推动 AI 辅助与智能体投放的应用。与代理商和媒体合作伙伴协作，利用增量测试等方法衡量效果并向各级管理层汇报结果。",
+"location": "美国加利福尼亚州山景城、圣地亚哥、旧金山",
+"deadline": "",
+"salary": "$205,000–$277,500/年（美国其他地区不同）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:98866985664": {
+"yoe": "至少 5 年顶级战略咨询公司或知名运营企业战略部门工作经验；至少 2 年带领直接下属团队经验",
+"summary": "负责structuring 增长导向的战略项目，带领跨职能团队开展数据驱动的研究与分析，形成增长策略建议。向 C 级高管和业务负责人汇报分析结论，并指导初级团队成员。",
+"location": "Mountain View, California",
+"deadline": "",
+"salary": "$212,000–$287,000/年（山景城）",
+"degree": "MBA（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
 "Intuit:98886629520": {
 "yoe": "10 年以上（合作伙伴关系、商务拓展或战略客户管理）",
 "summary": "负责 QB Payments 的支付合作伙伴关系，涵盖卡组织、收单机构、钱包、嵌入式金融/BNPL 及 AI 智能体商务等方向的全周期商务拓展。 同时制定多年合作战略、推动谈判与交易结构设计，并带领团队与产品、风控、法务等部门协作。",
@@ -152299,6 +154972,18 @@
 "deadline": "",
 "salary": "$227,000–$307,000/年（Sacramento, CA；美国其他地区不同）",
 "degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:99048102816": {
+"yoe": "12 年以上产品管理经验，其中至少 6 年管理和培养其他产品经理的经验",
+"summary": "领导新金融产品上线的风险产品团队，负责从概念到上线的风险路线图，包括风控设计、决策系统和上线期损失监控。同时在速度与风险之间做出上线决策（go/no-go），并向高层和业务团队阐述风险取舍。",
+"location": "Mountain View, California, United States",
+"deadline": "",
+"salary": "$237,500–$321,500/年（Mountain View）",
+"degree": "技术或商业领域学士或硕士，或高技术产品环境中的同等经验",
 "lang_req": "",
 "nationality": "",
 "posting_lang": "英语",
@@ -152328,6 +155013,66 @@
 "posting_lang": "英语",
 "v": 2
 },
+"Intuit:99356372384": {
+"yoe": "8 年以上领导经验（供应商合作伙伴管理、客户体验、业务运营、项目管理或战略合作等领域）",
+"summary": "管理多个高价值外部 BPO 与供应商合作伙伴，依据 CSAT、AHT 和问题解决率等 KPI 推动绩效改进。同时主导跨职能战略项目，并监控人员配置与产能，协调实时覆盖调整。",
+"location": "美国加利福尼亚州圣地亚哥；美国德克萨斯州弗里斯科；美国亚利桑那州图森",
+"deadline": "",
+"salary": "$147,500–$200,000/年（美国圣地亚哥）",
+"degree": "学士（必需）；MBA 或更高学位（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:99370244656": {
+"yoe": "4 年以上工作经验",
+"summary": "作为企业战略经理，与业务单元合作识别 Intuit 的增长机会，并通过研究、访谈和定量分析制定战略方案。主要负责撰写并向高级管理层及 CEO/董事会交付高质量的分析报告与执行计划。",
+"location": "Mountain View, California, United States（混合办公，每周 2–3 天在办公室）",
+"deadline": "",
+"salary": "$176,000–$238,000/年（Mountain View）",
+"degree": "MBA（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:99398508256": {
+"yoe": "5 年以上运营或人员管理经验（优先具备反洗钱、欺诈或金融犯罪的直接经验）",
+"summary": "领导 AML 一级审核运营团队，依据合规部门制定的 SOP 提供一线培训和判断力辅导。负责与分析团队共同维护 AML KPI 记分卡，并与质量团队和人力规划团队协作提升四眼复核效率与排班准确性。",
+"location": "美国佐治亚州亚特兰大、得克萨斯州弗里斯科、加利福尼亚州山景城",
+"deadline": "",
+"salary": "$169,000–$229,000/年",
+"degree": "学士（商科、金融、风险管理或相关专业）（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:99493492384": {
+"yoe": "8 年以上产品管理经验（开发者平台、AI/ML 基础设施或企业软件开发生命周期工具；或同等实践经验）",
+"summary": "负责 Intuit 内部智能体（Agent）软件开发生命周期的多年期产品愿景与路线图，涵盖 Agent Starter Kit、Agent Sandbox 及开发者效率工具。同时整合各业务单元的智能体技术栈到统一平台，并与工程、架构和安全团队协调技术权衡。",
+"location": "Mountain View, California, United States；San Diego, California, United States",
+"deadline": "",
+"salary": "$243,000–$328,500/年（Mountain View）；$230,000–$311,000/年（San Diego）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:99544281088": {
+"yoe": "8 年以上（People Analytics 和/或 Workforce Planning 相关工作经验）",
+"summary": "负责人力资源规划（Workforce Planning）相关数据、模型、报表和治理工具的产品愿景、路线图与交付，并把分散的工作流整合为统一的数据标准。同时推动 AI 驱动功能（如对话式数据访问和代理式工作流）的规划与落地，并与 HR、财务和业务方对齐指标口径。",
+"location": "Mountain View, California, United States；San Diego, California, United States",
+"deadline": "",
+"salary": "$205,500–$278,000/年（Mountain View）；$189,500–$256,000/年（San Diego）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
 "Intuit:99560732928": {
 "yoe": "4 年以上行业经验（AI 科学、机器学习或相关领域）；硕士加 5 年行业经验，或博士加 3 年行业经验",
 "summary": "负责在消费者业务中应用 AI 科学，主导端到端的模型架构设计并带领 scrum 团队。与产品、工程和设计人员合作，将模型指标与业务目标对齐，并通过数据分析、A/B 测试和推荐系统等技术推动客户体验改进。",
@@ -152340,6 +155085,30 @@
 "posting_lang": "英语",
 "v": 2
 },
+"Intuit:99677351680": {
+"yoe": "7 年以上客户体验领导经验",
+"summary": "领导 TurboTax 辅助服务客户成功团队，推动全渠道专家服务的规模化，提升客户信心、转化率与留存。同时开展跨职能实验与数据分析，指导经理和个人贡献者，并代表客户体验团队参与跨部门决策。",
+"location": "美国加利福尼亚州圣地亚哥",
+"deadline": "",
+"salary": "$190,000–$257,000/年（美国圣地亚哥）",
+"degree": "学士（必需）；MBA（强烈优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:99691119152": {
+"yoe": "8 年以上软件行业经验（含系统工程、硬件工程或技术产品/项目管理经验）",
+"summary": "负责企业财务规划、关账与合并（EPM）相关产品（如 Oracle ARCS、FCCS）的产品愿景、路线图与跨部门交付。同时管理端到端项目计划，协调工程与财务团队，并向高层汇报进展与取舍。",
+"location": "Mountain View, California, United States",
+"deadline": "",
+"salary": "$205,500–$278,000/年（Mountain View）",
+"degree": "计算机科学或相关技术专业学士，或同等经验",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
 "Intuit:99726619616": {
 "yoe": "10 年以上相关业务经验，涵盖风险、财务、合规、审计等领域，且须在金融科技、支付处理、借贷或网络银行运营机构任职",
 "summary": "负责风险与控制的一线防线管理，对新产品和 AI 相关项目进行风险与控制评估、文档记录及有效性测试，并制定 AI 风险治理框架。同时开发控制监控仪表板和 AI/自动化工具，推动整改计划落实并协调治理流程的系统迁移。",
@@ -152347,6 +155116,42 @@
 "deadline": "",
 "salary": "$199,500–$270,000/年",
 "degree": "STEM、商科、金融、经济或相关专业学士（必需）；硕士（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:99726619744": {
+"yoe": "8 年以上相关业务经验（风险、金融、合规、审计或相关领域）",
+"summary": "该岗位负责梳理和评估新产品及 AI 相关项目的风险与控制措施，编写流程文档并在 GRC 工具中维护，开展控制测试和模型独立验证。同时建立 AI 风险治理框架，搭建监控仪表板并推动自动化，向非技术受众汇报结果。",
+"location": "美国加利福尼亚州山景城",
+"deadline": "",
+"salary": "$176,500–$238,500（山景城）",
+"degree": "STEM、商科、会计或相关领域学士（必需）；硕士（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:99856180880": {
+"yoe": "4 年以上相关工作经验（四大会计师事务所、风险咨询和/或 SOX 行业经验）",
+"summary": "作为 SOX 风险顾问，为业务流程和控制负责人提供 SOX 要求、风险评估与控制设计方面的指导，并参与新项目和 AI 驱动流程的合规准备。主要工作包括起草风险与控制矩阵（RCM）、设计并执行控制测试，以及支持缺陷评估和整改。",
+"location": "Atlanta, Georgia, United States；Mountain View, California, United States；San Diego, California, United States",
+"deadline": "",
+"salary": "$127,000–$171,500/年（Mountain View）；$114,500–$155,000/年（San Diego）",
+"degree": "会计、金融或相关专业学士（必需）；CPA 必需；CIA 或 MBA 为加分项",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:99991077072": {
+"yoe": "8 年以上 People Analytics 经验（含数据科学岗位），其中 5 年以上支持人才招聘（Talent Acquisition）分析",
+"summary": "主导人才招聘（TA）分析策略，聚焦招聘预测、人才漏斗转化建模，以及 AI 原生用例和原型的定义与交付。同时负责 TA 数据治理与分析路线图，并通过因果推断等方法为 TA 领导层提供决策建议。",
+"location": "Mountain View, California, United States；San Diego, California, United States",
+"deadline": "",
+"salary": "$210,500–$284,500/年（Mountain View）",
+"degree": "",
 "lang_req": "",
 "nationality": "",
 "posting_lang": "英语",
