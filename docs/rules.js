@@ -101,10 +101,9 @@
 .rules > summary span { font-weight: 400; color: var(--muted); }
 .rules-body { padding: 0 14px 12px; border-top: 1px solid var(--line); }
 .rules-cols { columns: 300px 3; column-gap: 28px; }
-/* Private Sector: long notes, so the box uses the screen's width beyond the 1120px page column (up to 1560px)
-   with wide columns (3 on a wide screen, 2 on a laptop, 1 on a phone); a section may continue in the next column */
-.rules.wide { width: max(100%, min(1560px, calc(100vw - 40px))); position: relative; left: 50%; transform: translateX(-50%); }
-.rules-cols.wide { columns: 420px 3; column-gap: 40px; }
+/* Private Sector: long notes, so two wide columns (one on a phone) inside the page column, aligned with the
+   rest of the page; a section may continue in the next column so the two stay level */
+.rules-cols.wide { columns: 380px 2; column-gap: 36px; }
 .rules-cols.wide section { break-inside: auto; -webkit-column-break-inside: auto; page-break-inside: auto; }
 .rules-cols.wide li { break-inside: avoid; -webkit-column-break-inside: avoid; }
 .rules-cols.wide h3 { break-after: avoid; -webkit-column-break-after: avoid; }
