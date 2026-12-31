@@ -146225,31 +146225,31 @@
 "v": 2
 },
 "Higher Ed Policy Jobs:https://acct.org/sites/default/files/documents/2026-09/Policy%20Associate%20Aug%2C%202026.pdf": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "Higher Ed Policy Jobs:https://acct.org/sites/default/files/documents/2026-09/Senior%20Project%20Associate%20Sep%2C%202026.pdf": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "Higher Ed Policy Jobs:https://american.wd1.myworkdayjobs.com/AU/job/Main-Campus-Washington-DC/Research-Associate---PEER-Center_R4938": {
-"tries": 1,
-"error": "Challenged: HTTPSConnectionPool(host='american.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /AU/job/Main-Campus-Washington-DC/Research-Associate---PEER-Center_R4938 (Caused by Res"
+"tries": 2,
+"error": "Challenged: american.wd1.myworkdayjobs.com answered with a Cloudflare challenge; not asking again for 13 min"
 },
 "Higher Ed Policy Jobs:https://apply.interfolio.com/193891": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "Higher Ed Policy Jobs:https://apply.workable.com/commonapp/j/ED57C39E57/": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "Higher Ed Policy Jobs:https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=536691": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "Higher Ed Policy Jobs:https://cew.georgetown.edu/wp-content/uploads/Assistant_Associate-Research-Professor-Job-Description.pdf": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "Higher Ed Policy Jobs:https://job-boards.greenhouse.io/americaninstitutesforresearch/jobs/5486758008": {
@@ -146265,11 +146265,11 @@
 "v": 2
 },
 "Higher Ed Policy Jobs:https://jobs.lever.co/stradaeducation/e24e07a5-0165-412c-8647-cca7f060f3f9/apply?source=LinkedIn": {
-"tries": 1,
+"tries": 2,
 "error": "HTTPError: 404 Client Error: Not Found for url: https://jobs.lever.co/stradaeducation/e24e07a5-0165-412c-8647-cca7f060f3f9/apply?source=LinkedIn"
 },
 "Higher Ed Policy Jobs:https://mathematica.csod.com/ux/ats/careersite/4/home/requisition/359?c=mathematica&00crufln=&m=-5&u=-5006": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "Higher Ed Policy Jobs:https://paulmangellfamilyfoundation.applytojob.com/apply/Lbh1kBCgCm/Program-Officer-Social-Impact-Transformational-Education": {
@@ -146285,7 +146285,7 @@
 "v": 2
 },
 "Higher Ed Policy Jobs:https://recruiting.ultipro.com/AME1073/JobBoard/3ab22f45-0d00-7f95-def8-c8ca6a23d48f/OpportunityDetail?opportunityId=e62fd768-8195-439e-a8b9-e32b77c1996f": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "Higher Ed Policy Jobs:https://www.aaup.org/about/employment-opportunities#field_organizer": {
@@ -146301,11 +146301,11 @@
 "v": 2
 },
 "Higher Ed Policy Jobs:https://www.arnoldporter.com/en/careers/professional-staff/current-opportunities/legislative-and-public-policy/senior-policy-specialist": {
-"tries": 1,
+"tries": 2,
 "error": "HTTPError: 404 Client Error: Not Found for url: https://www.arnoldporter.com/en/careers/professional-staff/current-opportunities/legislative-and-public-policy/senior-policy-specialist"
 },
 "Higher Ed Policy Jobs:https://www.bloomberg.org/about/careers/job/?gh_jid=8027361003": {
-"tries": 1,
+"tries": 2,
 "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bloomberg.org/about/careers/job/?gh_jid=8027361003"
 },
 "Higher Ed Policy Jobs:https://www.chaloner.com/open-roles?jobId=3713101": {
@@ -146321,3299 +146321,3299 @@
 "v": 2
 },
 "Higher Ed Policy Jobs:https://www.idealist.org/en/nonprofit-job/7e8deca154a042c996ad22244f76294a-policy-analyst-edfund-washington": {
-"tries": 1,
+"tries": 2,
 "error": "HTTPError: 404 Client Error: Not Found for url: https://www.idealist.org/en/nonprofit-job/7e8deca154a042c996ad22244f76294a-policy-analyst-edfund-washington"
 },
 "Higher Ed Policy Jobs:https://www.indeed.com/viewjob?jk=9df5f5a9676a182e": {
-"tries": 1,
+"tries": 2,
 "error": "HTTPError: 401 Client Error: Unauthorized for url: https://www.indeed.com/viewjob?jk=9df5f5a9676a182e"
 },
 "IBM:110941": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:116130": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:117810": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:121535": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:122090": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:122508": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:122510": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:122511": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:122562": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:122571": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:123651": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:125179": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:125236": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:125888": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:126913": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:127724": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:128341": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:128722": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:128724": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:128736": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:128738": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:128745": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:128817": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:129821": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:130296": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:130335": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:130377": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:130794": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:131040": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:131094": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:132014": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:132034": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:132049": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:132380": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:132703": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:132715": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:133111": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:133360": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:133389": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:133466": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:133544": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:133721": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:133725": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:133726": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:133738": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:133876": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:133893": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:133937": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:133988": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:133991": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:133995": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:134080": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:134094": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:134364": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:134365": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:134479": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:134616": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:134621": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:134629": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:134858": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:135021": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:135211": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:135267": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:135282": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:135287": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:135288": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:135296": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:135297": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:135367": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:135512": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:135516": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:135558": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:135860": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:135896": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:136008": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:136009": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:136173": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:136561": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:136620": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:136886": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:137035": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:137038": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:137116": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:137221": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:137230": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:137236": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:137406": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:137442": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:137489": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:137493": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:137567": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:137601": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:137672": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:137676": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:137679": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:137685": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:137686": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:137701": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:137709": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:137710": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:137714": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:137718": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:137719": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:137720": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:137742": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:137743": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:137744": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:137775": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:137783": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:137807": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:137809": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:137811": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:137817": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:137822": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:137882": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:137912": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:137927": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:138170": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:138185": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:138186": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:138288": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:138305": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:138311": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:138332": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:138378": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:138694": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:138823": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:138950": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:138977": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:139075": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:139125": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:139236": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:139239": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:139261": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:139274": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:139287": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:139289": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:139291": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:139505": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:139595": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:139634": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:139636": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:139859": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:139907": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:139971": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:140042": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:140063": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:140110": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:140281": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:140302": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:140328": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:140384": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:140386": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:140443": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:140457": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:140460": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:140477": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:140506": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:140519": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:140540": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:140577": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:140580": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:140607": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:140608": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:140622": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:140629": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:140636": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:140640": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:140672": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:140823": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:140839": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:140952": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:141105": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:141115": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:141129": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:141419": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:141427": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:141684": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:141685": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:141705": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:141711": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:141712": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:141713": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:141714": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:141715": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:141716": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:141717": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:141718": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:141719": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:141745": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:142062": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:142102": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:142105": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:142132": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:142141": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:142201": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:142303": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:142310": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:142334": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:142397": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:142406": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:142409": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:142410": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:142442": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:142447": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:142450": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:142492": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:142510": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:142549": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:142566": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:142615": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:142628": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:142630": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:142641": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:142660": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:142709": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:142720": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:142776": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:142786": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:142874": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:142882": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:142894": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:142916": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:142938": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:142961": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143002": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143015": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143146": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143191": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143220": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143222": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143224": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143251": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143252": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143257": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143282": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143287": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143312": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143315": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143339": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143387": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143510": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143559": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143560": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143569": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143573": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143575": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143578": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143585": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143589": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143591": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143594": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143596": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143606": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143611": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143616": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143618": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143625": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143630": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143632": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143633": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143635": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143636": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143643": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143648": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143654": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143655": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143664": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143665": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143669": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143672": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143679": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143682": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143683": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143689": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143694": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143695": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143698": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143699": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143703": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143705": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143712": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143716": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143720": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143722": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143724": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143727": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143728": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143729": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143736": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143741": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143753": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143755": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143760": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143765": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143767": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143768": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143772": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143773": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143778": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143779": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143780": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143781": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143785": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143790": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143800": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143805": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143806": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143811": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143814": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143815": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143816": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143829": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143834": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143835": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143837": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143845": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143846": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143848": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143852": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143855": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143856": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143866": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143868": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143870": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143874": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143875": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143878": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143883": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143888": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143894": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143898": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143904": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143907": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143908": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143910": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143911": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143915": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143927": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143939": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143940": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143943": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143948": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143954": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143956": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143958": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143961": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143963": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143965": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143968": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143973": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143974": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143975": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143977": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143979": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143980": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143982": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143985": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143986": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143993": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:143996": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144000": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144003": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144008": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144010": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144011": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144017": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144019": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144025": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144030": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144031": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144033": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144039": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144041": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144042": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144043": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144049": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144050": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144053": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144055": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144057": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144058": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144065": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144068": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144075": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144077": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144081": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144093": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144095": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144096": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144097": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144098": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144111": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144134": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144139": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144149": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144160": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144161": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144164": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144166": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144171": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144173": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144180": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144181": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144200": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144202": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144206": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144213": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144228": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144231": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144234": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144235": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144238": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144247": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144249": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144251": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144255": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144268": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144272": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144290": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144301": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144302": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144308": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144310": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144313": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144323": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144340": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144351": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144364": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144375": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144409": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144413": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144422": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144425": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144426": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144429": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144431": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144432": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144435": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144438": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144447": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144450": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144456": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144461": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144463": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144466": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144471": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144475": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144476": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144477": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144690": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144798": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144804": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144810": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144826": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144839": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144935": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144936": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144940": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144946": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144948": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144953": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144960": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144961": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144964": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144968": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144973": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144987": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144991": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144992": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144994": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144995": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:144998": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145000": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145004": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145006": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145008": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145009": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145010": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145019": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145021": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145023": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145024": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145030": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145031": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145034": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145035": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145038": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145051": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145054": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145057": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145058": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145062": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145064": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145075": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145076": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145082": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145086": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145088": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145090": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145093": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145095": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145097": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145100": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145103": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145108": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145109": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145114": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145117": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145121": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145124": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145125": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145126": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145128": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145133": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145136": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145137": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145142": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145143": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145145": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145146": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145148": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145149": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145150": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145162": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145166": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145167": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145168": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145169": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145170": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145171": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145184": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145193": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145204": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145205": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145207": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145212": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145213": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145219": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145268": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145293": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145321": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145376": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145396": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145403": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145497": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145634": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145654": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145658": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145674": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145676": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145680": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145681": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145682": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145683": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145684": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145685": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145728": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145733": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145742": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145771": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145774": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145776": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145782": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145784": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145785": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145787": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145788": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145789": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145790": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145791": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145792": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145793": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145797": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145799": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145802": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145803": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145804": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145809": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145811": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145814": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145818": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145821": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145822": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145824": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145830": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145836": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145842": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145899": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145940": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145984": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145985": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145986": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:145995": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:146094": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:146095": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:146204": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:146276": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:146302": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:146321": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:146322": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:146360": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:146361": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:146372": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:146384": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:146422": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:146476": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:146481": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:146484": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:146566": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:146570": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:146578": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:146583": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:146608": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:146616": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:146624": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:146634": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:146636": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:146638": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:146639": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:146643": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:146645": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:146652": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:146677": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:146722": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:146726": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:146727": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:146728": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:146731": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:146735": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:146767": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:146776": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:146912": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:146917": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:146940": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:146945": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:146946": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:146948": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:146949": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:146950": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:146952": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:146959": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:146961": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:146984": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:146998": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:146999": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:147003": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:147050": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:147054": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:147060": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:147064": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:147075": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:147078": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:147090": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:147095": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:147199": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:147201": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:147205": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:147210": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:147211": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:147212": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:147217": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:147232": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:147235": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:147236": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:147237": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:147283": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:147284": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:147286": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:147346": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:147381": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:147387": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:147542": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:147545": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:147547": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:147675": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:147676": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:147728": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:147737": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:147862": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:147866": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:147871": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:147905": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:147912": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:147916": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:147936": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:147962": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:147964": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:147973": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:148077": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:148084": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:148104": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:148119": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:148134": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:148256": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:148325": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:148373": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:148459": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:148488": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:148546": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:148550": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:148568": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:148575": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:148592": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:148596": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:148604": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:148628": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:148630": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:148632": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:148634": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:148639": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:148648": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:148693": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:148715": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:148738": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:148746": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:148756": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:148797": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:148829": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:148863": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:148865": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:148905": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:148912": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:148945": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:148982": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:148990": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:148993": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:149055": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:149162": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:149243": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:149253": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:149258": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:149263": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:149294": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:149295": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:149302": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:149356": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:149370": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:149371": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:149385": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:149393": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:149493": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:149502": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:149505": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:149512": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:149514": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:149530": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:149617": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:149627": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:149634": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:149655": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:149674": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:149675": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:149680": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:149683": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:149713": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:149770": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:149775": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:149828": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:149848": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:149866": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:149892": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:149913": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:149928": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:149959": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:149961": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:149964": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:149992": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:150000": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:150054": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:150146": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:150242": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:150284": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:150289": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:150302": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:150303": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:150401": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:150412": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:150451": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:150453": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:150475": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:150480": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:150556": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:150636": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:150649": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:150653": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:150687": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:150693": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:150695": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:150697": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:150721": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:150722": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:150723": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:150748": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:150827": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:150828": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:150829": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:150846": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:150847": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:150852": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:150853": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:150885": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:150898": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:150965": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:150966": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:150983": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:150988": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:151011": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:151013": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:151015": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:151016": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:151207": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:151209": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:151210": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:151385": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:151449": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:151450": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:151472": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:151483": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:151518": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:151532": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "IBM:22615": {
-"tries": 1,
+"tries": 2,
 "error": "description not available"
 },
 "Imbue:4452611009": {
@@ -149652,6 +149652,18 @@
 "posting_lang": "英语",
 "v": 2
 },
+"Intuit:100436234176": {
+"yoe": "8 年以上（产品营销、产品管理或相关客户生命周期岗位）",
+"summary": "该角色负责将 QuickBooks Online 客户升级为 QuickBooks Advanced 的策略，包括定义适合升级的客户、升级价值主张与定位叙事，并通过数据洞察优化信息。 同时与产品和产品增长团队合作设计应用内提示、优惠与流程，并以实验为导向持续改进升级路径。",
+"location": "Mountain View, California; San Diego, California; San Francisco, California",
+"deadline": "",
+"salary": "$169,000–$229,000/年（Mountain View，其他地区不同）",
+"degree": "学士（BA/BS，必需）；MBA 优先",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
 "Intuit:100493798432": {
 "yoe": "10 年以上（商业运营、战略与运营或管理咨询，科技/SaaS 环境）",
 "summary": "负责搭建并运营 Services 业务的运营体系，包括运营节奏、年度规划、资源分配与绩效洞察。 同时组织业务评审与高管决策会议，确保每项决策都有明确负责人、里程碑和成功指标。",
@@ -149671,6 +149683,42 @@
 "deadline": "",
 "salary": "$205,000–$277,500/年（山景城及旧金山相同）",
 "degree": "学士学位（必需）；或同等工作经验",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:100595831952": {
+"yoe": "",
+"summary": "制定产品合作伙伴的整体战略与路线图，负责新业务拓展，包括寻源、谈判和促成与 QuickBooks、Mailchimp 等平台及企业的合作。同时管理现有合作伙伴关系，带领合作伙伴管理团队，并确保交易成交与合作伙伴赋能之间的紧密衔接。",
+"location": "美国加利福尼亚州山景城",
+"deadline": "",
+"salary": "$339,500–$459,500/年（山景城基本工资）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:100688998832": {
+"yoe": "9 年以上数据科学与分析经验",
+"summary": "为 Credit Karma 参与度与生命周期相关项目制定数据科学战略，通过实验和因果推断提升会员留存并预防流失。同时影响 VP 级领导，塑造 AI 原生的分析路线图，并指导数据科学家团队。",
+"location": "Oakland, California, USA；Charlotte, North Carolina, USA",
+"deadline": "",
+"salary": "$210,500–$284,500/年（Oakland, CA）",
+"degree": "学士或硕士（统计学、数学、运筹学、计算机科学、工程、计量经济学或相关专业）；更高学位优先",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:100730647744": {
+"yoe": "",
+"summary": "该职位负责领导增长系统团队，统筹营销运营流程、自动化与 AI 工具，并推动复杂的多渠道个性化营销体验。同时负责网站、邮件及营销活动的准确性、可访问性与质量治理，管理 2,000 万美元以上预算并制定 KPI 框架。",
+"location": "美国加利福尼亚州山景城（混合办公，每周到岗 3 天）",
+"deadline": "",
+"salary": "$253,500–$343,000（山景城，周期未注明）",
+"degree": "MBA 和工程学位，或相关技术背景（优先）",
 "lang_req": "",
 "nationality": "",
 "posting_lang": "英语",
@@ -149700,6 +149748,18 @@
 "posting_lang": "英语",
 "v": 2
 },
+"Intuit:101319962512": {
+"yoe": "8 至 12+ 年（商业或业务运营、战略、战略规划、管理咨询或企业发展）",
+"summary": "负责 Services 业务的商业战略与运营，主导季度和年度规划流程，帮助管理层在优先级、投资与取舍之间做出明确决策。同时分析商业渠道表现与市场趋势，协调财务、营销、销售和产品推进跨职能商业项目。",
+"location": "美国加州山景城；美国佐治亚州亚特兰大；美国加州圣迭戈",
+"deadline": "",
+"salary": "$197,000–$266,000/年（美国其他地区不同）",
+"degree": "学士（商科、经济、工程、金融或相关专业）（必需）；MBA（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
 "Intuit:101325000960": {
 "yoe": "",
 "summary": "负责 QuickBooks Live 与 ProPartner 的产品设计，制定共同服务体验的愿景，并设计 AI 与人工协作的服务体验。同时带领和指导设计团队，并推动高标准的交互、视觉和动效设计。",
@@ -149707,6 +149767,30 @@
 "deadline": "",
 "salary": "$226,000–$305,500/年（旧金山）",
 "degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:101325001008": {
+"yoe": "至少 3 年相关领域经验",
+"summary": "负责监督服务台日常运营，带领技术支持人员处理终端用户请求，并按服务水平协议（SLA）跟进问题的识别、升级、解决与质量。 分析支持工单趋势并提出改进建议，同时参与技术人员的招聘、培训、辅导与质量评审。",
+"location": "美国亚利桑那州图森",
+"deadline": "",
+"salary": "",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:101375877520": {
+"yoe": "8–12+ 年（学士或同等经验）",
+"summary": "作为资深合规专家，负责美国货币转移法及消费者保护法规的解读，为产品与工程团队提供合规指导。同时主导合规框架、监控与测试计划，并在监管检查中代表公司与监管机构沟通。",
+"location": "美国加州山景城；美国佐治亚州亚特兰大；美国加州圣迭戈；美国华盛顿特区",
+"deadline": "",
+"salary": "$207,500–$281,000/年（美国其他地区不同）",
+"degree": "学士或同等经验（必需）",
 "lang_req": "",
 "nationality": "",
 "posting_lang": "英语",
@@ -149724,12 +149808,36 @@
 "posting_lang": "英语",
 "v": 2
 },
+"Intuit:101405896704": {
+"yoe": "7 年以上",
+"summary": "该角色负责 Lighthouse 客户倡导项目的营销与高管沟通策略，包括维护面向 1,200 多名领导的每周高管简报，制作高管演示和战略叙事材料，并将客户故事与业务优先级相连。 同时需与产品营销、品牌、活动等团队合作，将客户故事融入营销活动、产品发布和销售赋能，并衡量其对业务成果的影响。",
+"location": "Mountain View, California; San Francisco, California",
+"deadline": "",
+"salary": "$205,000–$277,500/年（Mountain View，其他地区不同）",
+"degree": "市场营销、传播或相关专业学士（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
 "Intuit:101405896880": {
 "yoe": "15 年以上",
 "summary": "定义 AI 驱动的支付与发票体验愿景，让 AI 代商家完成催款、风险提示、对账等工作。 同时主导复杂的跨职能支付与发票设计项目，建立设计模式，并指导资深设计师。",
 "location": "Mountain View, California, United States",
 "deadline": "",
 "salary": "$239,000–$323,000/年",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:101575696912": {
+"yoe": "10 年以上设计复杂大型产品体验的经验",
+"summary": "负责定义 Intuit 平台上 AI 驱动体验的设计愿景，并设定 AI 生成与 AI 辅助内容的质量标准。 带领跨职能团队从概念到交付设计复杂的跨旅程体验，并指导资深设计师，确保设计系统随 AI 工具扩展而不降低质量。",
+"location": "Mountain View, California, USA；New York, New York, USA",
+"deadline": "",
+"salary": "$239,000–$323,000/年（Mountain View；纽约为 $233,500–$316,000/年）",
 "degree": "",
 "lang_req": "",
 "nationality": "",
@@ -149760,6 +149868,18 @@
 "posting_lang": "英语",
 "v": 2
 },
+"Intuit:101580723616": {
+"yoe": "6 年以上数据科学与分析经验",
+"summary": "作为 Connected Accounts 产品领域的分析负责人，梳理会员从账户关联到持续使用的全流程，并通过实验和因果推断分析关联转化、流失和使用情况。同时构建会员分群，与产品和工程团队共同影响路线图，并指导其他数据科学家。",
+"location": "Oakland, California, USA；Charlotte, North Carolina, USA",
+"deadline": "",
+"salary": "$194,000–$262,500/年（Oakland, CA）",
+"degree": "学士或硕士（统计学、数学、运筹学、计算机科学、工程、计量经济学或相关专业）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
 "Intuit:101580723712": {
 "yoe": "10 年以上（数据科学或产品分析）",
 "summary": "担任 QuickBooks Money 团队的首位高级资深数据科学家，通过深入的数据分析发现可行洞察，并为产品开发和市场进入策略提供建议。负责构建预测模型、超越 A/B 测试的实验，并与产品经理、市场、工程和设计团队合作，用数据推动产品决策。",
@@ -149772,6 +149892,234 @@
 "posting_lang": "英语",
 "v": 2
 },
+"Intuit:101656359664": {
+"yoe": "6–8 年以上产品营销、产品战略或 GTM 领导经验",
+"summary": "负责为 QuickBooks 与 Intuit Enterprise Suite 制定面向专业服务行业（法律、咨询、工程、IT、会计审计等）的产业战略，包括产品包装、定价和收入建模。同时主导该行业的上市推广（GTM）策略，统筹定位、信息传递、销售赋能和产品发布准备。",
+"location": "San Diego, California; Mountain View, California; San Francisco, California",
+"deadline": "",
+"salary": "$154,500–$209,000/年（圣地亚哥；美国其他地区不同）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:101762075056": {
+"yoe": "8 年以上（金融科技行业的技术客户管理、售前工程或类似面向合作伙伴的技术岗位经验）",
+"summary": "担任指定金融科技合作伙伴的主要技术联系人，监控 KPI、制定优化路线图，并管理和推动 API 问题的解决。 与工程和产品团队合作，提供技术指导、组织产品能力评审，并把合作伙伴的需求反馈到产品路线图中。",
+"location": "美国加利福尼亚州山景城；美国加利福尼亚州圣迭戈",
+"deadline": "",
+"salary": "$168,000–$227,000/年（山景城）；$160,000–$216,500/年（圣迭戈）",
+"degree": "学士（计算机科学、信息技术、金融或相关技术领域）（必需）；硕士及 ITIL 认证（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:102035728976": {
+"yoe": "3 年以上（酒店、客户服务、宾客关系或其他高接触面对客户岗位）",
+"summary": "在 TurboTax 门店迎接到店客户，倾听其情况与需求，引导其了解选择并对接 TurboTax 网络中合适的服务或专家。负责全程陪同客户直至顺利交接，并在事后跟进确保其问题得到解决。",
+"location": "美国得克萨斯州达拉斯",
+"deadline": "",
+"salary": "$20.38–$22.38（得克萨斯州，未注明计薪周期）",
+"degree": "高中文凭或 GED",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:102035729280": {
+"yoe": "3 年以上（酒店、客户服务、宾客关系或其他高接触面对客户岗位）",
+"summary": "在 TurboTax 门店迎接到店客户，倾听其情况与需求，引导其了解选择并对接 TurboTax 网络中合适的服务或专家。负责全程陪同客户直至顺利交接，并在事后跟进确保其问题得到解决。",
+"location": "美国加利福尼亚州洛杉矶（南加州）",
+"deadline": "",
+"salary": "$21.39–$23.39（南加州，未注明计薪周期）",
+"degree": "高中文凭或 GED",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:102035729312": {
+"yoe": "3 年以上（酒店、客户服务、宾客关系或其他高接触面对客户岗位）",
+"summary": "在 TurboTax 门店迎接到店客户，倾听其情况与需求，引导其了解选择并对接 TurboTax 网络中合适的服务或专家。负责全程陪同客户直至顺利交接，并在事后跟进确保其问题得到解决。",
+"location": "美国亚利桑那州凤凰城",
+"deadline": "",
+"salary": "$20.38–$22.38（亚利桑那州，未注明计薪周期）",
+"degree": "高中文凭或 GED",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:102035729344": {
+"yoe": "3 年以上（酒店、客户服务、宾客关系或其他高接触面对客户岗位）",
+"summary": "在 TurboTax 门店迎接到店客户，倾听其情况与需求，引导其了解选择并对接 TurboTax 网络中合适的服务或专家。负责全程陪同客户直至顺利交接，并在事后跟进确保其问题得到解决。",
+"location": "美国纽约州",
+"deadline": "",
+"salary": "$22.41–$24.41（纽约，未注明计薪周期）",
+"degree": "高中文凭或 GED",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:102039521648": {
+"yoe": "3 年以上（酒店、客户服务、宾客关系或其他高接触面对客户岗位）",
+"summary": "在 TurboTax 门店迎接到店客户，倾听其情况与需求，引导其了解选择并对接 TurboTax 网络中合适的服务或专家。负责全程陪同客户直至顺利交接，并在事后跟进确保其问题得到解决。",
+"location": "美国华盛顿州西雅图",
+"deadline": "",
+"salary": "$21.65–$23.65（华盛顿州，未注明计薪周期）",
+"degree": "高中文凭或 GED",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:102039521680": {
+"yoe": "3 年以上（酒店、客户服务、宾客关系或其他高接触面对客户岗位）",
+"summary": "在 TurboTax 门店迎接到店客户，倾听其情况与需求，引导其了解选择并对接 TurboTax 网络中合适的服务或专家。负责全程陪同客户直至顺利交接，并在事后跟进确保其问题得到解决。",
+"location": "美国伊利诺伊州芝加哥",
+"deadline": "",
+"salary": "$20.38–$22.38（伊利诺伊州，未注明计薪周期）",
+"degree": "高中文凭或 GED",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:102181804640": {
+"yoe": "8 年以上产品管理经验",
+"summary": "负责贷款发放平台（Origination Platform）的多年期产品战略与路线图，涵盖承保与发放编排、银行编排与放款，以及资本市场和银行伙伴支持。 负责定义可复用的平台服务、API 与可配置工作流，并与工程、架构、信贷风险等团队合作，提升平台可靠性并加快产品上线。",
+"location": "美国加利福尼亚州山景城",
+"deadline": "",
+"salary": "$188,500–$255,000/年（山景城）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:102216579664": {
+"yoe": "5 年至 10 年以上（前线部署工程、解决方案工程、销售工程、技术咨询或类似的客户嵌入式工程岗位经验）",
+"summary": "在销售前期与客户合作构建概念验证并主导技术评估，向 CFO 和财务总监展示技术方案与投资回报。 售后负责为客户部署和运维 AI 代理以自动化复杂的会计流程，处理集成与 SQL 问题，并将客户反馈提交给产品和核心工程团队。",
+"location": "美国纽约州纽约市",
+"deadline": "",
+"salary": "$170,500–$231,000/年（纽约）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:102216583936": {
+"yoe": "5 年至 10 年以上（前线部署工程、解决方案工程、销售工程、技术咨询或类似的客户嵌入式工程岗位经验）",
+"summary": "在销售前期与客户合作构建概念验证并主导技术评估，向 CFO 和财务总监展示技术方案与投资回报。 售后负责为客户部署和运维 AI 代理以自动化复杂的会计流程，处理集成与 SQL 问题，并将客户反馈提交给产品和核心工程团队。",
+"location": "美国加利福尼亚州山景城",
+"deadline": "",
+"salary": "$171,000–$231,500/年（山景城）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:102253967424": {
+"yoe": "10 年以上（产品设计经验，侧重产品驱动增长、漏斗转化或 B2B/SaaS 增长）",
+"summary": "该岗位负责为 QuickBooks 国际业务制定设计战略与体验方向，覆盖加拿大、英国和爱尔兰、澳新及西欧等市场。 工作重点是打造全球统一、本地化适配的 AI 优先产品体验，并通过实验与转化设计推动客户增长、激活、转化和留存等业务结果。",
+"location": "Mountain View, CA（美国）",
+"deadline": "",
+"salary": "$188,500–$255,000/年（Mountain View）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:102301466992": {
+"yoe": "3 年以上（相关领域，如酒店、客户服务、宾客关系或其他高接触面对客户的角色）",
+"summary": "该岗位为高级礼宾专员，约 80% 时间直接为进店客户提供全程服务、解决复杂情况，并担任新同事的可靠资源。约 20% 时间作为备用关键人员，在经理不在场时负责开关门及临时联络工作。",
+"location": "美国得克萨斯州达拉斯",
+"deadline": "",
+"salary": "$22.41–$24.41（得克萨斯州，周期未注明）",
+"degree": "高中文凭或 GED（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:102301467360": {
+"yoe": "3 年以上（相关领域，如酒店、客户服务、宾客关系或其他高接触面对客户的角色）",
+"summary": "该岗位为高级礼宾专员，约 80% 时间直接为进店客户提供全程服务、解决复杂情况，并担任新同事的可靠资源。约 20% 时间作为备用关键人员，在经理不在场时负责开关门及临时联络工作。",
+"location": "美国伊利诺伊州芝加哥",
+"deadline": "",
+"salary": "$22.41–$24.41（伊利诺伊州，周期未注明）",
+"degree": "高中文凭或 GED（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:102301467680": {
+"yoe": "3 年以上（相关领域，如酒店、客户服务、宾客关系或其他高接触面对客户的角色）",
+"summary": "该岗位为高级礼宾专员，约 80% 时间直接为进店客户提供全程服务、解决复杂情况，并担任新同事的可靠资源。约 20% 时间作为备用关键人员，在经理不在场时负责开关门及临时联络工作。",
+"location": "美国加利福尼亚州西好莱坞",
+"deadline": "",
+"salary": "$23.54–$25.54（南加州，周期未注明）",
+"degree": "高中文凭或 GED（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:102301467776": {
+"yoe": "3 年以上（相关领域，如酒店、客户服务、宾客关系或其他高接触面对客户的角色）",
+"summary": "该岗位是 TurboTax 驻店礼宾员，主要在门店现场热情迎接客户、倾听其需求，并引导其对接合适的服务或专家。负责全程陪同客户、解决疑虑并跟进，同时协助门店获客与留存活动及品牌推广。",
+"location": "美国得克萨斯州达拉斯",
+"deadline": "",
+"salary": "$20.38–$22.38（得克萨斯州，周期未注明）",
+"degree": "高中文凭或 GED（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:102301467872": {
+"yoe": "3 年以上（相关领域，如酒店、客户服务、宾客关系或其他高接触面对客户的角色）",
+"summary": "该岗位是 TurboTax 驻店礼宾员，主要在门店现场热情迎接客户、倾听其需求，并引导其对接合适的服务或专家。负责全程陪同客户、解决疑虑并跟进，同时协助门店获客与留存活动及品牌推广。",
+"location": "美国伊利诺伊州芝加哥",
+"deadline": "",
+"salary": "$20.38–$22.38（伊利诺伊州，周期未注明）",
+"degree": "高中文凭或 GED（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:102301467936": {
+"yoe": "3 年以上（酒店、客户服务、宾客关系或其他高接触面对客户岗位）",
+"summary": "作为门店礼宾式顾问，迎接到店客户并倾听其需求，引导其对接 TurboTax 网络中合适的服务或专家。同时参与客户获取与留存活动，包括店内活动、外部网络与营销工作。",
+"location": "美国加利福尼亚州西好莱坞",
+"deadline": "",
+"salary": "$21.39–$23.39（南加州，未注明计薪周期）",
+"degree": "高中文凭或 GED",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:102309320272": {
+"yoe": "5–8+ 年（催收/回收运营、第三方供应商管理或信用风险运营）",
+"summary": "负责 QuickBooks Capital 坏账后（Post Charge-Off）运营的端到端管理，包括第三方催收机构、债权出售项目、库存与工作流。同时推动转型路线图，以自动化和标准化流程取代人工操作，并为新产品上线提前制定运营方案。",
+"location": "美国佐治亚州亚特兰大；美国得克萨斯州弗里斯科；美国加州山景城；美国加州圣迭戈",
+"deadline": "",
+"salary": "$129,000–$174,500/年（美国其他地区不同）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
 "Intuit:102309320336": {
 "yoe": "8 至 12 年以上（商业战略、商业运营、战略规划、管理咨询、企业发展或相关领域）",
 "summary": "负责塑造 QuickBooks 中型企业业务的发展战略，包括面向成长型企业的 AI 原生 ERP 替代方案，并向高级领导提供分析与建议。主导跨部门的高影响力工作流，推动从问题界定到结果落地，并建立问责机制。",
@@ -149779,6 +150127,18 @@
 "deadline": "",
 "salary": "$197,000–$266,000/年（山景城）",
 "degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:102340338960": {
+"yoe": "4 年以上（产品分析、网页分析、客户服务分析或其他客户体验分析相关经验，最好来自金融科技）",
+"summary": "负责为会计师和合作伙伴业务定义客户成功的关键指标，并通过随机实验、准实验或预测模型厘清真正驱动结果的因素。 构建预测模型（如客户健康评分、流失与扩展倾向）、客户分群和自助分析数据产品，并向领导层提供可行动的建议与报告。",
+"location": "Mountain View, California, USA；San Diego, California, USA",
+"deadline": "",
+"salary": "$162,500–$220,000/年（Mountain View）",
+"degree": "学士（工程、数据科学、统计、数学、计算机科学、经济学或相关量化领域）；硕士优先",
 "lang_req": "",
 "nationality": "",
 "posting_lang": "英语",
@@ -149808,6 +150168,42 @@
 "posting_lang": "英语",
 "v": 2
 },
+"Intuit:102515772384": {
+"yoe": "3 年以上（相关领域，如酒店、客户服务、宾客关系或其他高接触面对客户的角色）",
+"summary": "该岗位为高级礼宾专员，约 80% 时间直接为进店客户提供全程服务、解决复杂情况，并担任新同事的可靠资源。约 20% 时间作为备用关键人员，在经理不在场时负责开关门及临时联络工作。",
+"location": "美国纽约州阿斯托里亚",
+"deadline": "",
+"salary": "$24.65–$26.65（纽约，周期未注明）",
+"degree": "高中文凭或 GED（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:102515772480": {
+"yoe": "3 年以上（相关领域，如酒店、客户服务、宾客关系或其他高接触面对客户的角色）",
+"summary": "该岗位是 TurboTax 驻店礼宾员，主要在门店现场热情迎接客户、倾听其需求，并引导其对接合适的服务或专家。负责全程陪同客户、解决疑虑并跟进，同时协助门店获客与留存活动及品牌推广。",
+"location": "美国纽约州阿斯托里亚",
+"deadline": "",
+"salary": "$22.41–$24.41（纽约，周期未注明）",
+"degree": "高中文凭或 GED（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:102516302704": {
+"yoe": "12 年以上服务交付、呼叫中心运营或客户成功经验（需为高级人员管理角色）",
+"summary": "负责 Workforce Solutions 的端到端客户支持体验，统筹多供应商外包服务网络（一线、二线及后台专业服务）与内部员工团队的日常绩效。 同时负责员工入职体系、服务网络扩展，并与产品、实施、财务等团队协作，使服务交付跟上产品增长。",
+"location": "美国加利福尼亚州圣地亚哥、佐治亚州亚特兰大、加利福尼亚州山景城",
+"deadline": "",
+"salary": "$165,000–$223,000/年（圣地亚哥；山景城等地不同）",
+"degree": "学士或同等实践经验（必需）；MBA 或商科、运营、人力资源相关专业（加分）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
 "Intuit:102572077360": {
 "yoe": "12 年以上（营销相关设计）",
 "summary": "负责在自有网络渠道上设计端到端的营销体验，重点是网页，引导客户找到适合其小型企业的产品。为多个项目设定设计方向，指导其他设计师，并与设计系统团队协作推进设计系统演进。",
@@ -149815,6 +150211,18 @@
 "deadline": "",
 "salary": "$188,500–$255,000/年（旧金山；山景城相同）",
 "degree": "学士或同等职业经验，设计相关领域（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:102601975008": {
+"yoe": "5 年以上 Intuit 工作经验并熟悉 Intuit 产品",
+"summary": "主导会计师事务所及合作伙伴支持体验的设计，涵盖 ProPartner Support 与全球合作伙伴计划，制定客户旅程、服务蓝图、支持标准与操作手册。 同时定义所需工具与技术，推动专家与交付团队落地新体验，并基于反馈与数据开展实验与迭代。",
+"location": "美国加利福尼亚州山景城、佐治亚州亚特兰大、加利福尼亚州圣地亚哥、亚利桑那州图森",
+"deadline": "",
+"salary": "$147,500–$199,500/年（山景城；圣地亚哥等地不同）",
+"degree": "相关学士学位或同等实践经验（必需）",
 "lang_req": "",
 "nationality": "",
 "posting_lang": "英语",
@@ -149832,6 +150240,30 @@
 "posting_lang": "英语",
 "v": 2
 },
+"Intuit:102773860944": {
+"yoe": "5 年至 10 年以上（前线部署工程、解决方案工程、销售工程、技术咨询或类似的客户嵌入式工程岗位经验）",
+"summary": "在销售前期与客户合作构建概念验证并主导技术评估，向 CFO 和财务总监展示技术方案与投资回报。 售后负责为客户部署和运维 AI 代理以自动化复杂的会计流程，处理集成与 SQL 问题，并将客户反馈提交给产品和核心工程团队。",
+"location": "美国加利福尼亚州山景城",
+"deadline": "",
+"salary": "$202,500–$274,000/年（山景城）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:102773863616": {
+"yoe": "8+ 年（销售运营、销售战略或产品/项目管理经验）",
+"summary": "该岗位负责制定 Intuit AI 驱动的销售人员体验的多季度愿景与路线图，决定功能优先级，并把销售痛点转化为产品、工程和赋能团队的需求。核心目标是减少销售人员的手动和割裂工作，提升其面对客户的时间以及每位销售的销售额。",
+"location": "San Diego, California, USA; Atlanta, Georgia, USA; Frisco, Texas, USA; Mountain View, California, USA",
+"deadline": "",
+"salary": "$185,500–$251,000/年",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
 "Intuit:102778301360": {
 "yoe": "6–8 年专业经验（需在跨部门职能中产生影响力，如战略咨询、业务运营或科技公司的跨职能岗位）",
 "summary": "与消费者集团高级领导共同制定业务战略，并为运营改进提供分析支持，确保执行落地。负责管理消费者集团的运营节奏与规划流程，并作为业务运营领导团队成员参与战略与投资决策。",
@@ -149839,6 +150271,18 @@
 "deadline": "",
 "salary": "$122,000–$165,500/年（圣地亚哥）",
 "degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:102778301376": {
+"yoe": "8 年以上（支持市场拓展组织（销售、营销或收入运营）的产品管理经验）",
+"summary": "负责定义并领导 GTM 上下文图谱的愿景、战略和路线图，将销售、营销策略和客户信号整合为供 AI 代理与销售人员使用的统一上下文层。 设计闭环反馈机制，融合 Intuit 自研与第三方情报，并与数据和 Salesforce 团队共同制定治理与接口标准。",
+"location": "美国加利福尼亚州山景城；美国德克萨斯州弗里斯科；美国加利福尼亚州圣迭戈",
+"deadline": "",
+"salary": "$205,500–$278,000/年（山景城）；$189,500–$256,000/年（圣迭戈）",
+"degree": "学士或同等经验（必需）；计算机科学、管理信息系统、商科或相关专业（优先）",
 "lang_req": "",
 "nationality": "",
 "posting_lang": "英语",
@@ -149904,6 +150348,42 @@
 "posting_lang": "英语",
 "v": 2
 },
+"Intuit:102918007824": {
+"yoe": "5 年以上（解决方案设计、产品设计或交互设计）",
+"summary": "该岗位与 Intuit 重要企业客户的 C 级高管合作，发现端到端企业工作流并共创解决方案，产出线框图、原型与客户旅程图等设计成果。 工作重点还包括将 Lighthouse 项目经验沉淀为可复用的设计模式与行业框架，并向高管进行产品演示与叙事讲解。",
+"location": "San Diego, CA; Frisco, TX; Mountain View, CA; New York, NY（美国）",
+"deadline": "",
+"salary": "$189,500–$256,000/年（San Diego；其他地区不同）",
+"degree": "本科学位（必需），计算机或工程专业优先；MBA 为加分项；同等经验可替代",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:102922577200": {
+"yoe": "7+ 年项目管理、业务运营或战略咨询经验",
+"summary": "负责商业运营的项目管理节奏，主导推动增长与盈利的大型跨职能项目，从规划、里程碑与依赖管理到风险缓解全程负责。 运营季度与年度计划的执行机制，为高管提供清晰的进展汇报与决策建议，并借助 AI 工具提升团队效率。",
+"location": "美国加利福尼亚州山景城；美国加利福尼亚州圣地亚哥；美国加利福尼亚州旧金山（Howard Street）",
+"deadline": "",
+"salary": "$194,000–$262,000（山景城及旧金山，基本工资范围，周期未注明；圣地亚哥为 $178,000–$241,000）",
+"degree": "商科、金融、工程、经济、数据科学或相关领域学士（必需）；MBA 或项目管理认证（如 PMP）（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:102926585280": {
+"yoe": "7 年以上产品管理经验（含复杂高流量消费者体验，如结账、支付或交易流程）",
+"summary": "负责 TurboTax Finish and File（所有 TurboTax 产品共用的结账环节）的愿景和多年路线图，并将其打造为可复用的平台。同时推进 AI 个性化与代理式体验，并负责结账环节的合规与风险管理。",
+"location": "Mountain View, California, USA；San Diego, California, USA",
+"deadline": "",
+"salary": "$205,500–$278,000/年（Mountain View, CA；其他地区不同）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
 "Intuit:102941609696": {
 "yoe": "10 年以上产品管理经验（侧重产品驱动增长、漏斗优化或 B2B/SaaS 增长环境）",
 "summary": "负责 QuickBooks 新客户获取与激活的策略和路线图，设计以 AI 为先的入门流程，引导小企业体验产品价值。主导高速实验文化，从假设生成到 A/B 测试优化关键入门与激活环节，并协调产品、工程、设计、数据科学与营销团队。",
@@ -149911,6 +150391,42 @@
 "deadline": "",
 "salary": "$243,000–$328,500/年（山景城与旧金山相同）",
 "degree": "计算机科学、商科、工程或相关领域学士（必需）；更高学位为加分项",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:103094057584": {
+"yoe": "8 年以上战略、业务运营、产品战略或管理咨询相关经验；另需 3 年以上人员管理经验",
+"summary": "负责消费者业务的长期战略、TurboTax 年度产品组合与商业模式，并制定定价和市场推广决策框架。同时设计实验与测试路线图、编制商业案例，并带领 2–3 名战略人员与产品、财务、分析、营销和法务协作推动落地。",
+"location": "San Diego, California; Mountain View, California; Oakland, California; San Francisco, California",
+"deadline": "",
+"salary": "$208,500–$282,000/年（圣地亚哥；美国其他地区不同）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:103117897312": {
+"yoe": "8 年以上经验（须具备定量学科硕士或博士学位）；4 年以上管理经验",
+"summary": "领导数据科学家团队，制定 Credit Karma 的 AI 与机器学习技术愿景和战略，推动推荐、变现和会员参与相关能力的落地。 同时与工程、产品、营销和财务等团队合作，推进数据基础建设和机器学习生命周期流程的改进。",
+"location": "美国加利福尼亚州奥克兰；美国加利福尼亚州山景城",
+"deadline": "",
+"salary": "$237,500–$321,500（奥克兰及山景城，基本工资范围，周期未注明）",
+"degree": "定量学科（如工程、机器学习、数据科学、运筹学、经济学）硕士或博士（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:103117897408": {
+"yoe": "通常 7 年以上付费搜索（PPC）实操经验，涵盖 Google Ads 和 Microsoft Ads",
+"summary": "负责 QuickBooks 在英国、EMEA 及其他地区的付费搜索策略、绩效与测试，包括账户结构、关键词、出价和预算分配。同时构建 AI 代理与自动化工作流（如搜索词挖掘、广告文案生成与合规检查、异常监控和周报），以减少人工操作。",
+"location": "London, United Kingdom",
+"deadline": "",
+"salary": "",
+"degree": "",
 "lang_req": "",
 "nationality": "",
 "posting_lang": "英语",
@@ -149928,6 +150444,210 @@
 "posting_lang": "英语",
 "v": 2
 },
+"Intuit:103124203376": {
+"yoe": "12 年以上软件行业经验（含技术产品或项目管理）",
+"summary": "该岗位负责 Plan to Perform（计划到执行）板块的产品战略与落地，推动 Oracle ERP Cloud 与 EPM 转型、AI 自动化及对账现代化。 工作重点是以 AI 优先的思路重塑财务流程，编制业务与价值论证，并协调财务、工程与架构团队交付可衡量的业务成果。",
+"location": "Mountain View, CA（美国）",
+"deadline": "",
+"salary": "$243,000–$328,500/年（Mountain View）",
+"degree": "学士（计算机科学或相关技术专业）或同等经验（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:103124203456": {
+"yoe": "8+ 年产品管理经验",
+"summary": "负责 IBCC 从平台客户获得资格到成为主要支付方式的整体增长路线图，涵盖获客（资格、优惠、申请、审批）与激活（首笔交易、支出增长、主卡采用）。 与工程、设计、数据科学、信用及营销团队合作交付功能，通过实验做出上线、迭代或终止决策，并定期与小企业主和会计师沟通。",
+"location": "美国加利福尼亚州山景城；美国加利福尼亚州圣地亚哥",
+"deadline": "",
+"salary": "$188,500–$255,000（山景城基本工资范围，周期未注明）",
+"degree": "学士或同等实践经验（必需）；MBA 或同等商业培训（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:103124203472": {
+"yoe": "10+ 年产品管理经验",
+"summary": "负责成为 IBCC 中型企业客户的专家，定义优先服务的客户群体、客户需求及产品战略，并做出投资决策。 主导实时支出控制、收据捕获与自动记账、企业信用设计及会计师端体验等功能的路线图与交付，与工程、设计、数据科学、信用及产品团队协作。",
+"location": "美国加利福尼亚州山景城；美国加利福尼亚州圣地亚哥",
+"deadline": "",
+"salary": "$205,500–$278,000（山景城基本工资范围，周期未注明）",
+"degree": "学士或同等实践经验（必需）；MBA 或同等商业培训（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:103137412224": {
+"yoe": "12 年以上产品营销经验，含企业级 B2B 或 B2B SaaS 经验（包括 land-and-expand 或基于客户账户的增长模式）",
+"summary": "负责一款面向大型会计与咨询事务所（mega firms）新产品的完整上市推广策略，包括客户细分、竞争格局、定位和价值主张。同时推动产品在事务所内快速扩张，结合入站与出站营销，并建立客户反馈闭环与收入衡量体系。",
+"location": "Mountain View, California; Atlanta, Georgia; San Diego, California",
+"deadline": "",
+"salary": "$205,000–$277,500/年（山景城；美国其他地区不同）",
+"degree": "学士或同等经验（必需）；MBA（加分项）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:103137412368": {
+"yoe": "10 年以上劳动力或产能规划、预测或相关分析经验，其中 5 年以上带团队经验",
+"summary": "负责 TurboTax 多节点专家网络（内部、合作方和离岸站点）的人员编制计划，并保障短期排班与人员调配的执行。同时带领 7 人规划分析团队，运用时间序列预测和情景建模改进需求预测，并向高管汇报预测准确性、风险与决策事项。",
+"location": "San Diego, California",
+"deadline": "",
+"salary": "$189,000–$256,000/年",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:103142265936": {
+"yoe": "10 年以上在矩阵式组织中构建、领导和交付复杂大型技术项目的经验",
+"summary": "负责 QuickBooks 国际项目组合（英国、加拿大、澳大利亚等市场），推动跨团队计划、季度优先级、发布就绪检查和风险管理。同时以 AI 优先的方式运营项目，并与工程领导共同制定 AI 辅助交付的治理规范。",
+"location": "Mountain View, California",
+"deadline": "",
+"salary": "$202,000–$273,500/年",
+"degree": "计算机、工程或相关专业学士，或同等工作经验（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:103142265968": {
+"yoe": "8 年以上领导跨团队、跨职能大型技术项目的经验",
+"summary": "负责主导技术组织的年度内规划（In-Year Planning），把年度战略转化为优先级明确的目标、里程碑与依赖关系。 推动跨团队依赖管理、路线图完整性和规划运营节奏，并在没有直接权力的情况下协调高层领导达成一致。",
+"location": "Mountain View, California, USA；San Diego, California, USA",
+"deadline": "",
+"salary": "$202,000–$273,500/年（Mountain View）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:103163271024": {
+"yoe": "8 年以上（产品营销、产品管理或相关客户生命周期岗位）",
+"summary": "该角色负责 QuickBooks 桌面版迁移到在线版的产品营销策略，包括开展客户与会计师调研、定义受众与信息、规划营销活动及产品路线图。 同时需赋能销售、客户成功和会计师渠道团队，并与产品及产品增长团队协作优化迁移体验，通过指标衡量效果并快速测试迭代。",
+"location": "Mountain View, California; San Diego, California",
+"deadline": "",
+"salary": "$169,000–$229,000/年（Mountain View，其他地区不同）",
+"degree": "学士（BA/BS，必需）；MBA 优先",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:103170059776": {
+"yoe": "P3：5 年以上 SEO 经验；P4：10 年以上，或高级经理/策略师级别角色",
+"summary": "负责信用卡品类的自然搜索（SEO）端到端策略，包括竞争性内容规划、刷新周期和页面优化，并与编辑团队协作制定同一份计划。同时衡量和提升品牌在 AI 搜索答案（如 AI Overviews、ChatGPT、Perplexity）中的引用与可见度，并用 AI 工具搭建研究和内容刷新流程。",
+"location": "San Diego, California; Charlotte, North Carolina; Mountain View, California; Oakland, California",
+"deadline": "",
+"salary": "$120,000–$162,500/年（圣地亚哥；美国其他地区不同）",
+"degree": "学士（BA/BS，必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:103215826432": {
+"yoe": "8 年以上艺术指导、平面设计及体验式或环境设计相关经验（代理商或企业内部均可）",
+"summary": "负责 TurboTax 线下门店、现场活动、社区项目及本地广告的整体视觉识别与创意方向，并建立可跨市场规模化复用的设计体系。同时指导外部合作方和制作供应商，并把 OIDS 视觉标准延伸到动态设计和实体空间体验中。",
+"location": "Oakland, California; San Francisco, California",
+"deadline": "",
+"salary": "$157,500–$213,000/年（奥克兰与旧金山相同）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:103221003216": {
+"yoe": "10 年以上产品管理经验（交付企业级平台、数据基础设施、开发者平台、AI/ML 或分析类产品）",
+"summary": "负责制定多年期、以 AI 为导向的企业数据平台产品战略，围绕开发者效率、治理和平台效率三大目标推进路线图。同时设计面向 AI 代理的安全数据访问与上下文层，并牵头客户咨询委员会，与工程、架构、安全和治理团队协作落地。",
+"location": "Mountain View, California",
+"deadline": "",
+"salary": "$205,500–$278,000/年",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:103229453456": {
+"yoe": "15 年（编辑、内容策略或内容营销），其中至少 2 年担任总监或高级总监级别团队领导",
+"summary": "负责 Credit Karma 与 TurboTax 的内容战略与编辑标准，包括制定 18 个月内容愿景、路线图，以及准确性、来源与合规审核流程。同时领导编辑与内容策略团队，并推动 AI 辅助内容工作流与 AI 搜索可见性的建设。",
+"location": "San Diego, California; Charlotte, North Carolina; Mountain View, California; Oakland, California",
+"deadline": "",
+"salary": "$215,500–$291,500（圣地亚哥）",
+"degree": "学士（BA/BS）（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:103266345264": {
+"yoe": "至少 5 年（UX/设计研究经验）",
+"summary": "负责消费者税务与金融体验的端到端定性及混合方法研究，指导产品、设计与营销团队界定研究问题与假设。同时综合多源数据形成洞察与观点，并向高层与大型受众呈现研究结论与行动建议。",
+"location": "San Diego, California; Mountain View, California",
+"deadline": "",
+"salary": "$143,000–$193,500（圣地亚哥）",
+"degree": "硕士（设计、人机交互、人因工程或相关领域）或同等经验（优先，但对不同背景开放）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:103266345456": {
+"yoe": "7 年以上（产品管理、产品战略、增长战略或战略与运营，SaaS、科技、市场或服务型组织）",
+"summary": "负责服务增长与变现的战略，定义融合 AI 与人工专家的新服务产品，并设计实验验证价值、定价与采用情况。同时搭建单位经济模型与定价打包框架，并推动从概念到规模化落地的跨部门执行。",
+"location": "Mountain View, California; San Francisco, California",
+"deadline": "",
+"salary": "$188,500–$255,000（山景城）",
+"degree": "学士（BA/BS）或同等实践经验（必需）；MBA 或同等战略领导经验（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:103274381152": {
+"yoe": "7+ 年战略采购经验（侧重一个或多个服务类别）",
+"summary": "该岗位作为个人贡献者，为服务类采购品类制定并执行采购策略，包括总拥有成本分析、RFx 流程和供应商谈判。同时利用数据与 AI 工具挖掘成本优化、运营改进和风险缓解的机会，并向总监及以上管理层呈现数据驱动的业务案例。",
+"location": "San Diego, California, USA; Mountain View, California, USA",
+"deadline": "",
+"salary": "$120,000–$162,500/年（美国其他地区不同）",
+"degree": "学士（商科或其他定量学科）（基本资格，必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:103389133792": {
+"yoe": "",
+"summary": "负责制定营销团队的 AI 与自动化赋能战略和路线图，确定支持优先级并协调领导层达成共识。同时搭建训练营、工作坊与答疑等学习项目，推动工作流程变革，并以行为与业务结果衡量赋能效果。",
+"location": "Mountain View, California; San Francisco Howard Street, California",
+"deadline": "",
+"salary": "$185,500–$251,500（山景城；旧金山相同）",
+"degree": "学士（营销、商科、传播、组织发展或相关领域），或同等实践经验（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:103389133840": {
+"yoe": "5 年以上（产品分析、网络分析、客户服务分析或其他客户体验分析，最好有金融科技背景）",
+"summary": "负责 QuickBooks 客户成功领域的数据科学工作，包括定义关键指标、设计实验与因果推断方法，并量化服务投入的效果。同时构建客户健康度评分、流失与扩展预测等模型，并搭建可自助使用的数据产品供业务团队每周使用。",
+"location": "Mountain View, California; San Diego, California",
+"deadline": "",
+"salary": "$162,500–$220,000（山景城）",
+"degree": "学士（工程、数据科学、统计、数学、计算机、经济或相关定量专业）（必需）；硕士优先",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
 "Intuit:103393976736": {
 "yoe": "4 年以上人员管理或成熟技术负责人经验（需交付过面向客户或合规关键的软件产品）；8–12 年以上动手软件开发经验",
 "summary": "负责领导并培养为小企业构建智能体平台的软件工程团队，并协调多个小组的路线图、依赖关系与交付。 同时推动 GenAI 平台和 AI 辅助工作流的采用，坚持代码质量、测试与架构评审等工程最佳实践，并保持足够的动手参与以指导技术决策。",
@@ -149940,6 +150660,42 @@
 "posting_lang": "英语",
 "v": 2
 },
+"Intuit:103406798672": {
+"yoe": "8 年以上（业务运营、战略或相关领域）",
+"summary": "负责 Expert Network 的复杂跨部门项目，统筹时间表、里程碑与依赖关系，提前识别风险并移除障碍。同时为 Expert Network 领导层提供战略与运营建议，定期向高管汇报并推动流程改进。",
+"location": "San Diego, California; Mountain View, California",
+"deadline": "",
+"salary": "$178,000–$241,000（圣地亚哥）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:103425998784": {
+"yoe": "",
+"summary": "设计、构建并运营营销领域的 AI 智能体工作流，将从简报到上线的流程尽量自动化，覆盖实验、网站交付、活动运营、报告、质量检查和本地化。重点负责网页实验的推广流水线，将已验证的测试成果通过模板化框架快速扩展到 20 多个市场站点，并为智能体输出建立自动化质检与监控。",
+"location": "英国伦敦（混合办公，每周到维多利亚办公室 3 天）",
+"deadline": "",
+"salary": "",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:103425998800": {
+"yoe": "10 年以上（企业解决方案、金融科技或特许经营技术公司的产品管理）",
+"summary": "负责打造面向特许经营的 AI 原生运营系统，包括特许方指挥中心、版税与广告基金自动化的智能体工作流，以及多店运营者体验。同时负责 12 个月产品路线图与商业案例，涵盖市场规模、定价打包和上市策略。",
+"location": "Mountain View, California; New York, New York; San Diego, California",
+"deadline": "",
+"salary": "$243,000–$328,500（山景城；纽约和圣地亚哥不同）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
 "Intuit:103432262016": {
 "yoe": "5 年以上产品经理经验",
 "summary": "负责 Credit Karma Money（支票与储蓄账户）的功能路线图，帮助会员了解现金流、存钱并改善财务健康。与设计、工程、分析、法务与营销团队合作，把产品战略推进到落地执行与市场影响。",
@@ -149947,6 +150703,186 @@
 "deadline": "",
 "salary": "$188,500–$255,000/年（奥克兰、旧金山；圣地亚哥为 $173,500–$235,000/年）",
 "degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:103437308992": {
+"yoe": "6 年以上（营销技术、增长营销或相关定量/技术岗位）",
+"summary": "作为 Credit Karma 付费营销技术的技术架构师，负责信号、受众、归因、MMP 与数据管道的设计与交付，并协调与广告平台的合作。同时主导付费营销实验，开发 AI 工具以加快投放决策，并处理影响收入的紧急事件。",
+"location": "美国加州奥克兰；美国北卡罗来纳州夏洛特；美国加州山景城；美国加州圣迭戈",
+"deadline": "",
+"salary": "$167,500–$227,000/年（美国其他地区不同）",
+"degree": "学士（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:103445624544": {
+"yoe": "6 年以上（客户体验、产品管理或服务策略）",
+"summary": "负责 QuickBooks Money 产品（收款与开票、账单支付）的端到端客户体验设计，把 Money 战略转化为体验改进计划并聚焦高摩擦环节。同时通过 VOC 反馈闭环、旅程地图和研究实验发现问题，并以数据故事推动产品、工程与客服团队落地。",
+"location": "Mountain View, California; San Diego, California; San Francisco, California",
+"deadline": "",
+"salary": "$168,000–$227,000（山景城）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:103445640608": {
+"yoe": "5–10 年（收入运营、业务运营或销售分析）",
+"summary": "负责 Money 销售团队的运营报表与分析，包括支撑每周和每月业务回顾的数据产出、仪表盘设计与开发。同时衡量并优化销售流程，并协调营销、销售与分析团队的报表口径一致。",
+"location": "New York, New York; Atlanta, Georgia; Frisco, Texas; Mountain View, California; San Diego, California",
+"deadline": "",
+"salary": "$164,500–$222,500（纽约；其他地点不同）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:103469186160": {
+"yoe": "10 年以上销售、解决方案或技术 GTM 经验（SaaS 或企业软件），其中 5 年以上团队领导与辅导经验",
+"summary": "该岗位负责搭建并管理解决方案架构师与合作伙伴赋能团队，推动会计师事务所、VAR 和系统集成商将 IES 与 IAS 落地为确认的技术成交。 工作重点包括制定渠道销售与专业服务的市场战略、管理管道与预测、把控 AI 代理方案与集成架构标准，并建设合作伙伴赋能计划。",
+"location": "美国远程（加利福尼亚、科罗拉多、佐治亚、夏威夷、伊利诺伊、缅因、马里兰、马萨诸塞、新泽西、纽约、俄亥俄、得克萨斯、佛蒙特、弗吉尼亚、华盛顿州、华盛顿特区）",
+"deadline": "",
+"salary": "$202,500–$273,500/年（美国其他地区不同）",
+"degree": "学士或同等经验（必需）；商科、金融、会计、计算机或 MIS 等相关领域学士（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:103475659872": {
+"yoe": "10+ 年（贷款资本市场、结构化融资或资产支持融资经验）",
+"summary": "该岗位负责远期流贷款出售合作的执行与持续表现，涵盖从条款清单、购买协议谈判、尽职调查到首次放款的全流程，并谈判定价、资格标准和集中度限制等关键商业条款。同时负责仓库融资的维护与续约、投资者报告及交易后问题处理，并与风险、法务和财务团队协作。",
+"location": "New York, New York, USA; Mountain View, California, USA; San Francisco, California, USA",
+"deadline": "",
+"salary": "$208,000–$281,500/年",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:103481542224": {
+"yoe": "",
+"summary": "负责 Assisted 业务的合作伙伴与商务拓展战略，包括重新设计专家合作伙伴的激励模式、规划面向中小企业的补贴与迷你合作计划，以及评估扩充专家产能的内部与外部方案。负责与财务、法务等团队谈判合作条款与交易结构，并为高层准备以财务商业案例支撑的决策材料。",
+"location": "San Diego, California, United States",
+"deadline": "",
+"salary": "$200,500–$271,000（圣地亚哥，基本薪资范围）",
+"degree": "学士（商科、经济、金融、工程或相关定量专业），或同等经验（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:103481542288": {
+"yoe": "",
+"summary": "该岗位作为 Assisted 业务的战略合作伙伴，负责执行业务拓展计划（包括新合作项目）并追踪试点结果，建议扩大、修正或终止。同时构建财务与商业分析，如市场规模、客户生命周期价值、单位经济模型和 ROI，并维护 KPI 视图与预测对比分析。",
+"location": "San Diego, California, USA",
+"deadline": "",
+"salary": "$164,000–$222,000/年",
+"degree": "学士（商科、经济、金融、工程或相关定量领域），或同等经验",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:103523577904": {
+"yoe": "2+ 年（现代数据科学工具经验）；2+ 年（应用机器学习技术经验）",
+"summary": "该岗位负责选择算法和数据集、设计实验，并与 MLE 合作完成机器学习模型从数据准备到部署的全生命周期，包括公平性和透明度检查。同时利用 Intuit 专有数据构建模型、开展评估以发现模型弱点，并与 PM 和分析师通过 A/B 测试推动功能迭代。",
+"location": "Mountain View, California, USA; San Diego, California, USA",
+"deadline": "",
+"salary": "$158,500–$214,500/年（美国其他地区不同）",
+"degree": "计算机科学、统计学、应用数学、运筹学或相关领域的学士、硕士或博士，或同等经验",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:103523577936": {
+"yoe": "7+ 年（AI/数据科学行业经验）；7+ 年（机器学习范式的动手经验）",
+"summary": "该岗位负责构建依托 Intuit 专有数据的 AI 系统，包括设计 AI 优先和智能体架构，并建立全面的评估与监控体系。同时主导可复用的数据与特征资产建设、研究工作流，并把研究成果转化到产品和平台中。",
+"location": "Mountain View, California, USA; San Diego, California, USA",
+"deadline": "",
+"salary": "$209,500–$283,500/年（美国其他地区不同）",
+"degree": "学士、硕士或博士（统计学、数学、计算机科学、经济学、运筹学或同等专业），或同等工作经验",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:103523578112": {
+"yoe": "2+ 年作为数据科学团队技术负责人或经理的经验",
+"summary": "领导并组建 AI 科学家与工程师团队，将生成式 AI 与机器学习应用于消费者和小企业产品中的智能体与个性化推荐系统。 提供技术战略指导，推动数据科学创新，并向业务方解读研究发现并提出可执行的建议。",
+"location": "Mountain View, California, USA；San Diego, California, USA",
+"deadline": "",
+"salary": "$237,500–$321,500/年（Mountain View；San Diego 为 $211,000–$285,500/年）",
+"degree": "学士、硕士或博士（计算机科学、统计学、应用数学、计量经济学、运筹学、物理学等相关技术领域）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:103523578144": {
+"yoe": "10+ 年（AI 科学行业经验）；10+ 年（机器学习范式的动手经验）",
+"summary": "该岗位担任 Consumer Group AI 的技术领导者，负责设计和交付智能体系统以及基于经典机器学习的生产推荐系统，涵盖排序、召回、提升建模和赌博机算法。同时制定跨团队的技术方向、数据策略和评估框架，并推动研究成果的外部发表。",
+"location": "Mountain View, California, USA; San Diego, California, USA",
+"deadline": "",
+"salary": "$226,000–$306,000/年（美国其他地区不同）",
+"degree": "学士、硕士或博士（统计学、数学、计算机科学、经济学、运筹学或同等专业）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:103537113632": {
+"yoe": "7+ 年产品管理经验（同等的 AI 交付经验可替代传统年限要求）",
+"summary": "该岗位负责制定 VEP 销售技术的愿景、战略与路线图，覆盖从客户触达、商机管理到 CPQ、CLM 和订单履约的完整收入生命周期。同时主导 AI 驱动的 CRM 平台能力建设，并与销售、工程和财务团队协作以提升转化率、交易速度和合同周期等业务成果。",
+"location": "Mountain View, California, USA; Atlanta, Georgia, USA; Frisco, Texas, USA; San Diego, California, USA",
+"deadline": "",
+"salary": "$205,500–$278,000/年（美国其他地区不同）",
+"degree": "本科学位（必需）；计算机或工程专业优先；MBA 为加分项；同等经验可被考虑",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:103537113696": {
+"yoe": "2+ 年（构建机器学习模型的行业经验，且至少一个已在生产环境部署和运行）",
+"summary": "该岗位端到端负责消费与贷款欺诈识别产品线的生产路径，包括数据、特征、训练、实时部署以及与规则引擎的集成。同时开展欺诈建模工作，构建可校准的概率模型，设计影子模式和对照实验，并负责线上监控与值班。",
+"location": "Mountain View, California, USA",
+"deadline": "",
+"salary": "$158,500–$214,500/年",
+"degree": "硕士或博士（计算机科学、统计学、应用数学、运筹学或相关领域），或学士及同等经验",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:103537113776": {
+"yoe": "8+ 年（产品营销、产品管理或战略类岗位经验）",
+"summary": "该岗位负责 QuickBooks AI 能力的上市策略，包括目标受众定义、产品定位以及各次重大发布的推进节奏。同时与产品管理团队合作推进 AI 方案的上线、测试与规模化，并基于客户研究和数据定义成功指标。",
+"location": "Mountain View, California, USA; San Diego, California, USA",
+"deadline": "",
+"salary": "$205,000–$277,500/年（圣地亚哥等其他地区不同）",
+"degree": "学士（BA/BS）或同等工作经验（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:103537127760": {
+"yoe": "约 5 年以上（信贷风险分析、数据科学或风险管理）",
+"summary": "该角色是 Credit Karma 合作伙伴决策科学团队与银行及金融科技贷款方数据科学、信贷风险团队之间的技术桥梁，负责设计、构建并优化大规模定向与审批模型，以提升转化率、收入和会员审批确定性。 同时需推进建模工具包（信贷数据特征工程、机器学习与生成式 AI），并向合作伙伴和高管清晰解释模型表现与业务价值。",
+"location": "Charlotte, North Carolina",
+"deadline": "",
+"salary": "",
+"degree": "统计、数学、计算机科学、经济学、物理或相关定量专业硕士（必需）；或学士加同等应用经验",
 "lang_req": "",
 "nationality": "",
 "posting_lang": "英语",
@@ -149988,12 +150924,528 @@
 "posting_lang": "英语",
 "v": 2
 },
+"Intuit:103572066064": {
+"yoe": "7–10+ 年（高级面向客户岗位）",
+"summary": "该角色负责 Lighthouse 项目中一组高价值战略客户账户，端到端管理客户关系健康、业务目标和升级路径，并组织客户顾问委员会。 同时需在内部代表客户需求，推动产品、工程和支持团队解决问题，并开发客户成功案例、准备高管层沟通材料及反馈收集体系。",
+"location": "Mountain View, California",
+"deadline": "",
+"salary": "$169,000–$229,000/年（Mountain View）",
+"degree": "相关专业学士（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:103580527568": {
+"yoe": "至少 8 年（端到端活动项目管理经验）",
+"summary": "该角色负责制定并端到端领导 Intuit 最关键的品牌活动体验，包括旗舰 Intuit Connect、全球员工活动、投资者与媒体发布会等，涵盖概念、内容、网站、注册、现场、预算和供应商管理。 同时需带领跨职能项目团队、维护工作倒推计划和时间线，通过活动后数据分析衡量业务影响，并为团队制定标准与最佳实践。",
+"location": "Mountain View, California",
+"deadline": "",
+"salary": "$151,000–$204,500/年（Mountain View）",
+"degree": "学士或同等经验（必需）；CMP 或 CTSM 认证优先",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:103585000256": {
+"yoe": "4 年以上",
+"summary": "该角色与 Money 业务的销售副总裁合作，制定战略优先级并推动执行，负责主导收入相关关键项目从设计到交付，并建立规划、预测和业绩评审的运营节奏。 同时与分析和 GTM 团队协作，通过 Salesforce 等工具提供可执行的洞察，解决影响增长和运营效率的业务问题。",
+"location": "Mountain View, California; Atlanta, Georgia; San Diego, California",
+"deadline": "",
+"salary": "$163,000–$220,500/年（Mountain View，其他地区不同）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:103688741280": {
+"yoe": "7 年以上（战略咨询、业务运营或相关领域）",
+"summary": "负责商业运营中的战略规划与执行，主导季度和年度规划流程，推动增长与盈利相关的重点计划，并与财务、营销、销售和产品团队协作落地。 负责数据分析与高管沟通，将复杂分析转化为清晰建议，并运用 AI 和自动化提升团队效率与报告产出。",
+"location": "美国加利福尼亚州山景城；美国佐治亚州亚特兰大；美国纽约州纽约市；美国加利福尼亚州圣地亚哥",
+"deadline": "",
+"salary": "$197,000–$266,000/年（山景城；美国其他地区不同）",
+"degree": "学士（数据科学、金融、工程、经济、商科或相关专业，必需）；MBA 等更高学位（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:103688741328": {
+"yoe": "7 年以上",
+"summary": "该角色负责商业运营（Commercial Operations）的战略规划与执行，包括主导季度和年度规划流程，推动影响增长与盈利的关键项目，并与财务、营销、销售和产品团队协作。 同时需进行深入的业绩与数据分析，将复杂分析转化为供高管决策的清晰建议和材料，并利用 AI 工具提升团队效率。",
+"location": "Mountain View, California; Atlanta, Georgia; New York, New York; San Diego, California",
+"deadline": "",
+"salary": "$197,000–$266,000/年（Mountain View，其他地区不同）",
+"degree": "学士（数据科学、金融、工程、经济、商科或相关专业，必需）；MBA 等高级学位优先",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:103688741408": {
+"yoe": "10 年以上 B2B 产品营销、市场进入或战略经验",
+"summary": "负责中端市场新客户的 GTM 战略，包括 ICP 定义、客户细分，以及目标人群的优先级排序与进入顺序。 与产品、销售、客户成功和财务团队协作，制定定位、商业激励、渠道路径及新客户增长指标。",
+"location": "美国：加州山景城；加州圣迭戈；加州旧金山",
+"deadline": "",
+"salary": "$205,000–$277,500/年（山景城；其他地区不同）",
+"degree": "学士（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:103695139760": {
+"yoe": "5 年以上",
+"summary": "该角色负责提升 Intuit Services 业务（Money 支付与账单支付、Workforce Solutions 薪资与托管员工）的客户体验，通过客户洞察、用户旅程地图和竞品研究识别体验痛点并提出改进建议。 同时与产品、工程、客户成功等团队协作，撰写以 NPS、留存和呼叫减少等业务成果为导向的客户故事，推动跨部门落地。",
+"location": "Mountain View, California; San Diego, California; San Francisco, California; Tucson, Arizona",
+"deadline": "",
+"salary": "$141,000–$191,000/年（Mountain View）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:103695140000": {
+"yoe": "5 至 10 年（设计策略、产品设计、研究或相关领域经验，包括在大型组织中研究公司或平台层面的战略问题）",
+"summary": "从定性研究、行为数据、市场趋势和竞品研究三个视角，为 Intuit 层面的重大战略问题形成有证据支撑的观点和建议。 负责定义客户问题与收益衡量标准，研究 AI 和代理式体验带来的新兴行为，并向高级领导层提交可执行的洞察。",
+"location": "美国加利福尼亚州山景城",
+"deadline": "",
+"salary": "$188,500–$255,000/年（山景城）",
+"degree": "学士（设计、人机交互、人因或相关领域）或同等实践经验（必需）；MBA 或设计、商业策略方向的同等高级学位（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:103695140032": {
+"yoe": "10 至 12 年以上（设计策略、产品设计、研究或相关领域经验，包括在大型组织中研究公司或平台层面的战略问题）",
+"summary": "从定性研究、行为数据、市场趋势和竞品研究三个视角，为 Intuit 层面的重大战略问题形成有证据支撑的观点和建议。 负责定义客户问题与收益衡量标准，研究 AI 和代理式体验带来的新兴行为，并向高级领导层提交可执行的洞察。",
+"location": "美国加利福尼亚州山景城",
+"deadline": "",
+"salary": "$203,000–$274,500/年（山景城）",
+"degree": "学士（设计、人机交互、人因或相关领域）或同等实践经验（必需）；MBA 或设计、商业策略方向的同等高级学位（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:103738658096": {
+"yoe": "10 年以上专业经验，其中至少 5 年专注于设计、推出或转型分层 SaaS 合作伙伴计划、联盟或渠道生态系统",
+"summary": "负责设计统一全球合作伙伴计划中的福利、激励、绩效奖励和等级结构，并依据对会计师、ISV、VAR、代理商和联盟伙伴的市场调研进行定制。 协调销售、产品、财务和企业支持等内部团队共同负责合作伙伴指标，同时保障渠道利润率并推动 AI 驱动的合作伙伴运营。",
+"location": "美国乔治亚州亚特兰大；美国加利福尼亚州山景城",
+"deadline": "",
+"salary": "$194,000–$262,000/年（山景城）",
+"degree": "MBA（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
 "Intuit:103752129792": {
 "yoe": "6 年以上面向消费者的数字产品产品管理经验",
 "summary": "负责 Credit Karma 保险业务的产品路线图，包括保险优惠在共享页面上的展示、保单追踪与个性化推荐功能，并承担该垂直业务的部分年度收入目标。同时推动 AI 在保险购买与管理中的应用，并设计、运行与解读实验。",
 "location": "美国加利福尼亚州奥克兰；美国北卡罗来纳州夏洛特；美国加利福尼亚州山景城",
 "deadline": "",
 "salary": "$188,500–$255,000/年（奥克兰与山景城相同）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:103922276640": {
+"yoe": "8 年以上产品管理经验，其中 3 年以上构建信用风险、欺诈风险、承销或放贷决策产品经验",
+"summary": "该岗位负责消费者与小企业贷款的信用风险平台多年期战略与路线图，覆盖获客预审、承销、授信额度与贷款金额等环节。 工作重点还包括推动机器学习与 AI 在信用决策中的应用，并在贷后监控、额度调整、催收与损失缓解等环节建立能力。",
+"location": "Mountain View, CA; San Francisco, CA（美国）",
+"deadline": "",
+"salary": "$205,500–$278,000/年（Mountain View）",
+"degree": "学士（理工或技术专业）或同等经验（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:103995437328": {
+"yoe": "8 年以上（在支持营销和网页的数据分析岗位工作的经验，包括领导复杂、模糊的分析项目）",
+"summary": "负责公司营销和企业责任等领域高优先级计划的衡量策略，建立 KPI 框架、领先指标和高级分析方法（如因果推断、归因建模和预测）。 为其他分析师提供技术指导，并向高级管理层提交战略分析和建议以支持业务决策。",
+"location": "美国加利福尼亚州卡尔弗城",
+"deadline": "",
+"salary": "$171,500–$231,500/年（卡尔弗城）",
+"degree": "学士（统计、数学、计算机科学、经济学或相关专业）（必需）；硕士或博士（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104001700608": {
+"yoe": "7 年以上产品经理经验（大规模平台产品）",
+"summary": "负责 PDX 平台的 AI 原生产品战略和多年路线图，定义“3 倍开发者速度”的衡量框架，并推动 MCP 服务器、自然语言接口和智能体工作流等平台体验落地。 跨多个平台团队协调基础设施、运维智能、开发者工具和生产可靠性等领域的边界与优先级，并推动产品采用。",
+"location": "美国加利福尼亚州山景城",
+"deadline": "",
+"salary": "$205,500–$278,000/年（山景城）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104006454416": {
+"yoe": "8 年以上产品管理经验",
+"summary": "负责 AI 驱动产品组合（包括大语言模型与智能体体验）的产品愿景、战略、路线图与执行，并兼顾近期交付与长期平台演进。 指导其他产品经理，与工程、设计和数据科学团队协作，依据客户反馈与数据定义成功指标并迭代产品。",
+"location": "美国：加州山景城",
+"deadline": "",
+"salary": "$243,000–$328,500/年（山景城）",
+"degree": "学士（相关专业）或同等实践经验（必需）；MBA 或更高学位（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104014643232": {
+"yoe": "10 年以上产品管理经验（其中 6 年以上管理及培养产品经理）",
+"summary": "制定 TurboTax 嵌入式体验（嵌入金融科技与薪资平台、AI 原生场景）及变现（升级、降级、追加销售）的多年期产品战略与路线图。 带领并培养产品经理团队，与外部合作伙伴及工程、法务合规团队协作，并在转化率、收入与客户信任之间做出权衡。",
+"location": "美国：加州山景城；加州圣迭戈；加州旧金山",
+"deadline": "",
+"salary": "$237,500–$321,500/年（山景城；其他地区不同）",
+"degree": "学士或硕士（技术或商科专业），或同等高技术产品环境经验（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104048618656": {
+"yoe": "6 年以上相关经验（学士，统计、数学、金融、数据科学等量化专业；或 MS/PhD）",
+"summary": "负责为消费信贷和资金流转产品（重点是新的资金流转功能）制定欺诈风险策略，涵盖策略设计、测试、上线与效果监控全流程。 运用大规模账户与交易数据分析，评估第三方数据供应商，并与数据科学、风控运营、产品等团队协作应对欺诈高峰事件。",
+"location": "Mountain View, California, USA",
+"deadline": "",
+"salary": "$176,500–$238,500/年（Mountain View）",
+"degree": "学士（统计、数学、金融、数据科学等量化领域）；或 MS/PhD",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104056837856": {
+"yoe": "8 年以上运营战略、分析、业务运营或相关领域经验",
+"summary": "负责 Consumer 业务单元的日常运营绩效，监控并推动服务水平（SL）、业务量、吞吐量与效率指标。 同时主导运营问题的数据诊断分析，并牵头将业务单元的系统与流程迁移至 Intuit 运营模式，确保迁移期间服务连续性。",
+"location": "美国加利福尼亚州圣地亚哥",
+"deadline": "",
+"salary": "$151,000–$204,000/年（圣地亚哥）",
+"degree": "计算机科学、商业分析、信息系统或统计学等专业学士，或同等实践经验（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104061231360": {
+"yoe": "10 年以上",
+"summary": "负责小企业及中端市场金融科技产品（支付、薪资、账单支付及资本）的风险策略与政策，如滚动准备金和客户级额度框架，在增长与金融风险敞口之间取得平衡。 利用大数据与 AI 分析交易数据，制定风险政策提案、监控组合表现，并指导风险分析师团队。",
+"location": "美国：加州山景城；纽约州纽约",
+"deadline": "",
+"salary": "$176,500–$238,500/年（山景城）",
+"degree": "本科学位（必需，经济、统计、工程等专业）；研究生学位优先",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104085225568": {
+"yoe": "7 年以上产品管理经验",
+"summary": "制定并执行 TurboTax AI 智能体体验的战略与路线图，覆盖资料采集、数据提取、个性化指导到专家交接的端到端报税流程。 设计人机协作流程与 AI 质量评估框架（准确性、可靠性、安全性与合规），并与工程和数据科学团队共同决定架构与上线。",
+"location": "美国：加州山景城；加州圣迭戈",
+"deadline": "",
+"salary": "$205,500–$278,000/年（山景城；其他地区不同）",
+"degree": "学士（必需，计算机科学、工商管理或相关专业）；MBA 优先；同等经验可考虑",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104104539280": {
+"yoe": "5–7 年增长或效果营销经验",
+"summary": "负责 Credit Karma Tax 自有渠道（CRM、应用内入口及落地页）的端到端策略、执行与表现，目标是提升新会员报税注册量与留存。 负责渠道报表与数据看板、设计并推进 A/B 测试，并与产品、分析、创意和增长技术团队协作。",
+"location": "美国：加州圣迭戈；北卡罗来纳州夏洛特；加州山景城；加州旧金山",
+"deadline": "",
+"salary": "$154,500–$209,000/年（圣迭戈；其他地点不同）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104133868608": {
+"yoe": "6 年以上",
+"summary": "亲自设计并执行针对真实客户流程（入职、认证、账户管理、资金流转）的攻击场景，记录控制措施的成功与失败情况。 负责建立可复用的攻击剧本库，与威胁情报分析师协作，并协助团队推进修复与复测。",
+"location": "美国：纽约州纽约；加州山景城",
+"deadline": "",
+"salary": "$168,500–$228,000/年（纽约）",
+"degree": "学士或同等经验（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104133868624": {
+"yoe": "6 年以上",
+"summary": "持续监控暗网论坛、非法市场和 Telegram 等渠道中针对 Intuit 及其客户的欺诈情报，并开展 OSINT 调查以研判威胁行为者与团伙。 将情报整理为有据可查的评估报告与可测试的攻击场景，并向欺诈政策、数据科学和运营团队提供预警。",
+"location": "美国：纽约州纽约；加州山景城",
+"deadline": "",
+"salary": "$168,500–$228,000/年（纽约）",
+"degree": "学士或同等经验（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104133868640": {
+"yoe": "10 年以上",
+"summary": "设定欺诈对抗测试的季度攻击议程，主导跨入职、认证、账户管理和资金流转的端到端对抗性测试，模拟账户接管、合成身份、money mule 等攻击手法。 将测试结果转化为对风险政策、数据科学、安全与运营团队的具体修复建议，并指导资深分析师。",
+"location": "美国：纽约州纽约；加州山景城",
+"deadline": "",
+"salary": "$215,000–$291,000/年（纽约）",
+"degree": "学士或同等经验（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104139634208": {
+"yoe": "8+ 年品牌或整合营销经验",
+"summary": "负责面向中端市场高价值客户的 ABM（客户定向营销）品牌活动，统筹投放规划、受众划分与跨部门协作，并串联中端市场品牌叙事。 同时搭建按细分市场衡量认知、考虑度和可信度的指标体系，定期向高层汇报进展与经验。",
+"location": "美国：加州山景城；乔治亚州亚特兰大；纽约州纽约；加州圣迭戈",
+"deadline": "",
+"salary": "$169,000–$229,000/年（山景城）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104148847392": {
+"yoe": "8 年以上（增长营销、CRM 或生命周期营销）",
+"summary": "负责 Credit Karma 银行产品的增长与生命周期营销策略，通过邮件、推送和应用内渠道推动用户获取、激活与留存。同时主导高级实验与营销剧本，为新产品上市制定市场进入与生命周期方案。",
+"location": "美国北卡罗来纳州夏洛特",
+"deadline": "",
+"salary": "",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104174567680": {
+"yoe": "5 年以上 CRM 营销经验（B2C 或 B2B 数字营销，包括 SaaS 产品的生命周期邮件营销）",
+"summary": "负责端到端设计、启动和管理多渠道客户旅程营销活动（邮件、应用内、推送和短信），包括受众、创意与发送节奏编排。 利用 AI 构建可复用的工作流，通过快速实验分析数据，优化营销效果并将结果与业务指标挂钩。",
+"location": "Toronto, Canada",
+"deadline": "",
+"salary": "$129,500–$175,500/年（Toronto）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104180951584": {
+"yoe": "4 年以上多元分析与数据科学经验，包括产品分析和客户/专家体验分析",
+"summary": "负责衡量专家主导转化计划的效果，包括为 VEP 新工具和流程设计、运行并解读专家级实验。 选择并论证分析方法（实验、准实验或模型），搭建自动化指标管道与看板，并将重复性分析转化为智能体系统。",
+"location": "San Diego, California, USA；Mountain View, California, USA",
+"deadline": "",
+"salary": "$149,500–$202,500/年（San Diego）",
+"degree": "学士或硕士（统计、计算机科学、工程、经济学、运筹学等量化领域）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104180951632": {
+"yoe": "7 年以上多元分析与数据科学经验，包括产品分析和客户/专家体验分析",
+"summary": "负责衡量专家主导的转化率与客户服务时长（VEP 工具与流程变化的影响），设计并执行专家级实验与因果推断分析。 搭建指标管道与实验看板，构建智能分析系统供利益相关者自助使用，并指导其他数据科学家。",
+"location": "Mountain View, California, USA；San Diego, California, USA",
+"deadline": "",
+"salary": "$194,000–$262,500/年（Mountain View）",
+"degree": "学士或硕士（统计、计算机科学、工程、经济学、运筹学等量化领域）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104194108608": {
+"yoe": "10 年以上产品设计经验",
+"summary": "负责面向客户的风险体验的整体设计方向，统筹客户沟通、早期客户旅程、会计师体验和客户案例处理等跨旅程的愿景与优先路线图。主导大型战略性设计项目从探索到上线，并负责设计体系模式与风险设计团队的质量标准和人才指导。",
+"location": "美国加利福尼亚州山景城",
+"deadline": "",
+"salary": "$203,000–$274,500/年",
+"degree": "本科学位（必需）；计算机科学或工程专业优先；MBA 为加分项；同等经验亦会被考虑",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104194108720": {
+"yoe": "10 年以上产品营销、产品管理、增长、战略、业务运营、管理咨询或高增长环境中的战略岗位经验",
+"summary": "负责 QB Capital 产品的定位、客户细分与信息框架，并协调产品、营销、销售和客户成功团队落实执行。 通过分析客户旅程与业务数据识别增长机会，撰写商业案例，并推动产品路线图和高层决策。",
+"location": "San Francisco, California, USA",
+"deadline": "",
+"salary": "$205,000–$277,500/年（San Francisco）",
+"degree": "学士（必需）；MBA 优先；或同等工作经验",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104198582032": {
+"yoe": "5 年以上行业经验，部署机器学习模型到生产环境；若有博士学位则需 3 年以上",
+"summary": "独立负责支付、工资发放和账单支付中欺诈与风险模型的端到端交付，包括问题定义、算法设计、评估、上线与迭代。 领导复杂特征的技术设计，处理延迟标签、类别不平衡等风险统计问题，并指导团队科学家及智能体工作流。",
+"location": "Mountain View, California, USA",
+"deadline": "",
+"salary": "$180,000–$243,500/年（Mountain View）",
+"degree": "统计、计算机科学、应用数学、运筹学或相关领域的硕士或博士，或同等实践经验（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104307509632": {
+"yoe": "10 年以上产品管理经验（含平台、开发者工具或基础设施产品）",
+"summary": "该岗位负责 Intuit 的 AI 代理就绪度评估平台、代码仓库贡献就绪标准以及开发者自助服务平台的战略与路线图。 工作重点还包括定义代理就绪能力数量、自助评估使用率等指标，并带领分布于班加罗尔与 Mountain View 的 scrum 团队独立交付。",
+"location": "Mountain View, CA（美国）",
+"deadline": "",
+"salary": "$205,500–$278,000/年（Mountain View）",
+"degree": "计算机或相关技术专业本科学位（必需），同等专业经验可替代；硕士或 MBA（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104320412816": {
+"yoe": "学士 5 年以上（消费科技公司产品营销经验）；MBA 优先，则需 2 年以上（大型 B2C 科技公司产品营销经验）",
+"summary": "制定 GTM 策略和上市计划，推动会员采用信用监控、金融产品市场等财务健康产品，覆盖定位、细分和渠道规划。同时进行市场、客户与竞品分析，并与产品、增长营销和创意团队协作执行项目。",
+"location": "Oakland, California, USA；Charlotte, North Carolina, USA；Woodland Hills, California, USA",
+"deadline": "",
+"salary": "$132,500–$179,000/年（Oakland, CA）",
+"degree": "学士（BA/BS）（必需）；MBA 优先",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104320412912": {
+"yoe": "5 年以上软件产品经理经验（设计并交付软件产品）",
+"summary": "为 QuickBooks 共享体验制定多年愿景和战略，聚焦“夯实基础”，并建立可在 GBSG 产品间扩展的统一平台规范。同时将战略转化为路线图和可衡量的结果指标，并跨工程、设计及多个产品团队推动协作。",
+"location": "Mountain View, California, USA",
+"deadline": "",
+"salary": "$188,500–$255,000/年（Mountain View, CA）",
+"degree": "本科学位（计算机科学、电子工程、数学、理科、商科或相关专业）（必需）；MBA 或硕士为加分项；同等职业经验亦可考虑",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104349906112": {
+"yoe": "3 年以上（营销、网络或其他相关分析与数据科学领域）",
+"summary": "负责营销效果度量与分析，主导媒体组合建模（MMM）从代理商转为内部自建，包括模型选择、训练及落实模型输出。 负责设计和运行 A/B 测试与实验框架、构建预测及行为模型，并向营销和高层领导清晰传达分析结论。",
+"location": "英国伦敦（混合办公，每周 3 天在办公室）",
+"deadline": "",
+"salary": "",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104349906128": {
+"yoe": "12 年以上技术项目管理（TPM）经验",
+"summary": "负责 DGX 组织中企业数据基础设施与营销科技、AI 实验相关项目组合的端到端交付，统筹战略、里程碑、风险和利益相关方沟通。同时搭建 DGX 项目运营模式，并指导项目经理团队。",
+"location": "Mountain View, California, USA",
+"deadline": "",
+"salary": "$238,000–$322,000/年（Mountain View, CA）",
+"degree": "学士或硕士（计算机科学、工程或相关技术专业），或同等实践经验",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104349906144": {
+"yoe": "8 年以上产品管理经验（含同时负责多项能力或服务）",
+"summary": "负责 Growth Technology 的生成式引擎优化（GEO）战略与路线图，涵盖 AI 可读性、代理监测、发现度量和自助发布，确保内容能被 AI 系统找到、正确阅读并引用。同时将 AI 爬虫和浏览器代理视为客户，并对答案准确率和引用份额等目标结果负责。",
+"location": "San Diego, California, USA；Mountain View, California, USA",
+"deadline": "",
+"salary": "$173,500–$235,000/年（San Diego, CA）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104349906160": {
+"yoe": "8 年以上 AI/ML 解决方案开发与部署经验，其中 5 年以上领导经验",
+"summary": "领导两个科学小组（Human Intelligence 与 Recommendation Science），管理 AI 科学家和机器学习工程师，负责日常运营、优先级设定和招聘培养。同时规划两个小组的科学工作，推动研究成果落地生产，并向高管清晰说明取舍。",
+"location": "Mountain View, California, USA；San Diego, California, USA",
+"deadline": "",
+"salary": "$264,500–$357,500/年（Mountain View, CA）",
+"degree": "硕士或博士（计算机科学、统计学、运筹学、应用数学或相关领域，侧重人工智能与机器学习）（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104354822512": {
+"yoe": "",
+"summary": "负责英国、澳大利亚及其他地区的客户成功增长与留存业务，管理交叉销售、追加销售及留存项目（约 700 万美元收入组合），并对收入、单位及人均产出目标负责。同时制定区域策略，通过内部及外包（BPO）团队执行，并用数据量化投资回报以支持决策。",
+"location": "英国伦敦",
+"deadline": "",
+"salary": "",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104354834608": {
+"yoe": "",
+"summary": "负责 SMB 和会计师品牌的品牌管理，包括定位与信息传递、创意和活动简报、代理商管理以及品牌健康度衡量。同时管理 SMB 品牌预算并带领团队。",
+"location": "Mountain View, California, USA",
+"deadline": "",
+"salary": "$213,500–$289,000/年（Mountain View, CA）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104354834688": {
+"yoe": "7 年以上（合作伙伴管理、账户管理、业务拓展或相关面向客户岗位，需在 SaaS 或科技公司）",
+"summary": "负责分配到的战略合作伙伴组合的全流程健康度与增长，包括业务评审、联合业务计划、绩效管理和问题升级处理。主要目标是在现有合作关系中发现并达成增量收入，同时推动产品和市场团队落实签约承诺。",
+"location": "Mountain View, California, USA；多个美国州远程办公",
+"deadline": "",
+"salary": "$141,500–$191,000/年（Mountain View, CA；其他地区不同）",
+"degree": "学士（商科、金融或相关专业）或同等实践经验",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104363050448": {
+"yoe": "10 年以上数据科学或分析经验（侧重营销、增长或搜索度量）",
+"summary": "该岗位负责 TurboTax、Credit Karma 等产品在 AI 搜索（GEO）中的数据、度量与洞察，包括定义品牌在 AI 回答中的曝光指标并解释其变化原因。 工作重点还包括设计并评估维持该项目运行的 AI 代理系统，并用因果推断与实验衡量 AI 可见度对流量、产品开通与收入的影响。",
+"location": "San Diego, CA; Mountain View, CA（美国）",
+"deadline": "",
+"salary": "$241,000–$326,500/年（San Diego）",
+"degree": "统计、数学、经济、计算机、工程或相关定量专业学士或硕士（必需），或同等工作经验；更高学位（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104373726976": {
+"yoe": "3 年以上（欺诈分析、风险策略或支付风险管理，限金融科技、银行或支付行业）",
+"summary": "该岗位负责为 QuickBooks Money 的支付、Payroll、Billpay 等产品设计并优化风险策略，在拦截欺诈与保障正常商户体验之间取得平衡。 工作重点包括监控欺诈损失率与误拒等指标、管理风险与身份验证供应商，并与数据科学团队整合机器学习模型输出。",
+"location": "Mountain View, CA（美国）",
+"deadline": "",
+"salary": "$150,500–$204,000/年（Mountain View）",
 "degree": "",
 "lang_req": "",
 "nationality": "",
@@ -150012,12 +151464,336 @@
 "posting_lang": "英语",
 "v": 2
 },
+"Intuit:104391564912": {
+"yoe": "5 年以上（UX/UI/产品设计经验）",
+"summary": "负责 Credit Karma 保险市场的端到端设计，从问题探索到交付，塑造会员体验与产品愿景，并以移动端优先的方式推进跨平台设计。同时担任设计领导者，推动设计策略、框架和设计系统的建设与延伸。",
+"location": "美国北卡罗来纳州夏洛特；美国加利福尼亚州奥克兰；美国加利福尼亚州圣地亚哥",
+"deadline": "",
+"salary": "$155,500–$210,500/年（美国加州奥克兰；圣地亚哥等其他地区不同）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104391565056": {
+"yoe": "8 年以上金融服务运营经验，其中至少 3 年为负责银行、支付或资金流转运营的领导岗位",
+"summary": "该岗位负责统筹存款、ACH、RTP、支票、电汇等银行与支付运营的端到端流程，确保运营效率与合规。 工作重点包括制定 SOP 与风险控制、领导运营团队、管理 BPO 与支付供应商，并推动流程改进与自动化。",
+"location": "Charlotte, NC（美国）",
+"deadline": "",
+"salary": "",
+"degree": "学士（商科、金融、运营或相关专业）（必需）；硕士及以上（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104396291792": {
+"yoe": "5 年以上（商业系统分析、HR 技术、企业应用配置或相关技术岗位经验）",
+"summary": "该岗位负责在 Talent Solutions 体系中设计、配置并交付可扩展的内部 HR 技术方案，覆盖招聘、绩效与人才管理、技能、学习和入职等环节。 工作重点是将复杂业务需求转化为集成化技术方案，并借助 Claude、ChatGPT 等 AI 工具加速原型开发、流程自动化与交付。",
+"location": "Mountain View, CA; Atlanta, GA; Frisco, TX; San Diego, CA（美国）",
+"deadline": "",
+"salary": "$169,000–$229,000/年（Mountain View）；$156,500–$212,000/年（San Diego）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104396291856": {
+"yoe": "12 年以上（网站管理、数字营销、数字体验或相关领域）",
+"summary": "负责下一代 QuickBooks 帮助中心的网站战略、路线图与分阶段交付，并协调多个内部团队与代理机构的工作。 负责管理预算与资源、设定首页设计、导航和个性化方向，并与财务和分析团队衡量网站投资的业务成果。",
+"location": "美国加利福尼亚州圣地亚哥；美国加利福尼亚州山景城",
+"deadline": "",
+"salary": "$185,000–$250,000/年（圣地亚哥）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104404415408": {
+"yoe": "至少 3 年有销售配额的销售经验（客户经理、账户管理或同类销售岗位）",
+"summary": "负责管理现有税务与会计专业人士客户组合，保障年度留存与托管销售目标，并推动 ProConnect Tax Online 与 Intuit Accountant Suite 的采用。 通过深入探询和顾问式销售帮助会计事务所提升运营效率，并与销售工程、客户成功等团队协作推动销售机会达成。",
+"location": "美国弗里斯科（Frisco）办公室（每周到办公室 3 天）",
+"deadline": "",
+"salary": "",
+"degree": "学士或 MBA（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104404421696": {
+"yoe": "10 年以上（定价策略或定价运营经验）",
+"summary": "负责 QuickBooks、Payroll、Payments、Mailchimp 及 Intuit Intelligence 等业务平台的定价与打包执行，端到端管理定价变更和测试。 负责以支付意愿研究、价格弹性和 A/B 测试构建定价分析基础，向高管提供建议，并指导定价团队成员。",
+"location": "美国加利福尼亚州山景城；美国佐治亚州亚特兰大",
+"deadline": "",
+"salary": "$205,000–$277,500/年（山景城）",
+"degree": "学士（必需）；MBA 或高级定量/经济学位（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104404421744": {
+"yoe": "10 年以上（数字营销、网站策略、客户生命周期营销或相关领域）",
+"summary": "负责制定并执行 QuickBooks 帮助中心的网站优化计划，连接客户的求助需求与增长机会，并撰写页面简报、客户旅程、内容需求及 CMS 更新。 负责改进搜索与导航、优化智能推荐位（SDR）和首页个性化试点，并通过数据分析与实验验证效果。",
+"location": "美国加利福尼亚州圣地亚哥；美国加利福尼亚州山景城",
+"deadline": "",
+"salary": "$185,000–$250,000/年（圣地亚哥；美国其他地区不同）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104420737712": {
+"yoe": "7 年以上（售前或售后工程、实施、专业服务，或会计/簿记工作经验），其中至少 2 年团队领导或管理经验",
+"summary": "领导一支专业服务顾问团队，作为销售和会计事务所合作伙伴的技术顾问，负责售前方案设计、演示和概念验证，并统筹 QuickBooks 的云端实施、数据迁移和工作流落地。同时建立团队方法论与赋能资料，向产品团队反馈合作伙伴需求，并向高层汇报团队绩效。",
+"location": "英国伦敦；远程（伦敦，英国）",
+"deadline": "",
+"salary": "",
+"degree": "认可的会计资格：ACCA、ACA、AAT、CIMA 或同等资格（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104435986624": {
+"yoe": "8 年以上（营销运营、营销技术、收入运营或 GTM 工程，需有 B2B 漏斗经验）",
+"summary": "负责设计、搭建和维护营销编排层及营销应用，将常规营销工作迁移到工作流和智能体上，并在既定架构与护栏内运行。 日常运行 AI 智能体并审查其输出，监控自动化健康与数据质量、及时修复故障，并审核外包商的工作成果。",
+"location": "美国加利福尼亚州山景城；美国加利福尼亚州圣地亚哥",
+"deadline": "",
+"salary": "$167,500–$227,000/年（山景城）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104435986640": {
+"yoe": "10 年以上（营销运营、营销技术、收入运营或 GTM 工程，需有 B2B 漏斗经验）",
+"summary": "负责制定中端市场 B2B 营销自动化与 AI 智能体的架构和路线图，统筹编排层及营销应用，决定哪些常规营销工作转入工作流和智能体。 负责为每个智能体设定自主等级、支出上限和紧急停止机制，并维护生产环境中自动化、集成与智能体的清单及回滚方案。",
+"location": "美国加利福尼亚州山景城；美国加利福尼亚州圣地亚哥",
+"deadline": "",
+"salary": "$185,500–$251,500/年（山景城）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104440833904": {
+"yoe": "10 年以上项目管理经验（含大型复杂技术和 SaaS 项目）",
+"summary": "领导消费者集团最复杂的项目之一，交付 Credit Karma Money 产品与解决方案，统筹产品、工程、设计、数据和 AI 团队的战略、执行计划、依赖关系与权衡。同时负责组合方向、治理机制与风险管理，并推动 AI 原生的交付方式与技术项目管理团队的能力建设。",
+"location": "美国加利福尼亚州圣地亚哥",
+"deadline": "",
+"salary": "$185,000–$250,000/年",
+"degree": "技术学科学士或同等实践经验（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104440834432": {
+"yoe": "至少 1 年销售经验",
+"summary": "负责税务软件（Lacerte、ProSeries、ProConnect Tax Online）客户的续约、追加销售和留存，通过外呼和呼入销售开展工作，重点关注“风险”客户群体。同时作为云托管、事务管理和电子签名等附加产品的通才，将销售线索传递给相应的附加销售团队。",
+"location": "",
+"deadline": "",
+"salary": "",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104450684176": {
+"yoe": "5 年以上（从事领导信贷策略的分析类工作）；持学士学位者需 5 年以上工作经验或同等工作经验",
+"summary": "负责 QuickBooks Capital 的信贷策略，通过深入研究确保投资组合达到风险调整后的预期，并基于信用风险表现与宏观经济趋势提出新增放贷增长建议。同时开发投资组合监控与风险识别工具，并与数据科学、承保和数据工程团队合作开发承保与组合管理工具。",
+"location": "美国加利福尼亚州山景城",
+"deadline": "",
+"salary": "$176,500–$238,500/年",
+"degree": "统计、运筹学、工业工程、金融、经济等定量领域硕士或博士；或同领域学士并有 5 年以上工作经验或同等工作经验（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104450687840": {
+"yoe": "5 年以上构建和部署生产环境机器学习系统的经验",
+"summary": "负责借贷 AI 的复杂建模工作，独立交付端到端的 AI 解决方案（如违约概率模型和额度分配策略），以改善净信用损失和损失预测的准确性。同时构建可审计、可复现的借贷 AI 功能（如文件收集、政策推理和催收），并与风控、产品及合规团队协作推进交付。",
+"location": "美国加利福尼亚州山景城",
+"deadline": "",
+"salary": "$180,000–$243,500/年（山景城基本工资）",
+"degree": "计算机科学、统计学、数学、经济学或其他定量领域的学士、硕士或博士（或同等经验）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104481381568": {
+"yoe": "7 年以上应用机器学习/人工智能经验，其中至少 2 年为生产环境中基于 LLM 或智能体系统的经验",
+"summary": "负责制定智能体（agent）的评估与发布质量标准，包括发布门禁、护栏及可靠性和安全准则，并将这些标准落实到平台能力中。设计针对多步骤、调用工具的智能体的评估方法，并将研究成果转化为故障检测、监控和红队测试等可复用工具，同时为产品团队提供技术咨询。",
+"location": "美国加利福尼亚州山景城",
+"deadline": "",
+"salary": "$209,500–$283,500/年（山景城基本工资）",
+"degree": "计算机科学、机器学习、统计学或相关领域博士，或硕士加同等实践经验（须具备相当的深度和业绩记录）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104481381664": {
+"yoe": "10 年以上（生命周期营销、CRM 或增长营销，且有独立负责营收相关营销项目的经验）",
+"summary": "领导留存生命周期营销团队（管理 3–5 名生命周期营销人员），负责从入门、价值实现、习惯养成到挽留与重新激活的端到端留存漏斗策略。与数据科学合作优化流失与挽留模型，并设计、运行跨站内、邮件、短信和推送等渠道的个性化多渠道旅程与增量实验。",
+"location": "美国加利福尼亚州山景城；美国纽约州纽约市；美国加利福尼亚州圣地亚哥",
+"deadline": "",
+"salary": "$205,000–$277,500/年（美国其他地区不同）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104481381680": {
+"yoe": "8 年以上（B2B 漏斗中的生命周期营销或营销运营经验）",
+"summary": "负责搭建和运营中型 B2B 业务的账户生命周期体系，包括生命周期阶段模型、营销合格账户（MQA）定义、评分、分群、路由及 SLA 规则。与销售运营团队合作统一漏斗视图，并分析各阶段的转化情况，找出账户停滞的原因。",
+"location": "美国加利福尼亚州山景城",
+"deadline": "",
+"salary": "$167,500–$227,000/年（山景城基本工资）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104481381728": {
+"yoe": "10 年以上（营销活动运营、市场运营或需求生成运营，含企业级 B2B 经验）",
+"summary": "该职位负责搭建 B2B 营销活动运营职能，定义活动的需求提交、优先级排序、搭建、上线与衡量流程，并设定服务标准与路线图。同时制定上线、QA、命名与追踪标准，建立测试与学习机制，并统筹内部员工、承包商与代理商的资源。",
+"location": "美国加利福尼亚州山景城",
+"deadline": "",
+"salary": "$185,500–$251,500（山景城，周期未注明）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104481381744": {
+"yoe": "6 年以上（企业风险投资、风险投资/私募股权或企业发展相关工作经验）",
+"summary": "该职位负责独立寻找、评估并执行针对早期初创公司的投资，并制定投资论点以拓展 Intuit 的战略领域。同时负责拓展交易来源、开展尽职调查、撰写投资备忘录，并管理现有投资组合的战略与财务表现。",
+"location": "美国加利福尼亚州山景城",
+"deadline": "",
+"salary": "$212,000–$287,000（山景城，周期未注明）",
+"degree": "MBA 或同等经验（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
 "Intuit:104486411776": {
 "yoe": "",
 "summary": "负责领导企业级复杂技术项目，从战略规划到落地执行，协调产品管理、工程和业务部门之间的合作。同时借助 AI 工具持续监测项目风险与依赖关系，推动决策并优化项目管理方法。",
 "location": "美国加利福尼亚州山景城；美国加利福尼亚州圣地亚哥",
 "deadline": "",
 "salary": "$238,000–$322,000/年（山景城）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104494492912": {
+"yoe": "8 至 12+ 年（商业战略、商业运营、战略规划、管理咨询或企业发展等相关领域）",
+"summary": "担任中型企业 GTM 团队的战略与运营合作伙伴，推动运营节奏、规划流程和跨部门问题解决。负责主导战略项目的端到端执行，并用数据和清晰叙述向高层提出可行建议。",
+"location": "美国加利福尼亚州山景城",
+"deadline": "",
+"salary": "$197,000–$266,000/年（美国加州山景城）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104503079952": {
+"yoe": "10 年以上（产品营销、产品管理、增长或战略岗位，B2B SaaS 或金融科技公司）",
+"summary": "负责为 Intuit 服务类产品制定定位、价值主张、消息框架和市场推广策略，并对获客、采用率和收入结果负责。同时与产品、销售、生命周期运营等团队合作，基于客户与竞争洞察推动路线图，并通过实验验证效果。",
+"location": "美国加利福尼亚州山景城",
+"deadline": "",
+"salary": "$205,000–$277,500/年（美国加州山景城基本工资）",
+"degree": "学士，或同等工作经验（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104503080016": {
+"yoe": "7 年以上（B2B SaaS 或金融科技公司的产品营销、产品管理、增长或战略岗位经验）",
+"summary": "负责 GBSG Services 产品组合中关键领域的入站产品营销，包括定位、价值主张、信息框架与进入市场策略，明确与竞品相比的差异化价值。同时制定增长与衡量计划，通过实验验证定位与信息，并以客户证据和 ROI 论据支撑价值主张，对业务结果负责。",
+"location": "美国加利福尼亚州山景城；美国加利福尼亚州旧金山",
+"deadline": "",
+"salary": "$169,000–$229,000/年",
+"degree": "学士（BA/BS）或同等工作经验（必需）；MBA 为加分项",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104608918880": {
+"yoe": "6 年以上（实际 SEO 与技术 SEO 经验；纯项目管理经验不计）",
+"summary": "负责 QuickBooks Online Advanced 与 Intuit Enterprise Suite 中端市场网站在传统搜索与 AI 搜索中的可见度，主导技术 SEO 与 GEO 执行，包括审计、结构化数据、AI 爬虫可访问性和 AI 引用追踪。同时管理 SEO 与网站工作流的项目计划与跨团队协调，并建设、推动采用团队产能规划系统。",
+"location": "远程（美国佛罗里达州）；美国加利福尼亚州山景城；美国加利福尼亚州圣地亚哥",
+"deadline": "",
+"salary": "$169,000–$229,000/年（美国其他地区不同）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104608919024": {
+"yoe": "5 年以上商业运营、战略与运营、咨询、金融或分析领域经验（学士或同等经验）",
+"summary": "负责推动 Intuit 客户成功（ICS）的战略落地，将战略转化为优先事项、目标与可衡量成果，包括年度与季度规划。 同时搭建运营节奏与绩效可视化机制，运用数据与 AI 工具为高级领导层提供问题分析与决策建议，并推动跨部门达成一致。",
+"location": "美国加利福尼亚州圣地亚哥、美国加利福尼亚州山景城",
+"deadline": "",
+"salary": "$122,000–$165,500/年（圣地亚哥）",
+"degree": "学士或同等经验（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104617023024": {
+"yoe": "6 年以上（金融科技、银行或消费信贷领域的信用风险或风险分析经验）",
+"summary": "负责 RAD、FNPL 与 LOC 消费信贷产品的信贷政策与承保策略设计，包括政策规则、准入标准、额度与风险控制，并设计和分析实验以验证政策变更。同时评估外部供应商数据、与风险和财务团队构建风险项目财务预测，并通过分期与分群分析监控投资组合表现。",
+"location": "美国加利福尼亚州山景城",
+"deadline": "",
+"salary": "$176,500–$238,500/年",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104617023104": {
+"yoe": "6 年以上（销售战略、销售运营、区域或覆盖规划、收入运营或业务分析，且需负责多渠道销售组织的覆盖或产能策略）",
+"summary": "负责 TurboTax Assisted 外呼销售的覆盖模型与客户联系策略，决定由哪个团队联系哪位客户，并设定联系频率、渠道、抑制与同意规则。与数据科学团队合作将倾向模型与线索评分转化为可执行的去重名单，建立产能模型，并衡量覆盖效果与转化率。",
+"location": "美国加利福尼亚州圣地亚哥；美国加利福尼亚州山景城；美国加利福尼亚州奥克兰",
+"deadline": "",
+"salary": "$151,000–$204,500/年（美国其他地区不同）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104639623152": {
+"yoe": "12 年以上（品牌战略、品牌架构或命名领域）",
+"summary": "负责 Intuit 平台品牌架构与命名，界定公司品牌、平台、产品、功能及 AI 产品之间的关系，并随产品组合变化持续维护该模型。主导命名卓越中心与多年期命名路线图，制定命名标准与决策流程，并协同法务与品牌团队筛选、测试和审批名称。",
+"location": "美国佐治亚州亚特兰大；美国加利福尼亚州山景城；美国纽约州纽约市",
+"deadline": "",
+"salary": "",
 "degree": "",
 "lang_req": "",
 "nationality": "",
@@ -150031,6 +151807,138 @@
 "deadline": "",
 "salary": "$164,500–$222,500/年（美国湾区；圣地亚哥为 $147,500–$199,500/年）",
 "degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104645833296": {
+"yoe": "10 年以上 B2B 营销经验",
+"summary": "负责合作伙伴计划的日常营销工作，统筹合作伙伴沟通、权益、赋能和营销活动，使合作伙伴持续参与并增长。同时带领虚线汇报的营销经理与专员团队，协调创意、生命周期、产品和合作方的跨职能工作。",
+"location": "美国纽约州纽约市；美国佐治亚州亚特兰大；美国加州山景城；美国加州旧金山",
+"deadline": "",
+"salary": "$195,500–$264,500/年（纽约，其他地区不同）",
+"degree": "学士或同等工作经验（必需）；MBA（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104645836800": {
+"yoe": "5 年以上（产品管理经验，含平台产品经理角色）",
+"summary": "负责制定 Intuit 数据交换平台的短期与长期愿景、战略和路线图，推动第三方集成的规模化构建、交付与维护。与外部合作伙伴、架构师和工程师协作搭建安全、高规模的集成，并主动解决数据质量问题。",
+"location": "美国加利福尼亚州山景城；美国加利福尼亚州旧金山",
+"deadline": "",
+"salary": "$188,500–$255,000/年",
+"degree": "工程、计算机科学或相关领域学士（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104650541728": {
+"yoe": "10–15 年以上动手实践的高级技术 SEO 经验；其中 1 年以上 GEO（生成式引擎优化）实践经验",
+"summary": "负责 TurboTax 与 Credit Karma 的技术 SEO 与 GEO 战略，包括网站架构、爬取与渲染、索引、平台迁移的 SEO 风险管理，以及 AI 爬虫访问与结构化数据策略，以争取 AI 概览与大模型答案中的引用。 同时主导 SEO 与 GEO 测试及监控，并与工程、数据、内容及代理商合作，使 SEO 原则贯穿从设计到上线的全流程。",
+"location": "美国加利福尼亚州山景城",
+"deadline": "",
+"salary": "$205,000–$277,500/年（山景城）",
+"degree": "市场营销、商科、计算机科学或相关专业学士（BA/BS）（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104650554544": {
+"yoe": "10 年以上产品管理经验（限金融科技、会计或小企业软件领域），其中至少 2 年负责基于 LLM 的智能体系统产品的定义与交付",
+"summary": "负责定义 IAS 所有智能体产品共享的体验契约，包括任务模型、从草稿审核到自主执行的自主等级、审核与证据界面及修正机制，并主持判断产品是否上线、达到产品市场契合或进入核心平台的评审。 同时负责路线图与优先级的制定，并从零带领下一个智能体产品（预计为税务）达到产品市场契合。",
+"location": "美国加利福尼亚州山景城；美国纽约州纽约市",
+"deadline": "",
+"salary": "$243,000–$328,500/年（山景城；纽约等地不同）",
+"degree": "学士或同等经验（必需）；MBA 或高级技术学位（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104650554608": {
+"yoe": "10 年以上项目管理经验，包括领导多个复杂软件或 SaaS 项目并同时管理项目组合",
+"summary": "负责 Intuit 企业财务转型项目，包括将核心总账与 ERP 从本地迁移至 Oracle Fusion Cloud，并推动财务流程标准化及计划与执行（FP&A、EPM）等领域的现代化。 同时管理多项目组合、建立治理与运营节奏，并运用 AI 与智能体工具辅助项目交付及规划、报表等工作。",
+"location": "美国加利福尼亚州山景城",
+"deadline": "",
+"salary": "$202,000–$273,500/年（山景城）",
+"degree": "理学、项目管理或工商管理学士（必需）；计算机科学或其他技术教育（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104650554672": {
+"yoe": "10 年以上科技行业高风险商务拓展或战略合作经营经验",
+"summary": "负责与 OpenAI、Anthropic、Google、Microsoft、Apple 等领先 AI 与平台公司的战略合作，包括寻找、谈判与管理合作关系，以推动 Intuit 的业务增长与产品创新。 同时担任合同谈判的端到端负责人，协调内部高管并推动合作从签约到落地，并帮助建设与指导商务拓展团队。",
+"location": "美国加利福尼亚州山景城",
+"deadline": "",
+"salary": "$212,000–$287,000/年（山景城）",
+"degree": "商科、金融、经济或相关技术学科学士（必需）；MBA 或更高学位（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104659150032": {
+"yoe": "12 年以上艺术指导与平面设计经验",
+"summary": "领导 TurboTax 零售品牌创意团队 Spring 的零售营销、现场活动、大型开业及项目活动的视觉与创意工作，并亲自动手制作，统筹门店、广告与活动的视觉系统。 需建立既可规模化复制又具地方特色的创意框架，并与媒体、社交、代理商等合作伙伴协作，保持各场执行的创意质量。",
+"location": "美国加利福尼亚州奥克兰、美国加利福尼亚州旧金山",
+"deadline": "",
+"salary": "$220,500–$298,500/年（奥克兰；旧金山等地不同）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104688456624": {
+"yoe": "8 年以上数据科学或机器学习经验（若持博士学位则为 6 年以上）",
+"summary": "负责为内部风险与威胁运营设定 AI 与机器学习方向，主导从构思、研究到上线与监控的检测算法，数据来源包括 API 流量、LLM 提示、智能体调用及安全遥测等。 需与安全分析师、产品和工程团队合作，开发用于识别内部人员风险、异常访问与安全攻击的模型，并指导团队中的其他科学家。",
+"location": "美国加利福尼亚州圣地亚哥",
+"deadline": "",
+"salary": "$192,500–$260,000/年（圣地亚哥基本薪资）",
+"degree": "计算或统计类领域（如计算机科学、统计学、应用数学、运筹学）的理学硕士或博士，或同等经验（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104688456688": {
+"yoe": "10 年以上（业务合作伙伴、战略、运营或绩效咨询岗位）",
+"summary": "作为 CG 各业务线高级别负责人的核心业务合作伙伴，诊断能力问题并判断是否需要学习解决方案，同时决定工作优先级与范围。同时负责项目管理、治理标准与报告机制，衡量能力建设的业务成效。",
+"location": "美国加州圣迭戈",
+"deadline": "",
+"salary": "$184,000–$249,000/年",
+"degree": "MBA 或同等商科背景（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104701305312": {
+"yoe": "8 年以上（战略、业务运营、战略规划、管理咨询、企业发展或相关领域）",
+"summary": "作为高级个人贡献者，负责定义并分析 AI 驱动的新产品难题（如衡量智能体完成的工作），支持产品上线并给出路线图优先级建议。同时主持团队的业务评审与规划流程，并撰写面向高管与董事会的备忘录和演示材料。",
+"location": "美国加州山景城；美国加州圣迭戈；美国加州旧金山",
+"deadline": "",
+"salary": "$197,000–$266,000/年（美国其他地区不同）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:104701305328": {
+"yoe": "",
+"summary": "面向私募股权公司及其投资方开展商务拓展，推动其在选择 ERP 之前采用 Intuit Enterprise Suite，并将采用企业转化为推广者。同时牵头与投资方的合作谈判，并为外勤团队提供私募渠道的赋能培训。",
+"location": "美国纽约州纽约市；美国加州旧金山",
+"deadline": "",
+"salary": "$208,000–$281,500/年（纽约，其他地区不同）",
+"degree": "学士（商科、金融或相关专业）或同等经验（必需）",
 "lang_req": "",
 "nationality": "",
 "posting_lang": "英语",
@@ -150300,6 +152208,18 @@
 "posting_lang": "英语",
 "v": 2
 },
+"Intuit:93475632256": {
+"yoe": "10 年以上（战略与业务运营、产品战略、咨询或高增长科技公司运营岗位）",
+"summary": "负责 Lending 业务的运营节奏，包括 MBR、优先级评审、仪表盘和业绩洞察，并向高层清晰呈现业绩、风险与机会。同时制定 Lending 多年期战略，并与产品、风控、营销协作，解决漏斗阻碍、推动业务达成目标。",
+"location": "美国加州山景城；美国加州旧金山",
+"deadline": "",
+"salary": "$197,000–$266,000/年",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
 "Intuit:95852079168": {
 "yoe": "10 年以上产品管理经验",
 "summary": "该岗位负责为面向中型企业的产品（如 QuickBooks Online Advanced）制定并执行客户增长策略，统筹入门、激活和收入扩展等关键客户旅程的优先级与长短期路线图。核心工作还包括主导 A/B 测试与实验文化、借助数据分析和 AI 个性化能力提升激活率、使用率与留存，并协调产品、工程、数据科学与增长营销团队。",
@@ -150307,6 +152227,18 @@
 "deadline": "",
 "salary": "$243,000–$328,500/年（山景城基本薪资）",
 "degree": "学士，计算机科学、商科、工程或相关专业（必需）；更高学位（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:97197172656": {
+"yoe": "10 年以上",
+"summary": "该角色负责塑造 QuickBooks 新兴中端市场（EMM）业务的增长战略，包括定义理想客户画像、市场细分、GTM 策略选择及投资优先级判断。 同时需主导从假设、商业论证到落地和衡量的跨职能战略项目，构建智能体 AI 工作流以提升销售效率，并维护与财务对齐的项目计分卡。",
+"location": "Mountain View, California",
+"deadline": "",
+"salary": "$176,000–$238,000/年（Mountain View）",
+"degree": "商科、经济、金融或相关专业学士（必需）；MBA 为加分项",
 "lang_req": "",
 "nationality": "",
 "posting_lang": "英语",
@@ -150379,6 +152311,42 @@
 "deadline": "",
 "salary": "$207,000–$280,000/年",
 "degree": "学士（必需）或同等工作经验；MBA 强烈优先",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:99174450896": {
+"yoe": "产品（用户）研究 15 年以上，其中管理团队 5 年以上（需有领导经理或资深个人贡献者的经验）",
+"summary": "为 Credit Karma 的研究职能制定愿景与优先级，涵盖产品研究、市场研究及 Money 和个人理财业务的研究运营。领导高级研究员与经理团队，主要通过混合方法研究（定性与定量、品牌与细分追踪、实验合作）挖掘用户需求，并向高管层汇报洞察、推动 AI 工具在研究中的规范使用。",
+"location": "美国加利福尼亚州奥克兰；美国北卡罗来纳州夏洛特",
+"deadline": "",
+"salary": "$226,000–$305,500/年（奥克兰基本工资）",
+"degree": "",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:99560732928": {
+"yoe": "4 年以上行业经验（AI 科学、机器学习或相关领域）；硕士加 5 年行业经验，或博士加 3 年行业经验",
+"summary": "负责在消费者业务中应用 AI 科学，主导端到端的模型架构设计并带领 scrum 团队。与产品、工程和设计人员合作，将模型指标与业务目标对齐，并通过数据分析、A/B 测试和推荐系统等技术推动客户体验改进。",
+"location": "美国加利福尼亚州山景城",
+"deadline": "",
+"salary": "$209,500–$283,500/年（山景城基本工资）",
+"degree": "计算机科学、统计学、数学、经济学、运筹学或相关定量领域的学士、硕士或博士（必需）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
+},
+"Intuit:99726619616": {
+"yoe": "10 年以上相关业务经验，涵盖风险、财务、合规、审计等领域，且须在金融科技、支付处理、借贷或网络银行运营机构任职",
+"summary": "负责风险与控制的一线防线管理，对新产品和 AI 相关项目进行风险与控制评估、文档记录及有效性测试，并制定 AI 风险治理框架。同时开发控制监控仪表板和 AI/自动化工具，推动整改计划落实并协调治理流程的系统迁移。",
+"location": "Mountain View, California",
+"deadline": "",
+"salary": "$199,500–$270,000/年",
+"degree": "STEM、商科、金融、经济或相关专业学士（必需）；硕士（优先）",
 "lang_req": "",
 "nationality": "",
 "posting_lang": "英语",
