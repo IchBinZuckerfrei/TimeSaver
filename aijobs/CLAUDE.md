@@ -15,7 +15,7 @@ careers JSON API), plus the user's watch list (about 130 AI labs, AI startups an
 companies, most a few lines over a board adapter; Sakana AI, Dream Labs, Fundamental Research
 Labs and Ndea read their own server-rendered careers pages, doubleAI its site's JSON);
 FAR.AI, CAIS, Epoch AI and UK AISI (group 「AI 安全研究」) and Ember (its own careers page) and ClimateWorks (Workable), group 「能源与气候」, moved from
-国际组织 on 2026-12-31 (user's request); so did GovAI and Apollo Research (「AI 安全研究」), RMI, CPI and ISA (「能源与气候」), Gavi, Global
+国际组织 on 2026-12-31 (user's request); so did GovAI and Apollo Research (「AI 安全研究」), Bridgespan (「智库」, its Taleo Business Edition board), RMI, CPI and ISA (「能源与气候」), Gavi, Global
 Fund and GPE (「国际发展与全球卫生」), and the new Rockefeller Foundation and Urban Institute modules, later that day;
 METR (user's request, 2026-12-24; group 「AI 安全研究」 in `GROUPS`) was on both tabs until 2026-12-31, now only here;
 The user's list of 2026-12-31 (「这些都放在private」: tech, finance, education consulting, foundations, think tanks,
@@ -158,6 +158,15 @@ Logistics desk jobs (「Logistics Services Specialist (12-month Contract) 不要
 logistics / shipping / fulfilment / inventory / transportation title at specialist / associate / coordinator level
 (parts rooms, shipping and receiving, delivery exceptions, 3PL follow-up, yard moves) without `roles.LOGISTICS_KEEP`
 (managers, planners, analysts, partnership, business development, training, cost, allocation, systems).
+Later the same day the logistics rule grew to analysts and planners (Last Mile / Returns Coordinator, Network
+Optimization Analyst, Last Mile S&OP Specialist: S&OP, demand / inventory planning, network optimisation; managers, compute
+capacity planners stay); data-centre operations crews' managers and field engineers go (`roles.DC_OPS`: operations /
+facilities / infrastructure-delivery / technician managers on any shift, DCO field engineers; DC programme, construction,
+security, acquisition, capacity roles stay), and so do emergency-response desks (`roles.EMERGENCY_OPS`). Very small
+startups go (「还在a轮的创业公司不要，或者seed轮的」, 「主要是筛掉超小公司」, 「没有明确确认种子轮就不卡」): `roles.EARLY_STAGE`, companies
+whose latest round is a confirmed seed or Series A under $100M (checked 2026-12-31 by web search, round and date noted;
+mega seeds, unconfirmed rounds and self-funded companies stay); `select()` returns [] for them. Re-check when a company
+on it raises again.
 Hourly pay goes too (「private小时薪水的不要」, same day; `run.hourly` in `run.excluded` → "hourly"): the first pay unit
 the `salary` names is per hour; an annual figure first with an hourly note after it stays.
 Generalist sales go too (「纯纯generalist销售不要，垂直领域的可以」, same day; `roles.generalist_sales` in `run.excluded` →

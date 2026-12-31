@@ -370,21 +370,59 @@ RECRUIT_NOT = re.compile(r"团队|培养|培训|商家|达人|创作者|主播|�
                          r"系统|工具|平台|产品|项目")
 
 
-# Logistics desk jobs (the user's rule of 2026-12-31, 「Logistics Services Specialist (12-month Contract) 不要」, judged by
-# function): specialists / associates / coordinators who run day-to-day logistics: spare-parts rooms, shipping and
-# receiving, inventory counts, transport and delivery exceptions, 3PL follow-up, yard moves. Managers, planners,
-# analysts and logistics partnership, business-development, training, cost, allocation and systems roles stay.
+# Logistics and supply-chain staff below manager level (the user's rules of 2026-12-31, judged by function:
+# 「Logistics Services Specialist (12-month Contract) 不要」, then Last Mile / Returns Coordinator, Network Optimization
+# Analyst, Last Mile S&OP Specialist): specialists, associates, coordinators, analysts and planners who run or plan
+# day-to-day logistics: spare-parts rooms, shipping and receiving, inventory, transport and delivery exceptions, 3PL
+# follow-up, yard moves, network optimisation, S&OP and demand planning. Managers, programme managers, engineers,
+# scientists and logistics partnership, business-development, training, regulatory and systems roles stay, and so
+# do compute / data-centre capacity planners (no logistics word).
 LOGISTICS_WORD = re.compile(r"(?i)\b(logistics?|shipping|freight|fulfil+ment|warehouse|inventory|spare parts?|parts|"
-                            r"materials?|transportation|receiving|dispatch|RMA)\b|物流|仓储|仓库|配送|备件")
+                            r"materials?|transportation|receiving|dispatch|RMA|supply chain|last[\s-]mile|returns|"
+                            r"network (optimi[sz]ation|planning)|S&OP|demand plann\w*|supply[\s/]*demand)\b|"
+                            r"物流|仓储|仓库|配送|备件|供应链")
 LOGISTICS_LEVEL = re.compile(r"(?i)\b(specialist|associate|coordinator|assistant|clerk|technician|agent|administrator|"
-                             r"representative|operator|controller)\b|专员|助理|管理员")
-LOGISTICS_KEEP = re.compile(r"(?i)manager|planner|program|engineer|analyst|scientist|architect|director|head|strateg|"
+                             r"representative|operator|controller|analyst|planner)\b|专员|助理|管理员|分析师")
+LOGISTICS_KEEP = re.compile(r"(?i)manager|program|engineer|scientist|architect|director|head|strateg|"
                             r"product|sales|account|business develop|solutions|consultant|lead\b|counsel|leiter|"
-                            r"partnership|learning|training|optimi[sz]ation|cost|configuration|allocation|balancing|经理|主管")
+                            r"partnership|learning|training|configuration|regulatory|communications|经理|主管")
 
 
 def logistics_desk(title: str) -> bool:
     return bool(LOGISTICS_WORD.search(title) and LOGISTICS_LEVEL.search(title) and not LOGISTICS_KEEP.search(title))
+
+
+# Data-centre operations crews' managers and field engineers (the user's rules of 2026-12-31: 「不要 Data Center Operations
+# Field Engineer」, 「不要 Overnight Data Center Operations Manager」, 「不要 Data Center Operations Manager - Swing Shift」,
+# judged by function): managers of the on-site operations, facilities, infrastructure-delivery and technician crews (day,
+# night or swing shift) and field engineers who install and repair servers on site. Data-centre programme / project,
+# construction, security, acquisition, forecasting, capacity and community roles stay.
+DC_OPS = re.compile(r"(?i)^(?:(?:senior|sr\.?|regional|overnight)\s+)*data cent(?:er|re)\s+(?:operations\s+|ops\s+|nights?\s+|"
+                    r"area\s+|facilit(?:y|ies)\s+(?:operations\s+)?|infrastructure delivery\s+|(?:critical environment\s+|"
+                    r"inventory & asset\s+)?technician\s+|engineering facility\s+)?manager\b|"
+                    r"data cent(?:er|re) operations field engineer")
+# Emergency-escalation response desks (the user's rule of 2026-12-31: 「不要 TikTok Shop - Emergency Response Management
+# Operations Manager」): e-commerce and trust-and-safety emergency response; crisis-management and security incident
+# response roles stay.
+EMERGENCY_OPS = re.compile(r"(?i)\bemergency response\b|应急响应")
+
+# Very small startups (the user's rule of 2026-12-31: 「还在a轮的创业公司不要，或者seed轮的」, 「主要是筛掉超小公司」,
+# 「没有明确确认种子轮就不卡,可以宽松一些」): companies whose latest round, as an announcement or a news report confirms,
+# is a seed or Series A under $100M. Mega seeds / A rounds (Thinking Machines, AMI Labs, Humans&, Hark …), rounds
+# whose name or close is unconfirmed (AfterQuery, OpenArt, Engram, Isara, Cartesia, Ndea, AGI Inc, Baba) and
+# self-funded companies (Midjourney, Surge AI) stay. Checked 2026-12-31; a company that raises a Series B or a round
+# of $100M+ comes off this list.
+EARLY_STAGE = {
+    "Adaption Labs": "种子轮 $50M（2026-02）", "Dream Labs": "种子轮 $90M（2026-10）",
+    "Edison Scientific": "种子轮 $70M（2025-12）", "Elorian": "种子轮 $55M（2026-04）",
+    "Fundamental Research Labs": "A 轮 $33M（2025-08）", "Inception Labs": "种子轮 $50M（2025-11）",
+    "Inherent": "种子轮 $50M（2026-05）", "Physical Superintelligence": "种子轮 $58M（2026-09）",
+    "Poetiq": "种子轮 $45.8M（2026-01）", "Radical Numerics": "种子轮 $50M（2026-06）",
+    "Subquadratic": "种子轮 $29M（2026-05）", "Veeda AI": "种子轮约 $90M（2026-08）",
+    "Taste Labs": "种子轮 $18.5M（2026-06）", "Typesafe": "种子轮 $40M（2026-09）",
+    "Gray Swan AI": "A 轮 $40M（2026-05）", "Peec AI": "A 轮 $21M（2025-11）", "Aaru": "A 轮 $50–80M（2025-12）",
+    "Tessera Labs": "A 轮 $60M（2026-05）", "LatchBio": "A 轮 $28M（2022-06）", "Retell AI": "种子轮 $4.6M（2024-08）",
+}
 
 
 def recruit_by_jd(j: dict) -> bool:
@@ -749,6 +787,8 @@ def regions(location: str) -> list:
 
 
 def select(org: str, jobs: list) -> list:
+    if org in EARLY_STAGE:
+        return []  # very small startups (seed / Series A under $100M; user's rule of 2026-12-31)
     out = []
     for j in jobs:
         kind = j["title"] + " " + j.get("grade", "")
@@ -761,7 +801,7 @@ def select(org: str, jobs: list) -> list:
                 or MEDICAL.search(j["title"]) or PURE_FIN.search(j["title"]) and not FIN_KEEP.search(j["title"]) \
                 or LAW_TITLE.search(j["title"]) or PURE_LEGAL.search(j["title"]) and not LEGAL_KEEP.search(j["title"]) \
                 or NAMED.search(j["title"]) or PHYSICAL.search(j["title"]) or DC_TECH.search(j["title"]) \
-                or logistics_desk(j["title"]) \
+                or logistics_desk(j["title"]) or DC_OPS.search(j["title"]) or EMERGENCY_OPS.search(j["title"]) \
                 or floor_manager(org, j) or store_staff(org, j) \
                 or EHS.search(j["title"]) and not COUNSEL.search(j["title"]):
             # EOIs / talent pools (also for boards without roles()); postdocs; cleared roles; pharmacists; named roles; manual labour; data-centre technicians; Amazon floor / site operations managers; store staff
