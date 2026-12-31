@@ -2,7 +2,7 @@
 career sites answer scripts with a bot challenge: IFAD and UNFCCC fall back to it, AfDB reads only it (the
 user's wish of 2026-12-28 to try another way). UNjobnet's robots.txt allows crawlers outside /jd/,
 /salaryscale/ and /go/ (checked 2026-12-28). Its /organizations/<slug>/jobs page lists every open posting
-of the organization; each posting page carries schema.org JobPosting JSON-LD (title, posted date, closing
+of the organization, 9 a page (?page=N); each posting page carries schema.org JobPosting JSON-LD (title, posted date, closing
 instant, duty station, the full description) and the grade as a pill. Links go to UNjobnet's posting page,
 whose Apply button leads to the organization's own.
 """
@@ -55,21 +55,35 @@ def _posting(org: str, url: str, html: str, tz: str, standing) -> dict:
     return j
 
 
+def _links(slug: str) -> list:
+    """Posting links of /organizations/<slug>/jobs, which lists 9 a page (?page=2, ...)."""
+    links, page, total = [], 1, None
+    while True:
+        r = session.get(f"{BASE}/organizations/{slug}/jobs", params={"page": page}, timeout=TIMEOUT)
+        r.raise_for_status()
+        soup = BeautifulSoup(r.text, "lxml")
+        if total is None:
+            m = re.search(r"(\d+) open positions? at", soup.get_text(" "))
+            if m is None:
+                raise RuntimeError(f"UNjobnet: no job count on the {slug} page")
+            total = int(m.group(1))
+        before = len(links)
+        for a in soup.find_all("a", href=True):
+            if re.match(r"/jobs/detail/[\w-]*-\d+$", a["href"]) and a["href"] not in links:
+                links.append(a["href"])
+        if len(links) >= total or len(links) == before or page >= 50:
+            break
+        page += 1
+        time.sleep(PAUSE)
+    if len(links) != total:
+        raise RuntimeError(f"UNjobnet: {slug} page says {total} open positions, {len(links)} parsed")
+    return links
+
+
 def fetch(org: str, slug: str, tz: str, standing=None) -> list:
     """slug: the organization's name in UNjobnet's URLs (e.g. "IFAD"); tz: the zone of its closing dates;
     standing: a regex for titles that are standing calls (rosters) rather than vacancies."""
-    r = session.get(f"{BASE}/organizations/{slug}/jobs", timeout=TIMEOUT)
-    r.raise_for_status()
-    soup = BeautifulSoup(r.text, "lxml")
-    links = []
-    for a in soup.find_all("a", href=True):
-        if re.match(r"/jobs/detail/[\w-]*-\d+$", a["href"]) and a["href"] not in links:
-            links.append(a["href"])
-    m = re.search(r"(\d+) open positions? at", soup.get_text(" "))
-    if m is None:
-        raise RuntimeError(f"UNjobnet: no job count on the {slug} page")
-    if int(m.group(1)) != len(links):
-        raise RuntimeError(f"UNjobnet: {slug} page says {m.group(1)} open positions, {len(links)} parsed")
+    links = _links(slug)
     out = []
     for href in links:
         time.sleep(PAUSE)
