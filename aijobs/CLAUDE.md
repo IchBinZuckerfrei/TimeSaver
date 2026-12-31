@@ -18,6 +18,27 @@ FAR.AI, CAIS, Epoch AI and UK AISI (group 「AI 安全研究」) and Ember (its 
 国际组织 on 2026-12-31 (user's request); so did GovAI (「AI 安全研究」), RMI, CPI and ISA (「能源与气候」), Gavi, Global
 Fund and GPE (「国际发展与全球卫生」), and the new Rockefeller Foundation and Urban Institute modules, later that day;
 METR (user's request, 2026-12-24; group 「AI 安全研究」 in `GROUPS`) was on both tabs until 2026-12-31, now only here;
+The user's list of 2026-12-31 (「这些都放在private」: tech, finance, education consulting, foundations, think tanks,
+research institutes, international development, university research centres, job boards) added, each a module
+(new ATS adapters in `aijobs/boards_{b,c,d,e,g,h,i}.py`: Oracle Recruiting Cloud lists, Eightfold, Goldman's GraphQL,
+JazzHR, BambooHR, UKG Ready, ADP Workforce Now, Paylocity, Recruitee, ClearCompany, …): Adobe, Salesforce, NVIDIA (Workday
+now answers), IBM (list API only: its posting pages answer scripts with an empty 202, so the JD is the list's
+~300-character snippet), Intuit, Snowflake, Palantir, Pinterest, Dropbox, Duolingo, Neuralink, Uber, Lyft, DoorDash,
+WeRide (Lever only; its China hiring is a Moka JS app), Goldman Sachs, JPMorgan Chase (Chase bank-branch staff left out as
+store staff, `roles.CHASE_BRANCH`), Robinhood, PayPal, Coinbase; the education consultancies, foundations, think tanks and
+development organizations in `GROUPS` (「教育咨询与教育机构」, 「慈善基金会」, 「智库」, 「国际发展与全球卫生」, 「能源与气候」,
+「招聘平台」: Higher Ed Policy is Hiring and the PIE Network board, whose `unit` is the employer). Many small orgs list no
+openings now; their modules return [] while the page says so and raise if the layout they rely on goes. Not readable
+by a script (checked 2026-12-31): Meta, Bloomberg (PerimeterX), eBay and BCG (CloudFront blocks), McKinsey (resets),
+LinkedIn (openings only on linkedin.com), Aspen Institute, CAP, CBPP, The Century Foundation, EPI, Gates Foundation, Open
+Society Foundations (Workday challenge), Charles Koch Foundation, Lumina, Cato, The Hunt Institute, Climatebase, WorkMonger's TrulyHired,
+ifo, NewGlobe (challenges or 403); SAFE (widget needs an API key), American Councils (Paycom JS portal); iCIMS hosts
+(AEI, Brookings, Pew, NRDC, EducationCounsel's Nelson Mullins board) don't resolve from this Mac's DNS; Smith Richardson
+and ERS's own site time out (ERS read from its JazzHR board). No own listing: Policy Academies, NewSchools, Grantmakers for
+Education, Innovation Ohio, Kitamba, Strata9; Education Cannot Wait posts on UNICEF's site (国际组织 tab). Held back for
+the user: the Whiteboard Advisors job board (3,600 postings of 326 employers, mostly not policy; read through its own
+front-end API with the page's CSRF token). New postings wait for Claude extras like any other (`details.MAX_PER_RUN`),
+smaller backlogs first.
 `python3 -m aijobs.run openai apple` tests modules without writing files. Every company keeps all
 its postings (minus the rules below): the watch list since 2026-12-22 and big tech
 (`roles.BIG_TECH`) since 2026-12-27 (user's rules; before that big tech kept only postings naming

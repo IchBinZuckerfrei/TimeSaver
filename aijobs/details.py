@@ -20,6 +20,7 @@ the source module's describe(job), else the posting page. Claude is reached thro
 """
 import json
 import re
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -164,7 +165,11 @@ def update(jobs: list, describers: dict, prune: bool = True) -> dict:
     prune: drop the cache entries of jobs not given (closed postings); False for a partial run
     (scraper.retry), which gives only some."""
     cache = load()
-    todo = [j for j in jobs if needs(j, cache.get(j["id"], {}))][:MAX_PER_RUN]
+    pending = [j for j in jobs if needs(j, cache.get(j["id"], {}))]
+    # smaller backlogs first (2026-12-31): a company that brings thousands of new postings (JPMorgan, IBM)
+    # doesn't hold up the handful of a foundation or think tank added the same day
+    size = Counter(j["org"] for j in pending)
+    todo = sorted(pending, key=lambda j: size[j["org"]])[:MAX_PER_RUN]
     if todo and llm.available() and not llm.stopped():
         def fetch(j):
             try:

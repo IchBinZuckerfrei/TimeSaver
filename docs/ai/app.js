@@ -15,6 +15,14 @@ const ORG_ZH = {
   "ISA": "ISA（国际太阳能联盟）", "Gavi": "Gavi（全球疫苗免疫联盟）",
   "Global Fund": "Global Fund（全球抗击艾滋病、结核病和疟疾基金）", "GPE": "GPE（全球教育伙伴关系）",
   "Rockefeller Foundation": "洛克菲勒基金会", "Urban Institute": "Urban Institute（城市研究所）",
+  "NVIDIA": "英伟达", "IBM": "IBM", "Goldman Sachs": "高盛", "JPMorgan Chase": "摩根大通（不含 Chase 支行柜台岗）",
+  "PCG": "PCG（Public Consulting Group）", "ERS": "ERS（Education Resource Strategies）",
+  "HESA": "HESA（Higher Education Strategy Associates）", "NCEE": "NCEE（全国教育与经济中心）",
+  "JFF": "JFF（Jobs for the Future）", "Guild": "Guild（Guild Education）", "IPA": "IPA（Innovations for Poverty Action）",
+  "3ie": "3ie（国际影响评估倡议）", "IRC": "IRC（国际救援委员会）", "Save the Children": "救助儿童会（Save the Children）",
+  "PPI": "PPI（Progressive Policy Institute）", "ITHAKA": "ITHAKA（含 Ithaka S+R）", "Ford Foundation": "福特基金会",
+  "Hewlett Foundation": "休利特基金会", "Chan Zuckerberg Initiative": "陈-扎克伯格倡议（CZI）",
+  "Higher Ed Policy Jobs": "Higher Ed Policy is Hiring（招聘板）", "PIE Network": "PIE Network（招聘板）",
   "Subquadratic": "Subquadratic（SubQ）", "Tripo AI": "Tripo AI（VAST）",
 };
 const GROUPS = [
@@ -43,16 +51,29 @@ const GROUPS = [
     "Typesafe", "Unconventional AI", "Wispr Flow"
   ]],
   ["AI 安全研究", ["METR", "FAR.AI", "CAIS", "Epoch AI", "UK AISI", "GovAI"]],
-  ["能源与气候", ["Ember", "ClimateWorks", "RMI", "CPI", "ISA"]],
-  ["国际发展与全球卫生", ["Gavi", "Global Fund", "GPE"]],
-  ["慈善基金会", ["Rockefeller Foundation"]],
+  ["能源与气候", ["Ember", "ClimateWorks", "RMI", "CPI", "ISA", "Energy for Growth Hub", "Sequoia Climate Foundation",
+    "One Tree Planted"]],
+  ["国际发展与全球卫生", ["Gavi", "Global Fund", "GPE", "IPA", "J-PAL", "3ie", "IRC", "Save the Children", "EdTech Hub"]],
+  ["慈善基金会", ["Rockefeller Foundation", "Chan Zuckerberg Initiative", "Ford Foundation", "Hewlett Foundation",
+    "Arnold Ventures", "Schusterman Family Philanthropies", "Spencer Foundation", "Overdeck Family Foundation",
+    "Wallace Foundation", "Russell Sage Foundation", "Walton Family Foundation", "William T. Grant Foundation"]],
   ["教育研究与政策", ["Urban Institute"]],
+  ["智库", ["Third Way", "ITHAKA", "Manhattan Institute", "New America", "Niskanen Center", "ExcelinEd", "PPI",
+    "Rennie Center", "Fordham Institute", "D.C. Policy Center", "California Competes"]],
+  ["教育咨询与教育机构", ["Bellwether", "College Board", "Education Analytics", "Education First", "ERS",
+    "Education Strategy Group", "Eduventures", "District Management Group", "HESA", "K12 Coalition", "NCEE",
+    "OMNI Institute", "Project Evident", "PCG", "Public Impact", "Curriculum Associates", "EdTrust", "JFF", "Guild"]],
+  ["招聘平台", ["Higher Ed Policy Jobs", "PIE Network"]],
+  ["金融 / FinTech", ["Goldman Sachs", "JPMorgan Chase", "Robinhood", "PayPal", "Coinbase"]],
+  ["出行 / 本地生活", ["Uber", "Lyft", "DoorDash", "WeRide"]],
   ["科技大厂", ["Google", "Microsoft", "Amazon", "Apple", "ByteDance", "TikTok", "Tencent"]],
   ["其他科技公司", [
     "Anduril", "Applied Intuition", "Baba", "Canva", "ClickHouse", "Crusoe", "Databricks", "Deel",
     "Discord", "Erebor", "Fluidstack", "LatchBio", "Merge Labs", "NewLimit", "Notion", "Nscale",
     "Panthalassa", "Ramp", "Ripple", "Rippling", "Rystad Energy", "Stripe", "Superhuman",
-    "TensorWave", "VAST Data", "Verda", "Waymo"
+    "TensorWave", "VAST Data", "Verda", "Waymo",
+    "Adobe", "Salesforce", "NVIDIA", "IBM", "Intuit", "Snowflake", "Palantir", "Pinterest", "Dropbox", "Duolingo",
+    "Neuralink"
   ]],
 ];
 // tracks are assigned by scraper/roles.py; software-engineering titles are not in the data at all
