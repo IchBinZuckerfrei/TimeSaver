@@ -132,7 +132,7 @@ UNDP_NB1 = re.compile(r"(?i)^\s*NB-?\s*1\s*$")  # UNDP's NB-1 band (drivers, tra
 # The user's rules of 2026-12-27: no UN P4, P5, D1 or D2 posts; nothing that requires a
 # language other than English, Chinese, French or German; nothing that requires MAX_YOE+ years of experience.
 UN_LEVEL = re.compile(r"(?i)(?<![A-Z0-9])([PD])\s*-?\s*(\d)(?!\d)")  # P-4, P4, ISA-P4, D-2 ...
-DROP_LEVELS = {"P4", "P5", "D1", "D2"}
+DROP_LEVELS = {"P3", "P4", "P5", "P6", "D1", "D2"}  # P3 since 2026-12-31 (user: 「un的p3也不要把」); P6 (WHO) sits above P5
 # above D2: Assistant / Under-Secretary-General (WFP's Assistant Executive Directors are ASG)
 TOP_LEVEL = re.compile(r"(?i)^\s*(ASG|USG)\s*$|\b(assistant|under)[- ]secretary[- ]general\b")
 OWN_P_SCALE = {"IsDB"}  # not UN; its P grades are its own scale
