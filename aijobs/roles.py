@@ -118,7 +118,7 @@ SUPPORT = re.compile(
     r"global mobility (lead|manager|partner|specialist)|immigration (specialist|partner|manager|lead)|"
     r"accounting|accountant|accounts (payable|receivable)|tax|treasury|"
     r"controller\w*|audit|FP&A|procurement|sourcing lead|order[- ]to[- ]cash|"
-    r"revenue (accounting|operations)|facilities|workplace|real estate|office manager|"
+    r"revenue (accounting|operations)|facilities|workplace|real estate|realty|office manager|"
     r"executive assistant|administrative|receptionist|construction|electrician|"
     r"technician|IT (support|operations|systems|service)|help ?desk|"
     r"paralegal|legal operations|corporate development|deal desk|"

@@ -38,7 +38,7 @@
     ai: [
       ["岗位类型", [
         ["工程师岗", "所有工程师 / 架构师 / 开发岗：软件、机器学习 / 算法、研究工程师、应用 AI 工程师、数据工程师、工程经理、只写「Member of Technical Staff」的；中文的研发、算法工程师、算法专家、算法研究员。面向客户的保留：解决方案工程师 / 架构师、FDE、AWS 专业服务（ProServe）架构师和顾问、客户技术经理、法律工程师（Legal Engineer）、产品营销工程师；工程项目经理（Engineering Project / Program Manager）也保留"],
-        ["职能支持岗", "财务、会计、税务、审计、HR、招聘、薪酬福利、培训发展、员工关系、采购、行政 / 助理、前台、IT 支持 / 运维、办公场地与房地产、职场健康安全（EHS / WHS / HSE，如 EHS Specialist、Health & Safety Manager、德语 Arbeitssicherheit；做这方面的律师保留）、施工、电工、技术员、法务助理、法务运营、企业发展 / 交易等，以及 Finance / People / Workplace / IT 部门的岗位。科学家、研究员做这些领域的保留；数据中心、供应链 / 物流、投资者关系保留（但其中的采购、财务岗不保留；数据中心现场技术员、体力岗见下）"],
+        ["职能支持岗", "财务、会计、税务、审计、HR、招聘、薪酬福利、培训发展、员工关系、采购、行政 / 助理、前台、IT 支持 / 运维、办公场地与房地产（含 Amazon Global Realty 的资产经理等）、职场健康安全（EHS / WHS / HSE，如 EHS Specialist、Health & Safety Manager、德语 Arbeitssicherheit；做这方面的律师保留）、施工、电工、技术员、法务助理、法务运营、企业发展 / 交易等，以及 Finance / People / Workplace / IT 部门的岗位。科学家、研究员做这些领域的保留；数据中心、供应链 / 物流、投资者关系保留（但其中的采购、财务岗不保留；数据中心现场技术员、体力岗见下）"],
         ["硬件岗", "芯片、硬件、固件、电路、光学、机械、电气、热设计、制造、封装、验证等，以及 Hardware 部门的岗位；面向制造业客户的销售、解决方案、市场岗保留"],
         ["药剂师", "Pharmacist，含 Pharmacist in Charge"],
         ["点名不要的岗位", "Shipping Specialist（发货专员）、Shipping and Freight Coordinator（发货与货运协调员）、Shipping & Receiving（收发货岗，如 Anduril）、HelpLine（Apple IS&T 内部 IT 热线，如 HelpLine Supervisor）、光纤网络建设岗（Fiber Deployment、Global Connectivity Infrastructure 等）、报关清关专员（Customs Brokerage Specialist、Customs Specialist）、受限方筛查专员（Amazon 的 Sanctions Risk Specialist / Risk Specialist - Chinese, Denied Party Screening）、Amazon 仓库的防损安保专员（Security and Loss Prevention Specialist / Expert，德语 Spezialist Sicherheit und Verlustprävention；防损经理保留）、Amazon 大件物流（AMXL）仓库的 Area Manager（含 XLDS / XLFC 站点）"],

@@ -50,7 +50,7 @@ architects, delivery consultants; Engineering Project / Program Managers stay as
 2026-12-27 research, ML and applied-AI engineers go too;
 "Member of Technical Staff, Post-Training" is judged by its specialty like "Post-Training
 Engineer", `roles.as_engineer()`, and a bare "Member of Technical Staff" is engineering),
-corporate support functions (finance, HR and people teams, recruiting, …) and hardware (manufacturing
+corporate support functions (finance, HR and people teams, recruiting, real estate incl. Amazon's Global Realty, …) and hardware (manufacturing
 as the customers' industry in a sales / solutions / marketing title is not hardware).
 User's rules: machine-learning and algorithm engineers (2026-12-23, `roles.ML_ENGINEER`), then
 算法专家, 算法研究员 (`roles.ZH_ML_ENGINEER`, checked before the other-role names), research engineers
