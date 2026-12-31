@@ -10,7 +10,7 @@
     un: [
       ["岗位类型", [
         ["司机、保安等体力岗", "含木工、杂工、清洁、厨师、水管工、电工、焊工、机修工、园丁、仓库搬运等"],
-        ["部分实习", "联合国 DESA（经社部）、UNESCO、UNDP、UNFPA、CTBTO（全面禁核试条约组织）、WRI（世界资源研究所）的实习；工作地在北京的实习（含西语 Pasante、法语 Stagiaire 等写法）"],
+        ["部分实习", "联合国 DESA（经社部）、UNESCO、UNDP、UNFPA、CTBTO（全面禁核试条约组织）、WRI（世界资源研究所）、GIZ（德国国际合作机构，含法律见习 Referendar 和职业学徒 Ausbildung）的实习；工作地在北京的实习（含西语 Pasante、法语 Stagiaire 等写法）"],
         ["单纯做人力资源的岗位", "HR 官员 / 助理 / 经理 / 实习（Human Resources、HR）、People and Culture、人才发展与招聘（Talent Development、Recruiter）、薪酬福利、HR 数据分析、员工敬业度项目（如 WIPO Culture and Engagement Fellowship）；同时兼管行政、财务、采购、项目或后勤的综合岗保留"],
         ["单纯做采购的岗位", "标题只写采购（Procurement、Purchasing、Sourcing、Buyer、Contract Officer、Tender、采购 / 招标等），不带行政、财务、人力、物流 / 供应链、项目、运营、法务、审计、赠款、工程等其他职能的；如 Procurement Officer、Procurement Assistant、Intern-Procurement。混合岗（如 Finance, Administration and Procurement Assistant）保留"],
         ["单纯管预算的岗位", "Budget Officer / Associate Budget Officer、Budget Control Associate、以预算监控为职能的财务助理（如 Finance Associate (Budget Monitoring and Reporting)）等；标题同时带项目官员、赠款、数据、能力建设、行政、采购、人力、审计的混合岗保留"],
