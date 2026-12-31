@@ -41,7 +41,7 @@ DESA = re.compile(r"(?i)\beconomic and social affairs\b|\bDESA\b")
 INTERN = re.compile(r"(?i)\bintern(ship)?s?\b|\b(praktik(um|ant\w*)|pasant[ea]s?|pasant[ií]a|becari[oa]s?|stagiaire|"
                     r"est[aá]gio|estagi[aá]ri[oa]|tirocinio|stagista)\b|インターン|实习")
 BEIJING = re.compile(r"(?i)\bBeijing\b|北京")  # no internships based there (the user's rule of 2026-12-28)
-NO_INTERNS = {"UNESCO", "UNDP", "CTBTO", "UNFPA"}  # organizations whose internships the user doesn't want (2026-12-28)
+NO_INTERNS = {"UNESCO", "UNDP", "CTBTO", "UNFPA", "WRI"}  # organizations whose internships the user doesn't want (2026-12-28; WRI 2026-12-31)
 UNDP_NB1 = re.compile(r"(?i)^\s*NB-?\s*1\s*$")  # UNDP's NB-1 band (drivers, transport support): the user's rule
 # The user's rules of 2026-12-27: no UN P4, P5, D1 or D2 posts; nothing that requires a
 # language other than English, Chinese, French or German; nothing that requires MAX_YOE+ years of experience.
