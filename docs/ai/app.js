@@ -243,13 +243,23 @@ const filtersActive = () => !!(query() || state.kind !== "all" || state.track !=
   yoeSel() !== "all" ||
   state.orgs.size || state.quick);
 
+// The number on each organization chip: jobs listed if that organization were picked, with every other
+// filter applied (hide closed, type, quick filter, search; marked jobs are off the main list), so a chip's
+// number matches what clicking it shows.
+function orgCounts(rows) {
+  if (!$("groups")) return;
+  const n = {};
+  rows.forEach(j => n[j.org] = (n[j.org] || 0) + 1);
+  $("groups").querySelectorAll(".chip").forEach(c => c.querySelector(".n").textContent = n[c.dataset.org] || 0);
+}
+
 // keep: re-render at least as many rows as are on screen now (after marking a job deep in the list)
 function render(keep) {
   state.starred = stars.all();
   const q = query();
   const now = Date.now();
   const openOnly = $("open")?.checked;
-  let rows = source().filter(j =>
+  const base = source().filter(j =>
     (!openOnly || isOpen(j, now)) &&
     (state.quick !== "new" || isNew(j)) &&
     (state.quick !== "starred" || state.starred[j.id]) &&
@@ -259,9 +269,10 @@ function render(keep) {
     (state.track === "all" || j.track === state.track) &&
     (region() === "all" || (j.regions || ["other"]).includes(region())) &&
     yoeOk(j) &&
-    (state.orgs.size === 0 || state.orgs.has(j.org)) &&
     (!q || [j.title, j.title_zh, j.location, j.grade, j.unit, j.org, ORG_ZH[j.org], TRACK_ZH[j.track], j.summary,
       j.yoe, j.degree, j.salary].join(" ").toLowerCase().includes(q)));
+  orgCounts(base);
+  const rows = state.orgs.size ? base.filter(j => state.orgs.has(j.org)) : base;
 
   const sort = $("sort")?.value || "marked";
   if (sort === "deadline") rows.sort((a, b) => (closesAt(a) ?? Infinity) - (closesAt(b) ?? Infinity));
