@@ -10,12 +10,13 @@
     un: [
       ["岗位类型", [
         ["司机、保安等体力岗", "含木工、杂工、清洁、厨师、水管工、电工、焊工、机修工、园丁、仓库搬运等"],
-        ["部分实习", "联合国 DESA（经社部）、UNESCO、UNDP、UNFPA、CTBTO（全面禁核试条约组织）、WRI（世界资源研究所）、GIZ（德国国际合作机构，含法律见习 Referendar 和职业学徒 Ausbildung）、UNFCCC（联合国气候变化框架公约秘书处）的实习；工作地在北京的实习（含西语 Pasante、法语 Stagiaire 等写法）"],
+        ["部分实习", "联合国 DESA（经社部）、UNESCO、UNDP、UNFPA、CTBTO（全面禁核试条约组织）、WRI（世界资源研究所）、GIZ（德国国际合作机构，含法律见习 Referendar 和职业学徒 Ausbildung）、UNFCCC（联合国气候变化框架公约秘书处）、WFP（世界粮食计划署）的实习；工作地在北京的实习（含西语 Pasante、法语 Stagiaire 等写法）"],
         ["单纯做人力资源的岗位", "HR 官员 / 助理 / 经理 / 实习（Human Resources、HR）、People and Culture、人才发展与招聘（Talent Development、Recruiter）、薪酬福利、HR 数据分析、员工敬业度项目（如 WIPO Culture and Engagement Fellowship）；同时兼管行政、财务、采购、项目或后勤的综合岗保留"],
         ["单纯做采购的岗位", "标题只写采购（Procurement、Purchasing、Sourcing、Buyer、Contract Officer、Tender、采购 / 招标等），不带行政、财务、人力、物流 / 供应链、项目、运营、法务、审计、赠款、工程等其他职能的；如 Procurement Officer、Procurement Assistant、Intern-Procurement。混合岗（如 Finance, Administration and Procurement Assistant）保留"],
         ["单纯管预算的岗位", "Budget Officer / Associate Budget Officer、Budget Control Associate、以预算监控为职能的财务助理（如 Finance Associate (Budget Monitoring and Reporting)）等；标题同时带项目官员、赠款、数据、能力建设、行政、采购、人力、审计的混合岗保留"],
         ["单纯做办公室杂务的岗位", "Office Assistant、Administrative Assistant / Associate、Team Assistant、Executive / Personal Assistant、Receptionist、General Services、Registry / Mail Clerk、Workplace and Accessibility Assistant、行政支持储备库等；标题同时带财务、预算、采购、项目 / 规划、人力、物流、研究、传播、数据、IT、法务、赠款的混合岗保留，管行政的 Administrative Officer 保留"],
-        ["单纯做日常行政的岗位", "标题写 Administration / Administrative / Admin / 行政 而不带财务 / 会计、项目 / 规划、物流、研究、传播、数据、IT / 系统、法务、赠款的岗位，如 Administration Associate、INTERN - ADMINISTRATION、PSP Assistant (Admin)、HR 行政实习；Finance and Administration Officer、CRM / 应用系统管理员、Programme Administrator 保留。行政与人力 / 采购 / 预算的组合也去掉"],
+        ["单纯做财务的岗位", "标题只写财务 / 会计 / 资金（Treasury）/ 薪资 / 付款的岗位，如 Finance Assistant / Associate / Officer、Accountant、Accounts Assistant、Financial Reporting、Financial Control 和 Treasury 实习；财务与行政、人力、采购、预算、赠款的组合也去掉（Finance and Administration Officer、Finance Officer (Grants)）。财务作为业务领域的保留：气候 / 生物多样性 / 混合 / 地方融资、金融部门、市场、投资、金融犯罪；带项目 / 规划、风险、审计、数据 / IT / 系统、经济、政策的，以及 Operations Associate 这类运营综合岗保留"],
+        ["单纯做日常行政的岗位", "标题写 Administration / Administrative / Admin / 行政 而不带财务 / 会计、项目 / 规划、物流、研究、传播、数据、IT / 系统、法务、赠款的岗位，如 Administration Associate、INTERN - ADMINISTRATION、PSP Assistant (Admin)、HR 行政实习；CRM / 应用系统管理员、Programme Administrator 保留。行政与人力 / 采购 / 预算 / 财务的组合也去掉"],
         ["仓库收货 / 库管岗", "Receiving and Inspection Assistant（到货验收）、Property Management Assistant（财产管理助理）、Warehouse / Stores Assistant、Storekeeper、Inventory Clerk 等"],
         ["需要长期医学训练的临床岗", "护士及护士助理、助产士、医生 / Medical Officer、外科医生、药剂师、牙医、精神科医生、临床心理师、理疗师、放射技师、麻醉师、急救员、医学检验技师、兽医；公共卫生岗（Health Officer、流行病学、营养）和诊所的医务助理（接待、档案）保留"],
         ["只对内部人员开放的", "UNDP 只招 Tier 0 / 1 / 2 的（写了 Tier 3 的保留）；写明只招内部或受影响员工的"],

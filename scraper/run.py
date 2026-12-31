@@ -109,7 +109,24 @@ ADMIN_MIXED = re.compile(r"(?i)financ\w*|account(?:ing|ant)s?|\bprogram(?:me)?\b
                          r"\b(?:public|civil aviation|aviation|tax|customs|land|justice|health|electoral)\s+administration|"
                          r"\bexpert\b")  # an administration as a subject or institution, not office work
 BEIJING = re.compile(r"(?i)\bBeijing\b|北京")  # no internships based there (the user's rule of 2026-12-28)
-NO_INTERNS = {"UNESCO", "UNDP", "CTBTO", "UNFPA", "WRI", "GIZ", "UNFCCC"}  # organizations whose internships the user doesn't want (2026-12-28; WRI and GIZ 2026-12-31; GIZ's Praktikum grade covers its Referendar posts, Ausbildung its apprentices)
+NO_INTERNS = {"UNESCO", "UNDP", "CTBTO", "UNFPA", "WRI", "GIZ", "UNFCCC", "WFP"}  # organizations whose internships the user doesn't want (2026-12-28; WRI, GIZ, UNFCCC and WFP 2026-12-31; GIZ's Praktikum grade covers its Referendar posts, Ausbildung its apprentices)
+# Roles that do only finance (the user's rule of 2026-12-31: 「如果纯纯财务不要」): finance / accounting / treasury / payroll /
+# payments titles, alone or with other back-office words (admin, HR, procurement, budget, operations, grants: "Finance and
+# Administration Officer", "Finance Officer (Grants)"). Finance as a subject stays (climate / biodiversity / blended /
+# local finance, financial sector, markets, investment, financial crime), and so do programme / project / portfolio,
+# risk, audit, data / IT / systems, economics and policy titles.
+FIN_ROLE = re.compile(r"(?i)\bfinanc(?:e|ial|es|ier|ière|iero|iera|eiro|eira|as)\b|\bfinanzas\b|\baccount(?:ant|ing|s)\b|"
+                      r"\btreasury\b|\bpayroll\b|\bcomptroller\b|\bpayments?\b|\bdisbursements?\b|\binvoic\w*|\bbookkeep\w*|"
+                      r"\bcomptab\w*|\bcontab\w*|\bfinanz\w*|\bbuchhalt\w*|财务|会计")
+FIN_MIXED = re.compile(r"(?i)climat\w*|green|sustainab\w*|environment\w*|biodiversity|nature|development|public\s+financ\w*|"
+                       r"blended|catalytic|innovative|islamic|health|housing|municipal|urban|local\s+financ\w*|finanzas\s+locales|"
+                       r"carbon|energy|agri\w*|food|\bS?MSMEs?\b|inclusi\w*|markets?|sector|polic\w*|econom\w*|invest\w*|"
+                       r"(?<!graduate\s)\bprogram(?:me|a)?\b|project|proyecto|portfolio|partnerships?|resource mobili|risk|audit|"
+                       r"logistic\w*|\bdata\b|\bIT\b|system|digital|\bERP\b|crime|sanction|integrity|laundering|\bAML\b|"
+                       r"intelligence|regulat\w*|supervis\w*|stability|monetary|fiscal|\btax\w*|debt|capital|funding|trade|"
+                       r"insurance|social protection|legal|intermediar\w*|clients?|solutions|derivative|\bassets?\b|liabilit\w*|"
+                       r"account\s+manag\w*|industr\w*|\bSDGs?\b|\bODS\b|项目|投资|气候|"
+                       r"^\W*(?:senior\s+)?operations\s+(?:associate|officer|manager|specialist|assistant|analyst)\b")
 NO_INTERN_UNIT = re.compile(r"(?i)\bUNFCCC\b|Framework Convention on Climate Change")  # UNFCCC posts on careers.un.org (UN Careers, unit = department; 2026-12-31)
 UNDP_NB1 = re.compile(r"(?i)^\s*NB-?\s*1\s*$")  # UNDP's NB-1 band (drivers, transport support): the user's rule
 # The user's rules of 2026-12-27: no UN P4, P5, D1 or D2 posts; nothing that requires a
@@ -509,8 +526,9 @@ def wanted(j: dict) -> bool:
     pure_proc = PROC_ROLE.search(j.get("title") or "") and not PROC_MIXED.search(j.get("title") or "")
     pure_office = OFFICE_ROLE.search(j.get("title") or "") and not OFFICE_MIXED.search(j.get("title") or "")
     medical = MEDICAL_PRO.search(j.get("title") or "")
+    pure_fin = FIN_ROLE.search(j.get("title") or "") and not FIN_MIXED.search(j.get("title") or "")
     return (not UNWANTED.search(j.get("title") or "") and not pure_hr and not pure_proc and not pure_office
-            and not medical and not STORES_ROLE.search(j.get("title") or "")
+            and not medical and not pure_fin and not STORES_ROLE.search(j.get("title") or "")
             and not (BUDGET_ROLE.search(j.get("title") or "") and not BUDGET_MIXED.search(j.get("title") or ""))
             and not (ADMIN_ROLE.search(j.get("title") or "") and not ADMIN_MIXED.search(j.get("title") or "")) and not desa_intern and not beijing_intern and not org_intern
             and not nb1

@@ -2,14 +2,13 @@
 blocks scripted requests, so the page is read through the r.jina.ai reader proxy
 (optional JINA_API_KEY env var raises its rate limit) and parsed from Markdown.
 The 'Application period' column has dates only and the page states no closing time,
-so deadline_at is left blank. When the reader is refused too, fetch() reads UNjobnet's repost of the
-openings instead (scraper/unjobnet.py, the user's wish of 2026-12-28; ids "UNFCCC:unj…", links to UNjobnet,
-closing instants as UNjobnet gives them)."""
+so deadline_at is left blank. When the reader is refused too, the source fails (no fallback: UNjobnet's
+repost was dropped on 2026-12-31, the user's rule 「unfccc这个渠道有问题,不是官方渠道」); any UNFCCC post on
+careers.un.org still comes through sources/un_careers.py."""
 import os
 import re
 from datetime import date
 
-from scraper import unjobnet
 from scraper.common import session, job, TIMEOUT
 
 ORG = "UNFCCC"
@@ -30,11 +29,7 @@ def _date(s, year_hint):
 
 
 def fetch():
-    try:
-        return _openings_page()
-    except Exception as err:  # unfccc.int's Incapsula wall: UNjobnet's repost instead
-        print(f"UNFCCC: openings page unavailable ({type(err).__name__}: {err}); reading UNjobnet")
-        return unjobnet.fetch(ORG, "UNFCCC", "Europe/Berlin")
+    return _openings_page()  # official page only
 
 
 def _openings_page():
