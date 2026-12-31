@@ -44,6 +44,8 @@ def excluded(j: dict) -> str:
         return "named"  # roles the user named, judged by the JD summary (roles.named_by_jd)
     if unpaid(j):
         return "unpaid"  # user's rule of 2026-12-31: 「去掉private sector所有无薪的岗位」
+    if j.get("no_sponsor") and j.get("regions") == ["us"]:
+        return "sponsor"  # user's rule of 2026-12-31: based in the US and the JD says no visa sponsorship
     return ""
 
 
@@ -154,6 +156,8 @@ def main(argv, only=None):
                 continue
             seen.add(j["id"])
             j["first_seen"] = prev.get(j["id"], {}).get("first_seen", now)
+            if j.get("description"):  # boards that list the JD: read it each run (roles.NO_SPONSOR)
+                j["no_sponsor"] = roles.no_sponsorship(j["description"])
             jobs.append(j)
 
     jobs.sort(key=lambda j: j["first_seen"], reverse=True)
@@ -183,7 +187,7 @@ def main(argv, only=None):
     # nor those the user's rules leave out by what the JD says (excluded())
     why = {j["id"]: excluded(j) for j in jobs}
     phd = [j for j in jobs if why[j["id"]] == "phd"]
-    out = {r: sum(1 for v in why.values() if v == r) for r in ("phd", "years", "nationality", "language", "technical", "unpaid", "named")}
+    out = {r: sum(1 for v in why.values() if v == r) for r in ("phd", "years", "nationality", "language", "technical", "unpaid", "named", "sponsor")}
     jobs = [j for j in jobs if not why[j["id"]]]
     for org, s in status.items():
         if not only or org in back:  # the others keep their counts

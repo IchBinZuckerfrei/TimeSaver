@@ -144,6 +144,12 @@ sales finance, FP&A; finance and strategy, structured finance, financing product
 stay) and internal administrative support (`roles.SUPPORT`: executive business partners, office coordinators, business /
 site administrators, staffing admins, onboarding coordinators, travel and expense; `roles.admin_by_jd` in `named_by_jd`:
 the summary's first clause says administrative support, an office's day-to-day operations or a calendar and travel).
+Same day: roles that do only legal work (`roles.PURE_LEGAL` without `roles.LEGAL_KEEP`: contracts managers, legal
+analysts / programme managers / trainees, heads of legal, eDiscovery), pure graphic / brand / motion design
+(`roles.GRAPHIC_TITLE` judged by `roles.graphic_by_jd`: gone unless the summary's first sentence is about a product
+interface or design system), and US-only postings whose JD says it won't sponsor a visa (`roles.NO_SPONSOR` on the
+whole JD: set as `no_sponsor` at each scrape for boards that list descriptions, else once when details.py reads the
+posting and cached; `run.excluded` → "sponsor" when `regions == ["us"]`; Private Sector only).
 Postings based **only in mainland China** that are not AI roles go too (user's rule of 2026-12-31,
 `roles.mainland_only()` and `roles.names_ai()`: AI named in the title or team, as big tech's AI_ONLY test did; Hong Kong,
 Macau and Taiwan are not mainland). **Unpaid** roles go (user's rule of 2026-12-31, `run.unpaid()` in `run.excluded()`):

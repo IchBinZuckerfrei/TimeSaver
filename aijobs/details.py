@@ -24,6 +24,7 @@ from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
+from aijobs import roles
 from scraper import llm
 from scraper.common import html_text, page_describe
 
@@ -141,14 +142,19 @@ def merge(job: dict, entry: dict) -> None:
     job["no_jd"] = bool(entry.get("na"))
     for k in ("degree", "lang_req", "nationality", "posting_lang"):
         job[k] = entry.get(k, "")
+    if entry.get("no_sponsor"):  # read from the JD when it was read (roles.NO_SPONSOR)
+        job["no_sponsor"] = True
     for k in FILL:
         if not job.get(k) and entry.get(k):
             job[k] = entry[k]
 
 
-def _description(job, describe) -> str:
+def _description(job, describe, flags=None) -> str:
     raw = job.get("description") or (describe or page_describe)(job)
-    return key_text(html_text(raw) if "<" in raw else raw)
+    full = html_text(raw) if "<" in raw else raw
+    if flags is not None:  # the whole JD: the visa line often sits past key_text's cut
+        flags[job["id"]] = roles.no_sponsorship(full)
+    return key_text(full)
 
 
 def _ask(batch) -> dict:
@@ -171,9 +177,11 @@ def update(jobs: list, describers: dict, prune: bool = True) -> dict:
     size = Counter(j["org"] for j in pending)
     todo = sorted(pending, key=lambda j: size[j["org"]])[:MAX_PER_RUN]
     if todo and llm.available() and not llm.stopped():
+        sponsor = {}  # id -> the JD says no visa sponsorship (roles.NO_SPONSOR)
+
         def fetch(j):
             try:
-                return j, _description(j, describers.get(j["org"])), None
+                return j, _description(j, describers.get(j["org"]), sponsor), None
             except Exception as e:  # one posting must not stop the rest
                 return j, "", f"{type(e).__name__}: {e}"[:200]
 
@@ -231,6 +239,8 @@ def update(jobs: list, describers: dict, prune: bool = True) -> dict:
                     else:
                         cache[j["id"]] = d
                         n_new += 1
+                    if d and sponsor.get(j["id"]):
+                        cache[j["id"]]["no_sponsor"] = True
         left = sum(1 for j in jobs if needs(j, cache.get(j["id"], {})))
         print(f"details: {n_new} new, {n_fill} re-read for newer fields, {n_failed} failed, "
               f"{len(todo) - len(ready)} without a description; {left} left for later runs")

@@ -210,6 +210,28 @@ def law_licence(j: dict) -> bool:
                for c in re.split(r"[；;]", j.get("degree") or ""))
 
 
+# Roles that do only legal work (the user's rule of 2026-12-31: 「纯法务也不要」): contracts managers / administrators /
+# specialists, legal analysts / programme managers / trainees, heads of legal, eDiscovery, IP rights. Legal engineers,
+# legal-data and legal-AI product roles, proposals and compliance stay.
+PURE_LEGAL = re.compile(r"(?i)\bcontracts?\s+(?:manager|administrator|specialist|negotiator|analyst)\b|"
+                        r"\blegal\s+(?:trainee|analyst|program\s+manager|operations|specialist|assistant|coordinator|director)\b|"
+                        r"\bhead\s+of\s+legal\b|\be-?discovery\b|\bIP\s+rights\s+manager\b|rechtsreferendar|法务(?!AI|产品)")
+LEGAL_KEEP = re.compile(r"(?i)proposal|engineer|product|\bdata\b|sales|solutions")
+# Pure graphic / brand / motion design (the user's rule of 2026-12-31: 「纯图片设计，视频剪辑不要」; video editors were already
+# named): such titles go unless the summary's first sentence is about a product's interface (UI, interaction, design
+# system, design language, a model), judged in named_by_jd. Product / UX / UI, web, interactive and content designers stay.
+GRAPHIC_TITLE = re.compile(r"(?i)\b(?:brand|visual|motion|graphic|marketing|creative)\s+designers?\b|"
+                           r"^\s*(?:senior\s+|sr\.?\s+|lead\s+|junior\s+|founding\s+)?designer\b(?!\s*,\s*web)|\bart\s+director\b|"
+                           r"\bgraphics?\s+(?:associate\s+)?producer\b|\b(?:technical\s+)?illustrators?\b|\bproduction\s+designer\b|"
+                           r"视觉设计|美术设计|平面设计|品牌设计|品牌视觉")
+UI_JD = re.compile(r"界面|UI|交互|用户体验|数字体验|产品体验|设计系统|设计语言|工程团队|(?<!大)模型")
+
+
+def graphic_by_jd(j: dict) -> bool:
+    first = re.split(r"[。！]", j.get("summary") or "", maxsplit=1)[0]
+    return bool(GRAPHIC_TITLE.search(j.get("title") or "") and first and not UI_JD.search(first))
+
+
 FIN_KEEP = re.compile(r"(?i)finance\s+(?:and|&)\s+strategy|engineer|product\s+manag\w*|account\s+(?:executive|manager)|risk|"
                       r"financing|financial\s+services?|financial\s+institutions|counsel|legal|pricing|structured|consultant")
 # single roles the user named (2026-12-28): Apple's "Shipping Specialist" and its IS&T HelpLine (internal IT help desk)
@@ -342,7 +364,7 @@ def admin_by_jd(j: dict) -> bool:
 def named_by_jd(j: dict) -> bool:
     """Named roles whose title says nothing (judged by the Claude summary, so after the details merge)."""
     return bool(PROSERVE_OPAQUE.search(j.get("title") or "") and AWS_DELIVERY.search(j.get("summary") or "")
-                or admin_by_jd(j) or law_licence(j))
+                or admin_by_jd(j) or law_licence(j) or graphic_by_jd(j))
 
 
 def floor_manager(org: str, j: dict) -> bool:
@@ -612,6 +634,28 @@ def phd_required(degree: str) -> bool:
                and not (SOME_ROLES.search(c) and others(c)) for c in clauses)
 
 
+# The JD says plainly that the company won't sponsor a visa (the user's rule of 2026-12-31, Private Sector only:
+# 「base 美国的岗位明确说不sponsor的不要」); run.excluded drops such postings when every place is in the US. Read from the
+# description with a regex (no Claude call): at each scrape for boards that list descriptions, and once when details.py
+# reads a posting (cached as no_sponsor).
+NO_SPONSOR = re.compile(
+    r"(?i)\b(?:unable|not\s+able)\s+to\s+(?:offer\s+|provide\s+|support\s+|consider\s+)?(?:\w+\s+){0,3}?sponsor|"
+    r"\b(?:cannot|can\s*not|can't|won't|will\s+not|do\s+not|don't|does\s+not|doesn't|are\s+not|is\s+not)\s+"
+    r"(?:currently\s+)?(?:be\s+)?(?:able\s+to\s+)?(?:offer|provide|support|sponsor)\w*\s+(?:\w+\s+){0,3}?(?:sponsor\w*|visas?)\b|"
+    r"\b(?:cannot|can\s*not|can't|won't|will\s+not|do\s+not|does\s+not)\s+sponsor\b|"
+    r"\bno\s+(?:visa\s+|immigration\s+|employment\s+)?sponsorship\b|"
+    r"\bwithout\s+(?:the\s+need\s+for\s+|requiring\s+|needing\s+)?(?:current\s+or\s+future\s+|future\s+|any\s+|company\s+)?"
+    r"(?:visa\s+|employer\s+|immigration\s+|employment\s+|work\s+)*sponsorship|"
+    r"\bsponsorship\s+(?:is|will)\s+not\s+(?:be\s+)?(?:available|offered|provided|possible|considered)|"
+    r"\bnot\s+eligible\s+for\s+(?:visa\s+|immigration\s+)?sponsorship|"
+    r"\b(?:visa|immigration)\s+sponsorship\s+(?:is\s+)?not\s+(?:available|offered|provided)|"
+    r"\b(?:must|should|will)\s+not\s+(?:now\s+or\s+in\s+the\s+future\s+)?(?:require|need)\s+(?:\w+\s+){0,4}?sponsorship")
+
+
+def no_sponsorship(text: str) -> bool:
+    return bool(NO_SPONSOR.search(text or ""))
+
+
 def regions(location: str) -> list:
     return [name for name, rx in REGIONS if rx.search(location or "")] or ["other"]
 
@@ -627,7 +671,7 @@ def select(org: str, jobs: list) -> list:
                 or NOT_A_ROLE.search(j["title"]) \
                 or PHD_TITLE.search(j["title"]) or CLEARANCE.search(j["title"]) or PHARMACIST.search(j["title"]) \
                 or MEDICAL.search(j["title"]) or PURE_FIN.search(j["title"]) and not FIN_KEEP.search(j["title"]) \
-                or LAW_TITLE.search(j["title"]) \
+                or LAW_TITLE.search(j["title"]) or PURE_LEGAL.search(j["title"]) and not LEGAL_KEEP.search(j["title"]) \
                 or NAMED.search(j["title"]) or PHYSICAL.search(j["title"]) or DC_TECH.search(j["title"]) \
                 or floor_manager(org, j) or store_staff(org, j) \
                 or EHS.search(j["title"]) and not COUNSEL.search(j["title"]):
