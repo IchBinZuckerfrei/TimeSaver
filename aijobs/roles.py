@@ -228,6 +228,22 @@ DC_PLACE = (r"(?:data\s*cent(?:er|re)s?|datacent(?:er|re)s?|\bDC[OC]\b|\binfra(?
 DC_TECH = re.compile(r"(?i)^(?=.*" + DC_PLACE + r")"
                      r"(?=.*(?:\btech(?:nicians?|s)?\b|\btechnicien\w*|\boperators?\b|\btrainees?\b|\bhiring event\b|技术员))"
                      r"(?!.*\b(?:manager|mgr|director|engineer|engr|trainer|training)\b)")
+# Amazon's warehouse / delivery-station floor managers (the user's rule of 2026-12-31, "去掉，只要jd差不多":
+# every Area / Shift Manager whose JD is the AMXL one, leading hourly associates through a shift for safety,
+# quality, attendance and output; Graduate / German Schichtleiter and Bereichsleiter, transport yards, ICQA,
+# grocery, air, pharmacy floors). Other JDs stay: maintenance (RME, Instandhaltung), data centres,
+# commissioning, construction (DCCM), physical security, the NOC, volume planning, Nexus scheduling.
+FLOOR_MANAGER = re.compile(
+    r"(?i)^(?!.*(?:\bRME\b|instandhaltung|maintenance|wartung|data\s*cent|\bDCCM\b|commissioning|"
+    r"physical\s+security|\bNOC\b|planning|technical\s+area\s+manager|\bnexus\b))"
+    r"(?=.*(?:\b(?:area|shift|schicht)[\s-]*manager(?::?in(?:nen)?)?\b|\bschichtleiter\w*|\bbereichsleiter\w*|"
+    r"\boperations\s+(?:shift\s+manager|manager\b.*\bshift)\b))")
+
+
+def floor_manager(org: str, j: dict) -> bool:
+    return org == "Amazon" and bool(FLOOR_MANAGER.search(j.get("title") or ""))
+
+
 # store staff (the user's rule of 2026-12-28, "SA-Genius Admin", "TR - Specialist"): every Apple Retail
 # store role, Apple's advisors in partner stores, and store clerks anywhere
 STORE_STAFF = re.compile(r"(?i)\bstore advisor\b|\bstore associate\b|\bretail (?:lead )?associate\b|\bcashier\b|"
@@ -456,9 +472,9 @@ def select(org: str, jobs: list) -> list:
                 or NOT_A_ROLE.search(j["title"]) \
                 or PHD_TITLE.search(j["title"]) or CLEARANCE.search(j["title"]) or PHARMACIST.search(j["title"]) \
                 or NAMED.search(j["title"]) or PHYSICAL.search(j["title"]) or DC_TECH.search(j["title"]) \
-                or store_staff(org, j) \
+                or floor_manager(org, j) or store_staff(org, j) \
                 or EHS.search(j["title"]) and not COUNSEL.search(j["title"]):
-            # EOIs / talent pools (also for boards without roles()); postdocs; cleared roles; pharmacists; named roles; manual labour; data-centre technicians; store staff
+            # EOIs / talent pools (also for boards without roles()); postdocs; cleared roles; pharmacists; named roles; manual labour; data-centre technicians; Amazon floor managers; store staff
             continue
         j["track"] = track(j["title"])
         j["kind"] = "program" if PROGRAM.search(kind) else ""
