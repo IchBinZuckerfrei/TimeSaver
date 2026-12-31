@@ -11,6 +11,7 @@
       ["岗位类型", [
         ["司机、保安等体力岗", "含木工、杂工、清洁、厨师、水管工、电工、焊工、机修工、园丁、仓库搬运等"],
         ["部分实习", "联合国 DESA（经社部）、UNESCO、UNDP、UNFPA、CTBTO（全面禁核试条约组织）、WRI（世界资源研究所）的实习；工作地在北京的实习（含西语 Pasante、法语 Stagiaire 等写法）"],
+        ["单纯做人力资源的岗位", "HR 官员 / 助理 / 经理 / 实习（Human Resources、HR）、People and Culture、人才发展与招聘（Talent Development、Recruiter）、薪酬福利、HR 数据分析、员工敬业度项目（如 WIPO Culture and Engagement Fellowship）；同时兼管行政、财务、采购、项目或后勤的综合岗保留"],
         ["只对内部人员开放的", "UNDP 只招 Tier 0 / 1 / 2 的（写了 Tier 3 的保留）；写明只招内部或受影响员工的"],
       ]],
       ["职级", [

@@ -40,6 +40,17 @@ UNWANTED = re.compile(r"(?i)\bdrivers?\b(?! of\b)|\bchofer|\bmotorista|\bconduct
 DESA = re.compile(r"(?i)\beconomic and social affairs\b|\bDESA\b")
 INTERN = re.compile(r"(?i)\bintern(ship)?s?\b|\b(praktik(um|ant\w*)|pasant[ea]s?|pasant[ií]a|becari[oa]s?|stagiaire|"
                     r"est[aá]gio|estagi[aá]ri[oa]|tirocinio|stagista)\b|インターン|实习")
+# roles that do only HR (user's rule of 2026-12-31, 「国际组织不要所有单纯做人力资源的岗位」): HR officers / assistants /
+# managers / interns, people & culture, talent development and acquisition, recruiters, compensation and benefits,
+# HR data, staff engagement. A title that also names admin, finance, procurement, projects or logistics is mixed
+# work and stays; UNICEF's "Batch recruitment …" titles and recruitment-fraud research are not HR roles.
+HR_ROLE = re.compile(r"(?i)\bhuman resources?\b|\bHR\b|\bpeople\s*(?:and|&)\s*culture\b|"
+                     r"\bpeople\s+(?:development|data|operations|partners?|analytics)\b|"
+                     r"\btalent\s*(?:acquisition|development|mobility|management|&\s*people)\b|\brecruiters?\b|"
+                     r"\bcompensation\s*(?:and|&)\s*benefits\b|\bressources humaines\b|\brecursos humanos\b|"
+                     r"\bculture\s+and\s+engagement\b|人力资源|招聘专员|人事专员")
+HR_MIXED = re.compile(r"(?i)\badmin\w*|financ\w*|budget|procurement|\boperations\s+manager\b|\bproject\b|"
+                      r"\bprogramme\b|\bprogram\b|logistic\w*|行政|财务")
 BEIJING = re.compile(r"(?i)\bBeijing\b|北京")  # no internships based there (the user's rule of 2026-12-28)
 NO_INTERNS = {"UNESCO", "UNDP", "CTBTO", "UNFPA", "WRI"}  # organizations whose internships the user doesn't want (2026-12-28; WRI 2026-12-31)
 UNDP_NB1 = re.compile(r"(?i)^\s*NB-?\s*1\s*$")  # UNDP's NB-1 band (drivers, transport support): the user's rule
@@ -409,7 +420,8 @@ def wanted(j: dict) -> bool:
     beijing_intern = intern and BEIJING.search(j.get("location") or "" if j.get("location") else j.get("title") or "")
     org_intern = intern and j.get("org") in NO_INTERNS
     nb1 = j.get("org") == "UNDP" and UNDP_NB1.match(j.get("grade") or "")
-    return (not UNWANTED.search(j.get("title") or "") and not desa_intern and not beijing_intern and not org_intern
+    pure_hr = HR_ROLE.search(j.get("title") or "") and not HR_MIXED.search(j.get("title") or "")
+    return (not UNWANTED.search(j.get("title") or "") and not pure_hr and not desa_intern and not beijing_intern and not org_intern
             and not nb1
             and not internal_only(j.get("title") or "") and not nationals_only(j)
             and not PHD_TITLE.search(j.get("title") or "") and not phd_required(j.get("degree") or "")
