@@ -35,7 +35,13 @@ Society Foundations (Workday challenge), Charles Koch Foundation, Lumina, Cato, 
 ifo, NewGlobe (challenges or 403); SAFE (widget needs an API key), American Councils (Paycom JS portal); iCIMS hosts
 (AEI, Brookings, Pew, NRDC, EducationCounsel's Nelson Mullins board) don't resolve from this Mac's DNS; Smith Richardson
 and ERS's own site time out (ERS read from its JazzHR board). No own listing: Policy Academies, NewSchools, Grantmakers for
-Education, Innovation Ohio, Kitamba, Strata9; Education Cannot Wait posts on UNICEF's site (国际组织 tab). University research centres (group 「大学研究中心」, `aijobs/boards_i.py`) are searched
+Education, Innovation Ohio, Kitamba, Strata9; Education Cannot Wait posts on UNICEF's site (国际组织 tab). Education research organizations (group 「教育研究与政策」, adapters in `aijobs/boards_g.py`: ADP, UKG Ready,
+Trakstar): AIR is on Greenhouse now (its iCIMS board is retired), RAND on Workday (ids rebuilt from the requisition
+number: its first list bullet is the worker type), NWEA through HMH's SuccessFactors (titles naming NWEA only),
+Education Northwest's Trakstar board without its scholarships. Not readable: Mathematica, NORC (challenges), WestEd
+(403; UltiPro board id unknown), Westat (Brassring app), SRI (iCIMS); McREL posts on ESC Region 13's board (Texas
+school jobs, none McREL's), AERA's job board answers 403; Policy Studies Associates, UCEA and RMC Research have no
+careers page; RELs are not tagged on any listing. University research centres (group 「大学研究中心」, `aijobs/boards_i.py`) are searched
 in the parent university's HR system (Harvard's SmartRecruiters API, read once per run for all five Harvard centres;
 Stanford's and Tulane's Oracle sites, UW's and Penn's Workday, UVA's Phenom site, BU's SilkRoad, UMich, GWU's PeopleAdmin)
 and keep only postings whose text names the centre; others read the centre's own page. Not readable (2026-12-31):
