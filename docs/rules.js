@@ -73,7 +73,7 @@
   const NOTES = {
     un: [
       "常年开放的条目（意向登记、人才库、自荐投递、WHO 的 General Profile、CGIAR、ICAO 和 UNITAR 的专家库 Roster、AIIB 的 Future Opportunity、BSTDB 的实习征集、MIT FutureTech 的意向登记表）保留，标「常年开放」；截止日期按发布后两个月算（没写发布日期的按首次抓到的日期，写了更早截止日期的按写的），到期超过 7 天后和其他岗位一样移除",
-      "截止时间只写日期、没写时区时：UNHCR 按日内瓦、AIIB 按北京时间、IWMI 按印度标准时间（IST），都算当天 23:59",
+      "截止时间只写日期、没写时区时：UNHCR 按日内瓦、AIIB 按北京时间、IWMI 按印度标准时间（IST）、EBRD 按伦敦时间，都算当天 23:59",
       "AfDB 一直、IFAD 和 UNFCCC 在官网挡脚本时，从 UNJobNet 的转载读取，链接到 UNJobNet 的岗位页（页上的 Apply 跳到官网）",
     ],
     ai: [

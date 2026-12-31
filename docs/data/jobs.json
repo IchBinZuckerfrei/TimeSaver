@@ -3578,7 +3578,7 @@
    "unit": "Banking Countries of Operations",
    "posted": "2026-12-28",
    "deadline": "2027-01-10",
-   "deadline_at": "",
+   "deadline_at": "2027-01-10T23:59:00+00:00",
    "first_seen": "2026-12-28T20:53:03Z",
    "title_zh": "分析师",
    "yoe": "",
@@ -3589,7 +3589,8 @@
    "degree": "学士学位（必需）；硕士（优先）或同等专业经验",
    "nationality": "",
    "posting_lang": "英语",
-   "duration": "12 个月"
+   "duration": "12 个月",
+   "deadline_assumed": true
   },
   {
    "id": "UN Careers:290492",
@@ -5030,7 +5031,7 @@
    "unit": "Information Technology",
    "posted": "2026-12-04",
    "deadline": "2027-01-03",
-   "deadline_at": "",
+   "deadline_at": "2027-01-03T23:59:00+00:00",
    "first_seen": "2026-12-25T12:10:43Z",
    "title_zh": "首席工程师，AI工程",
    "yoe": "",
@@ -5041,7 +5042,8 @@
    "degree": "计算机科学、机器学习或相关技术领域学位，或同等行业经验（必需）",
    "nationality": "",
    "posting_lang": "英语",
-   "duration": "3 年（固定期限）"
+   "duration": "3 年（固定期限）",
+   "deadline_assumed": true
   },
   {
    "id": "EBRD:1463312933",
@@ -5053,7 +5055,7 @@
    "unit": "Information Technology",
    "posted": "2026-12-04",
    "deadline": "2027-01-10",
-   "deadline_at": "",
+   "deadline_at": "2027-01-10T23:59:00+00:00",
    "first_seen": "2026-12-25T12:10:43Z",
    "title_zh": "服务架构助理",
    "yoe": "",
@@ -5064,7 +5066,8 @@
    "degree": "",
    "nationality": "",
    "posting_lang": "英语",
-   "duration": "3 年（固定期限）"
+   "duration": "3 年（固定期限）",
+   "deadline_assumed": true
   },
   {
    "id": "MIT AI Risk:program-manager-mit-ai-risk-initiative",
@@ -6082,7 +6085,7 @@
    "unit": "Information Technology",
    "posted": "2026-12-26",
    "deadline": "2027-01-03",
-   "deadline_at": "",
+   "deadline_at": "2027-01-03T23:59:00+00:00",
    "first_seen": "2026-12-23T12:08:29Z",
    "title_zh": "首席官，能力质量负责人",
    "yoe": "",
@@ -6093,7 +6096,8 @@
    "degree": "",
    "nationality": "",
    "posting_lang": "英语",
-   "duration": "3 年"
+   "duration": "3 年",
+   "deadline_assumed": true
   },
   {
    "id": "EBRD:1461476333",
@@ -6105,7 +6109,7 @@
    "unit": "Information Technology",
    "posted": "2026-12-26",
    "deadline": "2027-01-03",
-   "deadline_at": "",
+   "deadline_at": "2027-01-03T23:59:00+00:00",
    "first_seen": "2026-12-23T12:08:29Z",
    "title_zh": "首席官，能力质量负责人",
    "yoe": "",
@@ -6116,7 +6120,8 @@
    "degree": "",
    "nationality": "",
    "posting_lang": "英语",
-   "duration": "3 年"
+   "duration": "3 年",
+   "deadline_assumed": true
   },
   {
    "id": "EBRD:1468728833",
@@ -6128,7 +6133,7 @@
    "unit": "Environment & Sustainability",
    "posted": "2026-12-22",
    "deadline": "2027-01-12",
-   "deadline_at": "",
+   "deadline_at": "2027-01-12T23:59:00+00:00",
    "first_seen": "2026-12-23T12:08:29Z",
    "title_zh": "助理，ESD",
    "yoe": "",
@@ -6138,7 +6143,8 @@
    "lang_req": "",
    "degree": "环境和/或社会科学、经济学、工程或相关领域的学位，或同等专业经验（必需）",
    "nationality": "",
-   "posting_lang": "英语"
+   "posting_lang": "英语",
+   "deadline_assumed": true
   },
   {
    "id": "EBRD:1244189301",
@@ -6150,7 +6156,7 @@
    "unit": "Information Technology",
    "posted": "2026-12-07",
    "deadline": "2027-01-10",
-   "deadline_at": "",
+   "deadline_at": "2027-01-10T23:59:00+00:00",
    "first_seen": "2026-12-23T12:08:29Z",
    "title_zh": "实习生，ServiceNow工程师",
    "yoe": "",
@@ -6161,7 +6167,8 @@
    "degree": "在读本科最后一年或攻读硕士学位（计算机科学、软件工程、信息技术或相关技术领域）（必需）",
    "nationality": "",
    "posting_lang": "英语",
-   "duration": "12 个月"
+   "duration": "12 个月",
+   "deadline_assumed": true
   },
   {
    "id": "Global Fund:JR4867",
@@ -8320,7 +8327,7 @@
    "unit": "Information Technology",
    "posted": "2026-12-29",
    "deadline": "2027-01-25",
-   "deadline_at": "",
+   "deadline_at": "2027-01-25T23:59:00+00:00",
    "first_seen": "2026-12-20T22:20:06Z",
    "title_zh": "首席解决方案架构师 - 应用与集成",
    "yoe": "",
@@ -8331,7 +8338,8 @@
    "degree": "",
    "nationality": "",
    "posting_lang": "英语",
-   "duration": "3 年"
+   "duration": "3 年",
+   "deadline_assumed": true
   },
   {
    "id": "EBRD:1443430333",
@@ -8343,7 +8351,7 @@
    "unit": "Information Technology",
    "posted": "2026-12-27",
    "deadline": "2026-12-31",
-   "deadline_at": "",
+   "deadline_at": "2026-12-31T23:59:00+00:00",
    "first_seen": "2026-12-20T22:20:06Z",
    "title_zh": "首席ITSM与ServiceNow交付经理",
    "yoe": "",
@@ -8354,7 +8362,8 @@
    "degree": "技术、商务或交付管理相关学位，或同等经验（优先）",
    "nationality": "",
    "posting_lang": "英语",
-   "duration": "3 年"
+   "duration": "3 年",
+   "deadline_assumed": true
   },
   {
    "id": "EBRD:1450823233",
@@ -8366,7 +8375,7 @@
    "unit": "Information Technology",
    "posted": "2026-12-20",
    "deadline": "2026-12-31",
-   "deadline_at": "",
+   "deadline_at": "2026-12-31T23:59:00+00:00",
    "first_seen": "2026-12-20T22:20:06Z",
    "title_zh": "分析师，软件资产管理",
    "yoe": "",
@@ -8377,7 +8386,8 @@
    "degree": "",
    "nationality": "",
    "posting_lang": "英语",
-   "duration": "3 年"
+   "duration": "3 年",
+   "deadline_assumed": true
   },
   {
    "id": "EBRD:1441051633",
@@ -8389,7 +8399,7 @@
    "unit": "Information Technology",
    "posted": "2026-12-20",
    "deadline": "2026-12-31",
-   "deadline_at": "",
+   "deadline_at": "2026-12-31T23:59:00+00:00",
    "first_seen": "2026-12-20T22:20:06Z",
    "title_zh": "分析师，SLM与ITSM数据洞察",
    "yoe": "",
@@ -8400,7 +8410,8 @@
    "degree": "",
    "nationality": "",
    "posting_lang": "英语",
-   "duration": "3 年"
+   "duration": "3 年",
+   "deadline_assumed": true
   },
   {
    "id": "EBRD:1467714333",
@@ -8412,7 +8423,7 @@
    "unit": "Environment & Sustainability",
    "posted": "2026-12-18",
    "deadline": "2027-01-03",
-   "deadline_at": "",
+   "deadline_at": "2027-01-03T23:59:00+00:00",
    "first_seen": "2026-12-20T22:20:06Z",
    "title_zh": "高级官员II，业务支持",
    "yoe": "",
@@ -8422,7 +8433,8 @@
    "lang_req": "",
    "degree": "大学学位水平或同等专业经验（必需）",
    "nationality": "",
-   "posting_lang": "英语"
+   "posting_lang": "英语",
+   "deadline_assumed": true
   },
   {
    "id": "EBRD:1458459633",
@@ -8434,7 +8446,7 @@
    "unit": "Board of Directors",
    "posted": "2026-12-17",
    "deadline": "2027-01-03",
-   "deadline_at": "",
+   "deadline_at": "2027-01-03T23:59:00+00:00",
    "first_seen": "2026-12-20T22:20:06Z",
    "title_zh": "董事总经理，首席问责官",
    "yoe": "",
@@ -8445,7 +8457,8 @@
    "degree": "研究生或以上学位（社会或环境科学、管理、可持续发展、法律、国际发展等相关领域）或同等经验（必需）",
    "nationality": "",
    "posting_lang": "英语",
-   "duration": "4 年（可再续 4 年）"
+   "duration": "4 年（可再续 4 年）",
+   "deadline_assumed": true
   },
   {
    "id": "EBRD:1466747733",
@@ -8457,7 +8470,7 @@
    "unit": "Policy and Partnerships",
    "posted": "2026-12-16",
    "deadline": "2026-12-30",
-   "deadline_at": "",
+   "deadline_at": "2026-12-30T23:59:00+00:00",
    "first_seen": "2026-12-20T22:20:06Z",
    "title_zh": "交通行业政策分析师",
    "yoe": "",
@@ -8467,7 +8480,8 @@
    "lang_req": "",
    "degree": "相关学位（经济学、交通政策、工程、公共政策或相关领域）（必需）；研究生学历（加分）",
    "nationality": "",
-   "posting_lang": "英语"
+   "posting_lang": "英语",
+   "deadline_assumed": true
   },
   {
    "id": "EBRD:1466001333",
@@ -8479,7 +8493,7 @@
    "unit": "Policy and Partnerships",
    "posted": "2026-12-14",
    "deadline": "2027-01-04",
-   "deadline_at": "",
+   "deadline_at": "2027-01-04T23:59:00+00:00",
    "first_seen": "2026-12-20T22:20:06Z",
    "title_zh": "首席慈善捐助方关系主管",
    "yoe": "",
@@ -8489,7 +8503,8 @@
    "lang_req": "",
    "degree": "硕士学位（国际发展、国际关系、经济学、金融、社会科学或相关专业）（必需）",
    "nationality": "",
-   "posting_lang": "英语"
+   "posting_lang": "英语",
+   "deadline_assumed": true
   },
   {
    "id": "EBRD:1433453433",
@@ -8501,7 +8516,7 @@
    "unit": "Information Technology",
    "posted": "2026-12-04",
    "deadline": "2026-12-31",
-   "deadline_at": "",
+   "deadline_at": "2026-12-31T23:59:00+00:00",
    "first_seen": "2026-12-20T22:20:06Z",
    "title_zh": "专员，SLM与ITSM数据洞察经理",
    "yoe": "",
@@ -8512,7 +8527,8 @@
    "degree": "",
    "nationality": "",
    "posting_lang": "英语",
-   "duration": "3 年"
+   "duration": "3 年",
+   "deadline_assumed": true
   },
   {
    "id": "EBRD:1222742001",
@@ -8524,7 +8540,7 @@
    "unit": "Information Technology",
    "posted": "2026-12-04",
    "deadline": "2026-12-31",
-   "deadline_at": "",
+   "deadline_at": "2026-12-31T23:59:00+00:00",
    "first_seen": "2026-12-20T22:20:06Z",
    "title_zh": "分析师，ServiceNow工程师",
    "yoe": "",
@@ -8535,7 +8551,8 @@
    "degree": "学位或同等实践经验（必需）",
    "nationality": "",
    "posting_lang": "英语",
-   "duration": "3 年"
+   "duration": "3 年",
+   "deadline_assumed": true
   },
   {
    "id": "EIB:111979",

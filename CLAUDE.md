@@ -52,7 +52,7 @@ posting without counting a try).
 `scraper/sources/un_careers.py` keeps careers.un.org postings of the secretariat departments and of UNFCCC,
 UNITAR and UNU (their own modules don't cover careers.un.org).
 Where an org states a closing date but no time, its module may set `DEADLINE_TZ` (the user's rules:
-UNHCR → Geneva, AIIB → Beijing; a dict maps units: CGIAR's IWMI → IST); `run.zone_deadline` then sets `deadline_at` to 23:59 there and `deadline_assumed`.
+UNHCR → Geneva, AIIB → Beijing, EBRD → London; a dict maps units: CGIAR's IWMI → IST); `run.zone_deadline` then sets `deadline_at` to 23:59 there and `deadline_assumed`.
 
 The site's second tab, 「Private Sector」 (all roles at big tech, AI labs and the other watch-list
 companies; no engineering roles but customer-facing ones, no HR), is `aijobs/` → `docs/ai/`; see `aijobs/CLAUDE.md`

@@ -7,13 +7,16 @@ description (Requisition ID, Office Country/City, Division, Contract Type, Contr
 ~20); Division becomes unit and the description is passed on.
 
 Closing time: none is stated (schema.org validThrough varies between 23:00 and 00:00 UTC
-for the same kind of posting), so deadline_at stays empty.
+for the same kind of posting, i.e. midnight in London across GMT / BST); the user's rule
+(2026-12-31) is to read the date in London time (HQ), so DEADLINE_TZ makes run.py set
+deadline_at to 23:59 there.
 """
 from bs4 import BeautifulSoup
 
 from scraper.common import TIMEOUT, iso_date, pmap, session, successfactors
 
 ORG = "EBRD"
+DEADLINE_TZ = "Europe/London"  # London: a date-only deadline closes at 23:59 here (run.zone_deadline)
 BASE = "https://jobs.ebrd.com"
 
 
