@@ -46,7 +46,7 @@ ENGINEER = re.compile(r"(?i)\b(engineers?|engineering|eng\b|" + DEV + r"|program
                       r"member of (the )?technical staff|architects?)\b")
 # not "Sweden" / "Swedish" (SWE…), nor software as the customers' trade ("Independent Software Vendors",
 # "Technology & Software Partnerships")
-SOFTWARE = re.compile(r"(?i)\b((?<!independent )software(?! (vendors?|partner\w*|compan\w*|industry))|"
+SOFTWARE = re.compile(r"(?i)\b((?<!independent )software(?! (vendors?|partner\w*|compan\w*|industry))|SREs?|site reliability|"
                       r"SDE(-?T|s|-?I{1,3}|\d)?|SWE(s|\d)?|full[- ]?stack|front[- ]?end|back[- ]?end|"
                       r"programmers?|" + DEV + r")\b")
 MTS = re.compile(r"(?i)\bmember of (the )?technical staff\b[\s,:–|-]*")
@@ -71,6 +71,7 @@ ML_ENGINEER = re.compile(r"(?i)\b(machine[- ]learning|ML|MLE|algorithms?)\b[\w ,
 ZH_ML_ENGINEER = re.compile(r"(机器学习|算法)(?:(?!产品)[^-–]){0,8}(工程师|专家|研究员)")
 # a non-engineering role named in an engineering title, e.g. "Software Engineer (AI Product Manager)"
 OTHER_ROLE = re.compile(r"(?i)\b(product manager|program manager|project manager|program specialist|scientist|"
+                        r"technical program manager|TPM|research associate|"
                         r"researcher|policy|counsel|designer|analyst)\b")
 # chips, devices and physical engineering are not what this list is for
 HARDWARE = re.compile(r"(?i)\b(silicon|ASIC|hardware|HW|PCBA?|RTL|SoC|firmware|mechanical|electrical|"
@@ -94,7 +95,7 @@ ZH_SOFTWARE = re.compile(r"(?<!商务)(?<!市场)(?<!客户)(?<!业务)(?<!渠�
 ZH_ENGINEER = re.compile(r"工程师|架构师|技术专家|研发|技术负责人|(?i:tech lead)")
 ZH_ML = re.compile(r"算法|模型|机器学习|深度学习|强化学习|多模态|视觉|语音|训练|推理|人工智能|智能体|"
                    r"具身|感知|评测|研究|(?<![A-Za-z])(AI|NLP|CV|LLM|RL|Agent|AIGC)(?![a-z])")
-ZH_SOLUTIONS = r"解决方案|售前|业务架构|行业[^-–]{0,6}架构师|交付|实施|技术支持|客户成功|FDE"
+ZH_SOLUTIONS = r"解决方案|售前|业务架构|行业[^-–]{0,6}架构师|交付|实施|技术支持|客户成功|FDE|前线部署|现场部署|咨询架构师|(?i:forward[- ]deployed)"
 ZH_OTHER_ROLE = re.compile(r"产品(经理|负责人|总监|专家|(?i:leader))|项目经理|科学家|研究员|分析师|"
                            r"设计师|策划|运营(?!开发)|销售|法务|律师|政策|" + ZH_SOLUTIONS)
 # ByteDance's own categories: backend / frontend / client / QA / ops engineering
@@ -199,7 +200,7 @@ PURE_FIN = re.compile(r"(?i)\b(?:financial\s+(?:analyst|reporting|planning)|fina
 # Roles that need a law licence (the user's rule of 2026-12-31: 「需要法律执照的不要」): counsel / attorneys / lawyers by
 # title ("Outside Counsel Management" is not one), and, by the JD's degree text, any role whose required qualification
 # is admission to a bar (「律师执业资格（必需）」: Harvey's and Legora's licensed legal engineers, TikTok's eDiscovery lead).
-LAW_TITLE = re.compile(r"(?i)\b(?:counsel|attorneys?|lawyers?|solicitors?|barristers?)\b(?!\s+management)|律师")
+LAW_TITLE = re.compile(r"(?i)\b(?:counsel|attorneys?|lawyers?|solicitors?|barristers?)\b(?!\s+(?:management|general))|律师")
 LAW_LICENCE = re.compile(r"律师执照|律师资格|律师执业|执业律师|律师协会|须为律师|合格律师|"
                          r"(?=[^；;]*(?:律师|法律|法学|JD|J\.D|bar))[^；;]*执业(?:资格|执照)")
 NOT_REQUIRED = re.compile(r"优先|加分|期望|理想|无需|不需|不要求|preferred", re.I)
@@ -213,7 +214,7 @@ def law_licence(j: dict) -> bool:
 # Roles that do only legal work (the user's rule of 2026-12-31: 「纯法务也不要」): contracts managers / administrators /
 # specialists, legal analysts / programme managers / trainees, heads of legal, eDiscovery, IP rights. Legal engineers,
 # legal-data and legal-AI product roles, proposals and compliance stay.
-PURE_LEGAL = re.compile(r"(?i)\bcontracts?\s+(?:manager|administrator|specialist|negotiator|analyst)\b|"
+PURE_LEGAL = re.compile(r"(?i)(?<!site )(?<!utility )(?<!clinical )(?<!campus )(?<!construction )\bcontracts?\s+(?:manager|administrator|specialist|negotiator|analyst)\b|"
                         r"\blegal\s+(?:trainee|analyst|program\s+manager|operations|specialist|assistant|coordinator|director)\b|"
                         r"\bhead\s+of\s+legal\b|\be-?discovery\b|\bIP\s+rights\s+manager\b|rechtsreferendar|法务(?!AI|产品)")
 LEGAL_KEEP = re.compile(r"(?i)proposal|engineer|product|\bdata\b|sales|solutions")
@@ -274,7 +275,7 @@ NAMED = re.compile(r"(?i)\bshipping specialists?\b|\bhelp ?line\b|"
                    # designers, content strategists, music editors and 编辑 (moderation, author relations) stay
                    r"\btechnical (?:content\s+)?writers?\b|\bcopywriters?\b|\bcontent (?:writer|editor)s?\b|"
                    r"\b(?:senior|managing|staff|transparency)\s+editor\b|^\s*(?:senior\s+|staff\s+)?writer\s*$|"
-                   r"\bcreative lead,\s*writer\b|"
+                   r"\bcreative lead,\s*writer\b|编剧|\bcreative,\s*copy\b|"
                    # 2026-12-31 ("Social Video Producer", Epoch AI): making videos hands-on (shoot, edit, motion graphics);
                    # producers who manage productions, events or design teams stay
                    r"\bvideo\s+(?:producer|editor)s?\b|\bvideographers?\b|\beditor\s*\+\s*motion graphics\b|"
@@ -299,7 +300,7 @@ PHYSICAL = re.compile(
     r"\bmaterials?\s+associates?,?\s+warehouse\b|\bdata\s*cent(?:er|re)\s+materials?\s+associates?\b|\bforklift\b|\bmaterials?\s+handlers?\b|\blogistics\s*(?:/\s*warehouse\s+)?technicians?\b|"
     r"\b(?:lead\s+)?fulfil+ment\s+(?:operations\s+)?associates?\b|\bon-?site[^)]*warehouse\b|\bprocess assistants?\b|"
     r"\bfc associates?\b|^\s*technician(?:\s+[ivx]+)?(?:\s*-\s*nights)?,\s*re:cycle\b|"
-    r"\bbaristas?\b|\b(?:prep|line)\s+cooks?\b|\bcooks?\b|\bdishwashers?\b|\bjanitor\w*|\bcustodian\w*|\bcleaners?\b|\bhousekeep\w*|"
+    r"\bbaristas?\b|\b(?:sous\s+)?chefs?\b(?!\s+of\s+staff)|\bchef de partie\b|\bwaitstaff\b|\bcaterings?\s+supervisor\b|\b(?:prep|line)\s+cooks?\b|\bcooks?\b|\bdishwashers?\b|\bjanitor\w*|\bcustodian\w*|\bcleaners?\b|\bhousekeep\w*|"
     r"\bplumbers?\b|\bcarpenters?\b|\belectricians?\b|\bwelders?\b|\bmachinists?\b|\bpainters?\b|\bcnc\b|"
     r"\b(?:machine|machine fabrication|press brake|production)\s+operators?\b|\bfabrication lead\b|\blabou?rers?\b|"
     r"\bmech(?:atronics?)?\s*(?:&\s*robotics\s*)?tech(?:nicians?)?\b(?!\s*(?:trainer|learning))|\bmechatroniker\w*|\b(?:industrie)?elektroniker\w*|\belektriker\w*|"
@@ -312,7 +313,7 @@ PHYSICAL = re.compile(
 DC_PLACE = (r"(?:data\s*cent(?:er|re)s?|datacent(?:er|re)s?|\bDC[OC]\b|\binfra(?:structure)?\s+delivery\b|"
             r"\bcritical\s+facilit(?:y|ies)\b|\bnw\s+deployment\b|centre\s+de\s+donn[ée]es|数据中心|机房)")
 DC_TECH = re.compile(r"(?i)^(?=.*" + DC_PLACE + r")"
-                     r"(?=.*(?:\btech(?:nicians?|s)?\b|\btechnicien\w*|\boperators?\b|\btrainees?\b|\bhiring event\b|技术员))"
+                     r"(?=.*(?:\btech(?:nicians?|s)?\b(?!\s+lead)|\btechnicien\w*|\boperators?\b|\btrainees?\b|\bhiring event\b|技术员))"
                      r"(?!.*\b(?:manager|mgr|director|engineer|engr|trainer|training)\b)")
 # Amazon's warehouse / delivery-station floor managers (the user's rule of 2026-12-31, "去掉，只要jd差不多":
 # every Area / Shift Manager whose JD is the AMXL one, leading hourly associates through a shift for safety,
@@ -329,6 +330,12 @@ FLOOR_MANAGER = re.compile(
     r"\bsenior operations leadership\b|"
     # 2026-12-31 evening: the Operations Supervisors a level below (German Gruppenleiter Logistik), the same shift JD
     r"\boperations\s+supervisor\b|\bgruppenleiter\w*\s+logistik\b|"
+    # audit of 2027-01-01: German Abteilungsleiter in Logistik, site / station managers and leads, ICQA managers,
+    # fulfilment-centre, line-haul and logistics supervisors, assistant general managers of a site
+    r"\babteilungsleiter\w*(?::in)?\s+in\s+logistik\b|\bsite\s+manager\s+operations\b|\bsite\s+lead(?:er)?\b|"
+    r"\b(?:senior\s+)?station\s+manager\b|\bICQA\b.*\bmanager\b|\bfulfil+ment\s+cent(?:er|re)\s+supervisor\b|"
+    r"\bline\s*haul\s+supervisor\b|\blogistics\s+supervisor\b|\bassistant\s+general\s+manager\b|"
+    r"^\s*(?:sr\.?|senior)\s+manager,?\s+operations\b|"
     r"\boperations\s+(?:shift\s+manager|manager\b.*\bshift)\b))")
 
 
@@ -339,7 +346,7 @@ FLOOR_MANAGER = re.compile(
 SITE_OPS_MANAGER = re.compile(
     r"(?i)^(?!.*(?:data\s*cent|marketing|sales|\btrade\b|partner|research|strategy|support\s+engineering|\bNOC\b|"
     r"network\s+operations|\bleo\b|\bEU\s+quality\b|\bAWS\b|financ|\bprogram\s+manager|product|vendor|seller|"
-    r"\bretail\b|content|customer|security|compliance))"
+    r"\bretail\b|content|customer|security|compliance|incident|authori[sz]ation|investigat|secure facility|\bELM\b))"
     r"(?=.*(?:\boperations\s+manager\b|\bbetriebsleiter))")
 
 
@@ -360,7 +367,8 @@ ADMIN_JD = re.compile(r"(提供|负责|承担)[^。；]{0,20}(行政支持|行�
 
 def admin_by_jd(j: dict) -> bool:
     first = re.split(r"[。！，,；]", j.get("summary") or "", maxsplit=1)[0]  # its first clause: what the role mainly does
-    return bool(ADMIN_JD.search(first))
+    # "为客户提供…客户服务、运营、营销和行政支持" (JPMorgan's Private Client Investment Associates): admin is one of several
+    return bool(ADMIN_JD.search(first)) and not re.search(r"客户服务|营销|销售|投资|交易", first)
 
 
 # Recruiting by the JD (the user's rule of 2026-12-31, 「纯纯recruiter岗位不要」): the summary's first clause is about
@@ -381,13 +389,15 @@ RECRUIT_NOT = re.compile(r"团队|培养|培训|商家|达人|创作者|主播|�
 # do compute / data-centre capacity planners (no logistics word).
 LOGISTICS_WORD = re.compile(r"(?i)\b(logistics?|shipping|freight|fulfil+ment|warehouse|inventory|spare parts?|parts|"
                             r"materials?|transportation|receiving|dispatch|RMA|supply chain|last[\s-]mile|returns|"
-                            r"network (optimi[sz]ation|planning)|S&OP|demand plann\w*|supply[\s/]*demand)\b|"
+                            r"network (optimi[sz]ation|planning)|S&OP|demand plann\w*|supply[\s/]*demand|supply plann\w*|"
+                            r"demand\s*(?:&|and)\s*supply|stock control|inventory control|factory plann\w*)\b|"
                             r"物流|仓储|仓库|配送|备件|供应链")
-LOGISTICS_LEVEL = re.compile(r"(?i)\b(specialist|associate|coordinator|assistant|clerk|technician|agent|administrator|"
+LOGISTICS_LEVEL = re.compile(r"(?i)\b(specialist|associate|coordinator|assistant|clerk|technician|agent|administrator|supervisor|"
                              r"representative|operator|controller|analyst|planner)\b|专员|助理|管理员|分析师")
 LOGISTICS_KEEP = re.compile(r"(?i)manager|program|engineer|scientist|architect|director|head|strateg|"
                             r"product|sales|account|business develop|solutions|consultant|lead\b|counsel|leiter|"
-                            r"partnership|learning|training|configuration|regulatory|communications|经理|主管")
+                            r"partnership|learning|training|configuration|regulatory|communications|经理|主管|"
+                            r"systems?\s+analyst|business\s+systems?|\bERP\b|\bSAP\b|application|insurance|compliance|security|risk")
 
 
 def logistics_desk(title: str) -> bool:
@@ -408,7 +418,7 @@ DC_OPS = re.compile(r"(?i)^(?:(?:senior|sr\.?|regional|overnight)\s+)*data cent(
 # middle-mile dispatch, delivery stations and delivery partners (DSPs), regional fleets, site transportation teams and
 # logistics / order-fulfilment operations. Logistics programme and product managers, S&OP / capacity planning,
 # supplier, partnership, settlement and system-solution managers stay, and so do wireless-carrier account managers.
-CARRIER_OPS = re.compile(r"(?i)\b3PL\b|\bcarrier (?:execution|manager|management|compliance|health)\b|"
+CARRIER_OPS = re.compile(r"(?i)^(?!.*\b(?:program|account manager|integration)\b).*\b3PL\b|\bcarrier (?:execution|manager|management|compliance|health)\b|"
                          r"\blinehaul (?:operations|management)\b|\bmiddle mile dispatch\b|\bdispatch manager\b|"
                          r"\bdeliver(?:y|ty) station manager\b|\bdeliver(?:y|ty) (?:service )?partner manag\w*\b(?!.*\b(?:FDE|services)\b)|"
                          r"\bon the road manager\b|"
@@ -440,7 +450,7 @@ EARLY_STAGE = {
 
 
 def recruit_by_jd(j: dict) -> bool:
-    first = re.split(r"[。；，,]", j.get("summary") or "")[0]
+    first = re.split(r"[。；，,]", re.sub(r"（[^）]*）|\([^)]*\)", "", j.get("summary") or ""))[0]
     return bool(RECRUIT_JD.search(first) and not RECRUIT_NOT.search(first) and not first.startswith("该"))
 
 
@@ -457,7 +467,7 @@ GEN_SALES = re.compile(
     r"\s+account manager|account manager\s*[|,-]\s*(commercial|smb|mid[\s-]?market|enterprise|growth|startups?)|"
     r"client (partner|executive)|销售")
 NOT_SALES = re.compile(
-    r"(?i)sales\s*(engineer|enablement|operations|ops\b|strateg|analyst|analytics|planning|compensation|incentive|"
+    r"(?i)sales\s*(engineer|enablement|operations?|ops\b|strateg|analyst|analytics|planning|compensation|incentive|"
     r"training|programs?|productivity|excellence|systems|tools|technology|insights|intelligence|data|science|finance|"
     r"recruit|support|admin|coordinator|and operations planning|& operations planning|S&OP|effectiveness|process|"
     r"readiness|content|marketing|deal desk|desk)|after[\s-]sales|program manager|events?\b|analytic\w*|measurement|enablement|planning|S&OP|solutions?\s*(engineer|architect|consultant)|engineer|"
@@ -477,15 +487,15 @@ VERTICAL_SPECIFIC = (
     r"theatrical|film|studios?|music|publish|hedge funds?|\bQSR\b|\bconsumer\b|distribution|warehouse|robotics|"
     r"agenc(y|ies)|video production|\bSaaS\b|\btech(nology)?\b|"
     r"fashion|beauty|collectibles|jewel|luxury|home|electronics|books|toys|pets?\b|outdoor|apparel|lifestyle|"
-    r"fragrance|hardlines|"
+    r"fragrance|hardlines|twitch|streaming|\bshop\b|commerce|residential|treasury|"
     r"金融|银行|保险|证券|私募|资产管理|财富管理|医疗|医药|医院|医生|诊所|药|健康|汽车|车企|教育|学校|高校|大学|政府|政企|政务|"
     r"公共部门|公共事业|非营利|公益|能源|电力|油气|采矿|矿业|制造|工业|半导体|零售|快消|消费品|消费电子|游戏|文旅|旅游|"
     r"航空|电商|地产|房产|建筑|本地生活|餐饮|酒店|酒旅|传媒|媒体|娱乐|影视|电影|影院|发行商|通信|电信|运营商|物流|法律|律所|"
-    r"律师|法务|农业")
+    r"律师|法务|农业|美妆|住宅|财资")
 VERTICAL = re.compile(r"(?i)" + VERTICAL_SPECIFIC + r"|vertical|industr(y|ies)|行业")
 VERTICAL_SUMMARY = re.compile(r"(?i)" + VERTICAL_SPECIFIC)
 TECH_SPECIALIST = re.compile(r"(?i)\bspecialists?\b|\b(gen\s?ai|ai|ml|machine learning|security|cyber\w*|data|"
-                             r"analytics|database|inference|compute|gpu)\b|\bproduct\s*[-–]|account executive product|crypto|stablecoins?|人工智能|AI|大模型|安全|数据")
+                             r"analytics|database|inference|compute|gpu|copilot|black\s+belt)\b|\bproduct\s*[-–]|account executive product|crypto|stablecoins?|人工智能|AI|大模型|安全|数据")
 
 
 # companies whose product is for one industry, so every seller there sells into it (legal, finance, healthcare AI)
@@ -524,13 +534,21 @@ APPLE_CHANNEL = re.compile(r"(?i)\bcommunity specialist\b")  # Apple's in-store 
 # roles and branch hiring events. Wealth advisors, home-lending advisors and commercial / business bankers stay.
 CHASE_BRANCH = re.compile(r"(?i)^(?:part[\s-]*time\b.*)?(?:(?:senior\s+)?associate\s+(?:relationship\s+)?banker|relationship banker|"
                           r"private client banker|tellers?|branch\s+(?:manager|operations\s+lead)|lead\s+teller)\b|"
-                          r"\bhiring event\b|\bpart[\s-]*time\b.*\b(?:banker|teller|branch)\b")
+                          r"\bhiring event\b|\bpart[\s-]*time\b.*\b(?:banker|teller|branch)\b|"
+                          # audit of 2027-01-01: "Full Time (40 Hours) Associate Banker", "PT (20 Hours) …", assistant branch
+                          # managers, branch operation(s) leads, "Senior Private Client Banker … Branch", "Relationship Banke"
+                          r"\bassociate\s+banker\b|\bassistant\s+branch\s+manager\b|\bbranch\s+op(?:eration)?s?\s+lead\b|"
+                          r"\bprivate\s+client\s+banker\b|\brelationship\s+banke\b|^\s*PT\s*\(")
+# DoorDash's DashMart stores (audit of 2027-01-01): shift leads of its order-fulfilment floor and the site, district
+# and kitchen managers over them
+DASHMART = re.compile(r"(?i)^(?:(?:assistant\s+)?site|district|kitchen)\s+manager\b|\bshift\s+lead\b")
 
 
 def store_staff(org: str, j: dict) -> bool:
     title = j.get("title") or ""
     return ((org == "Apple" and ((j.get("unit") or "") == "Apple Retail" or bool(APPLE_CHANNEL.search(title))))
             or (org == "JPMorgan Chase" and bool(CHASE_BRANCH.search(title)))
+            or (org == "DoorDash" and "Order Fulfillment" in (j.get("unit") or "") and bool(DASHMART.search(title)))
             or bool(STORE_STAFF.search(title)))
 PROGRAM = re.compile(r"(?i)\b(residen(t|cy)|fellows?(hip)?|rotational|trainee)\b|管培")
 
@@ -553,7 +571,7 @@ REGIONS = [
                r"西班牙|马德里|意大利|米兰|波兰|华沙|瑞典|瑞士|苏黎世|比利时|芬兰|挪威|丹麦|葡萄牙"),
     ("china", r"China|Beijing|Shanghai|Shenzhen|Hangzhou|Guangzhou|Hong Kong|Taiwan|Taipei|"
               r"Hsinchu|Macau|"
-              r"(?<!发展)中国|北京|上海|深圳|杭州|广州|成都|西安|重庆|武汉|珠海|南京|济南|郑州|青岛|沈阳|合肥|"
+              r"(?<!发展)中国|北京|上海|深圳|杭州|广州|成都|西安|重庆|武汉|珠海|南京|济南|郑州|青岛|沈阳|合肥|宜春|"
               r"长沙|厦门|福州|昆明|南昌|贵阳|天津|石家庄|大同|长春|太原|南宁|苏州|丽水|兰州|"
               r"呼和浩特|三亚|哈尔滨|临沂|乌兰察布|乌鲁木齐|澄迈|泉州|鄂尔多斯|无锡|宁波|东莞|"
               r"佛山|大连|香港|澳门|台北"),
@@ -570,7 +588,7 @@ REGIONS = [(name, re.compile(rx)) for name, rx in REGIONS]
 # elsewhere stays. Amazon writes India as "IND" ("Andhra Pradesh, IND").
 INDIA = re.compile(r"(?i)\bIndia\b|\bIND\b|Bengaluru|Bangalore|Hyderabad|\bPune\b|Chennai|Mumbai|"
                    r"Gurgaon|Gurugram|\bDelhi\b|Noida|Kolkata|Ahmedabad|Kochi|Thiruvananthapuram|"
-                   r"Coimbatore|Jaipur|Chandigarh|Indore|Mysuru|Mysore|Karnataka|Telangana|"
+                   r"Coimbatore|Jaipur|Chandigarh|Indore|Mysuru|Mysore|Karnataka|Telangana|Shimla|Himachal|"
                    r"Maharashtra|Tamil Nadu|Haryana|Kerala|Andhra Pradesh|Uttar Pradesh|"
                    r"印度|班加罗尔|海得拉巴|孟买|新德里")
 PLACES = re.compile(r"\s*(?:;|\||/|\n| or | and |、)\s*")
@@ -691,20 +709,36 @@ def as_engineer(title: str) -> str:
     return rest if ENGINEER.search(rest) else rest + " engineer"
 
 
+ZH_RD_ENG = re.compile(r"算法|推理|算子|异构计算|(?i:infra)|规控|(?i:agent)\s*负责人|技术\s*(?i:leader)")
+# customer-facing titles that also say ML / algorithm engineer stay (checked before ML_ENGINEER)
+CUSTOMER_FIRST = re.compile(r"(?i)forward[- ]deployed|\bFDE\b|solutions?\s+(?:engineer|architect)|delivery consultant|\bproserve\b")
+
+
 def is_swe(title: str, unit: str = "") -> bool:
     if is_zh(title):
         r = role(title)
+        if re.search(ZH_SOLUTIONS, title):
+            return False  # customer-facing: "大模型算法交付工程师", "AI前线部署工程师" (audit of 2027-01-01)
         if ZH_ML_ENGINEER.search(r):
             return True  # 算法工程师 / 算法专家 / 算法研究员 (before the other roles: 研究员 is one)
         if ZH_OTHER_ROLE.search(bare(r)):
             return False  # "客户端产品经理", "AI应用交付架构师"
+        # ByteDance's R&D categories 算法 / 机器学习, and R&D titles about inference, operators, heterogeneous compute,
+        # infra or algorithms (audit of 2027-01-01: 「大模型推理引擎专家」, 「资深大模型算法（LLM方向）」, 「Agent算法负责人」)
+        if re.search(r"(研发|R&D) · (算法|机器学习|Algorithm|Machine Learning)$", unit) or \
+                (re.match(r"(研发|R&D)$", unit) and ZH_RD_ENG.search(r)):
+            return True
         sw = re.sub(r"运维", "", r) if KEPT_FUNCTIONS.search(r) else r  # 数据中心运维: facility operations
         return bool(ZH_SOFTWARE.search(sw) or SWE_UNIT.search(unit) or ZH_ENGINEER.search(r))
     title = as_engineer(title)
-    if OTHER_ROLE.search(title) and not re.search(r"(?i)(engineering|software) manager", title):
+    # Goldman's corporate levels ("Software Engineer - FCO Technology Team - Analyst") name no other role
+    leveled = re.sub(r"(?i)\s+-\s+(?:analyst|associate|vice president|vp)\b", " ", title)
+    if OTHER_ROLE.search(leveled) and not re.search(r"(?i)(engineering|software) manager", leveled):
         return False  # "Software Engineer (AI Solutions Product Manager)"
     if SOFTWARE.search(title) or SWE_UNIT.search(unit):
         return True
+    if CUSTOMER_FIRST.search(title):
+        return False  # "Forward Deployed Machine Learning Engineer", "ML & AI Technical Solutions Engineer" (audit of 2027-01-01)
     if ML_ENGINEER.search(title) and not re.search(r"(?i)\bresearch engineer", title):
         return True
     return bool(ENGINEER.search(title)) and not SOLUTIONS_ENG.search(title)
@@ -776,7 +810,7 @@ SOME_ROLES = re.compile(r"^(?:申请)?[^，,（(；;]{0,8}(?:岗位|职位|角�
 def phd_required(degree: str) -> bool:
     """True when the JD requires a PhD (or being a PhD student) with no alternative."""
     clauses = _clauses(degree)
-    if any(LOWER_PATH.search(c) and not PHD_SOFT.search(c) and not BOILERPLATE.search(c) for c in clauses[1:]):
+    if any(LOWER_PATH.search(c) and not PHD_SOFT.search(c) and not BOILERPLATE.search(c) for c in clauses):
         return False
     others = lambda c: any("博士" not in o and re.search(r"学位|学历|经验", o) for o in clauses if o is not c)
     return any("博士" in NOT_PHD.sub("", c) and not PHD_SOFT.search(c)
@@ -810,6 +844,14 @@ def regions(location: str) -> list:
     return [name for name, rx in REGIONS if rx.search(location or "")] or ["other"]
 
 
+# audit of 2027-01-01: talent networks / pipelines / reserves, "Don't See Your Role?", conference application forms,
+# interest posts, spontaneous / general applications, "Opportunistic", test and template postings
+NOT_A_ROLE_MORE = re.compile(r"(?i)\btalent\s+(?:network|pipeline|reserve|community)\b|\bdon'?t\s+see\s+(?:your|the)\s+(?:role|job)|"
+                             r"\bcan'?t\s+find\s+the\s+(?:exact|right)\s+(?:job|role)|\bjob\s+application\s*$|\binterest\s+post\b|"
+                             r"\bspontaneous\s+application|\bgeneral\s+applications?\b|^\s*opportunistic\s*$|insert-job|"
+                             r"\[\s*title\s+here\s*\]|^\s*template\s*\[|_test\d|\bfull-time opportunities\s*-\s*.*conference\b")
+
+
 def select(org: str, jobs: list) -> list:
     if org in EARLY_STAGE:
         return []  # very small startups (seed / Series A under $100M; user's rule of 2026-12-31)
@@ -820,7 +862,7 @@ def select(org: str, jobs: list) -> list:
                 or INTERN.search(kind) or india_only(j.get("location") or "") or myanmar_only(j.get("location") or "") \
                 or only_in_skipped_countries(j.get("location") or "") \
                 or mainland_only(j.get("location") or "") and not names_ai(org, j) \
-                or NOT_A_ROLE.search(j["title"]) \
+                or NOT_A_ROLE.search(j["title"]) or NOT_A_ROLE_MORE.search(j["title"]) \
                 or PHD_TITLE.search(j["title"]) or CLEARANCE.search(j["title"]) or PHARMACIST.search(j["title"]) \
                 or MEDICAL.search(j["title"]) or PURE_FIN.search(j["title"]) and not FIN_KEEP.search(j["title"]) \
                 or LAW_TITLE.search(j["title"]) or PURE_LEGAL.search(j["title"]) and not LEGAL_KEEP.search(j["title"]) \

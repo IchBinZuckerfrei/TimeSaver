@@ -24,6 +24,11 @@ MAX_YOE = 4  # postings requiring 4+ years of experience go (user's rules: 8 on 
 RETRY_PAUSE = 90  # seconds
 
 
+# research titles the rule keeps although depth.py read them as technical (audit of 2027-01-01): evaluation, benchmark
+# and measurement research, and forward-deployed researchers, who work with customers
+GENERAL_RESEARCH = re.compile(r"(?i)\beval(?:s|uations?)?\b|benchmark|measurement|forward[- ]deployed")
+
+
 def excluded(j: dict) -> str:
     """Why a posting Claude has read is left out ('' = kept), by the user's rules: a PhD (or postdoc)
     required, MAX_YOE+ years required, a nationality other than Chinese required, or a language other
@@ -39,7 +44,7 @@ def excluded(j: dict) -> str:
     if other_language_required(j.get("lang_req") or "", j.get("location") or "") or foreign_posting(j) \
             or title_language(j.get("title") or ""):
         return "language"
-    if j.get("track") == "research" and j.get("depth") == "technical":
+    if j.get("track") == "research" and j.get("depth") == "technical" and not GENERAL_RESEARCH.search(j.get("title") or ""):
         return "technical"  # algorithm / model-training / lab research (depth.py; user's rule of 2026-12-31)
     if roles.named_by_jd(j):
         return "named"  # roles the user named, judged by the JD summary (roles.named_by_jd)

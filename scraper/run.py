@@ -35,7 +35,9 @@ UNWANTED = re.compile(r"(?i)\bdrivers?\b(?! of\b)|\bchofer|\bmotorista|\bconduct
                       r"\bcarpenters?\b|\bcarpintero|\bmenuisier|\blabou?rers?\b|\bman(œ|oe)uvre\b|\bcleaners?\b|\bjanitor\w*|"
                       r"\bcustodian\w*|\bcooks?\b|\bcocinero|\bplumbers?\b|\bplomero|\belectricians?\b|\belectricista|"
                       r"\bwelders?\b|\bmechanics?\b|\bmec[aá]nico|\bhandym[ae]n\b|\bgardeners?\b|\bjardinero|\bforklift\b|"
-                      r"\bwarehouse\s+(?:workers?|associates?|hands?|helpers?|labou?rers?)\b|\bloaders?\b|\bpackers?\b|\bporters?\b")
+                      r"\bwarehouse\s+(?:workers?|associates?|hands?|helpers?|labou?rers?)\b|\bloaders?\b|\bpackers?\b|\bporters?\b|"
+                      # not a job: calls for suppliers (audit of 2027-01-01, CGIAR's "Pre-Qualification of Suppliers")
+                      r"\bpre-?qualification\s+of\s+(?:suppliers|vendors|firms|contractors)\b")
 # nor UN DESA internships (UN Careers gives the department as unit; grade "Intern")
 DESA = re.compile(r"(?i)\beconomic and social affairs\b|\bDESA\b")
 INTERN = re.compile(r"(?i)\bintern(ship)?s?\b|\b(praktik(um|ant\w*)|pasant[ea]s?|pasant[ií]a|becari[oa]s?|stagiaire|"
@@ -71,7 +73,9 @@ OFFICE_ROLE = re.compile(
     r"\badministrative\s+(?:assistant|associate|clerk|support)s?\b|\badmin(?:istration)?\s+assistants?\b|\bteam assistants?\b|"
     r"\b(?:office|bilingual|administrative|legal|medical)\s+secretar(?:y|ies)\b|\bregistry\s+(?:clerk|assistant)s?\b|"
     r"\bmail\s*(?:room)?\s+(?:clerk|assistant)s?\b|\bmessengers?\b|\bfacilit(?:y|ies)\s+(?:assistant|clerk|attendant)s?\b|"
-    r"\b(?:personal|executive)\s+assistants?\b|\bassistante?\s+administrati\w+|行政助理|前台|文员")
+    r"\b(?:personal|executive)\s+assistants?\b|\bassistante?\s+administrati\w+|行政助理|前台|文员|"
+    # audit of 2027-01-01: "Snr Executive Support Asst", a title that is only "Assistant" (grade and brackets aside)
+    r"\bexecutive\s+support\s+(?:asst|assistant)\b|^\s*assistant\s*(?:\([^)]*\)\s*)*(?:,?\s*G-?\d\b.*)?$")
 OFFICE_MIXED = re.compile(r"(?i)financ\w*|budget|procurement|programme|\bprogram\b|project|\bHR\b|human resources|"
                           r"logistic\w*|research|communicat\w*|\bdata\b|\bIT\b|legal(?!\s+secretar)|\bgrants?\b|"
                           r"resource mobili|财务|项目")
@@ -97,7 +101,7 @@ STORES_ROLE = re.compile(r"(?i)\breceiving\s+(?:and|&)\s+inspection\b|\bproperty
 # also names programme work, grants, data, capacity building, projects, admin, procurement, HR or audit stays.
 BUDGET_ROLE = re.compile(r"(?i)\bbudget(?:ary)?\b|预算")
 BUDGET_MIXED = re.compile(r"(?i)\bprogram(?:me)?\s+(?:officer|specialist|manager|analyst|associate|assistant)\b|\bgrants?\b|"
-                          r"\bdata\b|capacity|\bproject\b|\bHR\b|human resources|audit|项目")
+                          r"\bdata\b|capacity|\bproject\b|\bHR\b|human resources|audit|项目|evaluat\w*|\breview\b|strat[ée]gi\w*")
 # Roles that do only routine administration (the user's rule of 2026-12-31: 「纯纯日常行政去掉」): administration /
 # administrative / admin in the title (Administration Associate, INTERN - ADMINISTRATION, PSP Assistant (Admin),
 # HR administration). A title that also names finance / accounting, programme or project work, logistics, research,
@@ -118,7 +122,7 @@ NO_INTERNS = {"UNESCO", "UNDP", "CTBTO", "UNFPA", "WRI", "GIZ", "UNFCCC", "WFP",
 FIN_ROLE = re.compile(r"(?i)\bfinanc(?:e|ial|es|ier|ière|iero|iera|eiro|eira|as)\b|\bfinanzas\b|\baccount(?:ant|ing|s)\b|"
                       r"\btreasury\b|\bpayroll\b|\bcomptroller\b|\bpayments?\b|\bdisbursements?\b|\binvoic\w*|\bbookkeep\w*|"
                       r"\bcomptab\w*|\bcontab\w*|\bfinanz\w*|\bbuchhalt\w*|财务|会计")
-FIN_MIXED = re.compile(r"(?i)climat\w*|green|sustainab\w*|environment\w*|biodiversity|nature|development|public\s+financ\w*|"
+FIN_MIXED = re.compile(r"(?i)climat\w*|adaptation|projets?\b|green|sustainab\w*|environment\w*|biodiversity|nature|development|public\s+financ\w*|"
                        r"blended|catalytic|innovative|islamic|health|housing|municipal|urban|local\s+financ\w*|finanzas\s+locales|"
                        r"carbon|energy|agri\w*|food|\bS?MSMEs?\b|inclusi\w*|markets?|sector|polic\w*|econom\w*|invest\w*|"
                        r"(?<!graduate\s)\bprogram(?:me|a)?\b|project|proyecto|portfolio|partnerships?|resource mobili|risk|audit|"
@@ -135,14 +139,18 @@ UN_LEVEL = re.compile(r"(?i)(?<![A-Z0-9])([PD])\s*-?\s*(\d)(?!\d)")  # P-4, P4, 
 DROP_LEVELS = {"P3", "P4", "P5", "P6", "D1", "D2"}  # P3 since 2026-12-31 (user: 「un的p3也不要把」); P6 (WHO) sits above P5
 # above D2: Assistant / Under-Secretary-General (WFP's Assistant Executive Directors are ASG)
 TOP_LEVEL = re.compile(r"(?i)^\s*(ASG|USG)\s*$|\b(assistant|under)[- ]secretary[- ]general\b")
-OWN_P_SCALE = {"IsDB"}  # not UN; its P grades are its own scale
+OWN_P_SCALE = {"IsDB", "WEF"}  # not UN; their P grades are their own scale (WEF: audit of 2027-01-01)
 LANG_OK = re.compile(r"英语|中文|汉语|普通话|粤语|德语")  # French went on 2026-12-28 (user's rule)
 # can be met with Chinese or German: another UN official language, an EU language, the office's
-LANG_OPEN = re.compile(r"联合国(正式|官方|工作)?语言|欧盟|办事处官方语言|亚洲语言|"
+LANG_OPEN = re.compile(r"联合国(正式|官方|工作)?语言|欧盟|办事处官方语言|亚洲语言|(?:欧洲语言|外语|第二语言)(?![^，,；;、]*?(?:法|西班牙|葡萄牙|意大利|日|韩|俄|阿拉伯|荷兰|波兰|土耳其)语)|"
                        r"(FAO|粮农组织)\s*的?\s*(其他|另一种?|第二种?)?\s*(正式|官方)语言")  # FAO's six include Chinese
 # "当地语言" (the local language) is fine where that is Chinese (the user's rule) or German
 LOCAL = re.compile(r"当地|工作地|本地|所在国|所在地|所在省|驻地|驻在国")
 LOCAL_OK = re.compile(r"(?i)\b(China|Beijing|Shanghai|Hong Kong|Macao|Macau|Taiwan|Taipei|"
+                      # English-speaking places (audit of 2027-01-01: Amazon Dundee, Uber Dallas / Toronto / San Francisco)
+                      r"United States|USA?|United Kingdom|UK|GBR|England|Scotland|Wales|Ireland|IRL|Canada|CAN|"
+                      r"Australia|AUS|New Zealand|NZL|Singapore|London|Dublin|Dundee|Edinburgh|Toronto|Vancouver|"
+                      r"Sydney|Melbourne|New York|San Francisco|Seattle|Dallas|Chicago|Austin|Boston|Washington|"
                       r"Germany|Bonn|Berlin|Hamburg|Munich|Frankfurt|Austria|Vienna|"
                       r"Bern|Berne|Zurich|Luxembourg|Liechtenstein)\b|"
                       r"中国|北京|上海|香港|澳门|台湾")
@@ -211,12 +219,12 @@ NATIONAL_TITLE = re.compile(
 # engagement consultant", "National Individual Consultancy", "Local Consultant", FAO's "National Operations Assistant"
 NATIONAL_TITLE_MORE = re.compile(
     r"(?i)\b(?:for|to)\s+[\w-]+\s+national\b(?!\s+(?:level|scale|government|polic\w*|strateg\w*|plan|priorit\w*))|"
-    r"^\s*national\s+(?!(?:referral|risk|action|adaptation|accounts?|statistic\w*|determined|strateg\w*|polic\w*|"
+    r"^\s*national\s+(?!(?:international|referral|risk|action|adaptation|accounts?|statistic\w*|determined|strateg\w*|polic\w*|"
     r"plans?|health|security|parks?|census|dialogue|human\s+rights|data|disaster|emergency|biodiversity|climate)\b)"
     r"(?:[\w&,/-]+\s+){0,6}?consultan(?:t|cy|ts)\b|\blocal\s+(?:consultant|consultancy)\b|"
     r"^\s*national\s+(?:operations|administrative|admin|programme|program|project|finance|logistics|communications?)\s+"
     r"(?:assistant|associate|officer|clerk)\b")
-NOT_FOR_NATIONALS = re.compile(r"(?i)\bnon[\s-]+[\w'-]+\s+nationals?\b|\bnot\s+(?:open\s+)?(?:to|for)\s+[\w\s'-]{0,30}?nationals?\b")
+NOT_FOR_NATIONALS = re.compile(r"(?i)\bnon[\s-]+(?:[\w'-]+\s+){0,2}[\w'-]+\s+nationals?\b|\bnot\s+(?:open\s+)?(?:to|for)\s+[\w\s'-]{0,30}?nationals?\b")
 JPO = re.compile(r"(?i)\bJPO\b|junior professional officer|\bassociate expert\b")
 # a stated restriction that a Chinese national meets: nationals of the organization's member states, where
 # China is one (all but NON_CHINA_MEMBER and groups China is not in), "not a national of the duty station's
@@ -426,7 +434,9 @@ SPOKEN = (r"(?:japanese|spanish|french|arabic|(?:brazilian\s+)?portuguese|russia
           r"turkish|hindi|polish|swedish|danish|norwegian|finnish|czech|slovak|hebrew|thai|vietnamese|indonesian|"
           r"malay|bahasa|greek|hungarian|romanian|ukrainian|tagalog|filipino|urdu|bengali|persian|farsi|swahili|"
           r"amharic|english|german|mandarin|cantonese|chinese)")
-TITLE_LANG = re.compile(r"(?i)\b" + SPOKEN + r"(?:\s*(?:/|&|,|\band\b|\bor\b)\s*" + SPOKEN + r")*[- ]?(?:speaking|speakers?)\b"
+TITLE_LANG = re.compile(r"(?i)\(\s*" + SPOKEN + r"(?:\s*(?:/|&|,|\band\b|\bor\b)\s*" + SPOKEN + r")*(?:\s+language)?\s*\)|"
+                        r"\bwith\s+" + SPOKEN + r"\s+language\b|"
+                        r"\b" + SPOKEN + r"(?:\s*(?:/|&|,|\band\b|\bor\b)\s*" + SPOKEN + r")*[- ]?(?:speaking|speakers?)\b"
                         r"|\bbilingual\s*\(?" + SPOKEN + r"(?:\s*(?:/|&|\band\b)\s*" + SPOKEN + r")*")
 SPOKEN_OK = re.compile(r"(?i)english|german|mandarin|cantonese|chinese")
 
@@ -440,7 +450,7 @@ def title_language(title: str) -> bool:
         other = [x for x in langs if not SPOKEN_OK.fullmatch(x)]
         if not other:
             continue
-        choice = re.search(r"(?i)/|\bor\b", span) and not span.lower().startswith("bilingual")
+        choice = re.search(r"(?i)/|,|\bor\b", span) and not span.lower().startswith("bilingual")
         if not choice or not any(SPOKEN_OK.fullmatch(x) for x in langs):
             return True
     return False
@@ -459,8 +469,8 @@ def foreign_posting(j: dict) -> bool:
         if all(LANG_OK.search(x) for x in langs):
             return False
         # "英语和法语": English first, another language too; the title decides
-    if KANA_HANGUL.search(title):
-        return True
+    if KANA_HANGUL.search(title) or re.search(r"\b[HF]\s*/\s*[FH]\b", title):
+        return True  # Japanese / Korean script; a French title's "H/F" (IBM France)
     if any(ENGLISH_PART.fullmatch(p.strip()) and ENGLISH_ROLE.search(p) and not FOREIGN_WORDS.search(p)
            and not FOREIGN_STOP.search(p) for p in TITLE_PARTS.split(title)):
         return False  # "Gerente de Proyecto / Project Manager": Claude reads the JD's language (posting_lang)
