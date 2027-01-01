@@ -642,9 +642,19 @@ def mainland_only(location: str) -> bool:
     return bool(parts) and all(MAINLAND.search(p) and not NOT_MAINLAND.search(p) for p in parts)
 
 
+# In Chinese titles more words name AI (audit of 2027-01-01: 「Agent产品经理」, 「模型运营」, 「智能客服」, HiAgent, 「具身系统」,
+# 火山方舟 and 「ai 创作工具」 had gone as non-AI): agents, models (not a game's 3D / scene / character models or 模型师),
+# 智能 (not smart cockpits, hardware or homes), data annotation. Only for Chinese titles: an English "Agent" may be a
+# customer-service or customs agent.
+ZH_AI_MORE = re.compile(r"(?i:(?<![a-z])(?:hi|data|voice|ad|cyber)?agents?(?![a-z]))|(?<![A-Za-z])(?i:ai)(?![A-Za-z])|"
+                        r"(?<!3D)(?<!3D )(?<!场景)(?<!角色)(?<!枪械)(?<!游戏)模型(?!师|设计师)|"
+                        r"智能(?!座舱|硬件|家居|制造|汽车|终端|穿戴|门锁|电视)|具身|火山方舟|数据标注|模型标注")
+
+
 def names_ai(org: str, j: dict) -> bool:
     text = j["title"] + "\n" + (j.get("unit") or "")
-    return bool(AI.search(text) or ZH_AI.search(text) or (org in ORG_AI and ORG_AI[org].search(text)))
+    return bool(AI.search(text) or ZH_AI.search(text) or (org in ORG_AI and ORG_AI[org].search(text))
+                or (is_zh(j["title"]) and ZH_AI_MORE.search(text)))
 
 
 def is_zh(title: str) -> bool:

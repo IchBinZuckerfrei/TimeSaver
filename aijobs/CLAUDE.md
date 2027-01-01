@@ -179,7 +179,7 @@ or language doesn't count; an industry in the title / team (`roles.VERTICAL`) or
 specialist (`roles.TECH_SPECIALIST`) keeps it.
 Postings based **only in mainland China** that are not AI roles go too (user's rule of 2026-12-31,
 `roles.mainland_only()` and `roles.names_ai()`: AI named in the title or team, as big tech's AI_ONLY test did; Hong Kong,
-Macau and Taiwan are not mainland; nor is 「发展中国家」, developing countries). **Unpaid** roles go (user's rule of 2026-12-31, `run.unpaid()` in `run.excluded()`):
+Macau and Taiwan are not mainland; nor is 「发展中国家」, developing countries; in Chinese titles `roles.ZH_AI_MORE` also counts Agent / HiAgent, 模型 (not a game's 3D / scene / character models), 智能 (not smart cockpits or hardware), 具身, 火山方舟, 数据标注 and a lowercase "ai": the audit of 2027-01-01 found ~95 ByteDance / Tencent AI roles such as 「Agent产品经理」, 「模型运营」, 「智能客服产品运营」 gone as non-AI). **Unpaid** roles go (user's rule of 2026-12-31, `run.unpaid()` in `run.excluded()`):
 titles saying Unpaid / (Volunteer) / Volunteer Mentor …, or `salary` "无薪", which `details.PROMPT` writes when the JD
 states no pay (a stipend is pay); paid roles managing volunteers stay. Postings that require **4+ years** of
 experience are left out the same way (user's rules: 8+ on 2026-12-27, 5+ on 2026-12-28, 4+ on 2026-12-31, 「4年(含4年以上」,
