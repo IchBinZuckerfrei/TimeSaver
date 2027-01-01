@@ -42,14 +42,17 @@ ORG_AI = {"ByteDance": _BYTEDANCE, "TikTok": _BYTEDANCE}
 # "Developer Relations", "Curriculum Developer" etc. are not software development
 DEV = (r"(?<!curriculum )(?<!business )(?<!content )developers?(?! (relations|advocate|experience|"
        r"marketing|community|education|success|ecosystem|productivity programs?|transformation))")
-ENGINEER = re.compile(r"(?i)\b(engineers?|engineering|eng\b|" + DEV + r"|programmers?|SDE|SWE|"
+ENGINEER = re.compile(r"(?i)\b(engineers?|engineering|eng\b|engrs?|enginee?rs?|tech\s+lead|technical\s+lead(?:\s+manager)?|MTS|" + DEV + r"|programmers?|SDE|SWE|"
                       r"member of (the )?technical staff|architects?)\b")
 # not "Sweden" / "Swedish" (SWE…), nor software as the customers' trade ("Independent Software Vendors",
 # "Technology & Software Partnerships")
 SOFTWARE = re.compile(r"(?i)\b((?<!independent )software(?! (vendors?|partner\w*|compan\w*|industry))|SREs?|site reliability|"
+                      r"softwareentwicklung|app(?:lication)?\s+dev(?:elopment)?\s+eng\w*|compiler|QA\s+automation|test\s+automation|"
+                      r"automation\s+tester|QA\s+tester|penetration\s+test\w*|threat\s+hunt\w*|security\s+technologists?|"
+                      r"technology\s+support\s+I{1,3}|algorithms?\s+(?:tech\s+lead|expert)|recommendation\s+algo|"
                       r"SDE(-?T|s|-?I{1,3}|\d)?|SWE(s|\d)?|full[- ]?stack|front[- ]?end|back[- ]?end|"
                       r"programmers?|" + DEV + r")\b")
-MTS = re.compile(r"(?i)\bmember of (the )?technical staff\b[\s,:–|-]*")
+MTS = re.compile(r"(?i)\bmember of (the )?technical staff\b[\s,:–|-]*|^\s*MTS\b[\s,:–|-]*")
 _ENG_END = r"[\w ,/&()+-]{0,30}\b(engineers?|engineering|architects?|architecture)\b"
 # engineering titles that stay, in their own tracks: ML / AI / research engineering ...
 ML_ENG = re.compile(r"(?i)\b(machine learning|ML|AI|research|applied AI|deep learning|LLMs?|NLP|"
@@ -74,7 +77,8 @@ OTHER_ROLE = re.compile(r"(?i)\b(product manager|program manager|project manager
                         r"technical program manager|TPM|research associate|"
                         r"researcher|policy|counsel|designer|analyst)\b")
 # chips, devices and physical engineering are not what this list is for
-HARDWARE = re.compile(r"(?i)\b(silicon|ASIC|hardware|HW|PCBA?|RTL|SoC|firmware|mechanical|electrical|"
+HARDWARE = re.compile(r"(?i)\b(silicon|ASIC|hardware|HW|HDE|PCBA?|RTL|SoC|firmware|mechanical|electrical|serdes|chip design|"
+                      r"mixed-signal|ATE|failure analysis|"
                       r"thermal|photonics?|optical|packaging|manufacturing|UCIe|PHY|DFT|analog|"
                       r"physical design|circuit|validation engineer)\b")
 
@@ -92,7 +96,7 @@ ZH_ROLE = re.compile(r"工程师|专家|经理|研究员|科学家|分析师|设
 ZH_SOFTWARE = re.compile(r"(?<!商务)(?<!市场)(?<!客户)(?<!业务)(?<!渠道)(?<!生态)开发(?!者)|前端|"
                          r"后端|后台|服务端|客户端|移动端|全栈|测试|运维|SRE|软件|嵌入式|Android|iOS|"
                          r"鸿蒙|HarmonyOS|DevOps")
-ZH_ENGINEER = re.compile(r"工程师|架构师|技术专家|研发|技术负责人|(?i:tech lead)")
+ZH_ENGINEER = re.compile(r"工程师|架构师|技术专家|研发|技术负责人|(?i:tech lead|engineer)")
 ZH_ML = re.compile(r"算法|模型|机器学习|深度学习|强化学习|多模态|视觉|语音|训练|推理|人工智能|智能体|"
                    r"具身|感知|评测|研究|(?<![A-Za-z])(AI|NLP|CV|LLM|RL|Agent|AIGC)(?![a-z])")
 ZH_SOLUTIONS = r"解决方案|售前|业务架构|行业[^-–]{0,6}架构师|交付|实施|技术支持|客户成功|FDE|前线部署|现场部署|咨询架构师|(?i:forward[- ]deployed)"
@@ -126,6 +130,9 @@ SUPPORT = re.compile(
     r"workforce staffing|onboarding coordinator|travel (and|&) expense|"
     r"technician|IT (support|operations|systems|service)|help ?desk|"
     r"paralegal|legal operations|corporate development|deal desk|"
+    r"rezeption\w*|relocation (?:services|specialist)|labou?r relations|LOA|leave of absence|ER investigator|human capital|"
+    r"talent (?:strategist|program)|business assistant|meeting coordinator|travel operations?|VAT|auditors?|"
+    r"payment administrator|invoice[\s-]to[\s-]pay|procure[\s-]to[\s-]pay|consolidation (?:manager|accountant)|"
     r"transaction (manager|principal))\b")
 # the user keeps these (2026-12-27): data centres, supply chain / logistics, investor relations,
 # also when the title names a trade the SUPPORT list drops ("Data Center Controls Engineer"); on-site technicians go (DC_TECH)
@@ -171,7 +178,7 @@ TRACKS = [(name, rx if not isinstance(rx, str) else re.compile(r"(?i)\b(" + rx +
 
 # Internships are left out (user's rule); fixed-term programs (fellowships, residencies,
 # rotational and trainee programs) stay, as kind "program".
-INTERN = re.compile(r"(?i)\b(interns?|internships?|student|co-?op|apprentice\w*|praktik(um|ant\w*)|werkstudent\w*|"
+INTERN = re.compile(r"(?i)\b(interns?|internships?|students?|summer\s+(?:associate|analyst)s?|co-?op|apprentice\w*|praktik(um|ant\w*)|werkstudent\w*|"
                     r"auszubildende\w*|ausbildung|duales studium|stagiaire|alternan(ce|t|te)|pasant[ea]s?|pasant[ií]a|"
                     r"becari[oa]s?|est[aá]gio|estagi[aá]ri[oa]|tirocinio|stagista)\b|インターン|实习")
 # a PhD or postdoc required by the title (the user's rule of 2026-12-28, both tabs; the JD's degree is read by Claude)
@@ -189,14 +196,16 @@ PHARMACIST = re.compile(r"(?i)\bpharmacists?\b")  # the user's rule of 2026-12-2
 MEDICAL = re.compile(r"(?i)\bnurs(?:e|es|ing)\b|\bphysicians?\b|\bpsychiatrists?\b|\btherapists?\b|\bdoctors?\b(?!al)|"
                      r"\bsurgeons?\b|\bdentists?\b|\bmidwi(?:fe|ves)\b|\bparamedics?\b|\bEMTs?\b|\bphlebotomists?\b|"
                      r"\bmedical\s+(?:director|fellow|representative|doctor|officer)s?\b|\bpharmacy\s+manager\b|"
-                     r"\bpharm(?:acy)?\.?\s+tech\w*|护士|医生|医师|药剂师")
+                     r"\bpharm(?:acy)?\.?\s+tech\w*|\b(?:MRI|CT|radiologic|imaging)\s+technologists?\b|护士|医生|医师|药剂师")
 # Roles that do only finance (the user's rule of 2026-12-31: 「纯财务的不要」, "Senior Financial Analyst, Cloud Product
 # Finance"): financial analysts, finance managers / associates / leads, product / sales / production finance, FP&A.
 # Finance and strategy, structured finance, financing products, finance-industry sales and solutions, pricing, risk,
 # counsel and consultants who implement finance software stay.
 PURE_FIN = re.compile(r"(?i)\b(?:financial\s+(?:analyst|reporting|planning)|finance\s+(?:analyst|manager|associate|director|"
                       r"lead|business\s+partner\w*|executive|data\s+analyst|systems|rotational|hire|operations|controller)|"
-                      r"(?:sales|product|production|program|central|corporate|cloud\s+billed|gtm)\s+finance\b|FP&A)")
+                      r"(?:sales|product|production|program|central|corporate|cloud\s+billed|gtm)\s+finance\b|FP&A|"
+                      r"(?:director|manager|vp|head),?\s+(?:of\s+)?finance\b|financial\s+systems|finance\s+officer|"
+                      r"finance\s*(?:&|and)\s*business\s+management|\bG?F&BM\b|product\s+control)")
 # Roles that need a law licence (the user's rule of 2026-12-31: 「需要法律执照的不要」): counsel / attorneys / lawyers by
 # title ("Outside Counsel Management" is not one), and, by the JD's degree text, any role whose required qualification
 # is admission to a bar (「律师执业资格（必需）」: Harvey's and Legora's licensed legal engineers, TikTok's eDiscovery lead).
@@ -216,7 +225,8 @@ def law_licence(j: dict) -> bool:
 # legal-data and legal-AI product roles, proposals and compliance stay.
 PURE_LEGAL = re.compile(r"(?i)(?<!site )(?<!utility )(?<!clinical )(?<!campus )(?<!construction )\bcontracts?\s+(?:manager|administrator|specialist|negotiator|analyst)\b|"
                         r"\blegal\s+(?:trainee|analyst|program\s+manager|operations|specialist|assistant|coordinator|director)\b|"
-                        r"\bhead\s+of\s+legal\b|\be-?discovery\b|\bIP\s+rights\s+manager\b|rechtsreferendar|法务(?!AI|产品)")
+                        r"\bhead\s+of\s+legal\b|\be-?discovery\b|\b(?:IP|intellectual\s+property)\s+rights\s+(?:manager|specialist)\b|"
+                        r"\bcontract\s+lifecycle\s+management\b|\boutside\s+counsel\s+management\b|rechtsreferendar|法务(?!AI|产品)")
 LEGAL_KEEP = re.compile(r"(?i)proposal|engineer|product|\bdata\b|sales|solutions")
 # Pure graphic / brand / motion design (the user's rule of 2026-12-31: 「纯图片设计，视频剪辑不要」; video editors were already
 # named): such titles go unless the summary's first sentence is about a product's interface (UI, interaction, design
@@ -224,7 +234,7 @@ LEGAL_KEEP = re.compile(r"(?i)proposal|engineer|product|\bdata\b|sales|solutions
 GRAPHIC_TITLE = re.compile(r"(?i)\b(?:brand|visual|motion|graphic|marketing|creative)\s+designers?\b|"
                            r"^\s*(?:senior\s+|sr\.?\s+|lead\s+|junior\s+|founding\s+)?designer\b(?!\s*,\s*web)|\bart\s+director\b|"
                            r"\bgraphics?\s+(?:associate\s+)?producer\b|\b(?:technical\s+)?illustrators?\b|\bproduction\s+designer\b|"
-                           r"视觉设计|美术设计|平面设计|品牌设计|品牌视觉")
+                           r"\bmarketing\W+designer\b|视觉设计|美术设计|平面设计|品牌设计|品牌视觉|原画")
 UI_JD = re.compile(r"界面|UI|交互|用户体验|数字体验|产品体验|设计系统|设计语言|工程团队|(?<!大)模型")
 
 
@@ -276,6 +286,7 @@ NAMED = re.compile(r"(?i)\bshipping specialists?\b|\bhelp ?line\b|"
                    r"\btechnical (?:content\s+)?writers?\b|\bcopywriters?\b|\bcontent (?:writer|editor)s?\b|"
                    r"\b(?:senior|managing|staff|transparency)\s+editor\b|^\s*(?:senior\s+|staff\s+)?writer\s*$|"
                    r"\bcreative lead,\s*writer\b|编剧|\bcreative,\s*copy\b|"
+                   r"\bconsultant,?\s+migrations?\b.*\bprofessional services\b|后期(?:特效|制作|剪辑|(?i:leader))|视效艺术家|"
                    # 2026-12-31 ("Social Video Producer", Epoch AI): making videos hands-on (shoot, edit, motion graphics);
                    # producers who manage productions, events or design teams stay
                    r"\bvideo\s+(?:producer|editor)s?\b|\bvideographers?\b|\beditor\s*\+\s*motion graphics\b|"
@@ -290,13 +301,18 @@ NAMED = re.compile(r"(?i)\bshipping specialists?\b|\bhelp ?line\b|"
 # advise on it stay, and so do AI safety, trust & safety, product / aviation / robotics safety
 EHS = re.compile(r"(?-i:\b(?:EHS|HSE|EH&S|WHS|HSSE)\b)|(?i:\benvironment(?:al)?,?\s+health,?\s*(?:&|and)\s*safety\b|"
                  r"\bhealth\s*(?:&|and)\s*safety\b|\boccupational\s+(?:health|safety)\b|\bworkplace\s+(?:health|safety)\b|"
-                 r"arbeitssicherheit|\bergonomists?\b|\bgraduate safety specialists?\b)")
+                 r"arbeitssicherheit|\bergonomists?\b|\bgraduate safety specialists?\b|\bindustrial hygien\w*|\binjury prevention\b|"
+                 r"\bsafety training\s+(?:manager|specialist|coordinator|lead)\b)")
 COUNSEL = re.compile(r"(?i)\bcounsel\b|\battorney\b|\blawyer\b")
 # manual labour (user's rule of 2026-12-29, "明显体力活的都去掉"): warehouse / fulfilment floor, forklift, material
 # handling, food service, cleaning, building trades, machine shop, maintenance trades, drivers; data-centre
 # technicians are DC_TECH below
 PHYSICAL = re.compile(
-    r"(?i)\bwarehouse\s*(?:(?:&|and)\s*inventory\s+)?associates?\b|\binventory\s*(?:&|and)\s*warehouse\s+associates?\b|"
+    r"(?i)\bground handlers?\b|\brobot(?:ics)?\s+(?:operators?|pilots?)\b|\bteleoperation\s+tech\w*|\bdata collection operators?\b|"
+    r"(?<!flight )\btest operators?\b|\bshop foreman\b|\bfield superintendent\b|\bloading dock\b|\binsertion/personalization\b|\bdata entry\b|"
+    r"\bsystem services? representatives?\b|\bservice support rep\b|\brobotics maintenance specialist\b|"
+    r"\b(?:site ops|operations control) supervisor\b.*\bsort cent(?:er|re)\b|"
+    r"\bwarehouse\s*(?:(?:&|and)\s*inventory\s+)?associates?\b|\binventory\s*(?:&|and)\s*warehouse\s+associates?\b|"
     r"\bmaterials?\s+associates?,?\s+warehouse\b|\bdata\s*cent(?:er|re)\s+materials?\s+associates?\b|\bforklift\b|\bmaterials?\s+handlers?\b|\blogistics\s*(?:/\s*warehouse\s+)?technicians?\b|"
     r"\b(?:lead\s+)?fulfil+ment\s+(?:operations\s+)?associates?\b|\bon-?site[^)]*warehouse\b|\bprocess assistants?\b|"
     r"\bfc associates?\b|^\s*technician(?:\s+[ivx]+)?(?:\s*-\s*nights)?,\s*re:cycle\b|"
@@ -332,7 +348,7 @@ FLOOR_MANAGER = re.compile(
     r"\boperations\s+supervisor\b|\bgruppenleiter\w*\s+logistik\b|"
     # audit of 2027-01-01: German Abteilungsleiter in Logistik, site / station managers and leads, ICQA managers,
     # fulfilment-centre, line-haul and logistics supervisors, assistant general managers of a site
-    r"\babteilungsleiter\w*(?::in)?\s+in\s+logistik\b|\bsite\s+manager\s+operations\b|\bsite\s+lead(?:er)?\b|"
+    r"\babteilungsleiter\w*(?::in)?\s+in\s+logistik\b|\bsite\s+manager,?\s+operations\b|^\s*manager\s+I{1,3},?\s+operations\b|\bsite\s+lead(?:er)?\b|"
     r"\b(?:senior\s+)?station\s+manager\b|\bICQA\b.*\bmanager\b|\bfulfil+ment\s+cent(?:er|re)\s+supervisor\b|"
     r"\bline\s*haul\s+supervisor\b|\blogistics\s+supervisor\b|\bassistant\s+general\s+manager\b|"
     r"^\s*(?:sr\.?|senior)\s+manager,?\s+operations\b|"
@@ -390,9 +406,10 @@ RECRUIT_NOT = re.compile(r"团队|培养|培训|商家|达人|创作者|主播|�
 LOGISTICS_WORD = re.compile(r"(?i)\b(logistics?|shipping|freight|fulfil+ment|warehouse|inventory|spare parts?|parts|"
                             r"materials?|transportation|receiving|dispatch|RMA|supply chain|last[\s-]mile|returns|"
                             r"network (optimi[sz]ation|planning)|S&OP|demand plann\w*|supply[\s/]*demand|supply plann\w*|"
-                            r"demand\s*(?:&|and)\s*supply|stock control|inventory control|factory plann\w*)\b|"
+                            r"demand\s*(?:&|and)\s*supply|stock control|inventory control|factory plann\w*|middle mile|load planning|"
+                            r"sales\s*(?:&|and)\s*operations planning)\b|"
                             r"物流|仓储|仓库|配送|备件|供应链")
-LOGISTICS_LEVEL = re.compile(r"(?i)\b(specialist|associate|coordinator|assistant|clerk|technician|agent|administrator|supervisor|"
+LOGISTICS_LEVEL = re.compile(r"(?i)\b(specialist|associate|coordinator|assistant|clerk|technician|agent|administrator|supervisor|scheduler|officer|"
                              r"representative|operator|controller|analyst|planner)\b|专员|助理|管理员|分析师")
 LOGISTICS_KEEP = re.compile(r"(?i)manager|program|engineer|scientist|architect|director|head|strateg|"
                             r"product|sales|account|business develop|solutions|consultant|lead\b|counsel|leiter|"
@@ -525,6 +542,7 @@ def floor_manager(org: str, j: dict) -> bool:
 # store staff (the user's rule of 2026-12-28, "SA-Genius Admin", "TR - Specialist"): every Apple Retail
 # store role, Apple's advisors in partner stores, and store clerks anywhere
 STORE_STAFF = re.compile(r"(?i)\bstore advisor\b|\bstore associate\b|\bretail (?:lead )?associate\b|\bcashier\b|"
+                         r"\bretail customer advisor\b|\bturbotax store\b|"
                          r"店员|营业员")  # not 导购 (e-commerce shopping-guide products) or Google's "Sales Associate"
 
 
@@ -733,6 +751,8 @@ def is_swe(title: str, unit: str = "") -> bool:
     title = as_engineer(title)
     # Goldman's corporate levels ("Software Engineer - FCO Technology Team - Analyst") name no other role
     leveled = re.sub(r"(?i)\s+-\s+(?:analyst|associate|vice president|vp)\b", " ", title)
+    leveled = re.sub(r"(?i)behaviou?r policy|policy fabric|policy ML", " ", leveled)
+    title = re.sub(r"(?i)G&A Solutions Engineering", "G&A", title)
     if OTHER_ROLE.search(leveled) and not re.search(r"(?i)(engineering|software) manager", leveled):
         return False  # "Software Engineer (AI Solutions Product Manager)"
     if SOFTWARE.search(title) or SWE_UNIT.search(unit):
@@ -849,7 +869,8 @@ def regions(location: str) -> list:
 NOT_A_ROLE_MORE = re.compile(r"(?i)\btalent\s+(?:network|pipeline|reserve|community)\b|\bdon'?t\s+see\s+(?:your|the)\s+(?:role|job)|"
                              r"\bcan'?t\s+find\s+the\s+(?:exact|right)\s+(?:job|role)|\bjob\s+application\s*$|\binterest\s+post\b|"
                              r"\bspontaneous\s+application|\bgeneral\s+applications?\b|^\s*opportunistic\s*$|insert-job|"
-                             r"\[\s*title\s+here\s*\]|^\s*template\s*\[|_test\d|\bfull-time opportunities\s*-\s*.*conference\b")
+                             r"\[\s*title\s+here\s*\]|^\s*template\s*\[|_test\d|\bfull-time opportunities\s*-\s*.*conference\b|"
+                             r"\bjob fair\b|\btalk\s*-|^\s*assessment\s*$")
 
 
 def select(org: str, jobs: list) -> list:

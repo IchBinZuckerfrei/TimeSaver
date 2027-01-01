@@ -420,6 +420,7 @@ def _min_years(text: str, extra_ok: bool):
 # then details.py's posting_lang decides)
 FOREIGN_WORDS = re.compile(
     r"(?i)\b(asistente|asociad[oa]s?|analista|especialista|t[eé]cnic[oa]|consultor[a]?|consultor[ií]a|oficial|"
+    r"technicien\w*|d[ée]veloppeur\w*|ing[ée]nieur\w*|gerente|opera[cç][õo]es|"
     r"coordinador[a]?|gesti[oó]n|proyectos?|apoyo|nacional|associ[ée]e?|charg[ée]e?|sp[ée]cialiste|"
     r"coordinat(eur|rice)|conseill[eè]re?|projet|gestionnaire|administrat(eur|rice)|associado|assessor[a]?|"
     r"gest[ãa]o|projeto|apoio|d[ée]veloppement|suivi|stagiaire|pasant[ií]a|est[aá]gio|vagas?)\b")
@@ -446,7 +447,7 @@ SPOKEN = (r"(?:japanese|spanish|french|arabic|(?:brazilian\s+)?portuguese|russia
           r"malay|bahasa|greek|hungarian|romanian|ukrainian|tagalog|filipino|urdu|bengali|persian|farsi|swahili|"
           r"amharic|english|german|mandarin|cantonese|chinese)")
 TITLE_LANG = re.compile(r"(?i)\(\s*" + SPOKEN + r"(?:\s*(?:/|&|,|\band\b|\bor\b)\s*" + SPOKEN + r")*(?:\s+language)?\s*\)|"
-                        r"\bwith\s+" + SPOKEN + r"\s+language\b|"
+                        r"\bwith\s+" + SPOKEN + r"(?:\s+language)?\b|\b" + SPOKEN + r"\s+bilingual\b|"
                         r"\b" + SPOKEN + r"(?:\s*(?:/|&|,|\band\b|\bor\b)\s*" + SPOKEN + r")*[- ]?(?:speaking|speakers?)\b"
                         r"|\bbilingual\s*\(?" + SPOKEN + r"(?:\s*(?:/|&|\band\b)\s*" + SPOKEN + r")*")
 SPOKEN_OK = re.compile(r"(?i)english|german|mandarin|cantonese|chinese")
@@ -480,7 +481,7 @@ def foreign_posting(j: dict) -> bool:
         if all(LANG_OK.search(x) for x in langs):
             return False
         # "英语和法语": English first, another language too; the title decides
-    if KANA_HANGUL.search(title) or re.search(r"\b[HF]\s*/\s*[FH]\b", title):
+    if KANA_HANGUL.search(title) or re.search(r"\b[HF]\s*/\s*[FH]\b|年卒|新卒", title):
         return True  # Japanese / Korean script; a French title's "H/F" (IBM France)
     if any(ENGLISH_PART.fullmatch(p.strip()) and ENGLISH_ROLE.search(p) and not FOREIGN_WORDS.search(p)
            and not FOREIGN_STOP.search(p) for p in TITLE_PARTS.split(title)):
