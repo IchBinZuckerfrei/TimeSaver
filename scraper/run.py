@@ -17,7 +17,7 @@ from pathlib import Path
 
 from aijobs.roles import PHD_TITLE, india_only, myanmar_only, phd_required  # same rules on both tabs
 from scraper import details, sources, translate
-from scraper.common import get, html_text, job, local_instant
+from scraper.common import get, html_text, impossible_deadline, job, local_instant
 
 RETRY_PAUSE = 90  # seconds
 CLOSED_KEEP = timedelta(days=7)  # closed postings stay this long (the site's 隐藏已截止 hides them), then go
@@ -720,6 +720,7 @@ def main(argv, only=None):
     t = datetime.now(timezone.utc)
     n = len(jobs)
     for j in jobs:
+        impossible_deadline(j)
         standing_deadline(j)
         zone_deadline(j)
     jobs = [j for j in jobs if not closed_long_ago(j, t)]

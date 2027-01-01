@@ -200,6 +200,7 @@ function leftText(ms) {
 
 function deadlineHtml(j) {
   const t = closesAt(j);
+  if (t === null && j.deadline_typo) return `<div class="due none" title="${esc(`机构写的截止日期 ${j.deadline_typo} 早于发布日期，应是笔误，按未注明处理`)}"><span class="left">未注明截止日期</span></div>`;
   if (t === null) return '<div class="due none" title="招聘信息没有写截止日期，科技公司大多滚动招聘、招满即止"><span class="left">未注明截止日期</span></div>';
   const ms = t - Date.now();
   const cls = ms <= 0 ? "closed" : ms <= 3 * DAY ? "urgent hot" : ms <= 7 * DAY ? "urgent" : "";

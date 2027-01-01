@@ -26,7 +26,7 @@ from pathlib import Path
 
 from aijobs import roles
 from scraper import llm
-from scraper.common import html_text, page_describe
+from scraper.common import html_text, impossible_deadline, page_describe
 
 CACHE = Path(__file__).resolve().parent.parent / "docs" / "ai" / "data" / "details.json"
 VERSION = 2  # 2: lang_req, nationality, posting_lang (the user's rules of 2026-12-28)
@@ -147,6 +147,7 @@ def merge(job: dict, entry: dict) -> None:
     for k in FILL:
         if not job.get(k) and entry.get(k):
             job[k] = entry[k]
+    impossible_deadline(job)
 
 
 def _description(job, describe, flags=None) -> str:

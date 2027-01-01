@@ -227,3 +227,7 @@ The phrase was 「处理 AI 新岗位」 until 2026-12-31 (user's wish); the sit
 (`{id: {yoe, summary, location, deadline, salary, degree}}`, rules as in `aijobs/details.PROMPT`)
 and `zh_00.json` (`{title: "中文"}`, keep product names, levels and acronyms) →
 `python3 -m aijobs.pending apply` → commit the three `docs/ai/data` files and ask the user to push.
+
+A deadline before the posting date is the org's slip: `scraper.common.impossible_deadline()` (both tabs'
+run.py before the closed check, and the end of each `details.merge()`) clears it and keeps the date in
+`deadline_typo`; the site shows 「未注明截止日期」 with a tooltip (user's wish of 2026-12-31; UNESCO's Dakar consultants).

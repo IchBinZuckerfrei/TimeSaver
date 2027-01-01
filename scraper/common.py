@@ -124,6 +124,17 @@ def job(org: str, id: str, title: str, url: str,
     return d
 
 
+def impossible_deadline(j: dict) -> None:
+    """A deadline before the posting date is the org's slip (UNESCO's Dakar consultants, posted 2026-12-08
+    with "Application deadline … 30/08/2026" and still listed): shown as no deadline, the stated date kept in
+    deadline_typo for the site's tooltip (user's wish of 2026-12-31). Used by both tabs' run.py before the
+    closed check and at the end of details.merge(), which would otherwise fill the same date back in from
+    the JD."""
+    posted = (j.get("posted") or "")[:10]
+    if j.get("deadline") and re.match(r"\d{4}-\d\d-\d\d$", posted) and j["deadline"] < posted:
+        j.update(deadline_typo=j["deadline"], deadline="", deadline_at="", deadline_assumed=False)
+
+
 def duration_zh(text: str) -> str:
     """A listed contract length -> Chinese: '12 MONTHS' -> '12 个月', '2 years' -> '2 年';
     other wording is kept as it is, '' / '0' -> ''."""

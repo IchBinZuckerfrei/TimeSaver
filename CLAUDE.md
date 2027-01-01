@@ -157,3 +157,7 @@ The scheduled run normally does this. If asked anyway: `python3 -m scraper.pendi
 scraper.pending apply` → commit the three data files and ask the user to push.
 
 Keep code 3.9-compatible. Don't add bot-protection workarounds to scrapers.
+
+A deadline before the posting date is the org's slip: `scraper.common.impossible_deadline()` (both tabs'
+run.py before the closed check, and the end of each `details.merge()`) clears it and keeps the date in
+`deadline_typo`; the site shows 「未注明截止日期」 with a tooltip (user's wish of 2026-12-31; UNESCO's Dakar consultants).

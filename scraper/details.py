@@ -25,7 +25,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from scraper import llm
-from scraper.common import Later, html_text, page_describe
+from scraper.common import Later, html_text, impossible_deadline, page_describe
 
 CACHE = Path(__file__).resolve().parent.parent / "docs" / "data" / "details.json"
 VERSION = 5
@@ -153,6 +153,7 @@ def merge(job: dict, entry: dict) -> None:
     for k in FILL:
         if not job.get(k) and entry.get(k):
             job[k] = entry[k]
+    impossible_deadline(job)
 
 
 def _description(job, describe) -> str:

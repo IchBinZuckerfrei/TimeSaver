@@ -16,6 +16,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from aijobs import depth, details, roles, sources, translate
+from scraper.common import impossible_deadline
 from scraper.run import foreign_posting, min_years, other_language_required, title_language
 
 MAX_YOE = 4  # postings requiring 4+ years of experience go (user's rules: 8 on 2026-12-27, 5 on 2026-12-28, 4 on 2026-12-31)
@@ -180,6 +181,8 @@ def main(argv, only=None):
     # long-closed postings with the board's own deadline are dropped before Claude reads them;
     # those whose deadline comes from the JD (details) after the merge below
     t = datetime.now(timezone.utc)
+    for j in jobs:
+        impossible_deadline(j)  # a deadline before the posting date: shown as none
     closed = sum(1 for j in jobs if closed_long_ago(j, t))
     jobs = [j for j in jobs if not closed_long_ago(j, t)]
     DATA.parent.mkdir(parents=True, exist_ok=True)
