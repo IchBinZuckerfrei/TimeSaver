@@ -100,7 +100,8 @@ def apply():
             n_d += 1
     na = WORK / "unavailable.json"
     for jid in (json.loads(na.read_text()) if na.exists() else []):
-        cache.setdefault(jid, {"yoe": "", "summary": "", "na": True})  # no description to read
+        if "summary" not in cache.get(jid, {}):  # not got now: the scheduled run tries again (jd_wait)
+            cache[jid] = dict(cache.get(jid, {}), later=True)
     for f in sorted(WORK.glob("zh_*.json")):
         for title, t in json.loads(f.read_text()).items():
             if t.strip():

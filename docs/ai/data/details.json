@@ -147154,6 +147154,10 @@
 "summary": "",
 "na": true
 },
+"IBM:129791": {
+"tries": 1,
+"error": "description not available"
+},
 "IBM:129821": {
 "yoe": "",
 "summary": "",
@@ -147178,6 +147182,10 @@
 "yoe": "",
 "summary": "",
 "na": true
+},
+"IBM:130796": {
+"tries": 1,
+"error": "description not available"
 },
 "IBM:131040": {
 "yoe": "",
@@ -147319,6 +147327,10 @@
 "summary": "",
 "na": true
 },
+"IBM:134548": {
+"tries": 1,
+"error": "description not available"
+},
 "IBM:134616": {
 "yoe": "",
 "summary": "",
@@ -147398,6 +147410,10 @@
 "yoe": "",
 "summary": "",
 "na": true
+},
+"IBM:135841": {
+"tries": 1,
+"error": "description not available"
 },
 "IBM:135860": {
 "yoe": "",
@@ -147488,6 +147504,10 @@
 "yoe": "",
 "summary": "",
 "na": true
+},
+"IBM:137505": {
+"tries": 1,
+"error": "description not available"
 },
 "IBM:137567": {
 "yoe": "",
@@ -147624,6 +147644,10 @@
 "summary": "",
 "na": true
 },
+"IBM:137928": {
+"tries": 1,
+"error": "description not available"
+},
 "IBM:138170": {
 "yoe": "",
 "summary": "",
@@ -147683,6 +147707,10 @@
 "yoe": "",
 "summary": "",
 "na": true
+},
+"IBM:138980": {
+"tries": 1,
+"error": "description not available"
 },
 "IBM:139075": {
 "yoe": "",
@@ -147789,10 +147817,18 @@
 "summary": "",
 "na": true
 },
+"IBM:140313": {
+"tries": 1,
+"error": "description not available"
+},
 "IBM:140328": {
 "yoe": "",
 "summary": "",
 "na": true
+},
+"IBM:140357": {
+"tries": 1,
+"error": "description not available"
 },
 "IBM:140384": {
 "yoe": "",
@@ -147913,6 +147949,10 @@
 "yoe": "",
 "summary": "",
 "na": true
+},
+"IBM:141274": {
+"tries": 1,
+"error": "description not available"
 },
 "IBM:141419": {
 "yoe": "",
@@ -148219,6 +148259,10 @@
 "summary": "",
 "na": true
 },
+"IBM:143288": {
+"tries": 1,
+"error": "description not available"
+},
 "IBM:143312": {
 "yoe": "",
 "summary": "",
@@ -148278,6 +148322,10 @@
 "yoe": "",
 "summary": "",
 "na": true
+},
+"IBM:143589": {
+"tries": 1,
+"error": "description not available"
 },
 "IBM:143591": {
 "yoe": "",
@@ -148559,6 +148607,10 @@
 "summary": "",
 "na": true
 },
+"IBM:143804": {
+"tries": 1,
+"error": "description not available"
+},
 "IBM:143805": {
 "yoe": "",
 "summary": "",
@@ -148573,6 +148625,10 @@
 "yoe": "",
 "summary": "",
 "na": true
+},
+"IBM:143812": {
+"tries": 1,
+"error": "description not available"
 },
 "IBM:143814": {
 "yoe": "",
@@ -148593,6 +148649,10 @@
 "yoe": "",
 "summary": "",
 "na": true
+},
+"IBM:143833": {
+"tries": 1,
+"error": "description not available"
 },
 "IBM:143834": {
 "yoe": "",
@@ -148774,6 +148834,9 @@
 "summary": "",
 "na": true
 },
+"IBM:143967": {
+"later": true
+},
 "IBM:143968": {
 "yoe": "",
 "summary": "",
@@ -148949,6 +149012,10 @@
 "summary": "",
 "na": true
 },
+"IBM:144072": {
+"tries": 1,
+"error": "description not available"
+},
 "IBM:144075": {
 "yoe": "",
 "summary": "",
@@ -149024,6 +149091,10 @@
 "summary": "",
 "na": true
 },
+"IBM:144166": {
+"tries": 1,
+"error": "description not available"
+},
 "IBM:144171": {
 "yoe": "",
 "summary": "",
@@ -149058,6 +149129,10 @@
 "yoe": "",
 "summary": "",
 "na": true
+},
+"IBM:144213": {
+"tries": 1,
+"error": "description not available"
 },
 "IBM:144228": {
 "yoe": "",
@@ -149103,6 +149178,10 @@
 "yoe": "",
 "summary": "",
 "na": true
+},
+"IBM:144268": {
+"tries": 1,
+"error": "description not available"
 },
 "IBM:144272": {
 "yoe": "",
@@ -149174,6 +149253,10 @@
 "summary": "",
 "na": true
 },
+"IBM:144418": {
+"tries": 1,
+"error": "description not available"
+},
 "IBM:144422": {
 "yoe": "",
 "summary": "",
@@ -149213,6 +149296,10 @@
 "yoe": "",
 "summary": "",
 "na": true
+},
+"IBM:144441": {
+"tries": 1,
+"error": "description not available"
 },
 "IBM:144447": {
 "yoe": "",
@@ -149408,6 +149495,10 @@
 "yoe": "",
 "summary": "",
 "na": true
+},
+"IBM:145013": {
+"tries": 1,
+"error": "description not available"
 },
 "IBM:145019": {
 "yoe": "",
@@ -149714,6 +149805,10 @@
 "summary": "",
 "na": true
 },
+"IBM:145272": {
+"tries": 1,
+"error": "description not available"
+},
 "IBM:145293": {
 "yoe": "",
 "summary": "",
@@ -149744,6 +149839,10 @@
 "summary": "",
 "na": true
 },
+"IBM:145583": {
+"tries": 1,
+"error": "description not available"
+},
 "IBM:145634": {
 "yoe": "",
 "summary": "",
@@ -149759,6 +149858,10 @@
 "summary": "",
 "na": true
 },
+"IBM:145670": {
+"tries": 1,
+"error": "description not available"
+},
 "IBM:145674": {
 "yoe": "",
 "summary": "",
@@ -149768,6 +149871,10 @@
 "yoe": "",
 "summary": "",
 "na": true
+},
+"IBM:145677": {
+"tries": 1,
+"error": "description not available"
 },
 "IBM:145680": {
 "yoe": "",
@@ -150003,6 +150110,10 @@
 "yoe": "",
 "summary": "",
 "na": true
+},
+"IBM:146277": {
+"tries": 1,
+"error": "description not available"
 },
 "IBM:146302": {
 "yoe": "",
@@ -150289,6 +150400,14 @@
 "summary": "",
 "na": true
 },
+"IBM:147101": {
+"tries": 1,
+"error": "description not available"
+},
+"IBM:147155": {
+"tries": 1,
+"error": "description not available"
+},
 "IBM:147199": {
 "yoe": "",
 "summary": "",
@@ -150373,6 +150492,10 @@
 "yoe": "",
 "summary": "",
 "na": true
+},
+"IBM:147390": {
+"tries": 1,
+"error": "description not available"
 },
 "IBM:147542": {
 "yoe": "",
@@ -150483,6 +150606,10 @@
 "yoe": "",
 "summary": "",
 "na": true
+},
+"IBM:148245": {
+"tries": 1,
+"error": "description not available"
 },
 "IBM:148256": {
 "yoe": "",
@@ -150659,10 +150786,18 @@
 "summary": "",
 "na": true
 },
+"IBM:149218": {
+"tries": 1,
+"error": "description not available"
+},
 "IBM:149243": {
 "yoe": "",
 "summary": "",
 "na": true
+},
+"IBM:149244": {
+"tries": 1,
+"error": "description not available"
 },
 "IBM:149253": {
 "yoe": "",
@@ -150679,6 +150814,10 @@
 "summary": "",
 "na": true
 },
+"IBM:149292": {
+"tries": 1,
+"error": "description not available"
+},
 "IBM:149294": {
 "yoe": "",
 "summary": "",
@@ -150693,6 +150832,14 @@
 "yoe": "",
 "summary": "",
 "na": true
+},
+"IBM:149313": {
+"tries": 1,
+"error": "description not available"
+},
+"IBM:149316": {
+"tries": 1,
+"error": "description not available"
 },
 "IBM:149356": {
 "yoe": "",
@@ -150718,6 +150865,10 @@
 "yoe": "",
 "summary": "",
 "na": true
+},
+"IBM:149424": {
+"tries": 1,
+"error": "description not available"
 },
 "IBM:149493": {
 "yoe": "",
@@ -150794,6 +150945,18 @@
 "summary": "",
 "na": true
 },
+"IBM:149742": {
+"tries": 1,
+"error": "description not available"
+},
+"IBM:149747": {
+"tries": 1,
+"error": "description not available"
+},
+"IBM:149760": {
+"tries": 1,
+"error": "description not available"
+},
 "IBM:149770": {
 "yoe": "",
 "summary": "",
@@ -150818,6 +150981,10 @@
 "yoe": "",
 "summary": "",
 "na": true
+},
+"IBM:149870": {
+"tries": 1,
+"error": "description not available"
 },
 "IBM:149892": {
 "yoe": "",
@@ -150863,6 +151030,10 @@
 "yoe": "",
 "summary": "",
 "na": true
+},
+"IBM:150137": {
+"tries": 1,
+"error": "description not available"
 },
 "IBM:150146": {
 "yoe": "",
@@ -150984,6 +151155,10 @@
 "summary": "",
 "na": true
 },
+"IBM:150807": {
+"tries": 1,
+"error": "description not available"
+},
 "IBM:150827": {
 "yoe": "",
 "summary": "",
@@ -151018,6 +151193,10 @@
 "yoe": "",
 "summary": "",
 "na": true
+},
+"IBM:150854": {
+"tries": 1,
+"error": "description not available"
 },
 "IBM:150885": {
 "yoe": "",
@@ -151069,6 +151248,10 @@
 "summary": "",
 "na": true
 },
+"IBM:151032": {
+"tries": 1,
+"error": "description not available"
+},
 "IBM:151207": {
 "yoe": "",
 "summary": "",
@@ -151084,10 +151267,18 @@
 "summary": "",
 "na": true
 },
+"IBM:151211": {
+"tries": 1,
+"error": "description not available"
+},
 "IBM:151385": {
 "yoe": "",
 "summary": "",
 "na": true
+},
+"IBM:151408": {
+"tries": 1,
+"error": "description not available"
 },
 "IBM:151449": {
 "yoe": "",
@@ -153130,8 +153321,16 @@
 "v": 2
 },
 "IRC:JR00006444": {
-"tries": 1,
-"error": "missing from reply"
+"yoe": "至少 1-2 年个案管理经验（需与类似人群和/或客户需求相关）",
+"summary": "为特别脆弱的难民、寻求庇护者及其他符合 ORR 资格的人群提供以优势为本、以客户为中心的密集个案管理，制定并每六个月评估自立计划。另需协助客户对接医疗和社会服务、申请福利与经济援助，开展社区外联，并记录服务和应对客户危机。",
+"location": "",
+"deadline": "",
+"salary": "$23.5–$25/小时",
+"degree": "社会工作、公共卫生或相关领域学士（优先）",
+"lang_req": "",
+"nationality": "",
+"posting_lang": "英语",
+"v": 2
 },
 "IRC:JR00006445": {
 "yoe": "",
@@ -153276,6 +153475,9 @@
 "nationality": "",
 "posting_lang": "英语和法语",
 "v": 2
+},
+"IRC:JR00006513": {
+"later": true
 },
 "IRC:JR00006520": {
 "yoe": "2 年以上专业经验",

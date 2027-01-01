@@ -548,9 +548,13 @@ function setupScrolling() {
 // postings that still need a summary: reminder + the phrase to type in Claude Code
 function showTodo() {
   if (!$("todo")) return;
-  const n = state.jobs.filter(j => !j.summary && !j.no_jd).length;
+  // postings whose site refused or throttled the description wait for the scheduled run (jd_wait):
+  // asking by hand can't get them either, so they are only mentioned
+  const open = state.jobs.filter(j => !j.summary && !j.no_jd);
+  const wait = open.filter(j => j.jd_wait).length, n = open.length - wait;
   $("todo").hidden = !n;
   $("todo-n").textContent = num(n);
+  $("todo-wait").textContent = wait ? `另有 ${num(wait)} 个岗位的招聘网站暂时不让读取职位描述，定时运行会自动重试。` : "";
   $("todo-cmd").onclick = async () => {
     try { await navigator.clipboard.writeText("处理新岗位"); toast("已复制：处理新岗位"); }
     catch { toast("复制失败，请手动输入：处理新岗位"); }

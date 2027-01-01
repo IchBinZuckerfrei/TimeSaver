@@ -19,10 +19,19 @@
 "summary": "负责调查设计与实施，以及数据库的开发与管理，服务于发展中成员国和亚行内部的统计工作。同时指导初级人员。",
 "v": 3
 },
+"ADB:261092": {
+"later": true
+},
+"ADB:261093": {
+"later": true
+},
 "ADB:261147": {
 "yoe": "至少 6 年",
 "summary": "为亚行非主权交易（如项目融资的贷款和担保）提供风险评估和尽职调查方面的指导。同时开展交易挖掘和投资评估。",
 "v": 3
+},
+"ADB:261149": {
+"later": true
 },
 "AIIB:5835": {
 "yoe": "至少 10 年（国际组织、投资银行、智库、政府机构或金融机构相关经验）",
@@ -9788,7 +9797,8 @@
 },
 "UNFCCC:26/CON13/M": {
 "tries": 1,
-"error": "description not available"
+"error": "description not available",
+"later": true
 },
 "UNFPA:15007": {
 "yoe": "",
@@ -10311,6 +10321,45 @@
 "posting_lang": "英语",
 "v": 5
 },
+"UNICEF:4-kyrgyzstan": {
+"later": true
+},
+"UNICEF:batch-recruitment-03-positions-programme-assistant-g-5-ft-00139383-00139384-00139385-bangkok-thailand-apr-thailand": {
+"later": true
+},
+"UNICEF:batch-recruitment-2-positions-monitoring-officer-last-mile-supply-monitoring-solution-p-2-temporary-position-364-days-copenhagen-denmark-denmark": {
+"later": true
+},
+"UNICEF:batch-recruitment-digital-impact-assistant-customer-care-business-and-technical-g-5-ft-bis-section-gssc-budapest-hungary-open-to-eu-citizens-valid-hungarian-work-permit-holders-hungary": {
+"later": true
+},
+"UNICEF:batch-recruitment-digital-impact-associate-business-g-6-fixed-term-business-innovation-and-support-global-shared-services-centre-open-to-eu-citizens-valid-hungarian-work-permit-holders-hungar": {
+"later": true
+},
+"UNICEF:batch-recruitment-senior-digital-impact-associate-g-7-business-innovation-solution-section-gssc-budapest-hungary-open-to-eu-citizens-valid-hungarian-work-permit-holders-hungary": {
+"later": true
+},
+"UNICEF:budget-data-validation-and-capacity-building-consultant-gdp-pf4c-team-in-bangkok-thailand-7-months-remote-no-travel-597637-thailand": {
+"later": true
+},
+"UNICEF:consultant-biomonitoring-expert-gpd-climate-and-environment-coe-bangkok-thailand-13-months-remote-with-travel-597744-thailand": {
+"later": true
+},
+"UNICEF:consultant-e-en-animation-educative-et-culturelle-aupres-des-enfants-centres-de-protection-sociale-des-enfants-cpse-de-tunis-et-de-sidi-bouzid-et-centres-d-encadrement-et-d-orientation-social": {
+"later": true
+},
+"UNICEF:consultant-low-value-contract-lvc-for-systematization-of-the-experience-of-the-integrated-center-for-assistance-to-children-and-adolescents-who-are-victims-or-witnesses-of-violence-in-amazona": {
+"later": true
+},
+"UNICEF:consultant-methods-assessment-and-francophone-country-support-gpd-bangkok-thailand-23-months-remote-with-travel-thailand": {
+"later": true
+},
+"UNICEF:consultant-survey-expert-gpd-climate-and-environment-coe-bangkok-thailand-13-months-remote-with-travel-597748-thailand": {
+"later": true
+},
+"UNICEF:digital-impact-associate-identity-access-management-g-6-fixed-term-business-innovation-and-support-global-shared-services-centre-open-to-eu-citizens-valid-hungarian-work-permit-holders-hungar": {
+"later": true
+},
 "UNICEF:early-childhood-development-consultant-remote-with-travel-to-cambodia-for-3-5-months-cambodia": {
 "yoe": "至少 5 年专业经验",
 "summary": "该顾问将评估 UNICEF 澳大利亚资助的柬埔寨儿童保护与幼儿发展（IECD）两个项目的成效和执行情况，重点审视政府主导的综合服务体系建设。同时负责设计评估框架、开展定量与定性数据分析，并撰写高质量的评估报告。",
@@ -10325,6 +10374,12 @@
 "posting_lang": "英语",
 "v": 5
 },
+"UNICEF:education-construction-consultant-12-months-office-based-port-vila-vanuatu-open-for-international-candidates-only-req-597852-fiji-pacific-island-countries-fiji": {
+"later": true
+},
+"UNICEF:emergency-officer-p-2-ta-5-months-00139975-tegucigalpa-honduras-lacr-honduras": {
+"later": true
+},
 "UNICEF:front-office-intern-policy-resource-mobilization-and-strategic-support-algeria-alger": {
 "yoe": "",
 "summary": "协助驻地办公室前台开展政策分析，起草概念说明、提案和捐助方报告，以支持资源动员。 同时准备会议材料、跟进行动事项，并记录办公室的任务和良好做法。",
@@ -10335,6 +10390,33 @@
 "languages": "英语（必需）；法语（强烈期望）；阿拉伯语或西班牙语（加分）",
 "lang_req": "",
 "v": 4
+},
+"UNICEF:global-roster-child-protection-consultants-on-prevention-of-harmful-practices-php-child-protection-and-migration-practice-global-programme-division-remote-based-req-597155": {
+"later": true
+},
+"UNICEF:global-roster-child-protection-consultants-on-violence-prevention-and-response-solutions-vprs-child-protection-and-migration-practice-global-programme-division-remote-based-req-597153": {
+"later": true
+},
+"UNICEF:global-roster-consultants-on-child-protection-in-humanitarian-action-cpha-child-protection-and-migration-practice-global-programme-division-remote-based-req-597154": {
+"later": true
+},
+"UNICEF:high-net-worth-individual-engagement-consultant-gcc-gulf-area-office-gao-4-months-office-based-with-travel-saudi-arabia": {
+"later": true
+},
+"UNICEF:humanitarian-information-management-and-knowledge-management-international-consultant-esaro-kenya-nairobi-3-months-remote-597846-kenya": {
+"later": true
+},
+"UNICEF:individual-consultancy-services-long-term-agreement-lta-for-engagement-of-senior-individual-consultants-in-emergency-preparedness-and-response-in-brazil-monitoring-and-evaluation-brazil": {
+"later": true
+},
+"UNICEF:individual-consultancy-services-long-term-agreement-lta-for-engagement-of-senior-individual-consultants-in-emergency-preparedness-and-response-in-brazil-social-assistance-and-child-protection": {
+"later": true
+},
+"UNICEF:individual-consultancy-services-long-term-agreement-lta-for-engagement-of-senior-individual-consultants-in-emergency-preparedness-and-response-in-brazil-wash-brazil": {
+"later": true
+},
+"UNICEF:international-only-child-protection-specialist-protection-prevention-toolkit-development-child-protection-cox-bazaar-bangladesh-6-months-office-based-with-trip-bangladesh": {
+"later": true
 },
 "UNICEF:international-school-wash-consultant-office-based-with-travel-for-12-months-papua-new-guinea": {
 "yoe": "至少 8 年（多站点 WASH 项目管理，含学校 WASH 和气候适应性基础设施）",
@@ -10349,6 +10431,9 @@
 "nationality": "",
 "posting_lang": "英语",
 "v": 5
+},
+"UNICEF:internship-digital-public-goods-dpgs-oky-and-rapidpro-ai-did-valencia-spain-3-4-months-hybrid-preferred-to-be-agreed-spain-valencia": {
+"later": true
 },
 "UNICEF:internship-grants-management-education-cannot-wait-ecw-hosted-fund-geneva-remote-6-months-req-597803-switzerland": {
 "yoe": "",
@@ -10386,6 +10471,39 @@
 "posting_lang": "英语",
 "v": 5
 },
+"UNICEF:operations-associate-g-6-ft-deputy-director-operations-finance-office-pfp-rome-italy-00139339-open-to-eu-citizens-or-valid-italian-work-permit-holders-italy": {
+"later": true
+},
+"UNICEF:planning-and-monitoring-consultant-pf4c-team-in-bangkok-thailand-18-5-months-remote-no-travel-597643-thailand": {
+"later": true
+},
+"UNICEF:programme-assistant-g-5-temporary-5-months-00139907-tegucigalpa-honduras-lacr-honduras": {
+"later": true
+},
+"UNICEF:programme-associate-emergency-g-6-ta-9-months-00139936-bogota-colombia-lacr-colombia": {
+"later": true
+},
+"UNICEF:programme-associate-g-6-ft-00052141-maseru-lesotho-east-and-south-africa-region-esar-lesotho": {
+"later": true
+},
+"UNICEF:programme-associate-g-6-ta-364-days-139786-pemba-mozambique-esar-mozambique": {
+"later": true
+},
+"UNICEF:programme-associate-g-6-ta-6-months-00140010-port-sudan-sudan-the-esar-sudan": {
+"later": true
+},
+"UNICEF:programme-associate-wash-g-6-ta-364-days-00139977-quito-ecuador-lacr-ecuador": {
+"later": true
+},
+"UNICEF:programme-monitoring-and-mics-plus-consultant-tripoli-libya-office-based-on-site-6-months-libya": {
+"later": true
+},
+"UNICEF:programme-officer-grant-management-budget-and-financial-reporting-p-2-ta-6-months-00139783-juba-new-south-sudan-east-and-south-africa-region-esar-south-sudan": {
+"later": true
+},
+"UNICEF:public-partnership-intern-asia-pacific-pillar-office-in-tokyo-japan-8cb0bfd3-e0a4-4cbc-b72a-bd14661b231e": {
+"later": true
+},
 "UNICEF:public-partnership-officer-european-member-states-support-p-2-ta-364-days-00139981-public-partnerships-resource-mobilization-new-york-usa-united-states-new-york": {
 "yoe": "至少 2 年",
 "summary": "负责维护与欧洲主要国家常驻代表团及欧盟代表团的联络，协助资源动员和伙伴管理。 同时分析捐款趋势、跟踪欧洲伙伴动态，并支持执行局会议和联合国大会期间的伙伴接触与活动协调。",
@@ -10410,6 +10528,12 @@
 "nationality": "仅限中国国籍",
 "posting_lang": "英语",
 "v": 5
+},
+"UNICEF:senior-executive-associate-g-7-fixed-term-pfp-rome-italy-00134119-open-to-eu-citizens-or-valid-italian-work-permit-holders-italy": {
+"later": true
+},
+"UNICEF:supply-assistant-gs-5-temporary-appointment-11-months-copenhagen-denmark-00139704-open-to-eu-citizens-or-valid-danish-work-permit-holders-denmark": {
+"later": true
 },
 "UNICRI:290240": {
 "yoe": "至少 7 年（项目或行政管理相关工作经验）；持第一学位（学士）及以上者可减至 5 年",
@@ -13659,6 +13783,9 @@
 "nationality": "仅接受WTO成员国国民的申请",
 "posting_lang": "英语",
 "v": 5
+},
+"WTO:JR104523": {
+"later": true
 },
 "WTO:JR104610": {
 "yoe": "",

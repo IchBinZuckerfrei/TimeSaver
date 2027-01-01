@@ -15,7 +15,11 @@ from scraper.common import TIMEOUT, instant, iso_date, job, local_date, session
 
 # expressions of interest, talent pools and general applications are not vacancies
 NOT_A_ROLE = re.compile(r"(?i)\b(expressions?\s+of\s+interest|EOI|talent\s+pool|"
-                        r"general\s+application|open\s+application|talent\s+community)\b")
+                        r"general\s+application|open\s+application|talent\s+community|"
+                        # 2026-12-31: Amazon's "test-do-not-apply …", Goodfire's "General Interest",
+                        # Harmonic's "General Opportunity", Wing's "Open Career Opportunities"
+                        r"do[\s-]+not[\s-]+apply|general\s+interest|general\s+opportunit(y|ies)|"
+                        r"open\s+career\s+opportunit(y|ies))\b")
 DROPPED = {}  # org -> postings dropped by roles() in the last fetch (for test reports)
 
 

@@ -139,7 +139,13 @@ def merge(job: dict, entry: dict) -> None:
     """Copy a cache entry onto a job; scraped location/deadline/salary win over the JD's."""
     job["yoe"] = entry.get("yoe", "")
     job["summary"] = entry.get("summary", "")
-    job["no_jd"] = bool(entry.get("na"))
+    # read, but nothing to summarize (a talent page, an empty JD): done, as "no description"; tried and
+    # not read yet (the site refused, throttled or failed): jd_wait, which the site's reminder leaves out
+    job["no_jd"] = bool(entry.get("na")) or ("summary" in entry and not entry["summary"])
+    if entry and "summary" not in entry:
+        job["jd_wait"] = True
+    else:
+        job.pop("jd_wait", None)
     for k in ("degree", "lang_req", "nationality", "posting_lang"):
         job[k] = entry.get(k, "")
     if entry.get("no_sponsor"):  # read from the JD when it was read (roles.NO_SPONSOR)

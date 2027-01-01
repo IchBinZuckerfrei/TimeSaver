@@ -145,7 +145,13 @@ def merge(job: dict, entry: dict) -> None:
     """Copy a cache entry onto a job; scraped grade/location/deadline/duration win over the JD's."""
     job["yoe"] = entry.get("yoe", "")
     job["summary"] = entry.get("summary", "")
-    job["no_jd"] = bool(entry.get("na"))
+    # read, but nothing to summarize (a talent page, an empty JD): done, as "no description"; tried and
+    # not read yet (the site refused, throttled or failed): jd_wait, which the site's reminder leaves out
+    job["no_jd"] = bool(entry.get("na")) or ("summary" in entry and not entry["summary"])
+    if entry and "summary" not in entry:
+        job["jd_wait"] = True
+    else:
+        job.pop("jd_wait", None)
     job["languages"] = entry.get("languages", "")
     job["lang_req"] = entry.get("lang_req", "")
     for k in ("degree", "nationality", "posting_lang"):
@@ -203,6 +209,8 @@ def update(jobs: list, describers: dict, prune: bool = True) -> dict:
         for j, text, err in fetched:
             if text is None:
                 n_later += 1
+                if "summary" not in cache.get(j["id"], {}):  # waits for the site (jd_wait); no try counted
+                    cache[j["id"]] = dict(cache.get(j["id"], {}), later=True)
             elif len(text) >= 300:
                 ready.append((j, text))
             else:

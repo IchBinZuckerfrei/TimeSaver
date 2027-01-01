@@ -231,3 +231,8 @@ and `zh_00.json` (`{title: "中文"}`, keep product names, levels and acronyms) 
 A deadline before the posting date is the org's slip: `scraper.common.impossible_deadline()` (both tabs'
 run.py before the closed check, and the end of each `details.merge()`) clears it and keeps the date in
 `deadline_typo`; the site shows 「未注明截止日期」 with a tooltip (user's wish of 2026-12-31; UNESCO's Dakar consultants).
+
+The site's reminder (「N 个岗位还没有经验要求和中文概述」) counts postings not read yet, leaving out `jd_wait`
+ones (`details.merge()`: tried, but the site refused, throttled or failed; `later` / `tries` in the cache),
+which it only mentions; a posting read with an empty summary counts as `no_jd`. The manual fallback's
+`unavailable.json` marks `later` (the scheduled run tries again), not 「no description」 (2026-12-31).
