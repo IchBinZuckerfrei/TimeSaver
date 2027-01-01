@@ -148325,7 +148325,8 @@
 },
 "IBM:143589": {
 "tries": 1,
-"error": "description not available"
+"error": "description not available",
+"later": true
 },
 "IBM:143591": {
 "yoe": "",
@@ -148609,7 +148610,8 @@
 },
 "IBM:143804": {
 "tries": 1,
-"error": "description not available"
+"error": "description not available",
+"later": true
 },
 "IBM:143805": {
 "yoe": "",
@@ -148652,7 +148654,8 @@
 },
 "IBM:143833": {
 "tries": 1,
-"error": "description not available"
+"error": "description not available",
+"later": true
 },
 "IBM:143834": {
 "yoe": "",
@@ -149014,7 +149017,8 @@
 },
 "IBM:144072": {
 "tries": 1,
-"error": "description not available"
+"error": "description not available",
+"later": true
 },
 "IBM:144075": {
 "yoe": "",
@@ -149093,7 +149097,8 @@
 },
 "IBM:144166": {
 "tries": 1,
-"error": "description not available"
+"error": "description not available",
+"later": true
 },
 "IBM:144171": {
 "yoe": "",
@@ -149132,7 +149137,8 @@
 },
 "IBM:144213": {
 "tries": 1,
-"error": "description not available"
+"error": "description not available",
+"later": true
 },
 "IBM:144228": {
 "yoe": "",
@@ -149181,7 +149187,8 @@
 },
 "IBM:144268": {
 "tries": 1,
-"error": "description not available"
+"error": "description not available",
+"later": true
 },
 "IBM:144272": {
 "yoe": "",
@@ -149299,7 +149306,8 @@
 },
 "IBM:144441": {
 "tries": 1,
-"error": "description not available"
+"error": "description not available",
+"later": true
 },
 "IBM:144447": {
 "yoe": "",
@@ -149498,7 +149506,8 @@
 },
 "IBM:145013": {
 "tries": 1,
-"error": "description not available"
+"error": "description not available",
+"later": true
 },
 "IBM:145019": {
 "yoe": "",
@@ -149860,7 +149869,8 @@
 },
 "IBM:145670": {
 "tries": 1,
-"error": "description not available"
+"error": "description not available",
+"later": true
 },
 "IBM:145674": {
 "yoe": "",
@@ -149874,7 +149884,8 @@
 },
 "IBM:145677": {
 "tries": 1,
-"error": "description not available"
+"error": "description not available",
+"later": true
 },
 "IBM:145680": {
 "yoe": "",
@@ -151033,7 +151044,8 @@
 },
 "IBM:150137": {
 "tries": 1,
-"error": "description not available"
+"error": "description not available",
+"later": true
 },
 "IBM:150146": {
 "yoe": "",
@@ -151269,7 +151281,8 @@
 },
 "IBM:151211": {
 "tries": 1,
-"error": "description not available"
+"error": "description not available",
+"later": true
 },
 "IBM:151385": {
 "yoe": "",
@@ -230875,6 +230888,9 @@
 "posting_lang": "英语",
 "v": 2
 },
+"Rippling:12a5e355-3592-4d2c-b2b3-52b7b610ae87": {
+"later": true
+},
 "Rippling:12b1aa5e-e403-43ca-9b3c-52a75399a8a5": {
 "yoe": "4 年以上（数据相关工作经验，最好与 GTM 团队合作）",
 "summary": "构建数据管道与可视化看板，为公司及市场团队的增长提供业务洞察，并定义、追踪关键指标。同时负责 AI 驱动的非结构化数据管道，以及语义层、本体等内部分析工具的开发。",
@@ -230907,6 +230923,9 @@
 "nationality": "",
 "posting_lang": "英语",
 "v": 2
+},
+"Rippling:141d079d-f09c-4088-b577-0f137d21de89": {
+"later": true
 },
 "Rippling:153f552c-792a-4042-8690-ae547aea6710": {
 "yoe": "3–5 年科技销售管理经验",
@@ -230943,6 +230962,9 @@
 "nationality": "",
 "posting_lang": "英语",
 "v": 2
+},
+"Rippling:1709f0eb-2179-459e-83e7-ea6420d68a35": {
+"later": true
 },
 "Rippling:17b3216a-ad58-4d8f-954b-891ce2b47be7": {
 "yoe": "7 年以上销售战略、销售运营、收入运营或相关领域经验（含直接支持 SDR/BDR 组织的经验），另需 2 年以上人员管理经验",
@@ -231168,6 +231190,9 @@
 "posting_lang": "英语",
 "v": 2
 },
+"Rippling:34c9af5f-e70c-4923-95db-31524cbb665a": {
+"later": true
+},
 "Rippling:34d2abc5-206c-4472-803a-6b8713382bc6": {
 "yoe": "5 年以上产品管理经验，需有面向外部客户交付复杂 B2B 产品的记录",
 "summary": "负责 Rippling 数据云中 AI 驱动的报表与分析产品的愿景、路线图和交付，包括自然语言提问、报表生成和代理式指标监控。同时与各产品团队及第三方开发者合作搭建统一的报表能力，并直接与企业客户沟通以推动采用和衡量价值。",
@@ -231204,6 +231229,9 @@
 "posting_lang": "英语",
 "v": 2
 },
+"Rippling:3b78cee8-fbff-44cb-874e-c8b9fec9575b": {
+"later": true
+},
 "Rippling:3da34a3e-245a-4b79-93b2-0e98fea3550b": {
 "yoe": "3 年以上 SaaS 经验（客户管理、销售或带配额的客户成功）",
 "summary": "负责管理客户名册，通过上线、福利续约、高管业务评审和合同续签等生命周期节点主动跟进客户，推动采用、留存和收入增长。通过顾问式销售挖掘多方利益相关者的需求，完成新产品销售、升级和续约，并与产品、支持和客户运营团队协作。",
@@ -231227,6 +231255,9 @@
 "nationality": "",
 "posting_lang": "英语",
 "v": 2
+},
+"Rippling:4069a1e0-1da9-4beb-8542-4118ef91dc73": {
+"later": true
 },
 "Rippling:40e0065b-8612-40f6-8ae4-3c54ff9dfd2a": {
 "yoe": "",
@@ -231324,6 +231355,9 @@
 "posting_lang": "英语",
 "v": 2
 },
+"Rippling:573f141d-83df-4bb0-955a-a1ba34c29e84": {
+"later": true
+},
 "Rippling:579dfb34-c344-4c88-8c86-4a826ba18473": {
 "yoe": "6–8+ 年增长营销经验",
 "summary": "负责各优先行业的新客户获取增长，统筹付费媒体、自有渠道、行业合作渠道与 SDR 外联策略，并以各垂直领域的合格商机为核心目标。同时运行高频实验，判断哪些行业值得加大投入、哪些应及时停止。",
@@ -231356,6 +231390,9 @@
 "salary": "69,000–103,500 CAD/年",
 "degree": "",
 "v": 2
+},
+"Rippling:5cb61d0d-24fe-4c0b-904d-43f82c4e22da": {
+"later": true
 },
 "Rippling:5d9d5873-24ed-4267-92ab-1557b9c279fd": {
 "yoe": "4+ years of experience in CX Enablement, Learning & Development, Training, or Program Management → 4 年以上（CX 赋能、学习与发展、培训或项目管理）",
@@ -231417,6 +231454,9 @@
 "posting_lang": "英语",
 "v": 2
 },
+"Rippling:6fbbfe68-6b07-43a7-b17f-9779c0dca866": {
+"later": true
+},
 "Rippling:6fd9796c-29e6-4a8a-b9af-50333b4f8216": {
 "yoe": "4–7+ 年（咨询、金融、销售运营、销售战略、销售分析或相关领域）",
 "summary": "负责客户销售战略、运营与报表体系，包括客户区域模型设计、客户 logo 预测和月度 MBR 报告。同时作为销售与 GTM 领导的业务伙伴，推动年度规划、Salesforce 流程优化和专项分析。",
@@ -231464,6 +231504,9 @@
 "nationality": "",
 "posting_lang": "英语",
 "v": 2
+},
+"Rippling:7501907e-c2c5-41b5-87e9-abe1c46fecad": {
+"later": true
 },
 "Rippling:755b65e1-d913-4f27-8163-7988c29a0cff": {
 "yoe": "3 年以上（在快速增长的 SaaS 公司从事企业级实施和/或客户体验工作）；另需 2 年以上面向客户的 HCM（HR、薪资、福利、考勤等）岗位经验",
@@ -231567,6 +231610,9 @@
 "posting_lang": "英语",
 "v": 2
 },
+"Rippling:88ab32f2-808b-4413-be6c-6c0bb27d46c2": {
+"later": true
+},
 "Rippling:8c71148e-c282-489d-89b7-1303fdbf76e6": {
 "yoe": "4–6 年现场、渠道或需求生成营销经验（需在高增长 SaaS 公司负责策略、预算和亲自执行）",
 "summary": "负责现场营销（Field Marketing）细分市场的全流程，包括策略、预算与亲自执行，围绕全国及地区合作伙伴开展活动与整合营销项目。同时与销售、收入运营团队协同，设计可复用的合作伙伴打法，并衡量项目的管线贡献、转化率和投资回报率。",
@@ -231590,6 +231636,9 @@
 "nationality": "",
 "posting_lang": "英语",
 "v": 2
+},
+"Rippling:8eafac21-6cb7-4464-b7b8-efcc15996fd6": {
+"later": true
 },
 "Rippling:8f3e9cde-4cff-4334-a522-fc6574b4e69e": {
 "yoe": "1 年以上（在快速增长的 SaaS 公司从事实施和/或客户体验工作）",
@@ -231648,6 +231697,9 @@
 "posting_lang": "英语",
 "v": 2
 },
+"Rippling:966c8eee-0bc1-4bda-aa93-9f1a654b1f4d": {
+"later": true
+},
 "Rippling:995d2e68-9b8c-4988-b925-ad9924475718": {
 "yoe": "1 年以上成交销售经验，尤其是 SaaS 市场 B2B 销售",
 "summary": "负责通过冷呼叫和人脉拓展新客户，从零搭建高速销售管道，并全程掌控从需求发现、演示到合同签署的销售周期。同时通过 Salesforce 管理高价值商机以准确预测营收，每月持续达成并超额完成配额，并与 CSM 团队协作确保新客户顺利过渡。",
@@ -231671,6 +231723,9 @@
 "nationality": "",
 "posting_lang": "英语",
 "v": 2
+},
+"Rippling:9b63debd-ed69-4ee1-8873-cd3ac8fbb007": {
+"later": true
 },
 "Rippling:9ce687f0-7d25-450b-989c-cd29ee713d8b": {
 "yoe": "10 年以上产品设计整体经验，其中至少 3 年产品设计管理经验",
@@ -231894,6 +231949,9 @@
 "posting_lang": "英语",
 "v": 2
 },
+"Rippling:bcb9eea9-ed0b-49ee-896d-1d48ee0dcb01": {
+"later": true
+},
 "Rippling:bcc46de8-8b4e-42c1-826d-904b98a361ed": {
 "yoe": "5 年以上面向客户的实施、解决方案咨询或类似 SaaS 岗位经验（需包括复杂产品配置）；3 年以上 HCM 产品（如 HR、薪酬、福利或考勤）经验",
 "summary": "作为战略实施经理，负责与 Rippling 最大、最复杂的客户合作，梳理其组织架构与政策需求，并将其转化为定制化的产品配置方案。主导从需求调研到上线稳定阶段的配置与功能测试，培训客户管理员，并与项目经理、产品和工程团队协作解决问题。",
@@ -231947,6 +232005,9 @@
 "nationality": "",
 "posting_lang": "英语",
 "v": 2
+},
+"Rippling:bfe2444d-0de1-4871-9b8f-9cbd0f9ca967": {
+"later": true
 },
 "Rippling:c05d9b93-2261-4dde-80b0-975878410569": {
 "yoe": "5–7 年（咨询、业务运营、销售战略或相关领域）",
@@ -232152,6 +232213,9 @@
 "posting_lang": "英语",
 "v": 2
 },
+"Rippling:d81066c5-9ca5-4b72-8cab-a13c81f21012": {
+"later": true
+},
 "Rippling:d992eb20-9824-4bd6-a178-b0e1519d9958": {
 "yoe": "6 年以上生命周期、增长或需求营销相关经验（B2B/SaaS 高速增长的科技环境）",
 "summary": "负责 Rippling IT 团队的增长与需求生成策略，主导 SEM、SEO、LinkedIn 广告和 Meta 广告项目，从搭建到优化全程亲自参与。同时监控从触达到商机、客户转化的全漏斗，诊断问题并推动改进，并与 SDR 和销售团队协作以提升线索质量与跟进效果。",
@@ -232196,6 +232260,9 @@
 "nationality": "",
 "posting_lang": "英语",
 "v": 2
+},
+"Rippling:de034465-3673-4337-ac99-cf77ef06c0ac": {
+"later": true
 },
 "Rippling:de59bbd9-92c6-4dd9-a069-850c045674c7": {
 "yoe": "",
@@ -232275,6 +232342,9 @@
 "posting_lang": "英语",
 "v": 2
 },
+"Rippling:e8e59f0a-57fb-4c06-ba40-13e8ac52b6cc": {
+"later": true
+},
 "Rippling:e8f438c1-800d-42d7-a00b-08a7095493ee": {
 "yoe": "至少 3 年快节奏 SaaS 公司的实施、技术客户管理或客户成功经验",
 "summary": "负责客户全球雇主服务（EOR）的实施，从项目启动到首次 EOR 薪资发放，把握各国合规要求与时间线，确保客户按时成功上线。同时管理 25–50 个并行项目，与客户体验、研发、合规及销售团队协作，并编写实施流程与最佳实践文档。",
@@ -232332,6 +232402,12 @@
 "posting_lang": "英语",
 "v": 2
 },
+"Rippling:ed915813-4747-48b1-b8eb-fbb8d471bf9c": {
+"later": true
+},
+"Rippling:f1cbd5db-1cee-41f7-b607-e1bc7b54c2ea": {
+"later": true
+},
 "Rippling:f4daf181-1487-4ff1-8430-ac468aa7d910": {
 "yoe": "6 年以上增长或创始人经验",
 "summary": "负责制定 Rippling 在 AI 搜索（GEO/AEO）中的增长战略与多季度路线图，识别买家问题并评估品牌在 AI 生成答案中的曝光。同时牵头内容、技术可发现性与实验计划，衡量成果并建立可复用的 GEO 运营体系。",
@@ -232355,6 +232431,9 @@
 "nationality": "",
 "posting_lang": "英语",
 "v": 2
+},
+"Rippling:f8043ef3-9cee-4975-861c-cf3a7f187de1": {
+"later": true
 },
 "Rippling:fda77664-98b9-43a6-9e9c-a1ea49b8fc1b": {
 "yoe": "至少 3 年（在 HR、薪资或会计领域的实施、技术客户管理、客户成功或相关岗位）",
