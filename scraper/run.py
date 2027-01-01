@@ -167,7 +167,8 @@ MODIFIER = re.compile(r"(额外|另加|需另加|多|可抵|抵|再加|再|减�
 FURTHER = re.compile(r"(另需|另要求|此外)\s*(至少\s*)?$")
 PART = re.compile(r"其中|含|包括")  # part of the main requirement
 SOFT = re.compile(r"(?i)优先|加分|最好|理想|更佳|preferred|desirable")
-SOFT_AFTER = re.compile(r"\s*以?上?\s*[（(]?\s*(优先|加分|最好|理想|更佳)(?!\s*为?\s*\d)")  # not "（理想为 10 年）"
+SOFT_AFTER = re.compile(r"\s*以?上?\s*(?:[（(]\s*(优先|加分|最好|理想|更佳)(?:条件|考虑|项)?\s*(?:[）)]|[，,：:；;])|(优先|加分|最好|理想|更佳)(?!\s*为?\s*\d)"
+                        r"(?![^，,；;。（(]*(?:经验|背景|行业|领域|岗位|职责)))")  # not "（理想为 10 年）", "（优先具有…经验）" (audit of 2027-01-01)
 # a clause ending in a note that is only a preference ("（优先）", "（…，列为理想条件）", "（优先，非必需）") is a
 # preference as a whole; "（…复杂硬件行业优先）" prefers an industry, not the years
 SOFT_NOTE = re.compile(r"[（(](?:[^（()）]*[，,、；;])?\s*(?:列为|属于|均为|为|系)?\s*(?:优先|优选|加分项?|理想条件|优先条件)"
@@ -176,7 +177,10 @@ SOFT_NOTE = re.compile(r"[（(](?:[^（()）]*[，,、；;])?\s*(?:列为|属于
 PATH = re.compile(DEGREE.pattern + r"|^\s*(或|如为|若为|对于)?\s*(高级|资深|初级|(?i:senior|junior))|级别|职级|"
                   r"[（(]\s*(高级|资深|初级|(?i:senior|junior))[^（()）]{0,8}[）)]|"  # "5 年以上（高级分析师）"
                   r"[（(]\s*第?\s*\d+\s*级\s*[）)]")  # "至少 3 年（4 级）；至少 5 年（5 级）": one path per level
-FURTHER_START = re.compile(r"^\s*(另|此外|同时|并需|并要求)")  # "另学士学位需 6 年…": an additional requirement
+FURTHER_START = re.compile(r"^\s*(另|此外|同时|并需|并要求)")
+# audit of 2027-01-01: "X 可替代 Y" between degrees is no substitute of years; a clause ending "为优先条件" is a preference
+DEGREE_FOR_DEGREE = re.compile(r"(?:硕士|学士|本科|研究生)(?:学位)?\s*(?:可|亦可|也可)?\s*(?:替代|代替|取代)\s*(?:硕士|学士|博士|本科)(?:学位)?")
+PREF_END = re.compile(r"(?:为|属|是)?优先(?:条件|考虑)\s*[。.]?\s*$|者优先\s*[。.]?\s*$")  # "另学士学位需 6 年…": an additional requirement
 # 或 starts another path only before a number, a degree or "同等…" ("…，或学士加 4 年"); "云计算或 AI/ML 领域" lists fields
 OR_PATH = re.compile(r"\s*(\d|学士|硕士|博士|本科|研究生|高级学位|第一级|一级学位|大专|专科|副学士|MBA|同等|相当|等同|"
                      r"具备|具有|拥有|持有|至少|不少于|无学位|需|(?i:bachelor|master|ph\.?d|diploma|associate))")
@@ -331,6 +335,7 @@ def _alternatives(clause: str) -> list:
     for k, ch in enumerate(clause):
         depth += (ch in "（(") - (ch in "）)")
         if (ch == "或" and depth == 0 and clause[k - 1:k] not in ("/", "／") and clause[k + 1:k + 2] != "者"
+                and not re.fullmatch(r"\s*(?:拥有|持有|具有?)?\s*(?:硕士|学士|本科|研究生)(?:学位)?\s*", cur)
                 and (OR_PATH.match(clause[k + 1:]) or clause[:k].rstrip()[-1:] in ("，", ","))):
             out.append(cur)
             cur = ""
@@ -354,13 +359,17 @@ def min_years(yoe: str):
 
 
 def _clauses(text: str) -> list:
-    """yoe split on ；/。 outside brackets."""
+    """yoe split on ；/。 outside brackets, and before "，且 / ，并具备 / ，并需 N 年" (both apply; audit of 2027-01-01)."""
     out, depth, cur = [], 0, ""
-    for ch in text:
+    for k, ch in enumerate(text):
         depth += (ch in "（(") - (ch in "）)")
         if ch in "；;。" and depth <= 0:
             out.append(cur)
             cur = ""
+        elif ch in "，," and depth <= 0 and re.match(r"[，,]\s*(?:且|并具备|并需|并要求|同时具备)\s*(?:至少\s*)?\d", text[k:]) \
+                and not re.search(DEGREE.pattern + r"|或|优先|最好|理想|加分", cur + re.split(r"[；;。]", text[k:])[0]):
+            out.append(cur)
+            cur = "同时"  # marks a further requirement (FURTHER_START)
         else:
             cur += ch
     return [c for c in out + [cur] if c.strip()]
@@ -377,12 +386,14 @@ def _min_years(text: str, extra_ok: bool):
         ADVANCED.search(c) and not re.match(r"\s*或", c) and any(n > first[0] for n in _numbers(c, extra_ok))
         for c in clauses[1:])
     for i, clause in enumerate(clauses):
-        alt = bool(re.match(r"\s*或", clause))
+        alt = bool(re.match(r"\s*(或|否则|无学位|没有学位|如无学位)", clause))  # "否则需 5 年": a fallback path (audit of 2027-01-01)
+        if i and PREF_END.search(clause):
+            continue  # "具硕士学位且有 3 年以上经验者为优先条件": a preference as a whole
         path = ((i == 0 and not demote) or alt or graded or bool(PATH.search(clause))) and not (i and FURTHER_START.search(clause))
         if SOFT_NOTE.search(clause) or PREF_START.search(clause) or (not path and SOFT_ITEM.search(clause)):
             continue  # a preference, not a requirement
         alts = [b for a in _alternatives(clause) for b in DEGREE_LIST.split(a) if b.strip(" ，,、")]
-        alts = [a for a in alts if not SUBSTITUTE.search(re.sub(r"（[^）]*）|\([^)]*\)", "", a))]
+        alts = [a for a in alts if not SUBSTITUTE.search(DEGREE_FOR_DEGREE.sub("", re.sub(r"（[^）]*）|\([^)]*\)", "", a)))]
         if path:  # the main figure of each path
             found = [(ns[0], bool(PHD_ONLY.search(a) and not LOWER_DEGREE.search(a)))
                      for a in alts for ns in [_numbers(a, extra_ok)] if ns]

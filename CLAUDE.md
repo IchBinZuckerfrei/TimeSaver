@@ -28,7 +28,7 @@ highest of those raises the figure (5 years of management and 10 of critical fac
 preferred clauses and time windows (近五年内) don't count; English "N years" is read too. Audit of 2026-12-31: a university
 degree / 学历 that takes years off counts like a degree (「相关大学学历可抵 2 年」 5 → 3), so does a bare 「减」, but not when
 the result is stated (「有学士学位者减 2 年（5 年）」 → 5); 「最多 3 年学习可折抵」 takes 3 off (`run.STUDY_REDUCE`); 中等教育
-names a path; 「（4 级）」 level notes and clauses after 「分级：」 are one path per level (the lowest counts).
+names a path; 「（4 级）」 level notes and clauses after 「分级：」 are one path per level (the lowest counts). Audit of 2027-01-01: 「N 年（优先具有…经验）」 / 「（最好为…）」 prefer the kind of experience, not the years (only 「N 年（优先）」, 「（优先，…）」 and 「N 年以上优先」 are soft); 「硕士或博士需 N 年」 is one path, not a doctorate-only one; 「否则需 N 年」 is a fallback path; 「硕士可替代博士」 is no substitute of years; a clause ending 「为优先条件」 / 「者优先」 is a preference; 「A 年…，且 B 年…」 (no degree, 或 or 优先 in that clause) needs both.
 Nationality (same audit): 「须非派驻国国籍」 is "not a national of the duty station" (kept away from China); a stated
 restriction that also accepts work-permit holders is a right-to-work rule and stays (`run.WORK_PERMIT`; not when the
 permit is required on top, 「并须持有工作许可」); "(Open to non-Afghan nationals)" / "not for hungarian nationals" don't
