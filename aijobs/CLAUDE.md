@@ -239,3 +239,6 @@ The site's reminder (「N 个岗位还没有经验要求和中文概述」) coun
 ones (`details.merge()`: tried, but the site refused, throttled or failed; `later` / `tries` in the cache),
 which it only mentions; a posting read with an empty summary counts as `no_jd`. The manual fallback's
 `unavailable.json` marks `later` (the scheduled run tries again), not 「no description」 (2026-12-31).
+
+
+User's answers of 2027-01-02: applied-AI engineers in a customer-facing unit stay (`roles.APPLIED_AI_ENG` + `CUSTOMER_UNIT`: OpenAI Go To Market · Technical Success / OpenAI for Gov, Anthropic's unit "Applied AI", Mistral Solutions, Cognition Customer Engineering, Baseten Forward Deployed Engineering; product teams' applied-AI engineers still go). Titles in a Romance language go even before the JD is read (`scraper/run.py` foreign_posting: a Romance accent outside place names, or 3+ French / Spanish stop words, in a title with no plain-English part); German titles stay. "Abteilungsleiter:in in der Logistik" is floor management. The borderline roles of the audit (JPMorgan research / quant, Google Aircraft Captain) stay.

@@ -22,7 +22,7 @@
         ["只对内部人员开放的", "UNDP 只招 Tier 0 / 1 / 2 的（写了 Tier 3 的保留）；写明只招内部或受影响员工的"],
       ]],
       ["职级", [
-        ["联合国 P3、P4、P5、D1、D2 及以上", "含 P6、ASG / USG（如 WFP 助理执行干事）；P2/P3 这类区间保留；IsDB 自己的 P 级不算"],
+        ["联合国 P3、P4、P5、D1、D2 及以上", "含 P6、ASG / USG（如 WFP 助理执行干事）；P2/P3 这类区间保留；IsDB、WEF 自己的 P 级不算；顾问岗把费率写成 P 级的不算（如 UNIDO ISA-P3、International Consultant P4、WFP CST），临时任用（TA）的 P3 仍算"],
         ["UNDP 的 NB-1", "司机、交通支持这类最低一档的本地岗位"],
       ]],
       ["经验与学历", [
@@ -32,7 +32,7 @@
       ["语言", [
         ["必需英语、中文、德语以外的语言（法语也算）",
           "只写「当地语言」的也算，除非工作地说中文或德语；「另一种联合国正式语言」这类可用中文满足的保留；口译要「其他两种或以上联合国正式语言」的去掉"],
-        ["职位描述不是用英语、中文或德语写的", "西语、法语、葡语等发布的岗位通常要求会这种语言；职位描述用两种语言写的，以主要语言为准；双语标题（如「Gerente de Proyecto / Project Manager」）先读职位描述再定"],
+        ["职位描述不是用英语、中文或德语写的", "西语、法语、葡语等发布的岗位通常要求会这种语言；职位描述用两种语言写的，以主要语言为准；双语标题（如「Gerente de Proyecto / Project Manager」）先读职位描述再定；还没读到职位描述时，标题是西语、法语、葡语、意大利语等的也去掉（德语标题保留）"],
         ["标题写明要其他语言的", "如「(Japanese Speaking)」「Bilingual Spanish」；几种语言任选一种且含英语、中文或德语的保留"],
       ]],
       ["国籍", [
@@ -46,7 +46,7 @@
     ],
     ai: [
       ["岗位类型", [
-        ["工程师岗", "所有工程师 / 架构师 / 开发岗：软件、机器学习 / 算法、研究工程师、应用 AI 工程师、数据工程师、工程经理、只写「Member of Technical Staff」的；中文的研发、算法工程师、算法专家、算法研究员。面向客户的保留：解决方案工程师 / 架构师、FDE、AWS 专业服务（ProServe）架构师和顾问、客户技术经理、法律工程师（Legal Engineer）、产品营销工程师；工程项目经理（Engineering Project / Program Manager）也保留"],
+        ["工程师岗", "所有工程师 / 架构师 / 开发岗：软件、机器学习 / 算法、研究工程师、应用 AI 工程师、数据工程师、工程经理、只写「Member of Technical Staff」的；中文的研发、算法工程师、算法专家、算法研究员。面向客户的保留：解决方案工程师 / 架构师、FDE、面向客户部门的应用 AI 工程师（Applied AI Engineer：OpenAI Go To Market、Anthropic Applied AI、Mistral Solutions、Cognition 客户工程、Baseten FDE 团队）、AWS 专业服务（ProServe）架构师和顾问、客户技术经理、法律工程师（Legal Engineer）、产品营销工程师；工程项目经理（Engineering Project / Program Manager）也保留"],
         ["职能支持岗", "财务、会计、税务、审计、HR（含 Amazon 员工 HR 热线顾问 MHLS Advisor）、招聘、薪酬福利、培训发展、员工关系、采购、行政 / 助理、前台、IT 支持 / 运维、办公场地与房地产（含 Amazon Global Realty 的资产经理等）、职场健康安全（EHS / WHS / HSE，如 EHS Specialist、Health & Safety Manager、德语 Arbeitssicherheit；做这方面的律师保留）、施工、电工、技术员、法务助理、法务运营、企业发展 / 交易等，以及 Finance / People / Workplace / IT 部门的岗位。科学家、研究员做这些领域的保留；数据中心、供应链 / 物流、投资者关系保留（但其中的采购、财务岗不保留；数据中心现场技术员、体力岗见下）"],
         ["硬件岗", "芯片、硬件、固件、电路、光学、机械、电气、热设计、制造、封装、验证等，以及 Hardware 部门的岗位；面向制造业客户的销售、解决方案、市场岗保留"],
         ["技术型研究岗", "研究员 / 科学家岗里核心工作偏技术的：设计算法，训练、后训练或改进模型（含强化学习、多模态 / 图像 / 语音生成模型），搭训练、推理、评测系统，机器人与控制，用代码建的优化 / 预测模型，安全漏洞挖掘与检测，实验室或计算型的自然科学研究（如 OpenAI、DeepMind、Anthropic 的对齐 / 安全研究员也在内）。按职位描述的核心职能判断，不看标题；政策研究、社科 / 经济影响研究、用户 / 市场 / 行业研究、预测与战略、评测与基准设计、研究运营等 general research 保留"],
@@ -66,7 +66,7 @@
         ["数据中心运营班组经理和现场工程师", "按职位描述判断：管数据中心现场运营、设施、上架交付和技术员班组的经理（白班、夜班、小夜班都算，如 Overnight Data Center Operations Manager、Data Center Operations Manager - Swing Shift、Data Center Manager、Infrastructure Delivery Manager、Facility Manager），以及现场装修服务器的 Data Center Operations Field Engineer；数据中心的项目 / 项目群经理、建设、安保、选址、预测、容量和社区关系岗保留"],
         ["应急响应岗", "电商和信任安全的紧急事件响应岗（如 TikTok Shop - Emergency Response Management Operations Manager、Trust & Safety 的 Emergency Response Specialist）；危机管理和网络安全事件响应岗保留"],
         ["内部行政支持岗", "按职位描述判断：主要工作是行政支持、办公室日常运营、给高管管日程和差旅的（如 CPI 的 Senior Associate, Global Operations、Executive Business Partner、Office Coordinator、Business / Site Administrator、工作室协调员、部门助理），以及招聘入职行政（Staffing Admin、Onboarding Coordinator）、差旅报销专员；Strategy & Operations、活动 / 制片协调、研究运营保留"],
-        ["点名不要的岗位", "Shipping Specialist（发货专员）、Shipping and Freight Coordinator（发货与货运协调员）、Shipping & Receiving（收发货岗，如 Anduril）、HelpLine（Apple IS&T 内部 IT 热线，如 HelpLine Supervisor）、光纤网络建设岗（Fiber Deployment、Global Connectivity Infrastructure 等）、报关清关专员（Customs Brokerage Specialist、Customs Specialist）、受限方筛查专员（Amazon 的 Sanctions Risk Specialist / Risk Specialist - Chinese, Denied Party Screening）、Amazon 仓库的防损安保专员（Security and Loss Prevention Specialist / Expert，德语 Spezialist Sicherheit und Verlustprävention；防损经理保留）、Amazon 仓库 / 配送站的现场主管和站点运营经理（Area Manager、Shift Manager、带班主管 Operations Supervisor / 德语 Gruppenleiter Logistik、Operations Manager 及 Sr. / Transportation / MBA Pathways 运营经理、德语 Betriebsleiter，含 AMXL、Graduate 岗、德语 Schichtleiter / Bereichsleiter Logistik、运输场站、ICQA、生鲜、航空货站、药房仓；JD 都是带一个班次的小时工、管安全质量出勤和产量。维修 RME、数据中心、调试、建设 DCCM、物理安保、NOC、运量计划，以及营销、销售、贸易合规等运营经理，工作内容不同的保留）、Amazon 运营现场工程的工程项目经理（Engineering Program Manager, NA Field Engineering 等）、AWS 迁移方向的 Delivery Consultant（Delivery Consultant - Migration(s)）、Amazon Connect 的 Applied AI Solutions Architect、Apple 基础模型（AFM）和 Personal Intelligence & Experiences 团队的 AIML Resident（其他 AIML Resident 保留）、Amazon 图书风控的季节性协调员（Risk Management Coordinator Seasonal, Books Risk Management）、AWS ProServe 的全部交付顾问（Delivery Consultant：迁移、应用现代化、存储、AI/ML、安全、DevOps、数据、应用开发、Connect and Lex 等，含 Associate；标题只写 Professional Services II - AMZ… 而 JD 是给客户实施 AWS 方案的也算）和 ProServe 的 AI/ML 顾问（Engagement Manager、Practice Manager、ProServe 销售和 Ripple 的财资系统实施顾问保留）、以写作 / 编辑为主的岗位（刊物编辑、Technical Writer、Content Writer / Editor、Copywriter、Writer；UX Content Designer、内容策略、音乐编辑、抖音编辑等保留）、动手拍剪视频的岗位（Social Video Producer、Videographer、Video Editor、YouTube Producer & Editor、剪辑师；管制作 / 活动 / 设计团队的 Producer 保留）、Amazon 德国的 Graduate / Junior Logistik Manager 和 Bereichsleitung / Logistikleitung（带一个班次最多 100 名员工，同仓库现场主管）、抖音生活服务的本地商户销售（CM、游玩小组负责人、大客户销售等）、字节 CQC 的版权治理岗（版权数据支持等）"],
+        ["点名不要的岗位", "Shipping Specialist（发货专员）、Shipping and Freight Coordinator（发货与货运协调员）、Shipping & Receiving（收发货岗，如 Anduril）、HelpLine（Apple IS&T 内部 IT 热线，如 HelpLine Supervisor）、光纤网络建设岗（Fiber Deployment、Global Connectivity Infrastructure 等）、报关清关专员（Customs Brokerage Specialist、Customs Specialist）、受限方筛查专员（Amazon 的 Sanctions Risk Specialist / Risk Specialist - Chinese, Denied Party Screening）、Amazon 仓库的防损安保专员（Security and Loss Prevention Specialist / Expert，德语 Spezialist Sicherheit und Verlustprävention；防损经理保留）、Amazon 仓库 / 配送站的现场主管和站点运营经理（Area Manager、Shift Manager、带班主管 Operations Supervisor / 德语 Gruppenleiter Logistik、Operations Manager 及 Sr. / Transportation / MBA Pathways 运营经理、德语 Betriebsleiter，含 AMXL、Graduate 岗、德语 Schichtleiter / Bereichsleiter / Abteilungsleiter:in in der Logistik、运输场站、ICQA、生鲜、航空货站、药房仓；JD 都是带一个班次的小时工、管安全质量出勤和产量。维修 RME、数据中心、调试、建设 DCCM、物理安保、NOC、运量计划，以及营销、销售、贸易合规等运营经理，工作内容不同的保留）、Amazon 运营现场工程的工程项目经理（Engineering Program Manager, NA Field Engineering 等）、AWS 迁移方向的 Delivery Consultant（Delivery Consultant - Migration(s)）、Amazon Connect 的 Applied AI Solutions Architect、Apple 基础模型（AFM）和 Personal Intelligence & Experiences 团队的 AIML Resident（其他 AIML Resident 保留）、Amazon 图书风控的季节性协调员（Risk Management Coordinator Seasonal, Books Risk Management）、AWS ProServe 的全部交付顾问（Delivery Consultant：迁移、应用现代化、存储、AI/ML、安全、DevOps、数据、应用开发、Connect and Lex 等，含 Associate；标题只写 Professional Services II - AMZ… 而 JD 是给客户实施 AWS 方案的也算）和 ProServe 的 AI/ML 顾问（Engagement Manager、Practice Manager、ProServe 销售和 Ripple 的财资系统实施顾问保留）、以写作 / 编辑为主的岗位（刊物编辑、Technical Writer、Content Writer / Editor、Copywriter、Writer；UX Content Designer、内容策略、音乐编辑、抖音编辑等保留）、动手拍剪视频的岗位（Social Video Producer、Videographer、Video Editor、YouTube Producer & Editor、剪辑师；管制作 / 活动 / 设计团队的 Producer 保留）、Amazon 德国的 Graduate / Junior Logistik Manager 和 Bereichsleitung / Logistikleitung（带一个班次最多 100 名员工，同仓库现场主管）、抖音生活服务的本地商户销售（CM、游玩小组负责人、大客户销售等）、字节 CQC 的版权治理岗（版权数据支持等）"],
         ["体力岗", "仓库 / 配送中心现场岗（Warehouse Associate、Fulfillment Associate、Process Assistant）、叉车、物料搬运、Logistics Technician、咖啡师、厨师、保洁、水管工、木工、电工、焊工、机加工 / 生产操作工、设备维修技工（Mechatronics Tech、Mech & Robotics Tech、德语 Instandhaltungstechniker 等）、司机、数据中心物料岗（Data Center Material Associate）"],
         ["数据中心现场技术员", "在机房现场装机、修服务器、布网线、维护电力 / 制冷设备的技术员（Data Center Technician、DCO Tech、Installation Technician、Controls / Facilities Technician 等，含夜班、学员岗和招聘会），以及 Apple 的机房设施监控值班员（Critical Facilities Operations Center Operator）；数据中心经理、工程师、培训师、项目经理和字节的 IDC 专家岗保留"],
         ["门店店员", "Apple 零售店的全部门店岗位（如 SA-Genius Admin、TR - Specialist、Technical Specialist、门店经理），Apple 派驻合作门店的 Store Advisor 和 Community Specialist（渠道零售），Amazon 门店的 Retail Lead Associate，JPMorgan Chase 支行的柜台与网点岗（Associate / Relationship / Private Client Banker、Teller、Branch Manager、Branch Operations Lead、兼职网点岗和支行招聘会，含 Assistant Branch Manager 和全职 / 兼职 Associate Banker；财富顾问、房贷顾问、商业银行家保留），DoorDash 自营便利仓 DashMart 的 Shift Lead、站点 / 区域 / 厨房经理，以及各家的店员、收银员"],
@@ -79,7 +79,7 @@
       ]],
       ["语言", [
         ["必需英语、中文、德语以外的语言"],
-        ["职位描述不是用英语、中文或德语写的", "日语、西语、葡语、法语等；用两种语言写的以主要语言为准（如「法语和英语」不要，「英语和韩语」看标题）"],
+        ["职位描述不是用英语、中文或德语写的", "日语、西语、葡语、法语等；用两种语言写的以主要语言为准（如「法语和英语」不要，「英语和韩语」看标题）；标题是西语、法语、葡语、意大利语等的也去掉（如 IBM 魁北克的「CPI génie …」、IRC 的「Psicólogo (a)」），德语标题保留"],
         ["标题写明要其他语言的", "如「(French Speaking)」「Turkish Speaker」「Bilingual Spanish」；德语、普通话、粤语保留，几种语言任选一种且含德语的保留"],
       ]],
       ["国籍", [

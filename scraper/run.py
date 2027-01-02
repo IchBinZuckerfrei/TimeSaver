@@ -140,6 +140,9 @@ DROP_LEVELS = {"P3", "P4", "P5", "P6", "D1", "D2"}  # P3 since 2026-12-31 (user:
 # above D2: Assistant / Under-Secretary-General (WFP's Assistant Executive Directors are ASG)
 TOP_LEVEL = re.compile(r"(?i)^\s*(ASG|USG)\s*$|\b(assistant|under)[- ]secretary[- ]general\b")
 OWN_P_SCALE = {"IsDB", "WEF"}  # not UN; their P grades are their own scale (WEF: audit of 2027-01-01)
+# consultants' fees pegged to a P level (UNIDO ISA-P3, UN Women / UNFPA International Consultant P4, WFP CST 2) are no
+# staff P grade (user's answer of 2027-01-02: 「不是完全的p不要删」); temporary appointments at P3 are staff and still go
+NON_STAFF = re.compile(r"(?i)\bconsult\w*|\bISA\b|\bCST\s*-?\s*(?:\d|I{1,3}\b)|individual\s+(?:service|contract)\w*")
 LANG_OK = re.compile(r"英语|中文|汉语|普通话|粤语|德语")  # French went on 2026-12-28 (user's rule)
 # can be met with Chinese or German: another UN official language, an EU language, the office's
 LANG_OPEN = re.compile(r"联合国(正式|官方|工作)?语言|欧盟|办事处官方语言|亚洲语言|(?:欧洲语言|外语|第二语言)(?![^，,；;、]*?(?:法|西班牙|葡萄牙|意大利|日|韩|俄|阿拉伯|荷兰|波兰|土耳其)语)|"
@@ -251,7 +254,7 @@ INTERNAL = re.compile(r"(?i)\b(internal(ly)?|affected staff)\b[^\])]{0,40}\bonly
 
 def senior_un(j: dict) -> bool:
     """Every UN grade the posting states (grade, else title) is P4, P5, D1 or D2."""
-    if j.get("org") in OWN_P_SCALE:
+    if j.get("org") in OWN_P_SCALE or NON_STAFF.search((j.get("grade") or "") + " " + (j.get("title") or "")):
         return False
     if TOP_LEVEL.search(j.get("grade") or "") or TOP_LEVEL.search(j.get("title") or ""):
         return True
@@ -423,7 +426,24 @@ FOREIGN_WORDS = re.compile(
     r"technicien\w*|d[ée]veloppeur\w*|ing[ée]nieur\w*|gerente|opera[cç][õo]es|"
     r"coordinador[a]?|gesti[oó]n|proyectos?|apoyo|nacional|associ[ée]e?|charg[ée]e?|sp[ée]cialiste|"
     r"coordinat(eur|rice)|conseill[eè]re?|projet|gestionnaire|administrat(eur|rice)|associado|assessor[a]?|"
-    r"gest[ãa]o|projeto|apoio|d[ée]veloppement|suivi|stagiaire|pasant[ií]a|est[aá]gio|vagas?)\b")
+    r"gest[ãa]o|projeto|apoio|d[ée]veloppement|suivi|stagiaire|pasant[ií]a|est[aá]gio|vagas?|"
+    # 2027-01-02 (user: 「double check标题非英语的」): IBM Bromont's French CPI posts, IBM Italy, IRC's Spanish titles
+    r"g[ée]nie|analyste|programmeur|chimique|unidad|m[oó]vil|psic[oó]log[oa]s?|enfants|neolaureati|professionisti|"
+    r"categorie\s+protette)\b")
+# a Romance-language accent in a title with no plain-English part ("CPI - Développement Test", "Psicólogo (a)");
+# German umlauts are fine (German is one of the user's languages)
+ROMANCE_ACCENT = re.compile(r"[éèêëàâçñóòôíìîáúùûãõÉÈÀÇÑÓÍÁÚ]")
+# place names with accents don't make a title foreign ("Programme Assistant, GS5, FTA, Lomé, Togo")
+ACCENT_PLACES = re.compile(r"(?i)s[ãa]o\s+paulo|bogot[áa]|m[ée]xico|montr[ée]al|qu[ée]bec|lom[ée]|medell[íi]n|bras[íi]lia|"
+                           r"per[úu]|panam[áa]|c[óo]rdoba|m[áa]laga|gen[èe]ve|asunci[óo]n|quer[ée]taro|yaound[ée]|bel[ée]m|"
+                           r"cura[çc]ao|r[ée]union|c[ôo]te\s+d.ivoire|san\s+jos[ée]|krak[óo]w|noum[ée]a")
+
+
+def _accented(title: str, location: str) -> bool:
+    t = ACCENT_PLACES.sub(" ", title)
+    for w in set(re.findall(r"[^\W\d_]{3,}", location or "")):
+        t = re.sub(r"\b" + re.escape(w) + r"\b", " ", t)
+    return bool(ROMANCE_ACCENT.search(t))
 FOREIGN_STOP = re.compile(r"(?i)\b(de|del|la|las|los|el|en|para|y|con|du|des|et|pour|le|les|au|aux|da|do|dos|das|em|"
                           r"ou)\b")
 KANA_HANGUL = re.compile(r"[\u3040-\u30ff\uac00-\ud7af]")
@@ -487,7 +507,8 @@ def foreign_posting(j: dict) -> bool:
            and not FOREIGN_STOP.search(p) for p in TITLE_PARTS.split(title)):
         return False  # "Gerente de Proyecto / Project Manager": Claude reads the JD's language (posting_lang)
     words = len(FOREIGN_WORDS.findall(title))
-    return words >= 2 or (words >= 1 and bool(FOREIGN_STOP.search(title)))
+    return (words >= 2 or (words >= 1 and bool(FOREIGN_STOP.search(title))) or _accented(title, j.get("location") or "")
+            or len(FOREIGN_STOP.findall(title)) >= 3)  # "… et culturelle aupres des enfants … de tunis et de sidi bouzid"
 
 
 def internal_only(title: str) -> bool:

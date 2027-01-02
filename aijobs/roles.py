@@ -348,7 +348,7 @@ FLOOR_MANAGER = re.compile(
     r"\boperations\s+supervisor\b|\bgruppenleiter\w*\s+logistik\b|"
     # audit of 2027-01-01: German Abteilungsleiter in Logistik, site / station managers and leads, ICQA managers,
     # fulfilment-centre, line-haul and logistics supervisors, assistant general managers of a site
-    r"\babteilungsleiter\w*(?::in)?\s+in\s+logistik\b|\bsite\s+manager,?\s+operations\b|^\s*manager\s+I{1,3},?\s+operations\b|\bsite\s+lead(?:er)?\b|"
+    r"\babteilungsleiter\w*(?::in)?\s+in\s+(?:der\s+)?logistik\b|\bsite\s+manager,?\s+operations\b|^\s*manager\s+I{1,3},?\s+operations\b|\bsite\s+lead(?:er)?\b|"
     r"\b(?:senior\s+)?station\s+manager\b|\bICQA\b.*\bmanager\b|\bfulfil+ment\s+cent(?:er|re)\s+supervisor\b|"
     r"\bline\s*haul\s+supervisor\b|\blogistics\s+supervisor\b|\bassistant\s+general\s+manager\b|"
     r"^\s*(?:sr\.?|senior)\s+manager,?\s+operations\b|"
@@ -730,6 +730,12 @@ def as_engineer(title: str) -> str:
 ZH_RD_ENG = re.compile(r"算法|推理|算子|异构计算|(?i:infra)|规控|(?i:agent)\s*负责人|技术\s*(?i:leader)")
 # customer-facing titles that also say ML / algorithm engineer stay (checked before ML_ENGINEER)
 CUSTOMER_FIRST = re.compile(r"(?i)forward[- ]deployed|\bFDE\b|solutions?\s+(?:engineer|architect)|delivery consultant|\bproserve\b")
+# applied-AI engineers in a customer-facing unit stay (user's answer of 2027-01-02 「1不删」): OpenAI's Go To Market ·
+# Technical Success and OpenAI for Gov, Anthropic's Applied AI, Mistral's Solutions, Cognition's Customer Engineering,
+# Baseten's Forward Deployed Engineering. Product teams' applied-AI engineers (Apple, Microsoft, Ramp …) still go.
+APPLIED_AI_ENG = re.compile(r"(?i)\bapplied\s+AI\s+engineer")
+CUSTOMER_UNIT = re.compile(r"(?i)go to market|\bGTM\b|technical success|OpenAI for Gov|^applied ai$|^solutions\b|"
+                           r"customer engineering|forward[- ]deployed|field engineering|professional services")
 
 
 def is_swe(title: str, unit: str = "") -> bool:
@@ -757,7 +763,7 @@ def is_swe(title: str, unit: str = "") -> bool:
         return False  # "Software Engineer (AI Solutions Product Manager)"
     if SOFTWARE.search(title) or SWE_UNIT.search(unit):
         return True
-    if CUSTOMER_FIRST.search(title):
+    if CUSTOMER_FIRST.search(title) or APPLIED_AI_ENG.search(title) and CUSTOMER_UNIT.search(unit):
         return False  # "Forward Deployed Machine Learning Engineer", "ML & AI Technical Solutions Engineer" (audit of 2027-01-01)
     if ML_ENGINEER.search(title) and not re.search(r"(?i)\bresearch engineer", title):
         return True
